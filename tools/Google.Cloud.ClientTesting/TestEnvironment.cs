@@ -1,11 +1,11 @@
 // Copyright 2018 Google LLC
-// 
+//
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
-// 
+//
 //     https://www.apache.org/licenses/LICENSE-2.0
-// 
+//
 // Unless required by applicable law or agreed to in writing, software
 // distributed under the License is distributed on an "AS IS" BASIS,
 // WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
@@ -29,6 +29,9 @@ namespace Google.Cloud.ClientTesting
         public const string ProjectLocationEnvironmentVariable = "TEST_PROJECT_LOCATION";
         public const string GoogleApplicationCredentialsEnvironmentVariable = "GOOGLE_APPLICATION_CREDENTIALS";
         public const string GoogleCloudTestsInVpcScEnvironmentVariable = "GOOGLE_CLOUD_TESTS_IN_VPCSC";
+        public const string GoogleCloudTestEnvEnvironmentVariable = "GOOGLE_CLOUD_DOTNET_TEST_ENV";
+        public const string LibrarianRepositoryEnvironmentVariable = "LIBRARIAN_REPOSITORY";
+        public const string CIEnvironment = "ci";
 
         /// <summary>
         /// Returns the project ID to use for testing.
@@ -78,6 +81,20 @@ namespace Google.Cloud.ClientTesting
         public static bool IsRestrictedEnvironment() => string.IsNullOrEmpty(Environment.GetEnvironmentVariable(GoogleApplicationCredentialsEnvironmentVariable));
 
         /// <summary>
+        /// Returns true if the tests are running in a CI environment
+        /// (detected by the <c>GOOGLE_CLOUD_DOTNET_TEST_ENV</c> environment variable value <c>ci</c>).
+        /// </summary>
+        public static bool IsCIEnvironment() =>
+            string.Equals(Environment.GetEnvironmentVariable(GoogleCloudTestEnvEnvironmentVariable), CIEnvironment, StringComparison.OrdinalIgnoreCase);
+
+        /// <summary>
+        /// Returns true if the tests are running in a Librarian environment
+        /// (detected by the presence of the <c>LIBRARIAN_REPOSITORY</c> environment variable).
+        /// </summary>
+        public static bool IsLibrarianEnvironment() =>
+            !string.IsNullOrEmpty(Environment.GetEnvironmentVariable(LibrarianRepositoryEnvironmentVariable));
+
+        /// <summary>
         /// Throws a <see cref="SkipException"/> if the tests are running in a VPC-SC constrained environment.
         /// Note that tests can be skipped in this situation even if the MUST_NOT_SKIP_TESTS environment variable is set.
         /// </summary>
@@ -99,6 +116,30 @@ namespace Google.Cloud.ClientTesting
             if (IsRestrictedEnvironment())
             {
                 throw new SkipException("Test skipped in restricted environment");
+            }
+        }
+
+        /// <summary>
+        /// Throws a <see cref="SkipException"/> if the tests are running in a CI environment.
+        /// Note that tests can be skipped in this situation even if the MUST_NOT_SKIP_TESTS environment variable is set.
+        /// </summary>
+        public static void SkipOnCIEnvironment()
+        {
+            if (IsCIEnvironment())
+            {
+                throw new SkipException("Test skipped in CI environment");
+            }
+        }
+
+        /// <summary>
+        /// Throws a <see cref="SkipException"/> if the tests are running in a Librarian environment.
+        /// Note that tests can be skipped in this situation even if the MUST_NOT_SKIP_TESTS environment variable is set.
+        /// </summary>
+        public static void SkipOnLibrarianEnvironment()
+        {
+            if (IsLibrarianEnvironment())
+            {
+                throw new SkipException("Test skipped in Librarian environment");
             }
         }
 
