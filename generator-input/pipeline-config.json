@@ -6,6 +6,9 @@
         {
           "name": "SOURCELINK_REPO",
           "defaultValue": "https://github.com/googleapis/google-cloud-dotnet"
+        },
+        {
+          "name": "LIBRARIAN_REPOSITORY"
         }
       ]
     },
@@ -35,6 +38,9 @@
         {
           "name": "SOURCELINK_REPO",
           "defaultValue": "https://github.com/googleapis/google-cloud-dotnet"
+        },
+        {
+          "name": "LIBRARIAN_REPOSITORY"
         }
       ]
     },
