@@ -59,7 +59,36 @@ public class CredentialTests
     }
 
     [Fact]
-    public void LoadCredentialFromJson_Succeeds() =>  InitializeNLog(GetXml($"credentialJson='{FakeServiceAccountCredential}'"));
+    public void LoadCredentialFromJson_Succeeds() => InitializeNLog(GetXml($"credentialJson='{FakeServiceAccountCredential}'"));
+
+    [Fact]
+    public void CreateLoggingServiceClientBuilder_ConfiguredCredential_SetsGoogleCredentialAndScopes()
+    {
+        string[] oAuthScopes = ["https://www.googleapis.com/auth/logging.write"];
+        var target = new GoogleStackdriverTarget
+        {
+            CredentialJson = FakeServiceAccountCredential,
+        };
+
+        var builder = target.CreateLoggingServiceClientBuilder();
+
+        Assert.NotNull(builder.GoogleCredential);
+        Assert.Null(builder.ChannelCredentials);
+        Assert.Equal(oAuthScopes, builder.Scopes);
+        Assert.True(builder.UseJwtAccessWithScopes);
+    }
+
+    [Fact]
+    public void CreateLoggingServiceClientBuilder_NoConfiguredCredential_LeavesCredentialAndScopesUnset()
+    {
+        var target = new GoogleStackdriverTarget();
+
+        var builder = target.CreateLoggingServiceClientBuilder();
+
+        Assert.Null(builder.GoogleCredential);
+        Assert.Null(builder.ChannelCredentials);
+        Assert.Null(builder.Scopes);
+    }
 
     [Fact]
     public void LoadCredentialFromFile_BadFormat_Fails()
