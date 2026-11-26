@@ -31,7 +31,6 @@ using System.Threading.Tasks;
 using System.Threading;
 using System.Reflection;
 using Newtonsoft.Json.Linq;
-using Grpc.Auth;
 
 namespace Google.Cloud.Logging.NLog
 {
@@ -251,20 +250,20 @@ namespace Google.Cloud.Logging.NLog
             }
         }
 
-        private LoggingServiceV2Client BuildLoggingServiceClient()
+        private LoggingServiceV2Client BuildLoggingServiceClient() =>
+            CreateLoggingServiceClientBuilder().Build();
+
+        // Visible for testing.
+        internal LoggingServiceV2ClientBuilder CreateLoggingServiceClientBuilder()
         {
-            GoogleCredential credential = GetCredentialFromConfiguration();
-            if (credential == null)
+            var credential = GetCredentialFromConfiguration();
+            return new LoggingServiceV2ClientBuilder
             {
-                return LoggingServiceV2Client.Create();
-            }
-
-            if (credential.IsCreateScopedRequired)
-            {
-                credential = credential.CreateScoped(s_oAuthScopes);
-            }
-
-            return new LoggingServiceV2ClientBuilder { ChannelCredentials = credential.ToChannelCredentials() }.Build();
+                // Leaves ChannelCredentials unset so GAX validates the universe domain and enables UseJwtAccessWithScopes.
+                GoogleCredential = credential,
+                // Keeps the logging.write scope for explicit credentials and preserves channel pooling when credential is null.
+                Scopes = credential is null ? null : s_oAuthScopes,
+            };
         }
 
         private GoogleCredential GetCredentialFromConfiguration()
@@ -275,19 +274,10 @@ namespace Google.Cloud.Logging.NLog
             var credentialType = CredentialType?.Render(nullLogEvent);
             GaxPreconditions.CheckState(string.IsNullOrWhiteSpace(credentialFile) || string.IsNullOrWhiteSpace(credentialJson),
                 $"{nameof(CredentialFile)} and {nameof(CredentialJson)} must not both be set.");
-            var credential =
+            return
                 !string.IsNullOrWhiteSpace(credentialFile) ? CredentialFactory.FromFile(credentialFile, credentialType) :
                 !string.IsNullOrWhiteSpace(credentialJson) ? CredentialFactory.FromJson(credentialJson, credentialType) :
                 null;
-            if (credential == null)
-            {
-                return null;
-            }
-            if (credential.IsCreateScopedRequired)
-            {
-                credential = credential.CreateScoped(s_oAuthScopes);
-            }
-            return credential;
         }
 
         private void ActivateLogIdAndResource(string logId)
