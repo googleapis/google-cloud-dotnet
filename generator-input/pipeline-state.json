@@ -4572,12 +4572,12 @@
         },
         {
             "id": "Google.Cloud.AuditManager.V1",
-            "currentVersion": "1.4.0",
+            "currentVersion": "1.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-09T20:16:23.735482509Z",
+            "releaseTimestamp": "2026-11-30T20:11:51.776262889Z",
             "lastGeneratedCommit": "4b6ea83bc2d87be6f3b8ce19f070b649bd7f4638",
-            "lastReleasedCommit": "5639cefc68d40226c32feaff3e69b055aea904ad",
+            "lastReleasedCommit": "4b6ea83bc2d87be6f3b8ce19f070b649bd7f4638",
             "apiPaths": [
                 "google/cloud/auditmanager/v1"
             ],
