@@ -1,5 +1,13 @@
 # Version history
 
+## Version 5.13.0-beta15, released 2026-11-30
+
+### Bug fixes
+
+- Assign universe domain as long as both Endpoint and ChannelCredential arent set
+- Prefer env var for universe domain if not specified in connection string
+- Compare universe domain in client options equality
+
 ## Version 5.13.0-beta14, released 2026-11-09
 
 ### New features

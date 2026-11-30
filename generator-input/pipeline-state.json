@@ -3810,10 +3810,10 @@
         },
         {
             "id": "Google.Cloud.Spanner",
-            "currentVersion": "5.13.0-beta14",
+            "currentVersion": "5.13.0-beta15",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-09T19:38:58.739247223Z",
+            "releaseTimestamp": "2026-11-30T19:43:54.470234165Z",
             "lastGeneratedCommit": "c48d13e0bfc44dba984d8accc002c05c9048b9e8",
             "lastReleasedCommit": "c48d13e0bfc44dba984d8accc002c05c9048b9e8",
             "apiPaths": [
