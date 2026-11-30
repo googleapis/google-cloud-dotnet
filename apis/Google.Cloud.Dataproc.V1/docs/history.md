@@ -1,5 +1,11 @@
 # Version history
 
+## Version 5.30.0, released 2026-11-30
+
+### New features
+
+- Add `SchedulingConfig` and `scheduling_config` field to `ClusterConfig` to support Dataproc DWS scheduled clusters
+
 ## Version 5.29.0, released 2026-10-15
 
 ### New features
