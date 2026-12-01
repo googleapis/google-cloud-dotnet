@@ -280,16 +280,6 @@ namespace Google.Cloud.PubSub.V1.IntegrationTests
             await RunBulkMessaging(1_000_000, 1, 10, 10_000, 0, clientCount: clientCount > 0 ? clientCount : (int?)null);
         }
 
-        [Theory(Skip = "Very long-running test; takes 6 hours")]
-        [InlineData(9, 15)]
-        [InlineData(5, 30)]
-        [InlineData(3, 60)]
-        public async Task LongPause(int totalMsgs, int pauseMinutes)
-        {
-            await RunBulkMessaging(totalMsgs, 100, 100, 100, 0,
-                interPublishDelay: TimeSpan.FromMinutes(pauseMinutes), debugOutputPeriod: TimeSpan.FromMinutes(2));
-        }
-
         [Theory, CombinatorialData]
         public async Task BulkMessagingAcksOnly(
             [CombinatorialValues(1_000, 11_111, 100_000)] int msgCount,
