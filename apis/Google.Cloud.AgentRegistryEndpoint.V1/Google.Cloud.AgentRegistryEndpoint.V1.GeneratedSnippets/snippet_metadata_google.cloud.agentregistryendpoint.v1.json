@@ -1,0 +1,1022 @@
+{
+  "clientLibrary": {
+    "name": "Google.Cloud.AgentRegistryEndpoint.V1",
+    "language": "C_SHARP",
+    "apis": [
+      {
+        "id": "google.cloud.agentregistryendpoint.v1",
+        "version": "v1"
+      }
+    ]
+  },
+  "snippets": [
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationMcpServer_sync",
+      "title": "GetAiApplicationMcpServerRequestObject",
+      "description": "Snippet for GetAiApplicationMcpServer",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationMcpServerRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationMcpServer",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationMcpServer",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.GetAiApplicationMcpServerRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AgentRegistry.V1.McpServer",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationMcpServer",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationMcpServer",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationMcpServer_async",
+      "title": "GetAiApplicationMcpServerRequestObjectAsync",
+      "description": "Snippet for GetAiApplicationMcpServerAsync",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationMcpServerRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationMcpServerAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationMcpServerAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.GetAiApplicationMcpServerRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationMcpServer",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationMcpServer",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationMcpServer_sync_flattened",
+      "title": "GetAiApplicationMcpServer",
+      "description": "Snippet for GetAiApplicationMcpServer",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationMcpServerSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationMcpServer",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationMcpServer",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AgentRegistry.V1.McpServer",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationMcpServer",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationMcpServer",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationMcpServer_async_flattened",
+      "title": "GetAiApplicationMcpServerAsync",
+      "description": "Snippet for GetAiApplicationMcpServerAsync",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationMcpServerAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationMcpServerAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationMcpServerAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationMcpServer",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationMcpServer",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationEndpoint_sync",
+      "title": "GetAiApplicationEndpointRequestObject",
+      "description": "Snippet for GetAiApplicationEndpoint",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationEndpointRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationEndpoint",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationEndpoint",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.GetAiApplicationEndpointRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AgentRegistry.V1.Endpoint",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationEndpoint",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationEndpoint",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationEndpoint_async",
+      "title": "GetAiApplicationEndpointRequestObjectAsync",
+      "description": "Snippet for GetAiApplicationEndpointAsync",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationEndpointRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationEndpointAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationEndpointAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.GetAiApplicationEndpointRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationEndpoint",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationEndpoint",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationEndpoint_sync_flattened",
+      "title": "GetAiApplicationEndpoint",
+      "description": "Snippet for GetAiApplicationEndpoint",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationEndpointSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationEndpoint",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationEndpoint",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AgentRegistry.V1.Endpoint",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationEndpoint",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationEndpoint",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_GetAiApplicationEndpoint_async_flattened",
+      "title": "GetAiApplicationEndpointAsync",
+      "description": "Snippet for GetAiApplicationEndpointAsync",
+      "file": "AgentRegistryEndpointClient.GetAiApplicationEndpointAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAiApplicationEndpointAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.GetAiApplicationEndpointAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "GetAiApplicationEndpoint",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.GetAiApplicationEndpoint",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationAgents_sync",
+      "title": "ListAiApplicationAgentsRequestObject",
+      "description": "Snippet for ListAiApplicationAgents",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationAgentsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationAgents",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationAgents",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsResponse, Google.Cloud.AgentRegistry.V1.Agent>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationAgents",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationAgents",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationAgents_async",
+      "title": "ListAiApplicationAgentsRequestObjectAsync",
+      "description": "Snippet for ListAiApplicationAgentsAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationAgentsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationAgentsAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationAgentsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsResponse, Google.Cloud.AgentRegistry.V1.Agent>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationAgents",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationAgents",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationAgents_sync_flattened",
+      "title": "ListAiApplicationAgents",
+      "description": "Snippet for ListAiApplicationAgents",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationAgentsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationAgents",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationAgents",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsResponse, Google.Cloud.AgentRegistry.V1.Agent>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationAgents",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationAgents",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationAgents_async_flattened",
+      "title": "ListAiApplicationAgentsAsync",
+      "description": "Snippet for ListAiApplicationAgentsAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationAgentsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationAgentsAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationAgentsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationAgentsResponse, Google.Cloud.AgentRegistry.V1.Agent>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationAgents",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationAgents",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationMcpServers_sync",
+      "title": "ListAiApplicationMcpServersRequestObject",
+      "description": "Snippet for ListAiApplicationMcpServers",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationMcpServersRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationMcpServers",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationMcpServers",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersResponse, Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationMcpServers",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationMcpServers",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationMcpServers_async",
+      "title": "ListAiApplicationMcpServersRequestObjectAsync",
+      "description": "Snippet for ListAiApplicationMcpServersAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationMcpServersRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationMcpServersAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationMcpServersAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersResponse, Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationMcpServers",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationMcpServers",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationMcpServers_sync_flattened",
+      "title": "ListAiApplicationMcpServers",
+      "description": "Snippet for ListAiApplicationMcpServers",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationMcpServersSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationMcpServers",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationMcpServers",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersResponse, Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationMcpServers",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationMcpServers",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationMcpServers_async_flattened",
+      "title": "ListAiApplicationMcpServersAsync",
+      "description": "Snippet for ListAiApplicationMcpServersAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationMcpServersAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationMcpServersAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationMcpServersAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationMcpServersResponse, Google.Cloud.AgentRegistry.V1.McpServer>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationMcpServers",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationMcpServers",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationEndpoints_sync",
+      "title": "ListAiApplicationEndpointsRequestObject",
+      "description": "Snippet for ListAiApplicationEndpoints",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationEndpointsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationEndpoints",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationEndpoints",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsResponse, Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationEndpoints",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationEndpoints",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationEndpoints_async",
+      "title": "ListAiApplicationEndpointsRequestObjectAsync",
+      "description": "Snippet for ListAiApplicationEndpointsAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationEndpointsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationEndpointsAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationEndpointsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsResponse, Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationEndpoints",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationEndpoints",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationEndpoints_sync_flattened",
+      "title": "ListAiApplicationEndpoints",
+      "description": "Snippet for ListAiApplicationEndpoints",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationEndpointsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationEndpoints",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationEndpoints",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsResponse, Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationEndpoints",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationEndpoints",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "agentregistryendpoint_v1_generated_AgentRegistryEndpoint_ListAiApplicationEndpoints_async_flattened",
+      "title": "ListAiApplicationEndpointsAsync",
+      "description": "Snippet for ListAiApplicationEndpointsAsync",
+      "file": "AgentRegistryEndpointClient.ListAiApplicationEndpointsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAiApplicationEndpointsAsync",
+        "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient.ListAiApplicationEndpointsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AgentRegistryEndpoint.V1.ListAiApplicationEndpointsResponse, Google.Cloud.AgentRegistry.V1.Endpoint>",
+        "client": {
+          "shortName": "AgentRegistryEndpointClient",
+          "fullName": "Google.Cloud.AgentRegistryEndpoint.V1.AgentRegistryEndpointClient"
+        },
+        "method": {
+          "shortName": "ListAiApplicationEndpoints",
+          "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint.ListAiApplicationEndpoints",
+          "service": {
+            "shortName": "AgentRegistryEndpoint",
+            "fullName": "google.cloud.agentregistryendpoint.v1.AgentRegistryEndpoint"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    }
+  ]
+}
