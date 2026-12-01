@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32516.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Cloud.AgentRegistryEndpoint.V1", "Google.Cloud.AgentRegistryEndpoint.V1\Google.Cloud.AgentRegistryEndpoint.V1.csproj", "{5F2EF7F9-5834-03A9-59A7-9D859443572D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Cloud.AgentRegistryEndpoint.V1.Snippets", "Google.Cloud.AgentRegistryEndpoint.V1.Snippets\Google.Cloud.AgentRegistryEndpoint.V1.Snippets.csproj", "{DEE287FF-FCAE-4746-5EA3-CE09B17E53FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Cloud.AgentRegistryEndpoint.V1.GeneratedSnippets", "Google.Cloud.AgentRegistryEndpoint.V1.GeneratedSnippets\Google.Cloud.AgentRegistryEndpoint.V1.GeneratedSnippets.csproj", "{D21A5F0D-8810-6A69-BDA8-D573FB9C97C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Cloud.ClientTesting", "..\..\tools\Google.Cloud.ClientTesting\Google.Cloud.ClientTesting.csproj", "{29974B0C-A7B0-8CA8-AE32-99F622C89044}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F2EF7F9-5834-03A9-59A7-9D859443572D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F2EF7F9-5834-03A9-59A7-9D859443572D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F2EF7F9-5834-03A9-59A7-9D859443572D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F2EF7F9-5834-03A9-59A7-9D859443572D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEE287FF-FCAE-4746-5EA3-CE09B17E53FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEE287FF-FCAE-4746-5EA3-CE09B17E53FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEE287FF-FCAE-4746-5EA3-CE09B17E53FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEE287FF-FCAE-4746-5EA3-CE09B17E53FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D21A5F0D-8810-6A69-BDA8-D573FB9C97C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D21A5F0D-8810-6A69-BDA8-D573FB9C97C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D21A5F0D-8810-6A69-BDA8-D573FB9C97C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D21A5F0D-8810-6A69-BDA8-D573FB9C97C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29974B0C-A7B0-8CA8-AE32-99F622C89044}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29974B0C-A7B0-8CA8-AE32-99F622C89044}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29974B0C-A7B0-8CA8-AE32-99F622C89044}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29974B0C-A7B0-8CA8-AE32-99F622C89044}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
