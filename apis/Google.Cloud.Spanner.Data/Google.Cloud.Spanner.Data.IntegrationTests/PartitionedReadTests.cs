@@ -29,12 +29,9 @@ namespace Google.Cloud.Spanner.Data.IntegrationTests
         public PartitionedReadTests(PartitionedReadTableFixture fixture) =>
             _fixture = fixture;
 
-        [SkippableTheory, CombinatorialData]
+        [Theory, CombinatorialData]
         public async Task DistributedReadAsync(bool dataBoostEnabled)
         {
-            // TODO: xUnit 3 will allow to set traits to individual data rows, and we should use that instead for consistency.
-            Skip.If(dataBoostEnabled && _fixture.RunningOnEmulator, "DataBoostEnabled is not supported on the emulator");
-
             TransactionId transactionId = null;
             try
             {
@@ -52,12 +49,9 @@ namespace Google.Cloud.Spanner.Data.IntegrationTests
 
         }
 
-        [SkippableTheory, CombinatorialData]
+        [Theory, CombinatorialData]
         public async Task DistributedQueryAsync(bool dataBoostEnabled)
         {
-            // TODO: xUnit 3 will allow to set traits to individual data rows, and we should use that instead for consistency.
-            Skip.If(dataBoostEnabled && _fixture.RunningOnEmulator, "DataBoostEnabled is not supported on the emulator");
-
             TransactionId transactionId = null;
             try
             {
