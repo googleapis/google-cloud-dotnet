@@ -5082,7 +5082,7 @@
             "nextVersion": "1.0.0-beta01",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "lastGeneratedCommit": "fc38bc195c0db21fbf363f2b6d824b191e7496d1",
+            "lastGeneratedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
             "apiPaths": [
                 "google/cloud/agentregistryendpoint/v1"
             ],
