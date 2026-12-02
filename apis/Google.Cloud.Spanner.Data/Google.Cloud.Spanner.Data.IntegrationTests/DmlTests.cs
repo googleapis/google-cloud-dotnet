@@ -460,8 +460,7 @@ namespace Google.Cloud.Spanner.Data.IntegrationTests
         }
 
         // Until we have a large test database to test against, this is a reasonable starting point.
-        // It takes about 5 minutes to run though, which is too long for a single test on every test run.
-        [Fact(Skip = "Long-running")]
+        [Fact]
         public void PartitionedUpdate_Medium()
         {
             string key = $"{nameof(PartitionedUpdate_Medium)} - {Guid.NewGuid()}";
@@ -489,6 +488,7 @@ namespace Google.Cloud.Spanner.Data.IntegrationTests
                         {
                             using (var command = connection.CreateInsertCommand(_fixture.TableName))
                             {
+                                command.Transaction = transaction;
                                 command.Parameters.Add("Key", SpannerDbType.String, key);
                                 command.Parameters.Add("UpdateMe", SpannerDbType.Bool, true);
                                 command.Parameters.Add("DeleteMe", SpannerDbType.Bool, false);
