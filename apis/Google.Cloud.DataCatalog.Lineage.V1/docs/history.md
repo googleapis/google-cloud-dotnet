@@ -1,5 +1,11 @@
 # Version history
 
+## Version 1.7.0, released 2026-12-03
+
+### New features
+
+- Add `bq_export_lineage` log to Data Lineage service config
+
 ## Version 1.6.0, released 2026-05-11
 
 ### New features

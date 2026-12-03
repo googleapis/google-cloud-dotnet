@@ -1133,12 +1133,12 @@
         },
         {
             "id": "Google.Cloud.DataCatalog.Lineage.V1",
-            "currentVersion": "1.6.0",
+            "currentVersion": "1.7.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-11T16:32:25.386738945Z",
+            "releaseTimestamp": "2026-12-03T03:16:25.885928573Z",
             "lastGeneratedCommit": "1b846c0dcb736c29865031195cf9538133c80ee5",
-            "lastReleasedCommit": "6810d0e5d1a01de57a8a56a13204adbe90f91026",
+            "lastReleasedCommit": "1b846c0dcb736c29865031195cf9538133c80ee5",
             "apiPaths": [
                 "google/cloud/datacatalog/lineage/v1"
             ],
