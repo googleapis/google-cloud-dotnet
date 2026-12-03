@@ -1,5 +1,22 @@
 # Version history
 
+## Version 1.0.0-beta05, released 2026-12-03
+
+### New features
+
+- Add `data_source_family` filter to `ReconcileDataPointsRequest`
+- Add `OvulationTest.test_type` (`TestType` enum) and `OvulationTestResult.OWN_METHOD`
+- Add `LIMBS_SWELLING`, `FACE_SWELLING`, and `NASAL_CONGESTION` to `SymptomValue`
+- Add `ecg.readonly`, `irn.readonly`, `location.readonly`, and `*.writeonly` OAuth scopes
+
+### Bug fixes
+
+- Pagination feature is changed for method `DailyRollUpDataPoints` in service `DataPointsService`
+
+### Documentation improvements
+
+- Document numeric Health User ID support in resource names and updated `DailyRollUpDataPointsRequest.page_size` limits
+
 ## Version 1.0.0-beta04, released 2026-09-28
 
 ### New features
