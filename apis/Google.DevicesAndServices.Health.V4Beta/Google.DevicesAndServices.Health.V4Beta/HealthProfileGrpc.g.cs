@@ -204,6 +204,9 @@ namespace Google.DevicesAndServices.Health.V4Beta {
 
       /// <summary>
       /// Updates the user's settings details.
+      ///
+      /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+      /// an `INVALID_ARGUMENT` error.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -440,6 +443,9 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       /// <summary>
       /// Updates the user's settings details.
+      ///
+      /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+      /// an `INVALID_ARGUMENT` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -453,6 +459,9 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       /// <summary>
       /// Updates the user's settings details.
+      ///
+      /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+      /// an `INVALID_ARGUMENT` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -464,6 +473,9 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       /// <summary>
       /// Updates the user's settings details.
+      ///
+      /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+      /// an `INVALID_ARGUMENT` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -477,6 +489,9 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       /// <summary>
       /// Updates the user's settings details.
+      ///
+      /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+      /// an `INVALID_ARGUMENT` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>

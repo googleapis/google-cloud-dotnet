@@ -696,6 +696,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -705,6 +708,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -714,6 +720,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -723,6 +732,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="settings">
         /// Required. Settings details
@@ -741,6 +753,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="settings">
         /// Required. Settings details
@@ -759,6 +774,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="settings">
         /// Required. Settings details
@@ -1494,6 +1512,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1506,6 +1527,9 @@ namespace Google.DevicesAndServices.Health.V4Beta
 
         /// <summary>
         /// Updates the user's settings details.
+        /// 
+        /// Setting enum fields to `*_UNSPECIFIED` values is not supported and returns
+        /// an `INVALID_ARGUMENT` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

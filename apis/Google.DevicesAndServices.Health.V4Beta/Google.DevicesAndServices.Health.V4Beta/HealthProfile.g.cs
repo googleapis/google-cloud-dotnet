@@ -2784,7 +2784,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum DistanceUnit {
         /// <summary>
-        /// Distance unit is not specified.
+        /// Distance unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("DISTANCE_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2802,7 +2802,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum GlucoseUnit {
         /// <summary>
-        /// Glucose unit is not specified.
+        /// Glucose unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("GLUCOSE_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2820,7 +2820,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum HeightUnit {
         /// <summary>
-        /// Height unit is not specified.
+        /// Height unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("HEIGHT_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2862,7 +2862,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum SwimUnit {
         /// <summary>
-        /// Swim unit is not specified.
+        /// Swim unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("SWIM_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2880,7 +2880,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum TemperatureUnit {
         /// <summary>
-        /// Temperature unit is not specified.
+        /// Temperature unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("TEMPERATURE_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2898,7 +2898,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum WeightUnit {
         /// <summary>
-        /// Weight unit is not specified.
+        /// Weight unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("WEIGHT_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
@@ -2920,7 +2920,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       /// </summary>
       public enum WaterUnit {
         /// <summary>
-        /// Water unit is not specified.
+        /// Water unit is not specified. Not supported when updating settings.
         /// </summary>
         [pbr::OriginalName("WATER_UNIT_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
