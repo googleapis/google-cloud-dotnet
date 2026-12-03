@@ -3093,10 +3093,10 @@
         },
         {
             "id": "Google.Cloud.Storage.V1",
-            "currentVersion": "5.0.0",
+            "currentVersion": "5.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-21T19:09:34.496486184Z",
+            "releaseTimestamp": "2026-12-03T03:31:43.599628691Z",
             "lastGeneratedCommit": "7e795c44dae36500aeb8715536eedc3597c56e5e",
             "lastReleasedCommit": "7e795c44dae36500aeb8715536eedc3597c56e5e",
             "sourcePaths": [
