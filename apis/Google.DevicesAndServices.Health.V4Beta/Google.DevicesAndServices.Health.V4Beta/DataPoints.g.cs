@@ -36,7 +36,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             "bG9uZ3J1bm5pbmcvb3BlcmF0aW9ucy5wcm90bxoeZ29vZ2xlL3Byb3RvYnVm",
             "L2R1cmF0aW9uLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnBy",
             "b3RvGhdnb29nbGUvcnBjL3N0YXR1cy5wcm90bxoaZ29vZ2xlL3R5cGUvaW50",
-            "ZXJ2YWwucHJvdG8ipiAKCURhdGFQb2ludBJFCgVzdGVwcxgEIAEoCzIuLmdv",
+            "ZXJ2YWwucHJvdG8i1SQKCURhdGFQb2ludBJFCgVzdGVwcxgEIAEoCzIuLmdv",
             "b2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TdGVwc0IE",
             "4kEBAUgAEkcKBmZsb29ycxgFIAEoCzIvLmdvb2dsZS5kZXZpY2VzYW5kc2Vy",
             "dmljZXMuaGVhbHRoLnY0YmV0YS5GbG9vcnNCBOJBAQFIABJOCgpoZWFydF9y",
@@ -123,324 +123,367 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             "aWNlcy5oZWFsdGgudjRiZXRhLk1vb2RzQgTiQQEBSAASaQoYc2tpbl90ZW1w",
             "ZXJhdHVyZV9zZW5zb3JzGDwgASgLMj8uZ29vZ2xlLmRldmljZXNhbmRzZXJ2",
             "aWNlcy5oZWFsdGgudjRiZXRhLlNraW5UZW1wZXJhdHVyZVNlbnNvcnNCBOJB",
-            "AQFIABISCgRuYW1lGAEgASgJQgTiQQEIEk4KC2RhdGFfc291cmNlGAMgASgL",
-            "MjMuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRh",
-            "dGFTb3VyY2VCBOJBAQE6d+pBdAofaGVhbHRoLmdvb2dsZWFwaXMuY29tL0Rh",
-            "dGFQb2ludBI6dXNlcnMve3VzZXJ9L2RhdGFUeXBlcy97ZGF0YV90eXBlfS9k",
-            "YXRhUG9pbnRzL3tkYXRhX3BvaW50fSoKZGF0YVBvaW50czIJZGF0YVBvaW50",
-            "QgYKBGRhdGEi2hcKE1JlY29uY2lsZWREYXRhUG9pbnQSPwoFc3RlcHMYBCAB",
+            "AQFIABJgChNtaW5kZnVsbmVzc19zZXNzaW9uGD0gASgLMjsuZ29vZ2xlLmRl",
+            "dmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLk1pbmRmdWxuZXNzU2Vz",
+            "c2lvbkIE4kEBAUgAEkUKBXNwZWVkGD4gASgLMi4uZ29vZ2xlLmRldmljZXNh",
+            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlNwZWVkQgTiQQEBSAASUgoMc3Rl",
+            "cF9jYWRlbmNlGD8gASgLMjQuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
+            "ZWFsdGgudjRiZXRhLlN0ZXBDYWRlbmNlQgTiQQEBSAASVAoNc3RyaWRlX2xl",
+            "bmd0aBhAIAEoCzI1Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
+            "LnY0YmV0YS5TdHJpZGVMZW5ndGhCBOJBAQFIABJxChxydW5uaW5nX3ZlcnRp",
+            "Y2FsX29zY2lsbGF0aW9uGEEgASgLMkMuZ29vZ2xlLmRldmljZXNhbmRzZXJ2",
+            "aWNlcy5oZWFsdGgudjRiZXRhLlJ1bm5pbmdWZXJ0aWNhbE9zY2lsbGF0aW9u",
+            "QgTiQQEBSAASZwoXaGVhcnRfcmF0ZV9ub3RpZmljYXRpb24YRCABKAsyPi5n",
+            "b29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuSGVhcnRS",
+            "YXRlTm90aWZpY2F0aW9uQgTiQQEBSAASEgoEbmFtZRgBIAEoCUIE4kEBCBJO",
+            "CgtkYXRhX3NvdXJjZRgDIAEoCzIzLmdvb2dsZS5kZXZpY2VzYW5kc2Vydmlj",
+            "ZXMuaGVhbHRoLnY0YmV0YS5EYXRhU291cmNlQgTiQQEBOnfqQXQKH2hlYWx0",
+            "aC5nb29nbGVhcGlzLmNvbS9EYXRhUG9pbnQSOnVzZXJzL3t1c2VyfS9kYXRh",
+            "VHlwZXMve2RhdGFfdHlwZX0vZGF0YVBvaW50cy97ZGF0YV9wb2ludH0qCmRh",
+            "dGFQb2ludHMyCWRhdGFQb2ludEIGCgRkYXRhIoIbChNSZWNvbmNpbGVkRGF0",
+            "YVBvaW50Ej8KBXN0ZXBzGAQgASgLMi4uZ29vZ2xlLmRldmljZXNhbmRzZXJ2",
+            "aWNlcy5oZWFsdGgudjRiZXRhLlN0ZXBzSAASQQoGZmxvb3JzGAUgASgLMi8u",
+            "Z29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkZsb29y",
+            "c0gAEkgKCmhlYXJ0X3JhdGUYBiABKAsyMi5nb29nbGUuZGV2aWNlc2FuZHNl",
+            "cnZpY2VzLmhlYWx0aC52NGJldGEuSGVhcnRSYXRlSAASPwoFc2xlZXAYCCAB",
             "KAsyLi5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEu",
-            "U3RlcHNIABJBCgZmbG9vcnMYBSABKAsyLy5nb29nbGUuZGV2aWNlc2FuZHNl",
-            "cnZpY2VzLmhlYWx0aC52NGJldGEuRmxvb3JzSAASSAoKaGVhcnRfcmF0ZRgG",
-            "IAEoCzIyLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0",
-            "YS5IZWFydFJhdGVIABI/CgVzbGVlcBgIIAEoCzIuLmdvb2dsZS5kZXZpY2Vz",
-            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TbGVlcEgAEmIKGGRhaWx5X3Jl",
-            "c3RpbmdfaGVhcnRfcmF0ZRgJIAEoCzI+Lmdvb2dsZS5kZXZpY2VzYW5kc2Vy",
-            "dmljZXMuaGVhbHRoLnY0YmV0YS5EYWlseVJlc3RpbmdIZWFydFJhdGVIABJq",
-            "ChxkYWlseV9oZWFydF9yYXRlX3ZhcmlhYmlsaXR5GAogASgLMkIuZ29vZ2xl",
-            "LmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRhaWx5SGVhcnRS",
-            "YXRlVmFyaWFiaWxpdHlIABJFCghleGVyY2lzZRgLIAEoCzIxLmdvb2dsZS5k",
-            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5FeGVyY2lzZUgAEkEK",
-            "BndlaWdodBgMIAEoCzIvLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5XZWlnaHRIABJFCghhbHRpdHVkZRgNIAEoCzIxLmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BbHRpdHVkZUgA",
-            "EkUKCGRpc3RhbmNlGA4gASgLMjEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
-            "cy5oZWFsdGgudjRiZXRhLkRpc3RhbmNlSAASRAoIYm9keV9mYXQYDyABKAsy",
-            "MC5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQm9k",
-            "eUZhdEgAElkKE2FjdGl2ZV96b25lX21pbnV0ZXMYESABKAsyOi5nb29nbGUu",
-            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQWN0aXZlWm9uZU1p",
-            "bnV0ZXNIABJfChZoZWFydF9yYXRlX3ZhcmlhYmlsaXR5GBMgASgLMj0uZ29v",
-            "Z2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkhlYXJ0UmF0",
-            "ZVZhcmlhYmlsaXR5SAASeAojZGFpbHlfc2xlZXBfdGVtcGVyYXR1cmVfZGVy",
-            "aXZhdGlvbnMYFCABKAsySS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhl",
-            "YWx0aC52NGJldGEuRGFpbHlTbGVlcFRlbXBlcmF0dXJlRGVyaXZhdGlvbnNI",
-            "ABJUChBzZWRlbnRhcnlfcGVyaW9kGBUgASgLMjguZ29vZ2xlLmRldmljZXNh",
-            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlNlZGVudGFyeVBlcmlvZEgAEkkK",
-            "C3J1bl92bzJfbWF4GBYgASgLMjIuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
-            "cy5oZWFsdGgudjRiZXRhLlJ1blZPMk1heEgAElYKEW94eWdlbl9zYXR1cmF0",
-            "aW9uGBggASgLMjkuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLk94eWdlblNhdHVyYXRpb25IABJhChdkYWlseV9veHlnZW5fc2F0",
-            "dXJhdGlvbhgZIAEoCzI+Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5EYWlseU94eWdlblNhdHVyYXRpb25IABJQCg5hY3Rpdml0",
-            "eV9sZXZlbBgaIAEoCzI2Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5BY3Rpdml0eUxldmVsSAASQgoHdm8yX21heBgbIAEoCzIv",
-            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5WTzJN",
-            "YXhIABJNCg1kYWlseV92bzJfbWF4GBwgASgLMjQuZ29vZ2xlLmRldmljZXNh",
-            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRhaWx5Vk8yTWF4SAASTgoNbnV0",
-            "cml0aW9uX2xvZxgdIAEoCzI1Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMu",
-            "aGVhbHRoLnY0YmV0YS5OdXRyaXRpb25Mb2dIABJeChZkYWlseV9oZWFydF9y",
-            "YXRlX3pvbmVzGCAgASgLMjwuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
-            "ZWFsdGgudjRiZXRhLkRhaWx5SGVhcnRSYXRlWm9uZXNIABJOCg1oeWRyYXRp",
-            "b25fbG9nGCEgASgLMjUuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFs",
-            "dGgudjRiZXRhLkh5ZHJhdGlvbkxvZ0gAEl8KF3RpbWVfaW5faGVhcnRfcmF0",
-            "ZV96b25lGCMgASgLMjwuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFs",
-            "dGgudjRiZXRhLlRpbWVJbkhlYXJ0UmF0ZVpvbmVIABJQCg5hY3RpdmVfbWlu",
-            "dXRlcxgkIAEoCzI2Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
-            "LnY0YmV0YS5BY3RpdmVNaW51dGVzSAASbgoecmVzcGlyYXRvcnlfcmF0ZV9z",
-            "bGVlcF9zdW1tYXJ5GCUgASgLMkQuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
-            "cy5oZWFsdGgudjRiZXRhLlJlc3BpcmF0b3J5UmF0ZVNsZWVwU3VtbWFyeUgA",
-            "El8KFmRhaWx5X3Jlc3BpcmF0b3J5X3JhdGUYJiABKAsyPS5nb29nbGUuZGV2",
-            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRGFpbHlSZXNwaXJhdG9y",
-            "eVJhdGVIABJVChFzd2ltX2xlbmd0aHNfZGF0YRgnIAEoCzI4Lmdvb2dsZS5k",
-            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5Td2ltTGVuZ3Roc0Rh",
-            "dGFIABJBCgZoZWlnaHQYKCABKAsyLy5nb29nbGUuZGV2aWNlc2FuZHNlcnZp",
-            "Y2VzLmhlYWx0aC52NGJldGEuSGVpZ2h0SAASWQoTYmFzYWxfZW5lcmd5X2J1",
-            "cm5lZBgpIAEoCzI6Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
-            "LnY0YmV0YS5CYXNhbEVuZXJneUJ1cm5lZEgAEl0KFWNvcmVfYm9keV90ZW1w",
-            "ZXJhdHVyZRgqIAEoCzI8Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5Db3JlQm9keVRlbXBlcmF0dXJlSAASWwoUYWN0aXZlX2Vu",
-            "ZXJneV9idXJuZWQYLCABKAsyOy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
-            "LmhlYWx0aC52NGJldGEuQWN0aXZlRW5lcmd5QnVybmVkSAASTgoNYmxvb2Rf",
-            "Z2x1Y29zZRguIAEoCzI1Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5CbG9vZEdsdWNvc2VIABJjChhza2luX3RlbXBlcmF0dXJl",
-            "X3NlbnNvcnMYHiABKAsyPy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhl",
-            "YWx0aC52NGJldGEuU2tpblRlbXBlcmF0dXJlU2Vuc29yc0gAEh0KD2RhdGFf",
-            "cG9pbnRfbmFtZRgBIAEoCUIE4kEBCEIGCgRkYXRhIoMQCg9Sb2xsdXBEYXRh",
-            "UG9pbnQSSgoFc3RlcHMYBSABKAsyOS5nb29nbGUuZGV2aWNlc2FuZHNlcnZp",
-            "Y2VzLmhlYWx0aC52NGJldGEuU3RlcHNSb2xsdXBWYWx1ZUgAEkwKBmZsb29y",
-            "cxgGIAEoCzI6Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
-            "YmV0YS5GbG9vcnNSb2xsdXBWYWx1ZUgAElMKCmhlYXJ0X3JhdGUYByABKAsy",
-            "PS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuSGVh",
-            "cnRSYXRlUm9sbHVwVmFsdWVIABJMCgZ3ZWlnaHQYCCABKAsyOi5nb29nbGUu",
-            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuV2VpZ2h0Um9sbHVw",
-            "VmFsdWVIABJQCghhbHRpdHVkZRgJIAEoCzI8Lmdvb2dsZS5kZXZpY2VzYW5k",
-            "c2VydmljZXMuaGVhbHRoLnY0YmV0YS5BbHRpdHVkZVJvbGx1cFZhbHVlSAAS",
-            "UAoIZGlzdGFuY2UYCiABKAsyPC5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
-            "LmhlYWx0aC52NGJldGEuRGlzdGFuY2VSb2xsdXBWYWx1ZUgAEk8KCGJvZHlf",
-            "ZmF0GAsgASgLMjsuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLkJvZHlGYXRSb2xsdXBWYWx1ZUgAElsKDnRvdGFsX2NhbG9yaWVz",
-            "GAwgASgLMkEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRi",
-            "ZXRhLlRvdGFsQ2Fsb3JpZXNSb2xsdXBWYWx1ZUgAEmQKE2FjdGl2ZV96b25l",
-            "X21pbnV0ZXMYDSABKAsyRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhl",
-            "YWx0aC52NGJldGEuQWN0aXZlWm9uZU1pbnV0ZXNSb2xsdXBWYWx1ZUgAEl8K",
-            "EHNlZGVudGFyeV9wZXJpb2QYDyABKAsyQy5nb29nbGUuZGV2aWNlc2FuZHNl",
-            "cnZpY2VzLmhlYWx0aC52NGJldGEuU2VkZW50YXJ5UGVyaW9kUm9sbHVwVmFs",
-            "dWVIABJUCgtydW5fdm8yX21heBgQIAEoCzI9Lmdvb2dsZS5kZXZpY2VzYW5k",
-            "c2VydmljZXMuaGVhbHRoLnY0YmV0YS5SdW5WTzJNYXhSb2xsdXBWYWx1ZUgA",
-            "EnIKG2NhbG9yaWVzX2luX2hlYXJ0X3JhdGVfem9uZRgRIAEoCzJLLmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5DYWxvcmllc0lu",
-            "SGVhcnRSYXRlWm9uZVJvbGx1cFZhbHVlSAASWwoOYWN0aXZpdHlfbGV2ZWwY",
-            "EiABKAsyQS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJl",
-            "dGEuQWN0aXZpdHlMZXZlbFJvbGx1cFZhbHVlSAASWQoNbnV0cml0aW9uX2xv",
-            "ZxgTIAEoCzJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
-            "YmV0YS5OdXRyaXRpb25Mb2dSb2xsdXBWYWx1ZUgAElkKDWh5ZHJhdGlvbl9s",
-            "b2cYFCABKAsyQC5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52",
-            "NGJldGEuSHlkcmF0aW9uTG9nUm9sbHVwVmFsdWVIABJqChd0aW1lX2luX2hl",
-            "YXJ0X3JhdGVfem9uZRgVIAEoCzJHLmdvb2dsZS5kZXZpY2VzYW5kc2Vydmlj",
-            "ZXMuaGVhbHRoLnY0YmV0YS5UaW1lSW5IZWFydFJhdGVab25lUm9sbHVwVmFs",
-            "dWVIABJbCg5hY3RpdmVfbWludXRlcxgWIAEoCzJBLmdvb2dsZS5kZXZpY2Vz",
-            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BY3RpdmVNaW51dGVzUm9sbHVw",
-            "VmFsdWVIABJgChFzd2ltX2xlbmd0aHNfZGF0YRgXIAEoCzJDLmdvb2dsZS5k",
-            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5Td2ltTGVuZ3Roc0Rh",
-            "dGFSb2xsdXBWYWx1ZUgAEmgKFWNvcmVfYm9keV90ZW1wZXJhdHVyZRgYIAEo",
-            "CzJHLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5D",
-            "b3JlQm9keVRlbXBlcmF0dXJlUm9sbHVwVmFsdWVIABJmChRhY3RpdmVfZW5l",
-            "cmd5X2J1cm5lZBgZIAEoCzJGLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMu",
-            "aGVhbHRoLnY0YmV0YS5BY3RpdmVFbmVyZ3lCdXJuZWRSb2xsdXBWYWx1ZUgA",
-            "ElkKDWJsb29kX2dsdWNvc2UYGiABKAsyQC5nb29nbGUuZGV2aWNlc2FuZHNl",
-            "cnZpY2VzLmhlYWx0aC52NGJldGEuQmxvb2RHbHVjb3NlUm9sbHVwVmFsdWVI",
-            "ABIuCgpzdGFydF90aW1lGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcBIsCghlbmRfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
-            "c3RhbXBCBwoFdmFsdWUi1RIKFERhaWx5Um9sbHVwRGF0YVBvaW50EkoKBXN0",
-            "ZXBzGAUgASgLMjkuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLlN0ZXBzUm9sbHVwVmFsdWVIABJMCgZmbG9vcnMYBiABKAsyOi5n",
-            "b29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRmxvb3Jz",
-            "Um9sbHVwVmFsdWVIABJTCgpoZWFydF9yYXRlGAcgASgLMj0uZ29vZ2xlLmRl",
-            "dmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkhlYXJ0UmF0ZVJvbGx1",
-            "cFZhbHVlSAASfgohcmVzdGluZ19oZWFydF9yYXRlX3BlcnNvbmFsX3Jhbmdl",
-            "GAggASgLMlEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRi",
-            "ZXRhLlJlc3RpbmdIZWFydFJhdGVQZXJzb25hbFJhbmdlUm9sbHVwVmFsdWVI",
-            "ABKGAQolaGVhcnRfcmF0ZV92YXJpYWJpbGl0eV9wZXJzb25hbF9yYW5nZRgJ",
-            "IAEoCzJVLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0",
-            "YS5IZWFydFJhdGVWYXJpYWJpbGl0eVBlcnNvbmFsUmFuZ2VSb2xsdXBWYWx1",
-            "ZUgAEkwKBndlaWdodBgKIAEoCzI6Lmdvb2dsZS5kZXZpY2VzYW5kc2Vydmlj",
-            "ZXMuaGVhbHRoLnY0YmV0YS5XZWlnaHRSb2xsdXBWYWx1ZUgAElAKCGFsdGl0",
-            "dWRlGAsgASgLMjwuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLkFsdGl0dWRlUm9sbHVwVmFsdWVIABJQCghkaXN0YW5jZRgMIAEo",
-            "CzI8Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5E",
-            "aXN0YW5jZVJvbGx1cFZhbHVlSAASTwoIYm9keV9mYXQYDSABKAsyOy5nb29n",
-            "bGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQm9keUZhdFJv",
-            "bGx1cFZhbHVlSAASWwoOdG90YWxfY2Fsb3JpZXMYDiABKAsyQS5nb29nbGUu",
-            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuVG90YWxDYWxvcmll",
-            "c1JvbGx1cFZhbHVlSAASZAoTYWN0aXZlX3pvbmVfbWludXRlcxgPIAEoCzJF",
+            "U2xlZXBIABJiChhkYWlseV9yZXN0aW5nX2hlYXJ0X3JhdGUYCSABKAsyPi5n",
+            "b29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRGFpbHlS",
+            "ZXN0aW5nSGVhcnRSYXRlSAASagocZGFpbHlfaGVhcnRfcmF0ZV92YXJpYWJp",
+            "bGl0eRgKIAEoCzJCLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
+            "LnY0YmV0YS5EYWlseUhlYXJ0UmF0ZVZhcmlhYmlsaXR5SAASRQoIZXhlcmNp",
+            "c2UYCyABKAsyMS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52",
+            "NGJldGEuRXhlcmNpc2VIABJBCgZ3ZWlnaHQYDCABKAsyLy5nb29nbGUuZGV2",
+            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuV2VpZ2h0SAASRQoIYWx0",
+            "aXR1ZGUYDSABKAsyMS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
+            "aC52NGJldGEuQWx0aXR1ZGVIABJFCghkaXN0YW5jZRgOIAEoCzIxLmdvb2ds",
+            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EaXN0YW5jZUgA",
+            "EkQKCGJvZHlfZmF0GA8gASgLMjAuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
+            "cy5oZWFsdGgudjRiZXRhLkJvZHlGYXRIABJZChNhY3RpdmVfem9uZV9taW51",
+            "dGVzGBEgASgLMjouZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
+            "djRiZXRhLkFjdGl2ZVpvbmVNaW51dGVzSAASXwoWaGVhcnRfcmF0ZV92YXJp",
+            "YWJpbGl0eRgTIAEoCzI9Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
+            "bHRoLnY0YmV0YS5IZWFydFJhdGVWYXJpYWJpbGl0eUgAEngKI2RhaWx5X3Ns",
+            "ZWVwX3RlbXBlcmF0dXJlX2Rlcml2YXRpb25zGBQgASgLMkkuZ29vZ2xlLmRl",
+            "dmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRhaWx5U2xlZXBUZW1w",
+            "ZXJhdHVyZURlcml2YXRpb25zSAASVAoQc2VkZW50YXJ5X3BlcmlvZBgVIAEo",
+            "CzI4Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5T",
+            "ZWRlbnRhcnlQZXJpb2RIABJJCgtydW5fdm8yX21heBgWIAEoCzIyLmdvb2ds",
+            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5SdW5WTzJNYXhI",
+            "ABJWChFveHlnZW5fc2F0dXJhdGlvbhgYIAEoCzI5Lmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5PeHlnZW5TYXR1cmF0aW9uSAAS",
+            "YQoXZGFpbHlfb3h5Z2VuX3NhdHVyYXRpb24YGSABKAsyPi5nb29nbGUuZGV2",
+            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRGFpbHlPeHlnZW5TYXR1",
+            "cmF0aW9uSAASUAoOYWN0aXZpdHlfbGV2ZWwYGiABKAsyNi5nb29nbGUuZGV2",
+            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQWN0aXZpdHlMZXZlbEgA",
+            "EkIKB3ZvMl9tYXgYGyABKAsyLy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
+            "LmhlYWx0aC52NGJldGEuVk8yTWF4SAASTQoNZGFpbHlfdm8yX21heBgcIAEo",
+            "CzI0Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5E",
+            "YWlseVZPMk1heEgAEk4KDW51dHJpdGlvbl9sb2cYHSABKAsyNS5nb29nbGUu",
+            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuTnV0cml0aW9uTG9n",
+            "SAASXgoWZGFpbHlfaGVhcnRfcmF0ZV96b25lcxggIAEoCzI8Lmdvb2dsZS5k",
+            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYWlseUhlYXJ0UmF0",
+            "ZVpvbmVzSAASTgoNaHlkcmF0aW9uX2xvZxghIAEoCzI1Lmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5IeWRyYXRpb25Mb2dIABJf",
+            "Chd0aW1lX2luX2hlYXJ0X3JhdGVfem9uZRgjIAEoCzI8Lmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5UaW1lSW5IZWFydFJhdGVa",
+            "b25lSAASUAoOYWN0aXZlX21pbnV0ZXMYJCABKAsyNi5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQWN0aXZlTWludXRlc0gAEm4K",
+            "HnJlc3BpcmF0b3J5X3JhdGVfc2xlZXBfc3VtbWFyeRglIAEoCzJELmdvb2ds",
+            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5SZXNwaXJhdG9y",
+            "eVJhdGVTbGVlcFN1bW1hcnlIABJfChZkYWlseV9yZXNwaXJhdG9yeV9yYXRl",
+            "GCYgASgLMj0uZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRi",
+            "ZXRhLkRhaWx5UmVzcGlyYXRvcnlSYXRlSAASVQoRc3dpbV9sZW5ndGhzX2Rh",
+            "dGEYJyABKAsyOC5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52",
+            "NGJldGEuU3dpbUxlbmd0aHNEYXRhSAASQQoGaGVpZ2h0GCggASgLMi8uZ29v",
+            "Z2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkhlaWdodEgA",
+            "ElkKE2Jhc2FsX2VuZXJneV9idXJuZWQYKSABKAsyOi5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQmFzYWxFbmVyZ3lCdXJuZWRI",
+            "ABJdChVjb3JlX2JvZHlfdGVtcGVyYXR1cmUYKiABKAsyPC5nb29nbGUuZGV2",
+            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQ29yZUJvZHlUZW1wZXJh",
+            "dHVyZUgAElsKFGFjdGl2ZV9lbmVyZ3lfYnVybmVkGCwgASgLMjsuZ29vZ2xl",
+            "LmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkFjdGl2ZUVuZXJn",
+            "eUJ1cm5lZEgAEk4KDWJsb29kX2dsdWNvc2UYLiABKAsyNS5nb29nbGUuZGV2",
+            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQmxvb2RHbHVjb3NlSAAS",
+            "YwoYc2tpbl90ZW1wZXJhdHVyZV9zZW5zb3JzGB4gASgLMj8uZ29vZ2xlLmRl",
+            "dmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlNraW5UZW1wZXJhdHVy",
+            "ZVNlbnNvcnNIABJaChNtaW5kZnVsbmVzc19zZXNzaW9uGD0gASgLMjsuZ29v",
+            "Z2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLk1pbmRmdWxu",
+            "ZXNzU2Vzc2lvbkgAEj8KBXNwZWVkGD4gASgLMi4uZ29vZ2xlLmRldmljZXNh",
+            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlNwZWVkSAASTAoMc3RlcF9jYWRl",
+            "bmNlGD8gASgLMjQuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
+            "djRiZXRhLlN0ZXBDYWRlbmNlSAASTgoNc3RyaWRlX2xlbmd0aBhAIAEoCzI1",
+            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TdHJp",
+            "ZGVMZW5ndGhIABJrChxydW5uaW5nX3ZlcnRpY2FsX29zY2lsbGF0aW9uGEEg",
+            "ASgLMkMuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRh",
+            "LlJ1bm5pbmdWZXJ0aWNhbE9zY2lsbGF0aW9uSAASHQoPZGF0YV9wb2ludF9u",
+            "YW1lGAEgASgJQgTiQQEIQgYKBGRhdGEi4hMKD1JvbGx1cERhdGFQb2ludBJK",
+            "CgVzdGVwcxgFIAEoCzI5Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
+            "bHRoLnY0YmV0YS5TdGVwc1JvbGx1cFZhbHVlSAASTAoGZmxvb3JzGAYgASgL",
+            "MjouZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkZs",
+            "b29yc1JvbGx1cFZhbHVlSAASUwoKaGVhcnRfcmF0ZRgHIAEoCzI9Lmdvb2ds",
+            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5IZWFydFJhdGVS",
+            "b2xsdXBWYWx1ZUgAEkwKBndlaWdodBgIIAEoCzI6Lmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5XZWlnaHRSb2xsdXBWYWx1ZUgA",
+            "ElAKCGFsdGl0dWRlGAkgASgLMjwuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
+            "cy5oZWFsdGgudjRiZXRhLkFsdGl0dWRlUm9sbHVwVmFsdWVIABJQCghkaXN0",
+            "YW5jZRgKIAEoCzI8Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
+            "LnY0YmV0YS5EaXN0YW5jZVJvbGx1cFZhbHVlSAASTwoIYm9keV9mYXQYCyAB",
+            "KAsyOy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEu",
+            "Qm9keUZhdFJvbGx1cFZhbHVlSAASWwoOdG90YWxfY2Fsb3JpZXMYDCABKAsy",
+            "QS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuVG90",
+            "YWxDYWxvcmllc1JvbGx1cFZhbHVlSAASZAoTYWN0aXZlX3pvbmVfbWludXRl",
+            "cxgNIAEoCzJFLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
+            "YmV0YS5BY3RpdmVab25lTWludXRlc1JvbGx1cFZhbHVlSAASXwoQc2VkZW50",
+            "YXJ5X3BlcmlvZBgPIAEoCzJDLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMu",
+            "aGVhbHRoLnY0YmV0YS5TZWRlbnRhcnlQZXJpb2RSb2xsdXBWYWx1ZUgAElQK",
+            "C3J1bl92bzJfbWF4GBAgASgLMj0uZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
+            "cy5oZWFsdGgudjRiZXRhLlJ1blZPMk1heFJvbGx1cFZhbHVlSAAScgobY2Fs",
+            "b3JpZXNfaW5faGVhcnRfcmF0ZV96b25lGBEgASgLMksuZ29vZ2xlLmRldmlj",
+            "ZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkNhbG9yaWVzSW5IZWFydFJh",
+            "dGVab25lUm9sbHVwVmFsdWVIABJbCg5hY3Rpdml0eV9sZXZlbBgSIAEoCzJB",
             "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BY3Rp",
-            "dmVab25lTWludXRlc1JvbGx1cFZhbHVlSAASXwoQc2VkZW50YXJ5X3Blcmlv",
-            "ZBgRIAEoCzJDLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
-            "YmV0YS5TZWRlbnRhcnlQZXJpb2RSb2xsdXBWYWx1ZUgAElQKC3J1bl92bzJf",
-            "bWF4GBIgASgLMj0uZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLlJ1blZPMk1heFJvbGx1cFZhbHVlSAAScgobY2Fsb3JpZXNfaW5f",
-            "aGVhcnRfcmF0ZV96b25lGBMgASgLMksuZ29vZ2xlLmRldmljZXNhbmRzZXJ2",
-            "aWNlcy5oZWFsdGgudjRiZXRhLkNhbG9yaWVzSW5IZWFydFJhdGVab25lUm9s",
-            "bHVwVmFsdWVIABJbCg5hY3Rpdml0eV9sZXZlbBgUIAEoCzJBLmdvb2dsZS5k",
-            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BY3Rpdml0eUxldmVs",
-            "Um9sbHVwVmFsdWVIABJZCg1udXRyaXRpb25fbG9nGBUgASgLMkAuZ29vZ2xl",
-            "LmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLk51dHJpdGlvbkxv",
-            "Z1JvbGx1cFZhbHVlSAASWQoNaHlkcmF0aW9uX2xvZxgWIAEoCzJALmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5IeWRyYXRpb25M",
-            "b2dSb2xsdXBWYWx1ZUgAEmoKF3RpbWVfaW5faGVhcnRfcmF0ZV96b25lGBcg",
-            "ASgLMkcuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRh",
-            "LlRpbWVJbkhlYXJ0UmF0ZVpvbmVSb2xsdXBWYWx1ZUgAElsKDmFjdGl2ZV9t",
-            "aW51dGVzGBggASgLMkEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFs",
-            "dGgudjRiZXRhLkFjdGl2ZU1pbnV0ZXNSb2xsdXBWYWx1ZUgAEmAKEXN3aW1f",
-            "bGVuZ3Roc19kYXRhGBkgASgLMkMuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
-            "cy5oZWFsdGgudjRiZXRhLlN3aW1MZW5ndGhzRGF0YVJvbGx1cFZhbHVlSAAS",
-            "aAoVY29yZV9ib2R5X3RlbXBlcmF0dXJlGBogASgLMkcuZ29vZ2xlLmRldmlj",
-            "ZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkNvcmVCb2R5VGVtcGVyYXR1",
-            "cmVSb2xsdXBWYWx1ZUgAEmYKFGFjdGl2ZV9lbmVyZ3lfYnVybmVkGBsgASgL",
-            "MkYuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkFj",
-            "dGl2ZUVuZXJneUJ1cm5lZFJvbGx1cFZhbHVlSAASWQoNYmxvb2RfZ2x1Y29z",
-            "ZRgcIAEoCzJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
-            "YmV0YS5CbG9vZEdsdWNvc2VSb2xsdXBWYWx1ZUgAElAKEGNpdmlsX3N0YXJ0",
-            "X3RpbWUYASABKAsyNi5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
-            "aC52NGJldGEuQ2l2aWxEYXRlVGltZRJOCg5jaXZpbF9lbmRfdGltZRgCIAEo",
-            "CzI2Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5D",
-            "aXZpbERhdGVUaW1lQgcKBXZhbHVlIk0KE0dldERhdGFQb2ludFJlcXVlc3QS",
-            "NgoEbmFtZRgBIAEoCUIo4kEBAvpBIQofaGVhbHRoLmdvb2dsZWFwaXMuY29t",
-            "L0RhdGFQb2ludCK7AQoVTGlzdERhdGFQb2ludHNSZXF1ZXN0EjcKBnBhcmVu",
-            "dBgBIAEoCUIn4kEBAvpBIAoeaGVhbHRoLmdvb2dsZWFwaXMuY29tL0RhdGFU",
-            "eXBlEhcKCXBhZ2Vfc2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMg",
-            "ASgJQgTiQQEBEhQKBmZpbHRlchgEIAEoCUIE4kEBARIgChJkYXRhX3NvdXJj",
-            "ZV9mYW1pbHkYBSABKAlCBOJBAQEiegoWTGlzdERhdGFQb2ludHNSZXNwb25z",
-            "ZRJHCgtkYXRhX3BvaW50cxgBIAMoCzIyLmdvb2dsZS5kZXZpY2VzYW5kc2Vy",
-            "dmljZXMuaGVhbHRoLnY0YmV0YS5EYXRhUG9pbnQSFwoPbmV4dF9wYWdlX3Rv",
-            "a2VuGAIgASgJIqABChZDcmVhdGVEYXRhUG9pbnRSZXF1ZXN0EjgKBnBhcmVu",
-            "dBgBIAEoCUIo4kEBAvpBIRIfaGVhbHRoLmdvb2dsZWFwaXMuY29tL0RhdGFQ",
-            "b2ludBJMCgpkYXRhX3BvaW50GAIgASgLMjIuZ29vZ2xlLmRldmljZXNhbmRz",
-            "ZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRhdGFQb2ludEIE4kEBAiIiCiBDcmVh",
-            "dGVEYXRhUG9pbnRPcGVyYXRpb25NZXRhZGF0YSJmChZVcGRhdGVEYXRhUG9p",
-            "bnRSZXF1ZXN0EkwKCmRhdGFfcG9pbnQYASABKAsyMi5nb29nbGUuZGV2aWNl",
-            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRGF0YVBvaW50QgTiQQECIiIK",
-            "IFVwZGF0ZURhdGFQb2ludE9wZXJhdGlvbk1ldGFkYXRhIpABChxCYXRjaERl",
-            "bGV0ZURhdGFQb2ludHNSZXF1ZXN0EjcKBnBhcmVudBgBIAEoCUIn4kEBAfpB",
-            "IAoeaGVhbHRoLmdvb2dsZWFwaXMuY29tL0RhdGFUeXBlEjcKBW5hbWVzGAIg",
-            "AygJQijiQQEC+kEhCh9oZWFsdGguZ29vZ2xlYXBpcy5jb20vRGF0YVBvaW50",
-            "ImgKHUJhdGNoRGVsZXRlRGF0YVBvaW50c1Jlc3BvbnNlEkcKC2RhdGFfcG9p",
-            "bnRzGAEgAygLMjIuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
-            "djRiZXRhLkRhdGFQb2ludCLxAQomQmF0Y2hEZWxldGVEYXRhUG9pbnRzT3Bl",
-            "cmF0aW9uTWV0YWRhdGESfAoPZmFpbGVkX3JlcXVlc3RzGAEgAygLMmMuZ29v",
-            "Z2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkJhdGNoRGVs",
-            "ZXRlRGF0YVBvaW50c09wZXJhdGlvbk1ldGFkYXRhLkZhaWxlZFJlcXVlc3Rz",
-            "RW50cnkaSQoTRmFpbGVkUmVxdWVzdHNFbnRyeRILCgNrZXkYASABKAUSIQoF",
-            "dmFsdWUYAiABKAsyEi5nb29nbGUucnBjLlN0YXR1czoCOAEinQEKGlJlY29u",
-            "Y2lsZURhdGFQb2ludHNSZXF1ZXN0EhQKBnBhcmVudBgBIAEoCUIE4kEBAhIX",
-            "CglwYWdlX3NpemUYAiABKAVCBOJBAQESGAoKcGFnZV90b2tlbhgDIAEoCUIE",
-            "4kEBARIUCgZmaWx0ZXIYBCABKAlCBOJBAQESIAoSZGF0YV9zb3VyY2VfZmFt",
-            "aWx5GAUgASgJQgTiQQEBIokBChtSZWNvbmNpbGVEYXRhUG9pbnRzUmVzcG9u",
-            "c2USUQoLZGF0YV9wb2ludHMYASADKAsyPC5nb29nbGUuZGV2aWNlc2FuZHNl",
-            "cnZpY2VzLmhlYWx0aC52NGJldGEuUmVjb25jaWxlZERhdGFQb2ludBIXCg9u",
-            "ZXh0X3BhZ2VfdG9rZW4YAiABKAkiiQIKF1JvbGxVcERhdGFQb2ludHNSZXF1",
-            "ZXN0EjcKBnBhcmVudBgBIAEoCUIn4kEBAvpBIAoeaGVhbHRoLmdvb2dsZWFw",
-            "aXMuY29tL0RhdGFUeXBlEioKBXJhbmdlGAIgASgLMhUuZ29vZ2xlLnR5cGUu",
-            "SW50ZXJ2YWxCBOJBAQISNAoLd2luZG93X3NpemUYAyABKAsyGS5nb29nbGUu",
-            "cHJvdG9idWYuRHVyYXRpb25CBOJBAQISFwoJcGFnZV9zaXplGAQgASgFQgTi",
-            "QQEBEhgKCnBhZ2VfdG9rZW4YBSABKAlCBOJBAQESIAoSZGF0YV9zb3VyY2Vf",
-            "ZmFtaWx5GAcgASgJQgTiQQEBIokBChhSb2xsVXBEYXRhUG9pbnRzUmVzcG9u",
-            "c2USVAoScm9sbHVwX2RhdGFfcG9pbnRzGAEgAygLMjguZ29vZ2xlLmRldmlj",
-            "ZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlJvbGx1cERhdGFQb2ludBIX",
-            "Cg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkinQIKHERhaWx5Um9sbFVwRGF0YVBv",
-            "aW50c1JlcXVlc3QSNwoGcGFyZW50GAEgASgJQifiQQEC+kEgCh5oZWFsdGgu",
-            "Z29vZ2xlYXBpcy5jb20vRGF0YVR5cGUSTwoFcmFuZ2UYAiABKAsyOi5nb29n",
-            "bGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQ2l2aWxUaW1l",
-            "SW50ZXJ2YWxCBOJBAQISHgoQd2luZG93X3NpemVfZGF5cxgDIAEoBUIE4kEB",
-            "ARIXCglwYWdlX3NpemUYBCABKAVCBOJBAQESGAoKcGFnZV90b2tlbhgFIAEo",
-            "CUIE4kEBARIgChJkYXRhX3NvdXJjZV9mYW1pbHkYByABKAlCBOJBAQEikwEK",
-            "HURhaWx5Um9sbFVwRGF0YVBvaW50c1Jlc3BvbnNlElkKEnJvbGx1cF9kYXRh",
-            "X3BvaW50cxgBIAMoCzI9Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
-            "bHRoLnY0YmV0YS5EYWlseVJvbGx1cERhdGFQb2ludBIXCg9uZXh0X3BhZ2Vf",
-            "dG9rZW4YAiABKAkifAoIRGF0YVR5cGUSEgoEbmFtZRgBIAEoCUIE4kEBCDpc",
-            "6kFZCh5oZWFsdGguZ29vZ2xlYXBpcy5jb20vRGF0YVR5cGUSInVzZXJzL3t1",
-            "c2VyfS9kYXRhVHlwZXMve2RhdGFfdHlwZX0qCWRhdGFUeXBlczIIZGF0YVR5",
-            "cGUibgoYRXhwb3J0RXhlcmNpc2VUY3hSZXF1ZXN0EjYKBG5hbWUYASABKAlC",
-            "KOJBAQL6QSEKH2hlYWx0aC5nb29nbGVhcGlzLmNvbS9EYXRhUG9pbnQSGgoM",
-            "cGFydGlhbF9kYXRhGAIgASgIQgTiQQEBIi0KGUV4cG9ydEV4ZXJjaXNlVGN4",
-            "UmVzcG9uc2USEAoIdGN4X2RhdGEYAiABKAky2BkKEURhdGFQb2ludHNTZXJ2",
-            "aWNlEsABCgxHZXREYXRhUG9pbnQSPC5nb29nbGUuZGV2aWNlc2FuZHNlcnZp",
-            "Y2VzLmhlYWx0aC52NGJldGEuR2V0RGF0YVBvaW50UmVxdWVzdBoyLmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYXRhUG9pbnQi",
-            "PtpBBG5hbWWC0+STAjESLy92NGJldGEve25hbWU9dXNlcnMvKi9kYXRhVHlw",
-            "ZXMvKi9kYXRhUG9pbnRzLyp9EtMBCg5MaXN0RGF0YVBvaW50cxI+Lmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5MaXN0RGF0YVBv",
-            "aW50c1JlcXVlc3QaPy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
-            "aC52NGJldGEuTGlzdERhdGFQb2ludHNSZXNwb25zZSJA2kEGcGFyZW50gtPk",
-            "kwIxEi8vdjRiZXRhL3twYXJlbnQ9dXNlcnMvKi9kYXRhVHlwZXMvKn0vZGF0",
-            "YVBvaW50cxL7AQoPQ3JlYXRlRGF0YVBvaW50Ej8uZ29vZ2xlLmRldmljZXNh",
-            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkNyZWF0ZURhdGFQb2ludFJlcXVl",
-            "c3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIocBykEtCglEYXRh",
-            "UG9pbnQSIENyZWF0ZURhdGFQb2ludE9wZXJhdGlvbk1ldGFkYXRh2kERcGFy",
-            "ZW50LGRhdGFfcG9pbnSC0+STAj0iLy92NGJldGEve3BhcmVudD11c2Vycy8q",
-            "L2RhdGFUeXBlcy8qfS9kYXRhUG9pbnRzOgpkYXRhX3BvaW50Ev8BCg9VcGRh",
-            "dGVEYXRhUG9pbnQSPy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
-            "aC52NGJldGEuVXBkYXRlRGF0YVBvaW50UmVxdWVzdBodLmdvb2dsZS5sb25n",
-            "cnVubmluZy5PcGVyYXRpb24iiwHKQS0KCURhdGFQb2ludBIgVXBkYXRlRGF0",
-            "YVBvaW50T3BlcmF0aW9uTWV0YWRhdGHaQQpkYXRhX3BvaW50gtPkkwJIMjov",
-            "djRiZXRhL3tkYXRhX3BvaW50Lm5hbWU9dXNlcnMvKi9kYXRhVHlwZXMvKi9k",
-            "YXRhUG9pbnRzLyp9OgpkYXRhX3BvaW50EpACChVCYXRjaERlbGV0ZURhdGFQ",
-            "b2ludHMSRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJl",
-            "dGEuQmF0Y2hEZWxldGVEYXRhUG9pbnRzUmVxdWVzdBodLmdvb2dsZS5sb25n",
-            "cnVubmluZy5PcGVyYXRpb24ikAHKQUcKHUJhdGNoRGVsZXRlRGF0YVBvaW50",
-            "c1Jlc3BvbnNlEiZCYXRjaERlbGV0ZURhdGFQb2ludHNPcGVyYXRpb25NZXRh",
-            "ZGF0YYLT5JMCQCI7L3Y0YmV0YS97cGFyZW50PXVzZXJzLyovZGF0YVR5cGVz",
-            "Lyp9L2RhdGFQb2ludHM6YmF0Y2hEZWxldGU6ASoS4wEKE1JlY29uY2lsZURh",
-            "dGFQb2ludHMSQy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52",
-            "NGJldGEuUmVjb25jaWxlRGF0YVBvaW50c1JlcXVlc3QaRC5nb29nbGUuZGV2",
-            "aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuUmVjb25jaWxlRGF0YVBv",
-            "aW50c1Jlc3BvbnNlIkGC0+STAjsSOS92NGJldGEve3BhcmVudD11c2Vycy8q",
-            "L2RhdGFUeXBlcy8qfS9kYXRhUG9pbnRzOnJlY29uY2lsZRLaAQoQUm9sbFVw",
-            "RGF0YVBvaW50cxJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
-            "LnY0YmV0YS5Sb2xsVXBEYXRhUG9pbnRzUmVxdWVzdBpBLmdvb2dsZS5kZXZp",
-            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5Sb2xsVXBEYXRhUG9pbnRz",
-            "UmVzcG9uc2UiQYLT5JMCOyI2L3Y0YmV0YS97cGFyZW50PXVzZXJzLyovZGF0",
-            "YVR5cGVzLyp9L2RhdGFQb2ludHM6cm9sbFVwOgEqEu4BChVEYWlseVJvbGxV",
-            "cERhdGFQb2ludHMSRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
-            "aC52NGJldGEuRGFpbHlSb2xsVXBEYXRhUG9pbnRzUmVxdWVzdBpGLmdvb2ds",
-            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYWlseVJvbGxV",
-            "cERhdGFQb2ludHNSZXNwb25zZSJGgtPkkwJAIjsvdjRiZXRhL3twYXJlbnQ9",
-            "dXNlcnMvKi9kYXRhVHlwZXMvKn0vZGF0YVBvaW50czpkYWlseVJvbGxVcDoB",
-            "KhLsAQoRRXhwb3J0RXhlcmNpc2VUY3gSQS5nb29nbGUuZGV2aWNlc2FuZHNl",
-            "cnZpY2VzLmhlYWx0aC52NGJldGEuRXhwb3J0RXhlcmNpc2VUY3hSZXF1ZXN0",
-            "GkIuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkV4",
-            "cG9ydEV4ZXJjaXNlVGN4UmVzcG9uc2UiUNpBBG5hbWWC0+STAkMSQS92NGJl",
-            "dGEve25hbWU9dXNlcnMvKi9kYXRhVHlwZXMvKi9kYXRhUG9pbnRzLyp9OmV4",
-            "cG9ydEV4ZXJjaXNlVGN4GvMIykEVaGVhbHRoLmdvb2dsZWFwaXMuY29t0kHX",
-            "CGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xlaGVhbHRo",
-            "LmFjdGl2aXR5X2FuZF9maXRuZXNzLnJlYWRvbmx5LGh0dHBzOi8vd3d3Lmdv",
-            "b2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xlaGVhbHRoLmFjdGl2aXR5X2FuZF9m",
-            "aXRuZXNzLndyaXRlb25seSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9h",
-            "dXRoL2dvb2dsZWhlYWx0aC5lY2cucmVhZG9ubHksaHR0cHM6Ly93d3cuZ29v",
-            "Z2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGguaGVhbHRoX21ldHJpY3Nf",
-            "YW5kX21lYXN1cmVtZW50cy5yZWFkb25seSxodHRwczovL3d3dy5nb29nbGVh",
-            "cGlzLmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5oZWFsdGhfbWV0cmljc19hbmRf",
-            "bWVhc3VyZW1lbnRzLndyaXRlb25seSxodHRwczovL3d3dy5nb29nbGVhcGlz",
-            "LmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5pcm4ucmVhZG9ubHksaHR0cHM6Ly93",
-            "d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgubG9jYXRpb24u",
-            "cmVhZG9ubHksaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29n",
-            "bGVoZWFsdGgubG9nZ2VkX3N5bXB0b21zLnJlYWRvbmx5LGh0dHBzOi8vd3d3",
-            "Lmdvb2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xlaGVhbHRoLmxvZ2dlZF9zeW1w",
-            "dG9tcy53cml0ZW9ubHksaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0",
-            "aC9nb29nbGVoZWFsdGgubWluZGZ1bG5lc3MucmVhZG9ubHksaHR0cHM6Ly93",
-            "d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgubWluZGZ1bG5l",
-            "c3Mud3JpdGVvbmx5LGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgv",
-            "Z29vZ2xlaGVhbHRoLm51dHJpdGlvbi53cml0ZW9ubHksaHR0cHM6Ly93d3cu",
-            "Z29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgucmVwcm9kdWN0aXZl",
-            "X2hlYWx0aC5yZWFkb25seSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9h",
-            "dXRoL2dvb2dsZWhlYWx0aC5yZXByb2R1Y3RpdmVfaGVhbHRoLndyaXRlb25s",
-            "eSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2dvb2dsZWhlYWx0",
-            "aC5zbGVlcC5yZWFkb25seSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9h",
-            "dXRoL2dvb2dsZWhlYWx0aC5zbGVlcC53cml0ZW9ubHlClQIKK2NvbS5nb29n",
-            "bGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGFCD0RhdGFQb2lu",
-            "dHNQcm90b1ABWlJnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVh",
-            "cGlzL2RldmljZXNhbmRzZXJ2aWNlcy9oZWFsdGgvYXBpdjRiZXRhO2hlYWx0",
-            "aHBiqgInR29vZ2xlLkRldmljZXNBbmRTZXJ2aWNlcy5IZWFsdGguVjRCZXRh",
-            "ygInR29vZ2xlXERldmljZXNBbmRTZXJ2aWNlc1xIZWFsdGhcVjRiZXRh6gIq",
-            "R29vZ2xlOjpEZXZpY2VzQW5kU2VydmljZXM6OkhlYWx0aDo6VjRiZXRhYgZw",
-            "cm90bzM="));
+            "dml0eUxldmVsUm9sbHVwVmFsdWVIABJZCg1udXRyaXRpb25fbG9nGBMgASgL",
+            "MkAuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLk51",
+            "dHJpdGlvbkxvZ1JvbGx1cFZhbHVlSAASWQoNaHlkcmF0aW9uX2xvZxgUIAEo",
+            "CzJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5I",
+            "eWRyYXRpb25Mb2dSb2xsdXBWYWx1ZUgAEmoKF3RpbWVfaW5faGVhcnRfcmF0",
+            "ZV96b25lGBUgASgLMkcuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFs",
+            "dGgudjRiZXRhLlRpbWVJbkhlYXJ0UmF0ZVpvbmVSb2xsdXBWYWx1ZUgAElsK",
+            "DmFjdGl2ZV9taW51dGVzGBYgASgLMkEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2",
+            "aWNlcy5oZWFsdGgudjRiZXRhLkFjdGl2ZU1pbnV0ZXNSb2xsdXBWYWx1ZUgA",
+            "EmAKEXN3aW1fbGVuZ3Roc19kYXRhGBcgASgLMkMuZ29vZ2xlLmRldmljZXNh",
+            "bmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlN3aW1MZW5ndGhzRGF0YVJvbGx1",
+            "cFZhbHVlSAASaAoVY29yZV9ib2R5X3RlbXBlcmF0dXJlGBggASgLMkcuZ29v",
+            "Z2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkNvcmVCb2R5",
+            "VGVtcGVyYXR1cmVSb2xsdXBWYWx1ZUgAEmYKFGFjdGl2ZV9lbmVyZ3lfYnVy",
+            "bmVkGBkgASgLMkYuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgu",
+            "djRiZXRhLkFjdGl2ZUVuZXJneUJ1cm5lZFJvbGx1cFZhbHVlSAASWQoNYmxv",
+            "b2RfZ2x1Y29zZRgaIAEoCzJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMu",
+            "aGVhbHRoLnY0YmV0YS5CbG9vZEdsdWNvc2VSb2xsdXBWYWx1ZUgAEmUKE21p",
+            "bmRmdWxuZXNzX3Nlc3Npb24YHCABKAsyRi5nb29nbGUuZGV2aWNlc2FuZHNl",
+            "cnZpY2VzLmhlYWx0aC52NGJldGEuTWluZGZ1bG5lc3NTZXNzaW9uUm9sbHVw",
+            "VmFsdWVIABJKCgVzcGVlZBgdIAEoCzI5Lmdvb2dsZS5kZXZpY2VzYW5kc2Vy",
+            "dmljZXMuaGVhbHRoLnY0YmV0YS5TcGVlZFJvbGx1cFZhbHVlSAASVwoMc3Rl",
+            "cF9jYWRlbmNlGB4gASgLMj8uZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
+            "ZWFsdGgudjRiZXRhLlN0ZXBDYWRlbmNlUm9sbHVwVmFsdWVIABJZCg1zdHJp",
+            "ZGVfbGVuZ3RoGB8gASgLMkAuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
+            "ZWFsdGgudjRiZXRhLlN0cmlkZUxlbmd0aFJvbGx1cFZhbHVlSAASdgoccnVu",
+            "bmluZ192ZXJ0aWNhbF9vc2NpbGxhdGlvbhggIAEoCzJOLmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5SdW5uaW5nVmVydGljYWxP",
+            "c2NpbGxhdGlvblJvbGx1cFZhbHVlSAASLgoKc3RhcnRfdGltZRgBIAEoCzIa",
+            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLAoIZW5kX3RpbWUYAiABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgcKBXZhbHVlIrQWChREYWls",
+            "eVJvbGx1cERhdGFQb2ludBJKCgVzdGVwcxgFIAEoCzI5Lmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TdGVwc1JvbGx1cFZhbHVl",
+            "SAASTAoGZmxvb3JzGAYgASgLMjouZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNl",
+            "cy5oZWFsdGgudjRiZXRhLkZsb29yc1JvbGx1cFZhbHVlSAASUwoKaGVhcnRf",
+            "cmF0ZRgHIAEoCzI9Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRo",
+            "LnY0YmV0YS5IZWFydFJhdGVSb2xsdXBWYWx1ZUgAEn4KIXJlc3RpbmdfaGVh",
+            "cnRfcmF0ZV9wZXJzb25hbF9yYW5nZRgIIAEoCzJRLmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5SZXN0aW5nSGVhcnRSYXRlUGVy",
+            "c29uYWxSYW5nZVJvbGx1cFZhbHVlSAAShgEKJWhlYXJ0X3JhdGVfdmFyaWFi",
+            "aWxpdHlfcGVyc29uYWxfcmFuZ2UYCSABKAsyVS5nb29nbGUuZGV2aWNlc2Fu",
+            "ZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuSGVhcnRSYXRlVmFyaWFiaWxpdHlQ",
+            "ZXJzb25hbFJhbmdlUm9sbHVwVmFsdWVIABJMCgZ3ZWlnaHQYCiABKAsyOi5n",
+            "b29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuV2VpZ2h0",
+            "Um9sbHVwVmFsdWVIABJQCghhbHRpdHVkZRgLIAEoCzI8Lmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BbHRpdHVkZVJvbGx1cFZh",
+            "bHVlSAASUAoIZGlzdGFuY2UYDCABKAsyPC5nb29nbGUuZGV2aWNlc2FuZHNl",
+            "cnZpY2VzLmhlYWx0aC52NGJldGEuRGlzdGFuY2VSb2xsdXBWYWx1ZUgAEk8K",
+            "CGJvZHlfZmF0GA0gASgLMjsuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
+            "ZWFsdGgudjRiZXRhLkJvZHlGYXRSb2xsdXBWYWx1ZUgAElsKDnRvdGFsX2Nh",
+            "bG9yaWVzGA4gASgLMkEuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFs",
+            "dGgudjRiZXRhLlRvdGFsQ2Fsb3JpZXNSb2xsdXBWYWx1ZUgAEmQKE2FjdGl2",
+            "ZV96b25lX21pbnV0ZXMYDyABKAsyRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZp",
+            "Y2VzLmhlYWx0aC52NGJldGEuQWN0aXZlWm9uZU1pbnV0ZXNSb2xsdXBWYWx1",
+            "ZUgAEl8KEHNlZGVudGFyeV9wZXJpb2QYESABKAsyQy5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuU2VkZW50YXJ5UGVyaW9kUm9s",
+            "bHVwVmFsdWVIABJUCgtydW5fdm8yX21heBgSIAEoCzI9Lmdvb2dsZS5kZXZp",
+            "Y2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5SdW5WTzJNYXhSb2xsdXBW",
+            "YWx1ZUgAEnIKG2NhbG9yaWVzX2luX2hlYXJ0X3JhdGVfem9uZRgTIAEoCzJL",
+            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5DYWxv",
+            "cmllc0luSGVhcnRSYXRlWm9uZVJvbGx1cFZhbHVlSAASWwoOYWN0aXZpdHlf",
+            "bGV2ZWwYFCABKAsyQS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
+            "aC52NGJldGEuQWN0aXZpdHlMZXZlbFJvbGx1cFZhbHVlSAASWQoNbnV0cml0",
+            "aW9uX2xvZxgVIAEoCzJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVh",
+            "bHRoLnY0YmV0YS5OdXRyaXRpb25Mb2dSb2xsdXBWYWx1ZUgAElkKDWh5ZHJh",
+            "dGlvbl9sb2cYFiABKAsyQC5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhl",
+            "YWx0aC52NGJldGEuSHlkcmF0aW9uTG9nUm9sbHVwVmFsdWVIABJqChd0aW1l",
+            "X2luX2hlYXJ0X3JhdGVfem9uZRgXIAEoCzJHLmdvb2dsZS5kZXZpY2VzYW5k",
+            "c2VydmljZXMuaGVhbHRoLnY0YmV0YS5UaW1lSW5IZWFydFJhdGVab25lUm9s",
+            "bHVwVmFsdWVIABJbCg5hY3RpdmVfbWludXRlcxgYIAEoCzJBLmdvb2dsZS5k",
+            "ZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5BY3RpdmVNaW51dGVz",
+            "Um9sbHVwVmFsdWVIABJgChFzd2ltX2xlbmd0aHNfZGF0YRgZIAEoCzJDLmdv",
+            "b2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5Td2ltTGVu",
+            "Z3Roc0RhdGFSb2xsdXBWYWx1ZUgAEmgKFWNvcmVfYm9keV90ZW1wZXJhdHVy",
+            "ZRgaIAEoCzJHLmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
+            "YmV0YS5Db3JlQm9keVRlbXBlcmF0dXJlUm9sbHVwVmFsdWVIABJmChRhY3Rp",
+            "dmVfZW5lcmd5X2J1cm5lZBgbIAEoCzJGLmdvb2dsZS5kZXZpY2VzYW5kc2Vy",
+            "dmljZXMuaGVhbHRoLnY0YmV0YS5BY3RpdmVFbmVyZ3lCdXJuZWRSb2xsdXBW",
+            "YWx1ZUgAElkKDWJsb29kX2dsdWNvc2UYHCABKAsyQC5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQmxvb2RHbHVjb3NlUm9sbHVw",
+            "VmFsdWVIABJlChNtaW5kZnVsbmVzc19zZXNzaW9uGB4gASgLMkYuZ29vZ2xl",
+            "LmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLk1pbmRmdWxuZXNz",
+            "U2Vzc2lvblJvbGx1cFZhbHVlSAASSgoFc3BlZWQYHyABKAsyOS5nb29nbGUu",
+            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuU3BlZWRSb2xsdXBW",
+            "YWx1ZUgAElcKDHN0ZXBfY2FkZW5jZRggIAEoCzI/Lmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TdGVwQ2FkZW5jZVJvbGx1cFZh",
+            "bHVlSAASWQoNc3RyaWRlX2xlbmd0aBghIAEoCzJALmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5TdHJpZGVMZW5ndGhSb2xsdXBW",
+            "YWx1ZUgAEnYKHHJ1bm5pbmdfdmVydGljYWxfb3NjaWxsYXRpb24YIiABKAsy",
+            "Ti5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuUnVu",
+            "bmluZ1ZlcnRpY2FsT3NjaWxsYXRpb25Sb2xsdXBWYWx1ZUgAElAKEGNpdmls",
+            "X3N0YXJ0X3RpbWUYASABKAsyNi5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
+            "LmhlYWx0aC52NGJldGEuQ2l2aWxEYXRlVGltZRJOCg5jaXZpbF9lbmRfdGlt",
+            "ZRgCIAEoCzI2Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0",
+            "YmV0YS5DaXZpbERhdGVUaW1lQgcKBXZhbHVlIk0KE0dldERhdGFQb2ludFJl",
+            "cXVlc3QSNgoEbmFtZRgBIAEoCUIo4kEBAvpBIQofaGVhbHRoLmdvb2dsZWFw",
+            "aXMuY29tL0RhdGFQb2ludCK7AQoVTGlzdERhdGFQb2ludHNSZXF1ZXN0EjcK",
+            "BnBhcmVudBgBIAEoCUIn4kEBAvpBIAoeaGVhbHRoLmdvb2dsZWFwaXMuY29t",
+            "L0RhdGFUeXBlEhcKCXBhZ2Vfc2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rv",
+            "a2VuGAMgASgJQgTiQQEBEhQKBmZpbHRlchgEIAEoCUIE4kEBARIgChJkYXRh",
+            "X3NvdXJjZV9mYW1pbHkYBSABKAlCBOJBAQEiegoWTGlzdERhdGFQb2ludHNS",
+            "ZXNwb25zZRJHCgtkYXRhX3BvaW50cxgBIAMoCzIyLmdvb2dsZS5kZXZpY2Vz",
+            "YW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYXRhUG9pbnQSFwoPbmV4dF9w",
+            "YWdlX3Rva2VuGAIgASgJIqABChZDcmVhdGVEYXRhUG9pbnRSZXF1ZXN0EjgK",
+            "BnBhcmVudBgBIAEoCUIo4kEBAvpBIRIfaGVhbHRoLmdvb2dsZWFwaXMuY29t",
+            "L0RhdGFQb2ludBJMCgpkYXRhX3BvaW50GAIgASgLMjIuZ29vZ2xlLmRldmlj",
+            "ZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkRhdGFQb2ludEIE4kEBAiIi",
+            "CiBDcmVhdGVEYXRhUG9pbnRPcGVyYXRpb25NZXRhZGF0YSJmChZVcGRhdGVE",
+            "YXRhUG9pbnRSZXF1ZXN0EkwKCmRhdGFfcG9pbnQYASABKAsyMi5nb29nbGUu",
+            "ZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRGF0YVBvaW50QgTi",
+            "QQECIiIKIFVwZGF0ZURhdGFQb2ludE9wZXJhdGlvbk1ldGFkYXRhIpABChxC",
+            "YXRjaERlbGV0ZURhdGFQb2ludHNSZXF1ZXN0EjcKBnBhcmVudBgBIAEoCUIn",
+            "4kEBAfpBIAoeaGVhbHRoLmdvb2dsZWFwaXMuY29tL0RhdGFUeXBlEjcKBW5h",
+            "bWVzGAIgAygJQijiQQEC+kEhCh9oZWFsdGguZ29vZ2xlYXBpcy5jb20vRGF0",
+            "YVBvaW50ImgKHUJhdGNoRGVsZXRlRGF0YVBvaW50c1Jlc3BvbnNlEkcKC2Rh",
+            "dGFfcG9pbnRzGAEgAygLMjIuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5o",
+            "ZWFsdGgudjRiZXRhLkRhdGFQb2ludCLxAQomQmF0Y2hEZWxldGVEYXRhUG9p",
+            "bnRzT3BlcmF0aW9uTWV0YWRhdGESfAoPZmFpbGVkX3JlcXVlc3RzGAEgAygL",
+            "MmMuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkJh",
+            "dGNoRGVsZXRlRGF0YVBvaW50c09wZXJhdGlvbk1ldGFkYXRhLkZhaWxlZFJl",
+            "cXVlc3RzRW50cnkaSQoTRmFpbGVkUmVxdWVzdHNFbnRyeRILCgNrZXkYASAB",
+            "KAUSIQoFdmFsdWUYAiABKAsyEi5nb29nbGUucnBjLlN0YXR1czoCOAEinQEK",
+            "GlJlY29uY2lsZURhdGFQb2ludHNSZXF1ZXN0EhQKBnBhcmVudBgBIAEoCUIE",
+            "4kEBAhIXCglwYWdlX3NpemUYAiABKAVCBOJBAQESGAoKcGFnZV90b2tlbhgD",
+            "IAEoCUIE4kEBARIUCgZmaWx0ZXIYBCABKAlCBOJBAQESIAoSZGF0YV9zb3Vy",
+            "Y2VfZmFtaWx5GAUgASgJQgTiQQEBIokBChtSZWNvbmNpbGVEYXRhUG9pbnRz",
+            "UmVzcG9uc2USUQoLZGF0YV9wb2ludHMYASADKAsyPC5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuUmVjb25jaWxlZERhdGFQb2lu",
+            "dBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiiQIKF1JvbGxVcERhdGFQb2lu",
+            "dHNSZXF1ZXN0EjcKBnBhcmVudBgBIAEoCUIn4kEBAvpBIAoeaGVhbHRoLmdv",
+            "b2dsZWFwaXMuY29tL0RhdGFUeXBlEioKBXJhbmdlGAIgASgLMhUuZ29vZ2xl",
+            "LnR5cGUuSW50ZXJ2YWxCBOJBAQISNAoLd2luZG93X3NpemUYAyABKAsyGS5n",
+            "b29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQISFwoJcGFnZV9zaXplGAQg",
+            "ASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4YBSABKAlCBOJBAQESIAoSZGF0YV9z",
+            "b3VyY2VfZmFtaWx5GAcgASgJQgTiQQEBIokBChhSb2xsVXBEYXRhUG9pbnRz",
+            "UmVzcG9uc2USVAoScm9sbHVwX2RhdGFfcG9pbnRzGAEgAygLMjguZ29vZ2xl",
+            "LmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLlJvbGx1cERhdGFQ",
+            "b2ludBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkinQIKHERhaWx5Um9sbFVw",
+            "RGF0YVBvaW50c1JlcXVlc3QSNwoGcGFyZW50GAEgASgJQifiQQEC+kEgCh5o",
+            "ZWFsdGguZ29vZ2xlYXBpcy5jb20vRGF0YVR5cGUSTwoFcmFuZ2UYAiABKAsy",
+            "Oi5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuQ2l2",
+            "aWxUaW1lSW50ZXJ2YWxCBOJBAQISHgoQd2luZG93X3NpemVfZGF5cxgDIAEo",
+            "BUIE4kEBARIXCglwYWdlX3NpemUYBCABKAVCBOJBAQESGAoKcGFnZV90b2tl",
+            "bhgFIAEoCUIE4kEBARIgChJkYXRhX3NvdXJjZV9mYW1pbHkYByABKAlCBOJB",
+            "AQEikwEKHURhaWx5Um9sbFVwRGF0YVBvaW50c1Jlc3BvbnNlElkKEnJvbGx1",
+            "cF9kYXRhX3BvaW50cxgBIAMoCzI9Lmdvb2dsZS5kZXZpY2VzYW5kc2Vydmlj",
+            "ZXMuaGVhbHRoLnY0YmV0YS5EYWlseVJvbGx1cERhdGFQb2ludBIXCg9uZXh0",
+            "X3BhZ2VfdG9rZW4YAiABKAkifAoIRGF0YVR5cGUSEgoEbmFtZRgBIAEoCUIE",
+            "4kEBCDpc6kFZCh5oZWFsdGguZ29vZ2xlYXBpcy5jb20vRGF0YVR5cGUSInVz",
+            "ZXJzL3t1c2VyfS9kYXRhVHlwZXMve2RhdGFfdHlwZX0qCWRhdGFUeXBlczII",
+            "ZGF0YVR5cGUibgoYRXhwb3J0RXhlcmNpc2VUY3hSZXF1ZXN0EjYKBG5hbWUY",
+            "ASABKAlCKOJBAQL6QSEKH2hlYWx0aC5nb29nbGVhcGlzLmNvbS9EYXRhUG9p",
+            "bnQSGgoMcGFydGlhbF9kYXRhGAIgASgIQgTiQQEBIi0KGUV4cG9ydEV4ZXJj",
+            "aXNlVGN4UmVzcG9uc2USEAoIdGN4X2RhdGEYAiABKAky2BkKEURhdGFQb2lu",
+            "dHNTZXJ2aWNlEsABCgxHZXREYXRhUG9pbnQSPC5nb29nbGUuZGV2aWNlc2Fu",
+            "ZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuR2V0RGF0YVBvaW50UmVxdWVzdBoy",
+            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYXRh",
+            "UG9pbnQiPtpBBG5hbWWC0+STAjESLy92NGJldGEve25hbWU9dXNlcnMvKi9k",
+            "YXRhVHlwZXMvKi9kYXRhUG9pbnRzLyp9EtMBCg5MaXN0RGF0YVBvaW50cxI+",
+            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5MaXN0",
+            "RGF0YVBvaW50c1JlcXVlc3QaPy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
+            "LmhlYWx0aC52NGJldGEuTGlzdERhdGFQb2ludHNSZXNwb25zZSJA2kEGcGFy",
+            "ZW50gtPkkwIxEi8vdjRiZXRhL3twYXJlbnQ9dXNlcnMvKi9kYXRhVHlwZXMv",
+            "Kn0vZGF0YVBvaW50cxL7AQoPQ3JlYXRlRGF0YVBvaW50Ej8uZ29vZ2xlLmRl",
+            "dmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRiZXRhLkNyZWF0ZURhdGFQb2lu",
+            "dFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIocBykEt",
+            "CglEYXRhUG9pbnQSIENyZWF0ZURhdGFQb2ludE9wZXJhdGlvbk1ldGFkYXRh",
+            "2kERcGFyZW50LGRhdGFfcG9pbnSC0+STAj0iLy92NGJldGEve3BhcmVudD11",
+            "c2Vycy8qL2RhdGFUeXBlcy8qfS9kYXRhUG9pbnRzOgpkYXRhX3BvaW50Ev8B",
+            "Cg9VcGRhdGVEYXRhUG9pbnQSPy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
+            "LmhlYWx0aC52NGJldGEuVXBkYXRlRGF0YVBvaW50UmVxdWVzdBodLmdvb2ds",
+            "ZS5sb25ncnVubmluZy5PcGVyYXRpb24iiwHKQS0KCURhdGFQb2ludBIgVXBk",
+            "YXRlRGF0YVBvaW50T3BlcmF0aW9uTWV0YWRhdGHaQQpkYXRhX3BvaW50gtPk",
+            "kwJIMjovdjRiZXRhL3tkYXRhX3BvaW50Lm5hbWU9dXNlcnMvKi9kYXRhVHlw",
+            "ZXMvKi9kYXRhUG9pbnRzLyp9OgpkYXRhX3BvaW50EpACChVCYXRjaERlbGV0",
+            "ZURhdGFQb2ludHMSRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0",
+            "aC52NGJldGEuQmF0Y2hEZWxldGVEYXRhUG9pbnRzUmVxdWVzdBodLmdvb2ds",
+            "ZS5sb25ncnVubmluZy5PcGVyYXRpb24ikAHKQUcKHUJhdGNoRGVsZXRlRGF0",
+            "YVBvaW50c1Jlc3BvbnNlEiZCYXRjaERlbGV0ZURhdGFQb2ludHNPcGVyYXRp",
+            "b25NZXRhZGF0YYLT5JMCQCI7L3Y0YmV0YS97cGFyZW50PXVzZXJzLyovZGF0",
+            "YVR5cGVzLyp9L2RhdGFQb2ludHM6YmF0Y2hEZWxldGU6ASoS4wEKE1JlY29u",
+            "Y2lsZURhdGFQb2ludHMSQy5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhl",
+            "YWx0aC52NGJldGEuUmVjb25jaWxlRGF0YVBvaW50c1JlcXVlc3QaRC5nb29n",
+            "bGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuUmVjb25jaWxl",
+            "RGF0YVBvaW50c1Jlc3BvbnNlIkGC0+STAjsSOS92NGJldGEve3BhcmVudD11",
+            "c2Vycy8qL2RhdGFUeXBlcy8qfS9kYXRhUG9pbnRzOnJlY29uY2lsZRLaAQoQ",
+            "Um9sbFVwRGF0YVBvaW50cxJALmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMu",
+            "aGVhbHRoLnY0YmV0YS5Sb2xsVXBEYXRhUG9pbnRzUmVxdWVzdBpBLmdvb2ds",
+            "ZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5Sb2xsVXBEYXRh",
+            "UG9pbnRzUmVzcG9uc2UiQYLT5JMCOyI2L3Y0YmV0YS97cGFyZW50PXVzZXJz",
+            "LyovZGF0YVR5cGVzLyp9L2RhdGFQb2ludHM6cm9sbFVwOgEqEu4BChVEYWls",
+            "eVJvbGxVcERhdGFQb2ludHMSRS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2Vz",
+            "LmhlYWx0aC52NGJldGEuRGFpbHlSb2xsVXBEYXRhUG9pbnRzUmVxdWVzdBpG",
+            "Lmdvb2dsZS5kZXZpY2VzYW5kc2VydmljZXMuaGVhbHRoLnY0YmV0YS5EYWls",
+            "eVJvbGxVcERhdGFQb2ludHNSZXNwb25zZSJGgtPkkwJAIjsvdjRiZXRhL3tw",
+            "YXJlbnQ9dXNlcnMvKi9kYXRhVHlwZXMvKn0vZGF0YVBvaW50czpkYWlseVJv",
+            "bGxVcDoBKhLsAQoRRXhwb3J0RXhlcmNpc2VUY3gSQS5nb29nbGUuZGV2aWNl",
+            "c2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGEuRXhwb3J0RXhlcmNpc2VUY3hS",
+            "ZXF1ZXN0GkIuZ29vZ2xlLmRldmljZXNhbmRzZXJ2aWNlcy5oZWFsdGgudjRi",
+            "ZXRhLkV4cG9ydEV4ZXJjaXNlVGN4UmVzcG9uc2UiUNpBBG5hbWWC0+STAkMS",
+            "QS92NGJldGEve25hbWU9dXNlcnMvKi9kYXRhVHlwZXMvKi9kYXRhUG9pbnRz",
+            "Lyp9OmV4cG9ydEV4ZXJjaXNlVGN4GvMIykEVaGVhbHRoLmdvb2dsZWFwaXMu",
+            "Y29t0kHXCGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xl",
+            "aGVhbHRoLmFjdGl2aXR5X2FuZF9maXRuZXNzLnJlYWRvbmx5LGh0dHBzOi8v",
+            "d3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xlaGVhbHRoLmFjdGl2aXR5",
+            "X2FuZF9maXRuZXNzLndyaXRlb25seSxodHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5lY2cucmVhZG9ubHksaHR0cHM6Ly93",
+            "d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGguaGVhbHRoX21l",
+            "dHJpY3NfYW5kX21lYXN1cmVtZW50cy5yZWFkb25seSxodHRwczovL3d3dy5n",
+            "b29nbGVhcGlzLmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5oZWFsdGhfbWV0cmlj",
+            "c19hbmRfbWVhc3VyZW1lbnRzLndyaXRlb25seSxodHRwczovL3d3dy5nb29n",
+            "bGVhcGlzLmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5pcm4ucmVhZG9ubHksaHR0",
+            "cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgubG9j",
+            "YXRpb24ucmVhZG9ubHksaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0",
+            "aC9nb29nbGVoZWFsdGgubG9nZ2VkX3N5bXB0b21zLnJlYWRvbmx5LGh0dHBz",
+            "Oi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZ29vZ2xlaGVhbHRoLmxvZ2dl",
+            "ZF9zeW1wdG9tcy53cml0ZW9ubHksaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5j",
+            "b20vYXV0aC9nb29nbGVoZWFsdGgubWluZGZ1bG5lc3MucmVhZG9ubHksaHR0",
+            "cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgubWlu",
+            "ZGZ1bG5lc3Mud3JpdGVvbmx5LGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29t",
+            "L2F1dGgvZ29vZ2xlaGVhbHRoLm51dHJpdGlvbi53cml0ZW9ubHksaHR0cHM6",
+            "Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9nb29nbGVoZWFsdGgucmVwcm9k",
+            "dWN0aXZlX2hlYWx0aC5yZWFkb25seSxodHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5yZXByb2R1Y3RpdmVfaGVhbHRoLndy",
+            "aXRlb25seSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2dvb2ds",
+            "ZWhlYWx0aC5zbGVlcC5yZWFkb25seSxodHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL2dvb2dsZWhlYWx0aC5zbGVlcC53cml0ZW9ubHlClQIKK2Nv",
+            "bS5nb29nbGUuZGV2aWNlc2FuZHNlcnZpY2VzLmhlYWx0aC52NGJldGFCD0Rh",
+            "dGFQb2ludHNQcm90b1ABWlJnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9n",
+            "b29nbGVhcGlzL2RldmljZXNhbmRzZXJ2aWNlcy9oZWFsdGgvYXBpdjRiZXRh",
+            "O2hlYWx0aHBiqgInR29vZ2xlLkRldmljZXNBbmRTZXJ2aWNlcy5IZWFsdGgu",
+            "VjRCZXRhygInR29vZ2xlXERldmljZXNBbmRTZXJ2aWNlc1xIZWFsdGhcVjRi",
+            "ZXRh6gIqR29vZ2xlOjpEZXZpY2VzQW5kU2VydmljZXM6OkhlYWx0aDo6VjRi",
+            "ZXRhYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.DevicesAndServices.Health.V4Beta.DataCoordinatesReflection.Descriptor, global::Google.DevicesAndServices.Health.V4Beta.DataModelReflection.Descriptor, global::Google.DevicesAndServices.Health.V4Beta.DataSourceReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, global::Google.Type.IntervalReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.DataPoint), global::Google.DevicesAndServices.Health.V4Beta.DataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Sleep", "DailyRestingHeartRate", "DailyHeartRateVariability", "Exercise", "Weight", "Altitude", "Distance", "BodyFat", "ActiveZoneMinutes", "HeartRateVariability", "DailySleepTemperatureDerivations", "SedentaryPeriod", "RunVo2Max", "OxygenSaturation", "DailyOxygenSaturation", "ActivityLevel", "Vo2Max", "DailyVo2Max", "NutritionLog", "IrregularRhythmNotification", "Electrocardiogram", "DailyHeartRateZones", "HydrationLog", "Food", "TimeInHeartRateZone", "ActiveMinutes", "RespiratoryRateSleepSummary", "DailyRespiratoryRate", "SwimLengthsData", "Height", "BasalEnergyBurned", "CoreBodyTemperature", "ActiveEnergyBurned", "FoodMeasurementUnit", "BloodGlucose", "MenstrualPeriod", "OvulationTest", "Symptoms", "Moods", "SkinTemperatureSensors", "Name", "DataSource" }, new[]{ "Data" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.ReconciledDataPoint), global::Google.DevicesAndServices.Health.V4Beta.ReconciledDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Sleep", "DailyRestingHeartRate", "DailyHeartRateVariability", "Exercise", "Weight", "Altitude", "Distance", "BodyFat", "ActiveZoneMinutes", "HeartRateVariability", "DailySleepTemperatureDerivations", "SedentaryPeriod", "RunVo2Max", "OxygenSaturation", "DailyOxygenSaturation", "ActivityLevel", "Vo2Max", "DailyVo2Max", "NutritionLog", "DailyHeartRateZones", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "RespiratoryRateSleepSummary", "DailyRespiratoryRate", "SwimLengthsData", "Height", "BasalEnergyBurned", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "SkinTemperatureSensors", "DataPointName" }, new[]{ "Data" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.RollupDataPoint), global::Google.DevicesAndServices.Health.V4Beta.RollupDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Weight", "Altitude", "Distance", "BodyFat", "TotalCalories", "ActiveZoneMinutes", "SedentaryPeriod", "RunVo2Max", "CaloriesInHeartRateZone", "ActivityLevel", "NutritionLog", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "SwimLengthsData", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "StartTime", "EndTime" }, new[]{ "Value" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.DailyRollupDataPoint), global::Google.DevicesAndServices.Health.V4Beta.DailyRollupDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "RestingHeartRatePersonalRange", "HeartRateVariabilityPersonalRange", "Weight", "Altitude", "Distance", "BodyFat", "TotalCalories", "ActiveZoneMinutes", "SedentaryPeriod", "RunVo2Max", "CaloriesInHeartRateZone", "ActivityLevel", "NutritionLog", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "SwimLengthsData", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "CivilStartTime", "CivilEndTime" }, new[]{ "Value" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.DataPoint), global::Google.DevicesAndServices.Health.V4Beta.DataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Sleep", "DailyRestingHeartRate", "DailyHeartRateVariability", "Exercise", "Weight", "Altitude", "Distance", "BodyFat", "ActiveZoneMinutes", "HeartRateVariability", "DailySleepTemperatureDerivations", "SedentaryPeriod", "RunVo2Max", "OxygenSaturation", "DailyOxygenSaturation", "ActivityLevel", "Vo2Max", "DailyVo2Max", "NutritionLog", "IrregularRhythmNotification", "Electrocardiogram", "DailyHeartRateZones", "HydrationLog", "Food", "TimeInHeartRateZone", "ActiveMinutes", "RespiratoryRateSleepSummary", "DailyRespiratoryRate", "SwimLengthsData", "Height", "BasalEnergyBurned", "CoreBodyTemperature", "ActiveEnergyBurned", "FoodMeasurementUnit", "BloodGlucose", "MenstrualPeriod", "OvulationTest", "Symptoms", "Moods", "SkinTemperatureSensors", "MindfulnessSession", "Speed", "StepCadence", "StrideLength", "RunningVerticalOscillation", "HeartRateNotification", "Name", "DataSource" }, new[]{ "Data" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.ReconciledDataPoint), global::Google.DevicesAndServices.Health.V4Beta.ReconciledDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Sleep", "DailyRestingHeartRate", "DailyHeartRateVariability", "Exercise", "Weight", "Altitude", "Distance", "BodyFat", "ActiveZoneMinutes", "HeartRateVariability", "DailySleepTemperatureDerivations", "SedentaryPeriod", "RunVo2Max", "OxygenSaturation", "DailyOxygenSaturation", "ActivityLevel", "Vo2Max", "DailyVo2Max", "NutritionLog", "DailyHeartRateZones", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "RespiratoryRateSleepSummary", "DailyRespiratoryRate", "SwimLengthsData", "Height", "BasalEnergyBurned", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "SkinTemperatureSensors", "MindfulnessSession", "Speed", "StepCadence", "StrideLength", "RunningVerticalOscillation", "DataPointName" }, new[]{ "Data" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.RollupDataPoint), global::Google.DevicesAndServices.Health.V4Beta.RollupDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "Weight", "Altitude", "Distance", "BodyFat", "TotalCalories", "ActiveZoneMinutes", "SedentaryPeriod", "RunVo2Max", "CaloriesInHeartRateZone", "ActivityLevel", "NutritionLog", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "SwimLengthsData", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "MindfulnessSession", "Speed", "StepCadence", "StrideLength", "RunningVerticalOscillation", "StartTime", "EndTime" }, new[]{ "Value" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.DailyRollupDataPoint), global::Google.DevicesAndServices.Health.V4Beta.DailyRollupDataPoint.Parser, new[]{ "Steps", "Floors", "HeartRate", "RestingHeartRatePersonalRange", "HeartRateVariabilityPersonalRange", "Weight", "Altitude", "Distance", "BodyFat", "TotalCalories", "ActiveZoneMinutes", "SedentaryPeriod", "RunVo2Max", "CaloriesInHeartRateZone", "ActivityLevel", "NutritionLog", "HydrationLog", "TimeInHeartRateZone", "ActiveMinutes", "SwimLengthsData", "CoreBodyTemperature", "ActiveEnergyBurned", "BloodGlucose", "MindfulnessSession", "Speed", "StepCadence", "StrideLength", "RunningVerticalOscillation", "CivilStartTime", "CivilEndTime" }, new[]{ "Value" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.GetDataPointRequest), global::Google.DevicesAndServices.Health.V4Beta.GetDataPointRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.ListDataPointsRequest), global::Google.DevicesAndServices.Health.V4Beta.ListDataPointsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken", "Filter", "DataSourceFamily" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.DevicesAndServices.Health.V4Beta.ListDataPointsResponse), global::Google.DevicesAndServices.Health.V4Beta.ListDataPointsResponse.Parser, new[]{ "DataPoints", "NextPageToken" }, null, null, null, null),
@@ -635,6 +678,24 @@ namespace Google.DevicesAndServices.Health.V4Beta {
           break;
         case DataOneofCase.SkinTemperatureSensors:
           SkinTemperatureSensors = other.SkinTemperatureSensors.Clone();
+          break;
+        case DataOneofCase.MindfulnessSession:
+          MindfulnessSession = other.MindfulnessSession.Clone();
+          break;
+        case DataOneofCase.Speed:
+          Speed = other.Speed.Clone();
+          break;
+        case DataOneofCase.StepCadence:
+          StepCadence = other.StepCadence.Clone();
+          break;
+        case DataOneofCase.StrideLength:
+          StrideLength = other.StrideLength.Clone();
+          break;
+        case DataOneofCase.RunningVerticalOscillation:
+          RunningVerticalOscillation = other.RunningVerticalOscillation.Clone();
+          break;
+        case DataOneofCase.HeartRateNotification:
+          HeartRateNotification = other.HeartRateNotification.Clone();
           break;
       }
 
@@ -1324,6 +1385,101 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
     }
 
+    /// <summary>Field number for the "mindfulness_session" field.</summary>
+    public const int MindfulnessSessionFieldNumber = 61;
+    /// <summary>
+    /// Optional. Data for points in the `mindfulness-session` session data type
+    /// collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession MindfulnessSession {
+      get { return dataCase_ == DataOneofCase.MindfulnessSession ? (global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.MindfulnessSession;
+      }
+    }
+
+    /// <summary>Field number for the "speed" field.</summary>
+    public const int SpeedFieldNumber = 62;
+    /// <summary>
+    /// Optional. Data for points in the `speed` sample data type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.Speed Speed {
+      get { return dataCase_ == DataOneofCase.Speed ? (global::Google.DevicesAndServices.Health.V4Beta.Speed) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.Speed;
+      }
+    }
+
+    /// <summary>Field number for the "step_cadence" field.</summary>
+    public const int StepCadenceFieldNumber = 63;
+    /// <summary>
+    /// Optional. Data for points in the `step-cadence` sample data type
+    /// collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StepCadence StepCadence {
+      get { return dataCase_ == DataOneofCase.StepCadence ? (global::Google.DevicesAndServices.Health.V4Beta.StepCadence) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.StepCadence;
+      }
+    }
+
+    /// <summary>Field number for the "stride_length" field.</summary>
+    public const int StrideLengthFieldNumber = 64;
+    /// <summary>
+    /// Optional. Data for points in the `stride-length` sample data type
+    /// collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StrideLength StrideLength {
+      get { return dataCase_ == DataOneofCase.StrideLength ? (global::Google.DevicesAndServices.Health.V4Beta.StrideLength) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.StrideLength;
+      }
+    }
+
+    /// <summary>Field number for the "running_vertical_oscillation" field.</summary>
+    public const int RunningVerticalOscillationFieldNumber = 65;
+    /// <summary>
+    /// Optional. Data for points in the `running-vertical-oscillation` sample
+    /// data type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation RunningVerticalOscillation {
+      get { return dataCase_ == DataOneofCase.RunningVerticalOscillation ? (global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.RunningVerticalOscillation;
+      }
+    }
+
+    /// <summary>Field number for the "heart_rate_notification" field.</summary>
+    public const int HeartRateNotificationFieldNumber = 68;
+    /// <summary>
+    /// Optional. Data for points in the `heart-rate-notification` interval data
+    /// type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification HeartRateNotification {
+      get { return dataCase_ == DataOneofCase.HeartRateNotification ? (global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.HeartRateNotification;
+      }
+    }
+
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
@@ -1352,9 +1508,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
     /// data][google.devicesandservices.health.v4beta.DataPoint] union
     /// field, e.g. `heart-rate` for the `heart_rate` field.
     ///
-    /// The `{data_point}` ID can be client-provided or system-generated.
-    /// If client-provided, it must be a string of 4-63 characters,
-    /// containing only lowercase letters, numbers, and hyphens.
+    /// The `{data_point}` ID is system-generated.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1427,6 +1581,12 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       Symptoms = 52,
       Moods = 53,
       SkinTemperatureSensors = 60,
+      MindfulnessSession = 61,
+      Speed = 62,
+      StepCadence = 63,
+      StrideLength = 64,
+      RunningVerticalOscillation = 65,
+      HeartRateNotification = 68,
     }
     private DataOneofCase dataCase_ = DataOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1500,6 +1660,12 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (!object.Equals(Symptoms, other.Symptoms)) return false;
       if (!object.Equals(Moods, other.Moods)) return false;
       if (!object.Equals(SkinTemperatureSensors, other.SkinTemperatureSensors)) return false;
+      if (!object.Equals(MindfulnessSession, other.MindfulnessSession)) return false;
+      if (!object.Equals(Speed, other.Speed)) return false;
+      if (!object.Equals(StepCadence, other.StepCadence)) return false;
+      if (!object.Equals(StrideLength, other.StrideLength)) return false;
+      if (!object.Equals(RunningVerticalOscillation, other.RunningVerticalOscillation)) return false;
+      if (!object.Equals(HeartRateNotification, other.HeartRateNotification)) return false;
       if (Name != other.Name) return false;
       if (!object.Equals(DataSource, other.DataSource)) return false;
       if (DataCase != other.DataCase) return false;
@@ -1553,6 +1719,12 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (dataCase_ == DataOneofCase.Symptoms) hash ^= Symptoms.GetHashCode();
       if (dataCase_ == DataOneofCase.Moods) hash ^= Moods.GetHashCode();
       if (dataCase_ == DataOneofCase.SkinTemperatureSensors) hash ^= SkinTemperatureSensors.GetHashCode();
+      if (dataCase_ == DataOneofCase.MindfulnessSession) hash ^= MindfulnessSession.GetHashCode();
+      if (dataCase_ == DataOneofCase.Speed) hash ^= Speed.GetHashCode();
+      if (dataCase_ == DataOneofCase.StepCadence) hash ^= StepCadence.GetHashCode();
+      if (dataCase_ == DataOneofCase.StrideLength) hash ^= StrideLength.GetHashCode();
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) hash ^= RunningVerticalOscillation.GetHashCode();
+      if (dataCase_ == DataOneofCase.HeartRateNotification) hash ^= HeartRateNotification.GetHashCode();
       if (Name.Length != 0) hash ^= Name.GetHashCode();
       if (dataSource_ != null) hash ^= DataSource.GetHashCode();
       hash ^= (int) dataCase_;
@@ -1754,6 +1926,30 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(226, 3);
         output.WriteMessage(SkinTemperatureSensors);
       }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        output.WriteRawTag(234, 3);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        output.WriteRawTag(250, 3);
+        output.WriteMessage(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        output.WriteRawTag(130, 4);
+        output.WriteMessage(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(138, 4);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
+      if (dataCase_ == DataOneofCase.HeartRateNotification) {
+        output.WriteRawTag(162, 4);
+        output.WriteMessage(HeartRateNotification);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1944,6 +2140,30 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(226, 3);
         output.WriteMessage(SkinTemperatureSensors);
       }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        output.WriteRawTag(234, 3);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        output.WriteRawTag(250, 3);
+        output.WriteMessage(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        output.WriteRawTag(130, 4);
+        output.WriteMessage(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(138, 4);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
+      if (dataCase_ == DataOneofCase.HeartRateNotification) {
+        output.WriteRawTag(162, 4);
+        output.WriteMessage(HeartRateNotification);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2082,6 +2302,24 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       if (dataCase_ == DataOneofCase.SkinTemperatureSensors) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(SkinTemperatureSensors);
+      }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(RunningVerticalOscillation);
+      }
+      if (dataCase_ == DataOneofCase.HeartRateNotification) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(HeartRateNotification);
       }
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
@@ -2368,6 +2606,42 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             SkinTemperatureSensors = new global::Google.DevicesAndServices.Health.V4Beta.SkinTemperatureSensors();
           }
           SkinTemperatureSensors.MergeFrom(other.SkinTemperatureSensors);
+          break;
+        case DataOneofCase.MindfulnessSession:
+          if (MindfulnessSession == null) {
+            MindfulnessSession = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+          }
+          MindfulnessSession.MergeFrom(other.MindfulnessSession);
+          break;
+        case DataOneofCase.Speed:
+          if (Speed == null) {
+            Speed = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+          }
+          Speed.MergeFrom(other.Speed);
+          break;
+        case DataOneofCase.StepCadence:
+          if (StepCadence == null) {
+            StepCadence = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+          }
+          StepCadence.MergeFrom(other.StepCadence);
+          break;
+        case DataOneofCase.StrideLength:
+          if (StrideLength == null) {
+            StrideLength = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+          }
+          StrideLength.MergeFrom(other.StrideLength);
+          break;
+        case DataOneofCase.RunningVerticalOscillation:
+          if (RunningVerticalOscillation == null) {
+            RunningVerticalOscillation = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+          }
+          RunningVerticalOscillation.MergeFrom(other.RunningVerticalOscillation);
+          break;
+        case DataOneofCase.HeartRateNotification:
+          if (HeartRateNotification == null) {
+            HeartRateNotification = new global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification();
+          }
+          HeartRateNotification.MergeFrom(other.HeartRateNotification);
           break;
       }
 
@@ -2788,6 +3062,60 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             SkinTemperatureSensors = subBuilder;
             break;
           }
+          case 490: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+            if (dataCase_ == DataOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 498: {
+            global::Google.DevicesAndServices.Health.V4Beta.Speed subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+            if (dataCase_ == DataOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 506: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadence subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+            if (dataCase_ == DataOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 514: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLength subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+            if (dataCase_ == DataOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 522: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+            if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
+          case 546: {
+            global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification();
+            if (dataCase_ == DataOneofCase.HeartRateNotification) {
+              subBuilder.MergeFrom(HeartRateNotification);
+            }
+            input.ReadMessage(subBuilder);
+            HeartRateNotification = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -3205,6 +3533,60 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             SkinTemperatureSensors = subBuilder;
             break;
           }
+          case 490: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+            if (dataCase_ == DataOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 498: {
+            global::Google.DevicesAndServices.Health.V4Beta.Speed subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+            if (dataCase_ == DataOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 506: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadence subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+            if (dataCase_ == DataOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 514: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLength subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+            if (dataCase_ == DataOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 522: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+            if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
+          case 546: {
+            global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.HeartRateNotification();
+            if (dataCase_ == DataOneofCase.HeartRateNotification) {
+              subBuilder.MergeFrom(HeartRateNotification);
+            }
+            input.ReadMessage(subBuilder);
+            HeartRateNotification = subBuilder;
+            break;
+          }
         }
       }
     }
@@ -3356,6 +3738,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
           break;
         case DataOneofCase.SkinTemperatureSensors:
           SkinTemperatureSensors = other.SkinTemperatureSensors.Clone();
+          break;
+        case DataOneofCase.MindfulnessSession:
+          MindfulnessSession = other.MindfulnessSession.Clone();
+          break;
+        case DataOneofCase.Speed:
+          Speed = other.Speed.Clone();
+          break;
+        case DataOneofCase.StepCadence:
+          StepCadence = other.StepCadence.Clone();
+          break;
+        case DataOneofCase.StrideLength:
+          StrideLength = other.StrideLength.Clone();
+          break;
+        case DataOneofCase.RunningVerticalOscillation:
+          RunningVerticalOscillation = other.RunningVerticalOscillation.Clone();
           break;
       }
 
@@ -3907,6 +4304,83 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
     }
 
+    /// <summary>Field number for the "mindfulness_session" field.</summary>
+    public const int MindfulnessSessionFieldNumber = 61;
+    /// <summary>
+    /// Data for points in the `mindfulness-session` session data type
+    /// collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession MindfulnessSession {
+      get { return dataCase_ == DataOneofCase.MindfulnessSession ? (global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.MindfulnessSession;
+      }
+    }
+
+    /// <summary>Field number for the "speed" field.</summary>
+    public const int SpeedFieldNumber = 62;
+    /// <summary>
+    /// Data for points in the `speed` sample data type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.Speed Speed {
+      get { return dataCase_ == DataOneofCase.Speed ? (global::Google.DevicesAndServices.Health.V4Beta.Speed) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.Speed;
+      }
+    }
+
+    /// <summary>Field number for the "step_cadence" field.</summary>
+    public const int StepCadenceFieldNumber = 63;
+    /// <summary>
+    /// Data for points in the `step-cadence` sample data type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StepCadence StepCadence {
+      get { return dataCase_ == DataOneofCase.StepCadence ? (global::Google.DevicesAndServices.Health.V4Beta.StepCadence) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.StepCadence;
+      }
+    }
+
+    /// <summary>Field number for the "stride_length" field.</summary>
+    public const int StrideLengthFieldNumber = 64;
+    /// <summary>
+    /// Data for points in the `stride-length` sample data type collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StrideLength StrideLength {
+      get { return dataCase_ == DataOneofCase.StrideLength ? (global::Google.DevicesAndServices.Health.V4Beta.StrideLength) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.StrideLength;
+      }
+    }
+
+    /// <summary>Field number for the "running_vertical_oscillation" field.</summary>
+    public const int RunningVerticalOscillationFieldNumber = 65;
+    /// <summary>
+    /// Data for points in the `running-vertical-oscillation` sample data type
+    /// collection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation RunningVerticalOscillation {
+      get { return dataCase_ == DataOneofCase.RunningVerticalOscillation ? (global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation) data_ : null; }
+      set {
+        data_ = value;
+        dataCase_ = value == null ? DataOneofCase.None : DataOneofCase.RunningVerticalOscillation;
+      }
+    }
+
     /// <summary>Field number for the "data_point_name" field.</summary>
     public const int DataPointNameFieldNumber = 1;
     private string dataPointName_ = "";
@@ -3935,9 +4409,7 @@ namespace Google.DevicesAndServices.Health.V4Beta {
     /// data][google.devicesandservices.health.v4beta.DataPoint] union
     /// field, e.g. `heart-rate` for the `heart_rate` field.
     ///
-    /// The `{data_point}` ID can be client-provided or system-generated.
-    /// If client-provided, it must be a string of 4-63 characters,
-    /// containing only lowercase letters, numbers, and hyphens.
+    /// The `{data_point}` ID is system-generated.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3987,6 +4459,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       ActiveEnergyBurned = 44,
       BloodGlucose = 46,
       SkinTemperatureSensors = 30,
+      MindfulnessSession = 61,
+      Speed = 62,
+      StepCadence = 63,
+      StrideLength = 64,
+      RunningVerticalOscillation = 65,
     }
     private DataOneofCase dataCase_ = DataOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4052,6 +4529,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (!object.Equals(ActiveEnergyBurned, other.ActiveEnergyBurned)) return false;
       if (!object.Equals(BloodGlucose, other.BloodGlucose)) return false;
       if (!object.Equals(SkinTemperatureSensors, other.SkinTemperatureSensors)) return false;
+      if (!object.Equals(MindfulnessSession, other.MindfulnessSession)) return false;
+      if (!object.Equals(Speed, other.Speed)) return false;
+      if (!object.Equals(StepCadence, other.StepCadence)) return false;
+      if (!object.Equals(StrideLength, other.StrideLength)) return false;
+      if (!object.Equals(RunningVerticalOscillation, other.RunningVerticalOscillation)) return false;
       if (DataPointName != other.DataPointName) return false;
       if (DataCase != other.DataCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -4096,6 +4578,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (dataCase_ == DataOneofCase.ActiveEnergyBurned) hash ^= ActiveEnergyBurned.GetHashCode();
       if (dataCase_ == DataOneofCase.BloodGlucose) hash ^= BloodGlucose.GetHashCode();
       if (dataCase_ == DataOneofCase.SkinTemperatureSensors) hash ^= SkinTemperatureSensors.GetHashCode();
+      if (dataCase_ == DataOneofCase.MindfulnessSession) hash ^= MindfulnessSession.GetHashCode();
+      if (dataCase_ == DataOneofCase.Speed) hash ^= Speed.GetHashCode();
+      if (dataCase_ == DataOneofCase.StepCadence) hash ^= StepCadence.GetHashCode();
+      if (dataCase_ == DataOneofCase.StrideLength) hash ^= StrideLength.GetHashCode();
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) hash ^= RunningVerticalOscillation.GetHashCode();
       if (DataPointName.Length != 0) hash ^= DataPointName.GetHashCode();
       hash ^= (int) dataCase_;
       if (_unknownFields != null) {
@@ -4260,6 +4747,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(242, 2);
         output.WriteMessage(BloodGlucose);
       }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        output.WriteRawTag(234, 3);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        output.WriteRawTag(250, 3);
+        output.WriteMessage(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        output.WriteRawTag(130, 4);
+        output.WriteMessage(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(138, 4);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4414,6 +4921,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(242, 2);
         output.WriteMessage(BloodGlucose);
       }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        output.WriteRawTag(234, 3);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        output.WriteRawTag(250, 3);
+        output.WriteMessage(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        output.WriteRawTag(130, 4);
+        output.WriteMessage(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(138, 4);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4528,6 +5055,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       if (dataCase_ == DataOneofCase.SkinTemperatureSensors) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(SkinTemperatureSensors);
+      }
+      if (dataCase_ == DataOneofCase.MindfulnessSession) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MindfulnessSession);
+      }
+      if (dataCase_ == DataOneofCase.Speed) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Speed);
+      }
+      if (dataCase_ == DataOneofCase.StepCadence) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StepCadence);
+      }
+      if (dataCase_ == DataOneofCase.StrideLength) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StrideLength);
+      }
+      if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(RunningVerticalOscillation);
       }
       if (DataPointName.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DataPointName);
@@ -4757,6 +5299,36 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             SkinTemperatureSensors = new global::Google.DevicesAndServices.Health.V4Beta.SkinTemperatureSensors();
           }
           SkinTemperatureSensors.MergeFrom(other.SkinTemperatureSensors);
+          break;
+        case DataOneofCase.MindfulnessSession:
+          if (MindfulnessSession == null) {
+            MindfulnessSession = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+          }
+          MindfulnessSession.MergeFrom(other.MindfulnessSession);
+          break;
+        case DataOneofCase.Speed:
+          if (Speed == null) {
+            Speed = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+          }
+          Speed.MergeFrom(other.Speed);
+          break;
+        case DataOneofCase.StepCadence:
+          if (StepCadence == null) {
+            StepCadence = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+          }
+          StepCadence.MergeFrom(other.StepCadence);
+          break;
+        case DataOneofCase.StrideLength:
+          if (StrideLength == null) {
+            StrideLength = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+          }
+          StrideLength.MergeFrom(other.StrideLength);
+          break;
+        case DataOneofCase.RunningVerticalOscillation:
+          if (RunningVerticalOscillation == null) {
+            RunningVerticalOscillation = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+          }
+          RunningVerticalOscillation.MergeFrom(other.RunningVerticalOscillation);
           break;
       }
 
@@ -5098,6 +5670,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = subBuilder;
             break;
           }
+          case 490: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+            if (dataCase_ == DataOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 498: {
+            global::Google.DevicesAndServices.Health.V4Beta.Speed subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+            if (dataCase_ == DataOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 506: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadence subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+            if (dataCase_ == DataOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 514: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLength subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+            if (dataCase_ == DataOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 522: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+            if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -5436,6 +6053,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = subBuilder;
             break;
           }
+          case 490: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSession();
+            if (dataCase_ == DataOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 498: {
+            global::Google.DevicesAndServices.Health.V4Beta.Speed subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.Speed();
+            if (dataCase_ == DataOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 506: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadence subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadence();
+            if (dataCase_ == DataOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 514: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLength subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLength();
+            if (dataCase_ == DataOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 522: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillation();
+            if (dataCase_ == DataOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
         }
       }
     }
@@ -5549,6 +6211,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
           break;
         case ValueOneofCase.BloodGlucose:
           BloodGlucose = other.BloodGlucose.Clone();
+          break;
+        case ValueOneofCase.MindfulnessSession:
+          MindfulnessSession = other.MindfulnessSession.Clone();
+          break;
+        case ValueOneofCase.Speed:
+          Speed = other.Speed.Clone();
+          break;
+        case ValueOneofCase.StepCadence:
+          StepCadence = other.StepCadence.Clone();
+          break;
+        case ValueOneofCase.StrideLength:
+          StrideLength = other.StrideLength.Clone();
+          break;
+        case ValueOneofCase.RunningVerticalOscillation:
+          RunningVerticalOscillation = other.RunningVerticalOscillation.Clone();
           break;
       }
 
@@ -5916,6 +6593,86 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
     }
 
+    /// <summary>Field number for the "mindfulness_session" field.</summary>
+    public const int MindfulnessSessionFieldNumber = 28;
+    /// <summary>
+    /// Returned by default when rolling up data points from the
+    /// `mindfulness-session` data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue MindfulnessSession {
+      get { return valueCase_ == ValueOneofCase.MindfulnessSession ? (global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.MindfulnessSession;
+      }
+    }
+
+    /// <summary>Field number for the "speed" field.</summary>
+    public const int SpeedFieldNumber = 29;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `speed` data
+    /// type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue Speed {
+      get { return valueCase_ == ValueOneofCase.Speed ? (global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.Speed;
+      }
+    }
+
+    /// <summary>Field number for the "step_cadence" field.</summary>
+    public const int StepCadenceFieldNumber = 30;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `step-cadence`
+    /// data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue StepCadence {
+      get { return valueCase_ == ValueOneofCase.StepCadence ? (global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.StepCadence;
+      }
+    }
+
+    /// <summary>Field number for the "stride_length" field.</summary>
+    public const int StrideLengthFieldNumber = 31;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `stride-length`
+    /// data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue StrideLength {
+      get { return valueCase_ == ValueOneofCase.StrideLength ? (global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.StrideLength;
+      }
+    }
+
+    /// <summary>Field number for the "running_vertical_oscillation" field.</summary>
+    public const int RunningVerticalOscillationFieldNumber = 32;
+    /// <summary>
+    /// Returned by default when rolling up data points from the
+    /// `running-vertical-oscillation` data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue RunningVerticalOscillation {
+      get { return valueCase_ == ValueOneofCase.RunningVerticalOscillation ? (global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.RunningVerticalOscillation;
+      }
+    }
+
     /// <summary>Field number for the "start_time" field.</summary>
     public const int StartTimeFieldNumber = 1;
     private global::Google.Protobuf.WellKnownTypes.Timestamp startTime_;
@@ -5971,6 +6728,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       CoreBodyTemperature = 24,
       ActiveEnergyBurned = 25,
       BloodGlucose = 26,
+      MindfulnessSession = 28,
+      Speed = 29,
+      StepCadence = 30,
+      StrideLength = 31,
+      RunningVerticalOscillation = 32,
     }
     private ValueOneofCase valueCase_ = ValueOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6022,6 +6784,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (!object.Equals(CoreBodyTemperature, other.CoreBodyTemperature)) return false;
       if (!object.Equals(ActiveEnergyBurned, other.ActiveEnergyBurned)) return false;
       if (!object.Equals(BloodGlucose, other.BloodGlucose)) return false;
+      if (!object.Equals(MindfulnessSession, other.MindfulnessSession)) return false;
+      if (!object.Equals(Speed, other.Speed)) return false;
+      if (!object.Equals(StepCadence, other.StepCadence)) return false;
+      if (!object.Equals(StrideLength, other.StrideLength)) return false;
+      if (!object.Equals(RunningVerticalOscillation, other.RunningVerticalOscillation)) return false;
       if (!object.Equals(StartTime, other.StartTime)) return false;
       if (!object.Equals(EndTime, other.EndTime)) return false;
       if (ValueCase != other.ValueCase) return false;
@@ -6053,6 +6820,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (valueCase_ == ValueOneofCase.CoreBodyTemperature) hash ^= CoreBodyTemperature.GetHashCode();
       if (valueCase_ == ValueOneofCase.ActiveEnergyBurned) hash ^= ActiveEnergyBurned.GetHashCode();
       if (valueCase_ == ValueOneofCase.BloodGlucose) hash ^= BloodGlucose.GetHashCode();
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) hash ^= MindfulnessSession.GetHashCode();
+      if (valueCase_ == ValueOneofCase.Speed) hash ^= Speed.GetHashCode();
+      if (valueCase_ == ValueOneofCase.StepCadence) hash ^= StepCadence.GetHashCode();
+      if (valueCase_ == ValueOneofCase.StrideLength) hash ^= StrideLength.GetHashCode();
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) hash ^= RunningVerticalOscillation.GetHashCode();
       if (startTime_ != null) hash ^= StartTime.GetHashCode();
       if (endTime_ != null) hash ^= EndTime.GetHashCode();
       hash ^= (int) valueCase_;
@@ -6166,6 +6938,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(210, 1);
         output.WriteMessage(BloodGlucose);
       }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        output.WriteRawTag(226, 1);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        output.WriteRawTag(234, 1);
+        output.WriteMessage(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        output.WriteRawTag(242, 1);
+        output.WriteMessage(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -6268,6 +7060,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(210, 1);
         output.WriteMessage(BloodGlucose);
       }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        output.WriteRawTag(226, 1);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        output.WriteRawTag(234, 1);
+        output.WriteMessage(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        output.WriteRawTag(242, 1);
+        output.WriteMessage(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -6340,6 +7152,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       if (valueCase_ == ValueOneofCase.BloodGlucose) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(BloodGlucose);
+      }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(RunningVerticalOscillation);
       }
       if (startTime_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(StartTime);
@@ -6497,6 +7324,36 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = new global::Google.DevicesAndServices.Health.V4Beta.BloodGlucoseRollupValue();
           }
           BloodGlucose.MergeFrom(other.BloodGlucose);
+          break;
+        case ValueOneofCase.MindfulnessSession:
+          if (MindfulnessSession == null) {
+            MindfulnessSession = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+          }
+          MindfulnessSession.MergeFrom(other.MindfulnessSession);
+          break;
+        case ValueOneofCase.Speed:
+          if (Speed == null) {
+            Speed = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+          }
+          Speed.MergeFrom(other.Speed);
+          break;
+        case ValueOneofCase.StepCadence:
+          if (StepCadence == null) {
+            StepCadence = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+          }
+          StepCadence.MergeFrom(other.StepCadence);
+          break;
+        case ValueOneofCase.StrideLength:
+          if (StrideLength == null) {
+            StrideLength = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+          }
+          StrideLength.MergeFrom(other.StrideLength);
+          break;
+        case ValueOneofCase.RunningVerticalOscillation:
+          if (RunningVerticalOscillation == null) {
+            RunningVerticalOscillation = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+          }
+          RunningVerticalOscillation.MergeFrom(other.RunningVerticalOscillation);
           break;
       }
 
@@ -6722,6 +7579,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = subBuilder;
             break;
           }
+          case 226: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+            if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 234: {
+            global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+            if (valueCase_ == ValueOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 242: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+            if (valueCase_ == ValueOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 250: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+            if (valueCase_ == ValueOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 258: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+            if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -6944,6 +7846,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = subBuilder;
             break;
           }
+          case 226: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+            if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 234: {
+            global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+            if (valueCase_ == ValueOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 242: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+            if (valueCase_ == ValueOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 250: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+            if (valueCase_ == ValueOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 258: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+            if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
         }
       }
     }
@@ -7063,6 +8010,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
           break;
         case ValueOneofCase.BloodGlucose:
           BloodGlucose = other.BloodGlucose.Clone();
+          break;
+        case ValueOneofCase.MindfulnessSession:
+          MindfulnessSession = other.MindfulnessSession.Clone();
+          break;
+        case ValueOneofCase.Speed:
+          Speed = other.Speed.Clone();
+          break;
+        case ValueOneofCase.StepCadence:
+          StepCadence = other.StepCadence.Clone();
+          break;
+        case ValueOneofCase.StrideLength:
+          StrideLength = other.StrideLength.Clone();
+          break;
+        case ValueOneofCase.RunningVerticalOscillation:
+          RunningVerticalOscillation = other.RunningVerticalOscillation.Clone();
           break;
       }
 
@@ -7466,6 +8428,86 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
     }
 
+    /// <summary>Field number for the "mindfulness_session" field.</summary>
+    public const int MindfulnessSessionFieldNumber = 30;
+    /// <summary>
+    /// Returned by default when rolling up data points from the
+    /// `mindfulness-session` data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue MindfulnessSession {
+      get { return valueCase_ == ValueOneofCase.MindfulnessSession ? (global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.MindfulnessSession;
+      }
+    }
+
+    /// <summary>Field number for the "speed" field.</summary>
+    public const int SpeedFieldNumber = 31;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `speed` data
+    /// type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue Speed {
+      get { return valueCase_ == ValueOneofCase.Speed ? (global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.Speed;
+      }
+    }
+
+    /// <summary>Field number for the "step_cadence" field.</summary>
+    public const int StepCadenceFieldNumber = 32;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `step-cadence`
+    /// data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue StepCadence {
+      get { return valueCase_ == ValueOneofCase.StepCadence ? (global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.StepCadence;
+      }
+    }
+
+    /// <summary>Field number for the "stride_length" field.</summary>
+    public const int StrideLengthFieldNumber = 33;
+    /// <summary>
+    /// Returned by default when rolling up data points from the `stride-length`
+    /// data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue StrideLength {
+      get { return valueCase_ == ValueOneofCase.StrideLength ? (global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.StrideLength;
+      }
+    }
+
+    /// <summary>Field number for the "running_vertical_oscillation" field.</summary>
+    public const int RunningVerticalOscillationFieldNumber = 34;
+    /// <summary>
+    /// Returned by default when rolling up data points from the
+    /// `running-vertical-oscillation` data type.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue RunningVerticalOscillation {
+      get { return valueCase_ == ValueOneofCase.RunningVerticalOscillation ? (global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.RunningVerticalOscillation;
+      }
+    }
+
     /// <summary>Field number for the "civil_start_time" field.</summary>
     public const int CivilStartTimeFieldNumber = 1;
     private global::Google.DevicesAndServices.Health.V4Beta.CivilDateTime civilStartTime_;
@@ -7523,6 +8565,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       CoreBodyTemperature = 26,
       ActiveEnergyBurned = 27,
       BloodGlucose = 28,
+      MindfulnessSession = 30,
+      Speed = 31,
+      StepCadence = 32,
+      StrideLength = 33,
+      RunningVerticalOscillation = 34,
     }
     private ValueOneofCase valueCase_ = ValueOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7576,6 +8623,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (!object.Equals(CoreBodyTemperature, other.CoreBodyTemperature)) return false;
       if (!object.Equals(ActiveEnergyBurned, other.ActiveEnergyBurned)) return false;
       if (!object.Equals(BloodGlucose, other.BloodGlucose)) return false;
+      if (!object.Equals(MindfulnessSession, other.MindfulnessSession)) return false;
+      if (!object.Equals(Speed, other.Speed)) return false;
+      if (!object.Equals(StepCadence, other.StepCadence)) return false;
+      if (!object.Equals(StrideLength, other.StrideLength)) return false;
+      if (!object.Equals(RunningVerticalOscillation, other.RunningVerticalOscillation)) return false;
       if (!object.Equals(CivilStartTime, other.CivilStartTime)) return false;
       if (!object.Equals(CivilEndTime, other.CivilEndTime)) return false;
       if (ValueCase != other.ValueCase) return false;
@@ -7609,6 +8661,11 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       if (valueCase_ == ValueOneofCase.CoreBodyTemperature) hash ^= CoreBodyTemperature.GetHashCode();
       if (valueCase_ == ValueOneofCase.ActiveEnergyBurned) hash ^= ActiveEnergyBurned.GetHashCode();
       if (valueCase_ == ValueOneofCase.BloodGlucose) hash ^= BloodGlucose.GetHashCode();
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) hash ^= MindfulnessSession.GetHashCode();
+      if (valueCase_ == ValueOneofCase.Speed) hash ^= Speed.GetHashCode();
+      if (valueCase_ == ValueOneofCase.StepCadence) hash ^= StepCadence.GetHashCode();
+      if (valueCase_ == ValueOneofCase.StrideLength) hash ^= StrideLength.GetHashCode();
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) hash ^= RunningVerticalOscillation.GetHashCode();
       if (civilStartTime_ != null) hash ^= CivilStartTime.GetHashCode();
       if (civilEndTime_ != null) hash ^= CivilEndTime.GetHashCode();
       hash ^= (int) valueCase_;
@@ -7730,6 +8787,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(226, 1);
         output.WriteMessage(BloodGlucose);
       }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        output.WriteRawTag(242, 1);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        output.WriteRawTag(138, 2);
+        output.WriteMessage(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(146, 2);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -7840,6 +8917,26 @@ namespace Google.DevicesAndServices.Health.V4Beta {
         output.WriteRawTag(226, 1);
         output.WriteMessage(BloodGlucose);
       }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        output.WriteRawTag(242, 1);
+        output.WriteMessage(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        output.WriteRawTag(138, 2);
+        output.WriteMessage(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        output.WriteRawTag(146, 2);
+        output.WriteMessage(RunningVerticalOscillation);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -7918,6 +9015,21 @@ namespace Google.DevicesAndServices.Health.V4Beta {
       }
       if (valueCase_ == ValueOneofCase.BloodGlucose) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(BloodGlucose);
+      }
+      if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MindfulnessSession);
+      }
+      if (valueCase_ == ValueOneofCase.Speed) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Speed);
+      }
+      if (valueCase_ == ValueOneofCase.StepCadence) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StepCadence);
+      }
+      if (valueCase_ == ValueOneofCase.StrideLength) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StrideLength);
+      }
+      if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(RunningVerticalOscillation);
       }
       if (civilStartTime_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(CivilStartTime);
@@ -8087,6 +9199,36 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = new global::Google.DevicesAndServices.Health.V4Beta.BloodGlucoseRollupValue();
           }
           BloodGlucose.MergeFrom(other.BloodGlucose);
+          break;
+        case ValueOneofCase.MindfulnessSession:
+          if (MindfulnessSession == null) {
+            MindfulnessSession = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+          }
+          MindfulnessSession.MergeFrom(other.MindfulnessSession);
+          break;
+        case ValueOneofCase.Speed:
+          if (Speed == null) {
+            Speed = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+          }
+          Speed.MergeFrom(other.Speed);
+          break;
+        case ValueOneofCase.StepCadence:
+          if (StepCadence == null) {
+            StepCadence = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+          }
+          StepCadence.MergeFrom(other.StepCadence);
+          break;
+        case ValueOneofCase.StrideLength:
+          if (StrideLength == null) {
+            StrideLength = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+          }
+          StrideLength.MergeFrom(other.StrideLength);
+          break;
+        case ValueOneofCase.RunningVerticalOscillation:
+          if (RunningVerticalOscillation == null) {
+            RunningVerticalOscillation = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+          }
+          RunningVerticalOscillation.MergeFrom(other.RunningVerticalOscillation);
           break;
       }
 
@@ -8330,6 +9472,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             BloodGlucose = subBuilder;
             break;
           }
+          case 242: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+            if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 250: {
+            global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+            if (valueCase_ == ValueOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 258: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+            if (valueCase_ == ValueOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 266: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+            if (valueCase_ == ValueOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 274: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+            if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -8568,6 +9755,51 @@ namespace Google.DevicesAndServices.Health.V4Beta {
             }
             input.ReadMessage(subBuilder);
             BloodGlucose = subBuilder;
+            break;
+          }
+          case 242: {
+            global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.MindfulnessSessionRollupValue();
+            if (valueCase_ == ValueOneofCase.MindfulnessSession) {
+              subBuilder.MergeFrom(MindfulnessSession);
+            }
+            input.ReadMessage(subBuilder);
+            MindfulnessSession = subBuilder;
+            break;
+          }
+          case 250: {
+            global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.SpeedRollupValue();
+            if (valueCase_ == ValueOneofCase.Speed) {
+              subBuilder.MergeFrom(Speed);
+            }
+            input.ReadMessage(subBuilder);
+            Speed = subBuilder;
+            break;
+          }
+          case 258: {
+            global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StepCadenceRollupValue();
+            if (valueCase_ == ValueOneofCase.StepCadence) {
+              subBuilder.MergeFrom(StepCadence);
+            }
+            input.ReadMessage(subBuilder);
+            StepCadence = subBuilder;
+            break;
+          }
+          case 266: {
+            global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.StrideLengthRollupValue();
+            if (valueCase_ == ValueOneofCase.StrideLength) {
+              subBuilder.MergeFrom(StrideLength);
+            }
+            input.ReadMessage(subBuilder);
+            StrideLength = subBuilder;
+            break;
+          }
+          case 274: {
+            global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue subBuilder = new global::Google.DevicesAndServices.Health.V4Beta.RunningVerticalOscillationRollupValue();
+            if (valueCase_ == ValueOneofCase.RunningVerticalOscillation) {
+              subBuilder.MergeFrom(RunningVerticalOscillation);
+            }
+            input.ReadMessage(subBuilder);
+            RunningVerticalOscillation = subBuilder;
             break;
           }
         }

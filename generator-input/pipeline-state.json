@@ -897,7 +897,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-09T19:16:04.132912362Z",
-            "lastGeneratedCommit": "856bc831c52e81258768bba07eea278b78681924",
+            "lastGeneratedCommit": "8f60d7781bea4ed71eac768811dc11e19f9bc6dd",
             "lastReleasedCommit": "856bc831c52e81258768bba07eea278b78681924",
             "apiPaths": [
                 "google/devtools/cloudbuild/v1"
@@ -4981,7 +4981,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-03T04:15:51.342515145Z",
-            "lastGeneratedCommit": "984d83793d5b3461ffdefe4fc81e0112cb6c94fb",
+            "lastGeneratedCommit": "d0d0f784a4c1bf014f2f674729aa00296017c1e4",
             "lastReleasedCommit": "984d83793d5b3461ffdefe4fc81e0112cb6c94fb",
             "apiPaths": [
                 "google/devicesandservices/health/v4beta"
