@@ -1,5 +1,11 @@
 # Version history
 
+## Version 5.1.0, released 2026-12-03
+
+### New features
+
+- Set universe based on credentials
+
 ## Version 5.0.0, released 2026-09-21
 
 ### New features
