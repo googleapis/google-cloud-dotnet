@@ -1958,10 +1958,10 @@
         },
         {
             "id": "Google.Cloud.Logging.NLog",
-            "currentVersion": "6.1.0",
+            "currentVersion": "6.2.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-04T18:34:42.406587929Z",
+            "releaseTimestamp": "2026-12-03T03:26:12.158329343Z",
             "sourcePaths": [
                 "apis/Google.Cloud.Logging.NLog/Google.Cloud.Logging.NLog"
             ]

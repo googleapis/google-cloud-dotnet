@@ -1,5 +1,11 @@
 # Version history
 
+## Version 6.2.0, released 2026-12-03
+
+### Bug fixes
+
+- Fix the client builder passing an opaque ChannelCredential
+
 ## Version 6.1.0, released 2026-05-04
 
 ### Bug fixes
