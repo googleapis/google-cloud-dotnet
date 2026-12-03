@@ -529,7 +529,7 @@
         {
             "id": "Google.Cloud.BeyondCorp.AppConnections.V1",
             "currentVersion": "1.5.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-03T19:03:41.862029290Z",
             "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
@@ -544,7 +544,7 @@
         {
             "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
             "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-03T19:04:17.106393046Z",
             "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
@@ -559,7 +559,7 @@
         {
             "id": "Google.Cloud.BeyondCorp.AppGateways.V1",
             "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-03T19:05:58.762838663Z",
             "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
@@ -574,7 +574,7 @@
         {
             "id": "Google.Cloud.BeyondCorp.ClientGateways.V1",
             "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-03T19:07:03.730766874Z",
             "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
