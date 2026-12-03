@@ -273,12 +273,12 @@
         },
         {
             "id": "Google.Cloud.AIPlatform.V1",
-            "currentVersion": "3.78.0",
+            "currentVersion": "3.79.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-02T19:09:20.996289710Z",
+            "releaseTimestamp": "2026-12-03T03:07:13.819738004Z",
             "lastGeneratedCommit": "25fb8ea2d4bfa8fd41e24b28029e34a4adc35db0",
-            "lastReleasedCommit": "30d9b04b2dc263e7875d66ab4a518f759db0eefc",
+            "lastReleasedCommit": "25fb8ea2d4bfa8fd41e24b28029e34a4adc35db0",
             "apiPaths": [
                 "google/cloud/aiplatform/v1"
             ],
