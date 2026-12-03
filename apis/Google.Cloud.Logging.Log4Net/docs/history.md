@@ -1,5 +1,11 @@
 # Version history
 
+## Version 5.1.0, released 2026-12-03
+
+### Bug fixes
+
+- Keep GoogleCredential unwrapped for the ClientBuilderBase
+
 ## Version 5.0.0, released 2026-05-18
 
 ### New features

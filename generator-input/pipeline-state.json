@@ -1938,10 +1938,10 @@
         },
         {
             "id": "Google.Cloud.Logging.Log4Net",
-            "currentVersion": "5.0.0",
+            "currentVersion": "5.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-18T14:15:18.845575896Z",
+            "releaseTimestamp": "2026-12-03T03:23:43.203541840Z",
             "sourcePaths": [
                 "apis/Google.Cloud.Logging.Log4Net/Google.Cloud.Logging.Log4Net"
             ]
