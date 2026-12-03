@@ -1,9 +1,0 @@
-[
-  {
-    "method": "ListAppConnections",
-    "client": "AppConnectionsServiceClient",
-    "arguments": {
-      "parent": "projects/${PROJECT_ID}/locations/us-east1"
-    }
-  }
-]
