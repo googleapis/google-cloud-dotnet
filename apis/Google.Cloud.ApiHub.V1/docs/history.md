@@ -1,5 +1,26 @@
 # Version history
 
+## Version 1.3.0, released 2026-12-03
+
+### New features
+
+- API regeneration: 20261125T170101Z (#16133)
+- Add AgentAnomalyDetectionService API for v1
+- Add the ApiHubAddon service to list, get and configure API hub addons
+- Add the RetrieveApiViews, FetchAdditionalSpecContent and ConfigureAndDeployServer methods to ApiHub
+- Add the ManagePluginInstanceSourceData method to ApiHubPlugin
+- Add the UpdateApiHubInstance method to Provisioning
+- Add the apihub.readonly and apihub.readwrite OAuth scopes to the default scopes
+- Add new fields and enum values to existing messages
+- Add report_export_formats field to GenerateAuditReportRequest, AuditReport, and AuditSchedule
+- Add ReportExportFormat enum
+- Add DONE_WITH_ERRORS value to AuditReport.ReportGenerationState
+
+### Documentation improvements
+
+- Update field and method descriptions
+- Clarify that audit schedules support organizations, folders, and projects
+
 ## Version 1.2.0, released 2025-11-03
 
 ### New features
