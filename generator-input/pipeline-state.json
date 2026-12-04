@@ -5088,6 +5088,18 @@
             "sourcePaths": [
                 "apis/Google.Cloud.AgentRegistryEndpoint.V1/Google.Cloud.AgentRegistryEndpoint.V1"
             ]
+        },
+        {
+            "id": "Google.Cloud.UniversalLedger.V1",
+            "nextVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "apiPaths": [
+                "google/cloud/universalledger/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.UniversalLedger.V1/Google.Cloud.UniversalLedger.V1"
+            ]
         }
     ],
     "ignoredApiPaths": [
