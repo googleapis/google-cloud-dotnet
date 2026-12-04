@@ -1976,6 +1976,45 @@
         }
       }
     },
+    "SemanticGovernancePolicyService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "SemanticGovernancePolicyServiceClient",
+          "rpcs": {
+            "CreateSemanticGovernancePolicy": {
+              "methods": [
+                "CreateSemanticGovernancePolicy",
+                "CreateSemanticGovernancePolicyAsync"
+              ]
+            },
+            "DeleteSemanticGovernancePolicy": {
+              "methods": [
+                "DeleteSemanticGovernancePolicy",
+                "DeleteSemanticGovernancePolicyAsync"
+              ]
+            },
+            "GetSemanticGovernancePolicy": {
+              "methods": [
+                "GetSemanticGovernancePolicy",
+                "GetSemanticGovernancePolicyAsync"
+              ]
+            },
+            "ListSemanticGovernancePolicies": {
+              "methods": [
+                "ListSemanticGovernancePolicies",
+                "ListSemanticGovernancePoliciesAsync"
+              ]
+            },
+            "UpdateSemanticGovernancePolicy": {
+              "methods": [
+                "UpdateSemanticGovernancePolicy",
+                "UpdateSemanticGovernancePolicyAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "SessionService": {
       "clients": {
         "grpc": {
