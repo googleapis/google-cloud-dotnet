@@ -20,6 +20,7 @@ namespace GoogleCSharpSnippets
     using Google.Cloud.Bigtable.Admin.V2;
     using Google.Cloud.Bigtable.Common.V2;
     using Google.LongRunning;
+    using Google.Protobuf.WellKnownTypes;
     using System.Threading.Tasks;
 
     public sealed partial class GeneratedBigtableTableAdminClientSnippets
@@ -42,6 +43,8 @@ namespace GoogleCSharpSnippets
                 ParentAsInstanceName = InstanceName.FromProjectInstance("[PROJECT]", "[INSTANCE]"),
                 TableId = "",
                 BackupAsBackupName = BackupName.FromProjectInstanceClusterBackup("[PROJECT]", "[INSTANCE]", "[CLUSTER]", "[BACKUP]"),
+                Table = new Table(),
+                UpdateMask = new FieldMask(),
             };
             // Make the request
             Operation<Table, RestoreTableMetadata> response = await bigtableTableAdminClient.RestoreTableAsync(request);

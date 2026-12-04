@@ -752,7 +752,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-03T03:13:58.957812075Z",
-            "lastGeneratedCommit": "b1a3f56e81c62120be7ba7fada2ad3d5c80394da",
+            "lastGeneratedCommit": "65ecaeeac5d2431ba9e7996cb39ee80b7a0848b8",
             "lastReleasedCommit": "b1a3f56e81c62120be7ba7fada2ad3d5c80394da",
             "apiPaths": [
                 "google/bigtable/admin/v2"
