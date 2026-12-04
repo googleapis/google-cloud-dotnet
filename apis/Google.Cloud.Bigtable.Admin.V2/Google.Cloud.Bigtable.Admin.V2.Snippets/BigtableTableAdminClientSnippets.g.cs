@@ -3588,6 +3588,8 @@ namespace GoogleCSharpSnippets
                 ParentAsInstanceName = InstanceName.FromProjectInstance("[PROJECT]", "[INSTANCE]"),
                 TableId = "",
                 BackupAsBackupName = BackupName.FromProjectInstanceClusterBackup("[PROJECT]", "[INSTANCE]", "[CLUSTER]", "[BACKUP]"),
+                Table = new Table(),
+                UpdateMask = new FieldMask(),
             };
             // Make the request
             Operation<Table, RestoreTableMetadata> response = bigtableTableAdminClient.RestoreTable(request);
@@ -3623,6 +3625,8 @@ namespace GoogleCSharpSnippets
                 ParentAsInstanceName = InstanceName.FromProjectInstance("[PROJECT]", "[INSTANCE]"),
                 TableId = "",
                 BackupAsBackupName = BackupName.FromProjectInstanceClusterBackup("[PROJECT]", "[INSTANCE]", "[CLUSTER]", "[BACKUP]"),
+                Table = new Table(),
+                UpdateMask = new FieldMask(),
             };
             // Make the request
             Operation<Table, RestoreTableMetadata> response = await bigtableTableAdminClient.RestoreTableAsync(request);
