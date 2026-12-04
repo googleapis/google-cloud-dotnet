@@ -459,7 +459,7 @@ namespace Google.Cloud.Spanner.Data
         /// <inheritdoc />
         public override string ToString() => CommandText;
 
-        private static string ValidateTableName(string table, string parameterName)
+        internal static string ValidateTableName(string table, string parameterName)
         {
             GaxPreconditions.CheckNotNullOrEmpty(table, parameterName);
             if (!table.All(c => char.IsLetterOrDigit(c) || c == '_'))
