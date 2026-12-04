@@ -6406,6 +6406,25 @@
       ]
     },
     {
+      "id": "Google.Cloud.UniversalLedger.V1",
+      "version": "1.0.0-beta00",
+      "type": "grpc",
+      "productName": "Universal Ledger",
+      "productUrl": "https://docs.cloud.google.com/universal-ledger/overview",
+      "description": "Universal Ledger API.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/universalledger/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "universalledger",
+      "serviceConfigFile": "universalledger_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.VectorSearch.V1",
       "version": "1.3.0",
       "type": "grpc",
