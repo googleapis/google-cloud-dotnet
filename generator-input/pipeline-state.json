@@ -543,12 +543,12 @@
         },
         {
             "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
-            "currentVersion": "1.4.0",
+            "currentVersion": "1.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:04:17.106393046Z",
+            "releaseTimestamp": "2026-12-07T19:15:55.204830997Z",
             "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
+            "lastReleasedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
             "apiPaths": [
                 "google/cloud/beyondcorp/appconnectors/v1"
             ],
