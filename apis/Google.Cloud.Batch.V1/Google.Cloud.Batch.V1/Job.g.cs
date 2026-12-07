@@ -80,7 +80,7 @@ namespace Google.Cloud.Batch.V1 {
             "LnYxLkpvYlN0YXR1cy5TdGF0ZRI/Cg5uZXdfdGFza19zdGF0ZRgDIAEoDjIn",
             "Lmdvb2dsZS5jbG91ZC5iYXRjaC52MS5UYXNrU3RhdHVzLlN0YXRlIksKBFR5",
             "cGUSFAoQVFlQRV9VTlNQRUNJRklFRBAAEhUKEUpPQl9TVEFURV9DSEFOR0VE",
-            "EAESFgoSVEFTS19TVEFURV9DSEFOR0VEEAIiuRQKEEFsbG9jYXRpb25Qb2xp",
+            "EAESFgoSVEFTS19TVEFURV9DSEFOR0VEEAIizBUKEEFsbG9jYXRpb25Qb2xp",
             "Y3kSSAoIbG9jYXRpb24YASABKAsyNi5nb29nbGUuY2xvdWQuYmF0Y2gudjEu",
             "QWxsb2NhdGlvblBvbGljeS5Mb2NhdGlvblBvbGljeRJTCglpbnN0YW5jZXMY",
             "CCADKAsyQC5nb29nbGUuY2xvdWQuYmF0Y2gudjEuQWxsb2NhdGlvblBvbGlj",
@@ -132,32 +132,35 @@ namespace Google.Cloud.Batch.V1 {
             "bmNlRmxleGliaWxpdHlQb2xpY3kuSW5zdGFuY2VTZWxlY3Rpb25zRW50cnlC",
             "BOJBAQIadAoXSW5zdGFuY2VTZWxlY3Rpb25zRW50cnkSCwoDa2V5GAEgASgJ",
             "EkgKBXZhbHVlGAIgASgLMjkuZ29vZ2xlLmNsb3VkLmJhdGNoLnYxLkFsbG9j",
-            "YXRpb25Qb2xpY3kuSW5zdGFuY2VTZWxlY3Rpb246AjgBGlIKEUluc3RhbmNl",
-            "U2VsZWN0aW9uEhsKDW1hY2hpbmVfdHlwZXMYASADKAlCBOJBAQISFwoEcmFu",
-            "axgCIAEoBUIE4kEBAUgAiAEBQgcKBV9yYW5rGi0KC0xhYmVsc0VudHJ5EgsK",
-            "A2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEiiwEKEVByb3Zpc2lvbmlu",
-            "Z01vZGVsEiIKHlBST1ZJU0lPTklOR19NT0RFTF9VTlNQRUNJRklFRBAAEgwK",
-            "CFNUQU5EQVJEEAESCAoEU1BPVBACEhMKC1BSRUVNUFRJQkxFEAMaAggBEhUK",
-            "EVJFU0VSVkFUSU9OX0JPVU5EEAQSDgoKRkxFWF9TVEFSVBAFIs4ECglUYXNr",
-            "R3JvdXASEgoEbmFtZRgBIAEoCUIE4kEBAxI4Cgl0YXNrX3NwZWMYAyABKAsy",
-            "Hy5nb29nbGUuY2xvdWQuYmF0Y2gudjEuVGFza1NwZWNCBOJBAQISEgoKdGFz",
-            "a19jb3VudBgEIAEoAxITCgtwYXJhbGxlbGlzbRgFIAEoAxJMChFzY2hlZHVs",
-            "aW5nX3BvbGljeRgGIAEoDjIxLmdvb2dsZS5jbG91ZC5iYXRjaC52MS5UYXNr",
-            "R3JvdXAuU2NoZWR1bGluZ1BvbGljeRI9ChF0YXNrX2Vudmlyb25tZW50cxgJ",
-            "IAMoCzIiLmdvb2dsZS5jbG91ZC5iYXRjaC52MS5FbnZpcm9ubWVudBIbChN0",
-            "YXNrX2NvdW50X3Blcl9ub2RlGAogASgDEhoKEnJlcXVpcmVfaG9zdHNfZmls",
-            "ZRgLIAEoCBIWCg5wZXJtaXNzaXZlX3NzaBgMIAEoCBIdCg9ydW5fYXNfbm9u",
-            "X3Jvb3QYDiABKAhCBOJBAQEiXAoQU2NoZWR1bGluZ1BvbGljeRIhCh1TQ0hF",
-            "RFVMSU5HX1BPTElDWV9VTlNQRUNJRklFRBAAEhcKE0FTX1NPT05fQVNfUE9T",
-            "U0lCTEUQARIMCghJTl9PUkRFUhACOm/qQWwKHmJhdGNoLmdvb2dsZWFwaXMu",
-            "Y29tL1Rhc2tHcm91cBJKcHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97",
-            "bG9jYXRpb259L2pvYnMve2pvYn0vdGFza0dyb3Vwcy97dGFza19ncm91cH0i",
-            "LwoOU2VydmljZUFjY291bnQSDQoFZW1haWwYASABKAkSDgoGc2NvcGVzGAIg",
-            "AygJQqkBChljb20uZ29vZ2xlLmNsb3VkLmJhdGNoLnYxQghKb2JQcm90b1AB",
-            "Wi9jbG91ZC5nb29nbGUuY29tL2dvL2JhdGNoL2FwaXYxL2JhdGNocGI7YmF0",
-            "Y2hwYqICA0dDQqoCFUdvb2dsZS5DbG91ZC5CYXRjaC5WMcoCFUdvb2dsZVxD",
-            "bG91ZFxCYXRjaFxWMeoCGEdvb2dsZTo6Q2xvdWQ6OkJhdGNoOjpWMWIGcHJv",
-            "dG8z"));
+            "YXRpb25Qb2xpY3kuSW5zdGFuY2VTZWxlY3Rpb246AjgBGuQBChFJbnN0YW5j",
+            "ZVNlbGVjdGlvbhIbCg1tYWNoaW5lX3R5cGVzGAEgAygJQgTiQQECEhcKBHJh",
+            "bmsYAiABKAVCBOJBAQFIAIgBARJJCgVkaXNrcxgDIAMoCzI0Lmdvb2dsZS5j",
+            "bG91ZC5iYXRjaC52MS5BbGxvY2F0aW9uUG9saWN5LkF0dGFjaGVkRGlza0IE",
+            "4kEBARJFCglib290X2Rpc2sYBCABKAsyLC5nb29nbGUuY2xvdWQuYmF0Y2gu",
+            "djEuQWxsb2NhdGlvblBvbGljeS5EaXNrQgTiQQEBQgcKBV9yYW5rGi0KC0xh",
+            "YmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEiiwEK",
+            "EVByb3Zpc2lvbmluZ01vZGVsEiIKHlBST1ZJU0lPTklOR19NT0RFTF9VTlNQ",
+            "RUNJRklFRBAAEgwKCFNUQU5EQVJEEAESCAoEU1BPVBACEhMKC1BSRUVNUFRJ",
+            "QkxFEAMaAggBEhUKEVJFU0VSVkFUSU9OX0JPVU5EEAQSDgoKRkxFWF9TVEFS",
+            "VBAFIs4ECglUYXNrR3JvdXASEgoEbmFtZRgBIAEoCUIE4kEBAxI4Cgl0YXNr",
+            "X3NwZWMYAyABKAsyHy5nb29nbGUuY2xvdWQuYmF0Y2gudjEuVGFza1NwZWNC",
+            "BOJBAQISEgoKdGFza19jb3VudBgEIAEoAxITCgtwYXJhbGxlbGlzbRgFIAEo",
+            "AxJMChFzY2hlZHVsaW5nX3BvbGljeRgGIAEoDjIxLmdvb2dsZS5jbG91ZC5i",
+            "YXRjaC52MS5UYXNrR3JvdXAuU2NoZWR1bGluZ1BvbGljeRI9ChF0YXNrX2Vu",
+            "dmlyb25tZW50cxgJIAMoCzIiLmdvb2dsZS5jbG91ZC5iYXRjaC52MS5FbnZp",
+            "cm9ubWVudBIbChN0YXNrX2NvdW50X3Blcl9ub2RlGAogASgDEhoKEnJlcXVp",
+            "cmVfaG9zdHNfZmlsZRgLIAEoCBIWCg5wZXJtaXNzaXZlX3NzaBgMIAEoCBId",
+            "Cg9ydW5fYXNfbm9uX3Jvb3QYDiABKAhCBOJBAQEiXAoQU2NoZWR1bGluZ1Bv",
+            "bGljeRIhCh1TQ0hFRFVMSU5HX1BPTElDWV9VTlNQRUNJRklFRBAAEhcKE0FT",
+            "X1NPT05fQVNfUE9TU0lCTEUQARIMCghJTl9PUkRFUhACOm/qQWwKHmJhdGNo",
+            "Lmdvb2dsZWFwaXMuY29tL1Rhc2tHcm91cBJKcHJvamVjdHMve3Byb2plY3R9",
+            "L2xvY2F0aW9ucy97bG9jYXRpb259L2pvYnMve2pvYn0vdGFza0dyb3Vwcy97",
+            "dGFza19ncm91cH0iLwoOU2VydmljZUFjY291bnQSDQoFZW1haWwYASABKAkS",
+            "DgoGc2NvcGVzGAIgAygJQqkBChljb20uZ29vZ2xlLmNsb3VkLmJhdGNoLnYx",
+            "QghKb2JQcm90b1ABWi9jbG91ZC5nb29nbGUuY29tL2dvL2JhdGNoL2FwaXYx",
+            "L2JhdGNocGI7YmF0Y2hwYqICA0dDQqoCFUdvb2dsZS5DbG91ZC5CYXRjaC5W",
+            "McoCFUdvb2dsZVxDbG91ZFxCYXRjaFxWMeoCGEdvb2dsZTo6Q2xvdWQ6OkJh",
+            "dGNoOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Batch.V1.TaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -177,7 +180,7 @@ namespace Google.Cloud.Batch.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.AllocationPolicy.Types.NetworkPolicy), global::Google.Cloud.Batch.V1.AllocationPolicy.Types.NetworkPolicy.Parser, new[]{ "NetworkInterfaces" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.AllocationPolicy.Types.PlacementPolicy), global::Google.Cloud.Batch.V1.AllocationPolicy.Types.PlacementPolicy.Parser, new[]{ "Collocation", "MaxDistance" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceFlexibilityPolicy), global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceFlexibilityPolicy.Parser, new[]{ "InstanceSelections" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceSelection), global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceSelection.Parser, new[]{ "MachineTypes", "Rank" }, new[]{ "Rank" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceSelection), global::Google.Cloud.Batch.V1.AllocationPolicy.Types.InstanceSelection.Parser, new[]{ "MachineTypes", "Rank", "Disks", "BootDisk" }, new[]{ "Rank" }, null, null, null),
             null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.TaskGroup), global::Google.Cloud.Batch.V1.TaskGroup.Parser, new[]{ "Name", "TaskSpec", "TaskCount", "Parallelism", "SchedulingPolicy", "TaskEnvironments", "TaskCountPerNode", "RequireHostsFile", "PermissiveSsh", "RunAsNonRoot" }, null, new[]{ typeof(global::Google.Cloud.Batch.V1.TaskGroup.Types.SchedulingPolicy) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Batch.V1.ServiceAccount), global::Google.Cloud.Batch.V1.ServiceAccount.Parser, new[]{ "Email", "Scopes" }, null, null, null, null)
@@ -6779,6 +6782,8 @@ namespace Google.Cloud.Batch.V1 {
           _hasBits0 = other._hasBits0;
           machineTypes_ = other.machineTypes_.Clone();
           rank_ = other.rank_;
+          disks_ = other.disks_.Clone();
+          bootDisk_ = other.bootDisk_ != null ? other.bootDisk_.Clone() : null;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -6841,6 +6846,40 @@ namespace Google.Cloud.Batch.V1 {
           _hasBits0 &= ~1;
         }
 
+        /// <summary>Field number for the "disks" field.</summary>
+        public const int DisksFieldNumber = 3;
+        private static readonly pb::FieldCodec<global::Google.Cloud.Batch.V1.AllocationPolicy.Types.AttachedDisk> _repeated_disks_codec
+            = pb::FieldCodec.ForMessage(26, global::Google.Cloud.Batch.V1.AllocationPolicy.Types.AttachedDisk.Parser);
+        private readonly pbc::RepeatedField<global::Google.Cloud.Batch.V1.AllocationPolicy.Types.AttachedDisk> disks_ = new pbc::RepeatedField<global::Google.Cloud.Batch.V1.AllocationPolicy.Types.AttachedDisk>();
+        /// <summary>
+        /// Optional. List of disks to be attached to instances created from this
+        /// selection. They override the disks specified in the instance properties.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public pbc::RepeatedField<global::Google.Cloud.Batch.V1.AllocationPolicy.Types.AttachedDisk> Disks {
+          get { return disks_; }
+        }
+
+        /// <summary>Field number for the "boot_disk" field.</summary>
+        public const int BootDiskFieldNumber = 4;
+        private global::Google.Cloud.Batch.V1.AllocationPolicy.Types.Disk bootDisk_;
+        /// <summary>
+        /// Optional. Boot disk to be created and attached to instances created from
+        /// this selection. It overrides the boot disk specified in the instance
+        /// properties.
+        /// (e.g., overriding `boot` disk type to Hyperdisk for 4th-gen machine
+        /// types)
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Cloud.Batch.V1.AllocationPolicy.Types.Disk BootDisk {
+          get { return bootDisk_; }
+          set {
+            bootDisk_ = value;
+          }
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -6858,6 +6897,8 @@ namespace Google.Cloud.Batch.V1 {
           }
           if(!machineTypes_.Equals(other.machineTypes_)) return false;
           if (Rank != other.Rank) return false;
+          if(!disks_.Equals(other.disks_)) return false;
+          if (!object.Equals(BootDisk, other.BootDisk)) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -6867,6 +6908,8 @@ namespace Google.Cloud.Batch.V1 {
           int hash = 1;
           hash ^= machineTypes_.GetHashCode();
           if (HasRank) hash ^= Rank.GetHashCode();
+          hash ^= disks_.GetHashCode();
+          if (bootDisk_ != null) hash ^= BootDisk.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -6890,6 +6933,11 @@ namespace Google.Cloud.Batch.V1 {
             output.WriteRawTag(16);
             output.WriteInt32(Rank);
           }
+          disks_.WriteTo(output, _repeated_disks_codec);
+          if (bootDisk_ != null) {
+            output.WriteRawTag(34);
+            output.WriteMessage(BootDisk);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -6905,6 +6953,11 @@ namespace Google.Cloud.Batch.V1 {
             output.WriteRawTag(16);
             output.WriteInt32(Rank);
           }
+          disks_.WriteTo(ref output, _repeated_disks_codec);
+          if (bootDisk_ != null) {
+            output.WriteRawTag(34);
+            output.WriteMessage(BootDisk);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -6918,6 +6971,10 @@ namespace Google.Cloud.Batch.V1 {
           size += machineTypes_.CalculateSize(_repeated_machineTypes_codec);
           if (HasRank) {
             size += 1 + pb::CodedOutputStream.ComputeInt32Size(Rank);
+          }
+          size += disks_.CalculateSize(_repeated_disks_codec);
+          if (bootDisk_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(BootDisk);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -6934,6 +6991,13 @@ namespace Google.Cloud.Batch.V1 {
           machineTypes_.Add(other.machineTypes_);
           if (other.HasRank) {
             Rank = other.Rank;
+          }
+          disks_.Add(other.disks_);
+          if (other.bootDisk_ != null) {
+            if (bootDisk_ == null) {
+              BootDisk = new global::Google.Cloud.Batch.V1.AllocationPolicy.Types.Disk();
+            }
+            BootDisk.MergeFrom(other.BootDisk);
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -6962,6 +7026,17 @@ namespace Google.Cloud.Batch.V1 {
                 Rank = input.ReadInt32();
                 break;
               }
+              case 26: {
+                disks_.AddEntriesFrom(input, _repeated_disks_codec);
+                break;
+              }
+              case 34: {
+                if (bootDisk_ == null) {
+                  BootDisk = new global::Google.Cloud.Batch.V1.AllocationPolicy.Types.Disk();
+                }
+                input.ReadMessage(BootDisk);
+                break;
+              }
             }
           }
         #endif
@@ -6987,6 +7062,17 @@ namespace Google.Cloud.Batch.V1 {
               }
               case 16: {
                 Rank = input.ReadInt32();
+                break;
+              }
+              case 26: {
+                disks_.AddEntriesFrom(ref input, _repeated_disks_codec);
+                break;
+              }
+              case 34: {
+                if (bootDisk_ == null) {
+                  BootDisk = new global::Google.Cloud.Batch.V1.AllocationPolicy.Types.Disk();
+                }
+                input.ReadMessage(BootDisk);
                 break;
               }
             }
