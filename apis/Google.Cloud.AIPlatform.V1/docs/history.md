@@ -1,5 +1,11 @@
 # Version history
 
+## Version 3.80.0, released 2026-12-07
+
+### New features
+
+- Add SemanticGovernancePolicyService API for v1
+
 ## Version 3.79.0, released 2026-12-03
 
 ### New features
