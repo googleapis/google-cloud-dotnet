@@ -1616,7 +1616,7 @@
     },
     {
       "id": "Google.Cloud.CloudBuild.V1",
-      "version": "2.23.0",
+      "version": "2.24.0",
       "type": "grpc",
       "productName": "Cloud Build",
       "productUrl": "https://cloud.google.com/cloud-build",
