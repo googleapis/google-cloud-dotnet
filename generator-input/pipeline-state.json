@@ -502,7 +502,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-03T03:11:24.727128824Z",
-            "lastGeneratedCommit": "adba060b67142dd63b4370f9716055379fb82f53",
+            "lastGeneratedCommit": "7c52d7541980387692191a550850bc2fd9654b90",
             "lastReleasedCommit": "adba060b67142dd63b4370f9716055379fb82f53",
             "apiPaths": [
                 "google/cloud/batch/v1"
