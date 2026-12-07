@@ -1,5 +1,11 @@
 # Version history
 
+## Version 2.24.0, released 2026-12-07
+
+### New features
+
+- Update Cloud Build v1 public API definitions
+
 ## Version 2.23.0, released 2026-11-09
 
 ### New features
