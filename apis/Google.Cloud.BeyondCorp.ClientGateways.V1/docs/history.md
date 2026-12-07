@@ -1,5 +1,11 @@
 # Version history
 
+## Version 1.5.0, released 2026-12-07
+
+### New features
+
+- Deprecate BeyondCorp AppConnections, AppConnectors, AppGateways, and ClientGateways
+
 ## Version 1.4.0, released 2025-11-03
 
 ### New features
