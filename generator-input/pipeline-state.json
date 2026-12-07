@@ -5093,10 +5093,12 @@
         },
         {
             "id": "Google.Cloud.UniversalLedger.V1",
-            "nextVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta01",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-12-07T19:57:25.201877935Z",
             "lastGeneratedCommit": "2ff54ed364f9ff4f83c6f8ff518d936514b349e2",
+            "lastReleasedCommit": "2ff54ed364f9ff4f83c6f8ff518d936514b349e2",
             "apiPaths": [
                 "google/cloud/universalledger/v1"
             ],
