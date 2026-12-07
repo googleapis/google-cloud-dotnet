@@ -343,4 +343,457 @@ namespace Google.Cloud.Dataproc.V1
             set => SessionTemplate = value?.ToString() ?? "";
         }
     }
+
+    public partial class SearchSessionSparkApplicationsRequest
+    {
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationJobsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationJobRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationStagesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationStageAttemptsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationStageAttemptRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationStageAttemptTasksRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationExecutorsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationExecutorStageSummaryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationSqlQueriesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationSqlQueryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationSqlSparkPlanGraphRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationStageRddOperationGraphRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationEnvironmentInfoRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSessionSparkApplicationJobsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSessionSparkApplicationStagesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSessionSparkApplicationStageAttemptTasksRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSessionSparkApplicationExecutorsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSessionSparkApplicationNativeSqlQueriesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationNativeSqlQueryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSessionSparkApplicationNativeBuildInfoRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SessionName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public SessionName ParentAsSessionName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : SessionName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
 }

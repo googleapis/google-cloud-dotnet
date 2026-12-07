@@ -79,6 +79,94 @@ namespace Google.Cloud.Dataproc.V1 {
     static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.TerminateSessionRequest> __Marshaller_google_cloud_dataproc_v1_TerminateSessionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.TerminateSessionRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.DeleteSessionRequest> __Marshaller_google_cloud_dataproc_v1_DeleteSessionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.DeleteSessionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationJobsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationJobsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationJobRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationJobResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStagesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStagesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageAttemptRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageAttemptResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptTasksRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptTasksResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorStageSummaryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorStageSummaryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationSqlQueriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationSqlQueriesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlSparkPlanGraphRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlSparkPlanGraphResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageRddOperationGraphRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageRddOperationGraphResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationEnvironmentInfoRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationEnvironmentInfoResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationJobsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationJobsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStagesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStagesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStageAttemptTasksRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStageAttemptTasksResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationExecutorsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse> __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationExecutorsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationNativeSqlQueriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse> __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationNativeSqlQueriesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeSqlQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeSqlQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeBuildInfoRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse> __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeBuildInfoResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.CreateSessionRequest, global::Google.LongRunning.Operation> __Method_CreateSession = new grpc::Method<global::Google.Cloud.Dataproc.V1.CreateSessionRequest, global::Google.LongRunning.Operation>(
@@ -119,6 +207,182 @@ namespace Google.Cloud.Dataproc.V1 {
         "DeleteSession",
         __Marshaller_google_cloud_dataproc_v1_DeleteSessionRequest,
         __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse> __Method_SearchSessionSparkApplications = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplications",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse> __Method_AccessSessionSparkApplication = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplication",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse> __Method_SearchSessionSparkApplicationJobs = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationJobs",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationJobsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationJobsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse> __Method_AccessSessionSparkApplicationJob = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationJob",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationJobRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationJobResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse> __Method_SearchSessionSparkApplicationStages = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationStages",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStagesRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStagesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse> __Method_SearchSessionSparkApplicationStageAttempts = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationStageAttempts",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse> __Method_AccessSessionSparkApplicationStageAttempt = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationStageAttempt",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageAttemptRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageAttemptResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse> __Method_SearchSessionSparkApplicationStageAttemptTasks = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationStageAttemptTasks",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptTasksRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationStageAttemptTasksResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse> __Method_SearchSessionSparkApplicationExecutors = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationExecutors",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse> __Method_SearchSessionSparkApplicationExecutorStageSummary = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationExecutorStageSummary",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorStageSummaryRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationExecutorStageSummaryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse> __Method_SearchSessionSparkApplicationSqlQueries = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationSqlQueries",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationSqlQueriesRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationSqlQueriesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse> __Method_AccessSessionSparkApplicationSqlQuery = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationSqlQuery",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlQueryRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse> __Method_AccessSessionSparkApplicationSqlSparkPlanGraph = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationSqlSparkPlanGraph",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlSparkPlanGraphRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationSqlSparkPlanGraphResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse> __Method_AccessSessionSparkApplicationStageRddOperationGraph = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationStageRddOperationGraph",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageRddOperationGraphRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationStageRddOperationGraphResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse> __Method_AccessSessionSparkApplicationEnvironmentInfo = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationEnvironmentInfo",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationEnvironmentInfoRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationEnvironmentInfoResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse> __Method_SummarizeSessionSparkApplicationJobs = new grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SummarizeSessionSparkApplicationJobs",
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationJobsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationJobsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse> __Method_SummarizeSessionSparkApplicationStages = new grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SummarizeSessionSparkApplicationStages",
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStagesRequest,
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStagesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse> __Method_SummarizeSessionSparkApplicationStageAttemptTasks = new grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SummarizeSessionSparkApplicationStageAttemptTasks",
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStageAttemptTasksRequest,
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationStageAttemptTasksResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse> __Method_SummarizeSessionSparkApplicationExecutors = new grpc::Method<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SummarizeSessionSparkApplicationExecutors",
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationExecutorsRequest,
+        __Marshaller_google_cloud_dataproc_v1_SummarizeSessionSparkApplicationExecutorsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse> __Method_SearchSessionSparkApplicationNativeSqlQueries = new grpc::Method<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SearchSessionSparkApplicationNativeSqlQueries",
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationNativeSqlQueriesRequest,
+        __Marshaller_google_cloud_dataproc_v1_SearchSessionSparkApplicationNativeSqlQueriesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse> __Method_AccessSessionSparkApplicationNativeSqlQuery = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationNativeSqlQuery",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeSqlQueryRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeSqlQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse> __Method_AccessSessionSparkApplicationNativeBuildInfo = new grpc::Method<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AccessSessionSparkApplicationNativeBuildInfo",
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeBuildInfoRequest,
+        __Marshaller_google_cloud_dataproc_v1_AccessSessionSparkApplicationNativeBuildInfoResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -187,6 +451,278 @@ namespace Google.Cloud.Dataproc.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteSession(global::Google.Cloud.Dataproc.V1.DeleteSessionRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain high level information and list of Spark Applications corresponding
+      /// to a session
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse> SearchSessionSparkApplications(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain high level information corresponding to a single Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse> AccessSessionSparkApplication(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain list of spark jobs corresponding to a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse> SearchSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to a spark job for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse> AccessSessionSparkApplicationJob(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to stages for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse> SearchSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempts for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse> SearchSessionSparkApplicationStageAttempts(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempt for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse> AccessSessionSparkApplicationStageAttempt(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to tasks for a spark stage attempt for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse> SearchSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to executors for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse> SearchSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain executor summary with respect to a spark stage attempt.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse> SearchSessionSparkApplicationExecutorStageSummary(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse> SearchSessionSparkApplicationSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to a particular SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse> AccessSessionSparkApplicationSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain Spark Plan Graph for a Spark Application SQL execution. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse> AccessSessionSparkApplicationSqlSparkPlanGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain RDD operation graph for a Spark Application Stage. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse> AccessSessionSparkApplicationStageRddOperationGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain environment details for a Spark Application
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse> AccessSessionSparkApplicationEnvironmentInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain summary of Jobs for a Spark Application
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse> SummarizeSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain summary of Stages for a Spark Application
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse> SummarizeSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain summary of Tasks for a Spark Application Stage Attempt
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse> SummarizeSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain summary of Executor Summary for a Spark Application
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse> SummarizeSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to Native SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse> SearchSessionSparkApplicationNativeSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to a particular Native SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse> AccessSessionSparkApplicationNativeSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Obtain data corresponding to Native Build Information for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse> AccessSessionSparkApplicationNativeBuildInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -464,6 +1000,1094 @@ namespace Google.Cloud.Dataproc.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteSession, null, options, request);
       }
+      /// <summary>
+      /// Obtain high level information and list of Spark Applications corresponding
+      /// to a session
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse SearchSessionSparkApplications(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplications(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain high level information and list of Spark Applications corresponding
+      /// to a session
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse SearchSessionSparkApplications(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplications, null, options, request);
+      }
+      /// <summary>
+      /// Obtain high level information and list of Spark Applications corresponding
+      /// to a session
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse> SearchSessionSparkApplicationsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain high level information and list of Spark Applications corresponding
+      /// to a session
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse> SearchSessionSparkApplicationsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplications, null, options, request);
+      }
+      /// <summary>
+      /// Obtain high level information corresponding to a single Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse AccessSessionSparkApplication(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplication(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain high level information corresponding to a single Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse AccessSessionSparkApplication(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplication, null, options, request);
+      }
+      /// <summary>
+      /// Obtain high level information corresponding to a single Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse> AccessSessionSparkApplicationAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain high level information corresponding to a single Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse> AccessSessionSparkApplicationAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplication, null, options, request);
+      }
+      /// <summary>
+      /// Obtain list of spark jobs corresponding to a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse SearchSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationJobs(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain list of spark jobs corresponding to a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse SearchSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationJobs, null, options, request);
+      }
+      /// <summary>
+      /// Obtain list of spark jobs corresponding to a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse> SearchSessionSparkApplicationJobsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationJobsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain list of spark jobs corresponding to a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse> SearchSessionSparkApplicationJobsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationJobs, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark job for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse AccessSessionSparkApplicationJob(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationJob(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark job for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse AccessSessionSparkApplicationJob(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationJob, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark job for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse> AccessSessionSparkApplicationJobAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationJobAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark job for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse> AccessSessionSparkApplicationJobAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationJob, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to stages for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse SearchSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStages(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to stages for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse SearchSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationStages, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to stages for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse> SearchSessionSparkApplicationStagesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStagesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to stages for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse> SearchSessionSparkApplicationStagesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationStages, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempts for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse SearchSessionSparkApplicationStageAttempts(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStageAttempts(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempts for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse SearchSessionSparkApplicationStageAttempts(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationStageAttempts, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempts for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse> SearchSessionSparkApplicationStageAttemptsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStageAttemptsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempts for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse> SearchSessionSparkApplicationStageAttemptsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationStageAttempts, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempt for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse AccessSessionSparkApplicationStageAttempt(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationStageAttempt(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempt for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse AccessSessionSparkApplicationStageAttempt(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationStageAttempt, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempt for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse> AccessSessionSparkApplicationStageAttemptAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationStageAttemptAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a spark stage attempt for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse> AccessSessionSparkApplicationStageAttemptAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationStageAttempt, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to tasks for a spark stage attempt for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse SearchSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStageAttemptTasks(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to tasks for a spark stage attempt for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse SearchSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationStageAttemptTasks, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to tasks for a spark stage attempt for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse> SearchSessionSparkApplicationStageAttemptTasksAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationStageAttemptTasksAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to tasks for a spark stage attempt for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse> SearchSessionSparkApplicationStageAttemptTasksAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationStageAttemptTasks, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to executors for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse SearchSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationExecutors(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to executors for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse SearchSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationExecutors, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to executors for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse> SearchSessionSparkApplicationExecutorsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationExecutorsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to executors for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse> SearchSessionSparkApplicationExecutorsAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationExecutors, null, options, request);
+      }
+      /// <summary>
+      /// Obtain executor summary with respect to a spark stage attempt.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse SearchSessionSparkApplicationExecutorStageSummary(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationExecutorStageSummary(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain executor summary with respect to a spark stage attempt.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse SearchSessionSparkApplicationExecutorStageSummary(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationExecutorStageSummary, null, options, request);
+      }
+      /// <summary>
+      /// Obtain executor summary with respect to a spark stage attempt.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse> SearchSessionSparkApplicationExecutorStageSummaryAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationExecutorStageSummaryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain executor summary with respect to a spark stage attempt.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse> SearchSessionSparkApplicationExecutorStageSummaryAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationExecutorStageSummary, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse SearchSessionSparkApplicationSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationSqlQueries(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse SearchSessionSparkApplicationSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationSqlQueries, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse> SearchSessionSparkApplicationSqlQueriesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationSqlQueriesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse> SearchSessionSparkApplicationSqlQueriesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationSqlQueries, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse AccessSessionSparkApplicationSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationSqlQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse AccessSessionSparkApplicationSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationSqlQuery, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse> AccessSessionSparkApplicationSqlQueryAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationSqlQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse> AccessSessionSparkApplicationSqlQueryAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationSqlQuery, null, options, request);
+      }
+      /// <summary>
+      /// Obtain Spark Plan Graph for a Spark Application SQL execution. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse AccessSessionSparkApplicationSqlSparkPlanGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationSqlSparkPlanGraph(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain Spark Plan Graph for a Spark Application SQL execution. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse AccessSessionSparkApplicationSqlSparkPlanGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationSqlSparkPlanGraph, null, options, request);
+      }
+      /// <summary>
+      /// Obtain Spark Plan Graph for a Spark Application SQL execution. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse> AccessSessionSparkApplicationSqlSparkPlanGraphAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationSqlSparkPlanGraphAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain Spark Plan Graph for a Spark Application SQL execution. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse> AccessSessionSparkApplicationSqlSparkPlanGraphAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationSqlSparkPlanGraph, null, options, request);
+      }
+      /// <summary>
+      /// Obtain RDD operation graph for a Spark Application Stage. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse AccessSessionSparkApplicationStageRddOperationGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationStageRddOperationGraph(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain RDD operation graph for a Spark Application Stage. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse AccessSessionSparkApplicationStageRddOperationGraph(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationStageRddOperationGraph, null, options, request);
+      }
+      /// <summary>
+      /// Obtain RDD operation graph for a Spark Application Stage. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse> AccessSessionSparkApplicationStageRddOperationGraphAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationStageRddOperationGraphAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain RDD operation graph for a Spark Application Stage. Limits
+      /// the number of clusters returned as part of the graph to 10000.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse> AccessSessionSparkApplicationStageRddOperationGraphAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationStageRddOperationGraph, null, options, request);
+      }
+      /// <summary>
+      /// Obtain environment details for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse AccessSessionSparkApplicationEnvironmentInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationEnvironmentInfo(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain environment details for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse AccessSessionSparkApplicationEnvironmentInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationEnvironmentInfo, null, options, request);
+      }
+      /// <summary>
+      /// Obtain environment details for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse> AccessSessionSparkApplicationEnvironmentInfoAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationEnvironmentInfoAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain environment details for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse> AccessSessionSparkApplicationEnvironmentInfoAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationEnvironmentInfo, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Jobs for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse SummarizeSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationJobs(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Jobs for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse SummarizeSessionSparkApplicationJobs(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SummarizeSessionSparkApplicationJobs, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Jobs for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse> SummarizeSessionSparkApplicationJobsAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationJobsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Jobs for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse> SummarizeSessionSparkApplicationJobsAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SummarizeSessionSparkApplicationJobs, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Stages for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse SummarizeSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationStages(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Stages for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse SummarizeSessionSparkApplicationStages(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SummarizeSessionSparkApplicationStages, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Stages for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse> SummarizeSessionSparkApplicationStagesAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationStagesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Stages for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse> SummarizeSessionSparkApplicationStagesAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SummarizeSessionSparkApplicationStages, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Tasks for a Spark Application Stage Attempt
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse SummarizeSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationStageAttemptTasks(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Tasks for a Spark Application Stage Attempt
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse SummarizeSessionSparkApplicationStageAttemptTasks(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SummarizeSessionSparkApplicationStageAttemptTasks, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Tasks for a Spark Application Stage Attempt
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse> SummarizeSessionSparkApplicationStageAttemptTasksAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationStageAttemptTasksAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Tasks for a Spark Application Stage Attempt
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse> SummarizeSessionSparkApplicationStageAttemptTasksAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SummarizeSessionSparkApplicationStageAttemptTasks, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Executor Summary for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse SummarizeSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationExecutors(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Executor Summary for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse SummarizeSessionSparkApplicationExecutors(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SummarizeSessionSparkApplicationExecutors, null, options, request);
+      }
+      /// <summary>
+      /// Obtain summary of Executor Summary for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse> SummarizeSessionSparkApplicationExecutorsAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SummarizeSessionSparkApplicationExecutorsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain summary of Executor Summary for a Spark Application
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse> SummarizeSessionSparkApplicationExecutorsAsync(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SummarizeSessionSparkApplicationExecutors, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse SearchSessionSparkApplicationNativeSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationNativeSqlQueries(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse SearchSessionSparkApplicationNativeSqlQueries(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SearchSessionSparkApplicationNativeSqlQueries, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse> SearchSessionSparkApplicationNativeSqlQueriesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SearchSessionSparkApplicationNativeSqlQueriesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native SQL Queries for a Spark Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse> SearchSessionSparkApplicationNativeSqlQueriesAsync(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SearchSessionSparkApplicationNativeSqlQueries, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular Native SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse AccessSessionSparkApplicationNativeSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationNativeSqlQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular Native SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse AccessSessionSparkApplicationNativeSqlQuery(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationNativeSqlQuery, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular Native SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse> AccessSessionSparkApplicationNativeSqlQueryAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationNativeSqlQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to a particular Native SQL Query for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse> AccessSessionSparkApplicationNativeSqlQueryAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationNativeSqlQuery, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native Build Information for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse AccessSessionSparkApplicationNativeBuildInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationNativeBuildInfo(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native Build Information for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse AccessSessionSparkApplicationNativeBuildInfo(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AccessSessionSparkApplicationNativeBuildInfo, null, options, request);
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native Build Information for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse> AccessSessionSparkApplicationNativeBuildInfoAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AccessSessionSparkApplicationNativeBuildInfoAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Obtain data corresponding to Native Build Information for a Spark
+      /// Application.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse> AccessSessionSparkApplicationNativeBuildInfoAsync(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AccessSessionSparkApplicationNativeBuildInfo, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override SessionControllerClient NewInstance(ClientBaseConfiguration configuration)
@@ -482,7 +2106,29 @@ namespace Google.Cloud.Dataproc.V1 {
           .AddMethod(__Method_GetSession, serviceImpl.GetSession)
           .AddMethod(__Method_ListSessions, serviceImpl.ListSessions)
           .AddMethod(__Method_TerminateSession, serviceImpl.TerminateSession)
-          .AddMethod(__Method_DeleteSession, serviceImpl.DeleteSession).Build();
+          .AddMethod(__Method_DeleteSession, serviceImpl.DeleteSession)
+          .AddMethod(__Method_SearchSessionSparkApplications, serviceImpl.SearchSessionSparkApplications)
+          .AddMethod(__Method_AccessSessionSparkApplication, serviceImpl.AccessSessionSparkApplication)
+          .AddMethod(__Method_SearchSessionSparkApplicationJobs, serviceImpl.SearchSessionSparkApplicationJobs)
+          .AddMethod(__Method_AccessSessionSparkApplicationJob, serviceImpl.AccessSessionSparkApplicationJob)
+          .AddMethod(__Method_SearchSessionSparkApplicationStages, serviceImpl.SearchSessionSparkApplicationStages)
+          .AddMethod(__Method_SearchSessionSparkApplicationStageAttempts, serviceImpl.SearchSessionSparkApplicationStageAttempts)
+          .AddMethod(__Method_AccessSessionSparkApplicationStageAttempt, serviceImpl.AccessSessionSparkApplicationStageAttempt)
+          .AddMethod(__Method_SearchSessionSparkApplicationStageAttemptTasks, serviceImpl.SearchSessionSparkApplicationStageAttemptTasks)
+          .AddMethod(__Method_SearchSessionSparkApplicationExecutors, serviceImpl.SearchSessionSparkApplicationExecutors)
+          .AddMethod(__Method_SearchSessionSparkApplicationExecutorStageSummary, serviceImpl.SearchSessionSparkApplicationExecutorStageSummary)
+          .AddMethod(__Method_SearchSessionSparkApplicationSqlQueries, serviceImpl.SearchSessionSparkApplicationSqlQueries)
+          .AddMethod(__Method_AccessSessionSparkApplicationSqlQuery, serviceImpl.AccessSessionSparkApplicationSqlQuery)
+          .AddMethod(__Method_AccessSessionSparkApplicationSqlSparkPlanGraph, serviceImpl.AccessSessionSparkApplicationSqlSparkPlanGraph)
+          .AddMethod(__Method_AccessSessionSparkApplicationStageRddOperationGraph, serviceImpl.AccessSessionSparkApplicationStageRddOperationGraph)
+          .AddMethod(__Method_AccessSessionSparkApplicationEnvironmentInfo, serviceImpl.AccessSessionSparkApplicationEnvironmentInfo)
+          .AddMethod(__Method_SummarizeSessionSparkApplicationJobs, serviceImpl.SummarizeSessionSparkApplicationJobs)
+          .AddMethod(__Method_SummarizeSessionSparkApplicationStages, serviceImpl.SummarizeSessionSparkApplicationStages)
+          .AddMethod(__Method_SummarizeSessionSparkApplicationStageAttemptTasks, serviceImpl.SummarizeSessionSparkApplicationStageAttemptTasks)
+          .AddMethod(__Method_SummarizeSessionSparkApplicationExecutors, serviceImpl.SummarizeSessionSparkApplicationExecutors)
+          .AddMethod(__Method_SearchSessionSparkApplicationNativeSqlQueries, serviceImpl.SearchSessionSparkApplicationNativeSqlQueries)
+          .AddMethod(__Method_AccessSessionSparkApplicationNativeSqlQuery, serviceImpl.AccessSessionSparkApplicationNativeSqlQuery)
+          .AddMethod(__Method_AccessSessionSparkApplicationNativeBuildInfo, serviceImpl.AccessSessionSparkApplicationNativeBuildInfo).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -497,6 +2143,28 @@ namespace Google.Cloud.Dataproc.V1 {
       serviceBinder.AddMethod(__Method_ListSessions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.ListSessionsRequest, global::Google.Cloud.Dataproc.V1.ListSessionsResponse>(serviceImpl.ListSessions));
       serviceBinder.AddMethod(__Method_TerminateSession, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.TerminateSessionRequest, global::Google.LongRunning.Operation>(serviceImpl.TerminateSession));
       serviceBinder.AddMethod(__Method_DeleteSession, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.DeleteSessionRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteSession));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplications, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse>(serviceImpl.SearchSessionSparkApplications));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplication, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse>(serviceImpl.AccessSessionSparkApplication));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationJobs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse>(serviceImpl.SearchSessionSparkApplicationJobs));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationJob, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse>(serviceImpl.AccessSessionSparkApplicationJob));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationStages, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse>(serviceImpl.SearchSessionSparkApplicationStages));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationStageAttempts, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse>(serviceImpl.SearchSessionSparkApplicationStageAttempts));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationStageAttempt, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse>(serviceImpl.AccessSessionSparkApplicationStageAttempt));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationStageAttemptTasks, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse>(serviceImpl.SearchSessionSparkApplicationStageAttemptTasks));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationExecutors, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse>(serviceImpl.SearchSessionSparkApplicationExecutors));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationExecutorStageSummary, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse>(serviceImpl.SearchSessionSparkApplicationExecutorStageSummary));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationSqlQueries, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse>(serviceImpl.SearchSessionSparkApplicationSqlQueries));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationSqlQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse>(serviceImpl.AccessSessionSparkApplicationSqlQuery));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationSqlSparkPlanGraph, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse>(serviceImpl.AccessSessionSparkApplicationSqlSparkPlanGraph));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationStageRddOperationGraph, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse>(serviceImpl.AccessSessionSparkApplicationStageRddOperationGraph));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationEnvironmentInfo, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse>(serviceImpl.AccessSessionSparkApplicationEnvironmentInfo));
+      serviceBinder.AddMethod(__Method_SummarizeSessionSparkApplicationJobs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse>(serviceImpl.SummarizeSessionSparkApplicationJobs));
+      serviceBinder.AddMethod(__Method_SummarizeSessionSparkApplicationStages, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse>(serviceImpl.SummarizeSessionSparkApplicationStages));
+      serviceBinder.AddMethod(__Method_SummarizeSessionSparkApplicationStageAttemptTasks, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse>(serviceImpl.SummarizeSessionSparkApplicationStageAttemptTasks));
+      serviceBinder.AddMethod(__Method_SummarizeSessionSparkApplicationExecutors, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest, global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse>(serviceImpl.SummarizeSessionSparkApplicationExecutors));
+      serviceBinder.AddMethod(__Method_SearchSessionSparkApplicationNativeSqlQueries, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest, global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse>(serviceImpl.SearchSessionSparkApplicationNativeSqlQueries));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationNativeSqlQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse>(serviceImpl.AccessSessionSparkApplicationNativeSqlQuery));
+      serviceBinder.AddMethod(__Method_AccessSessionSparkApplicationNativeBuildInfo, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest, global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse>(serviceImpl.AccessSessionSparkApplicationNativeBuildInfo));
     }
 
   }

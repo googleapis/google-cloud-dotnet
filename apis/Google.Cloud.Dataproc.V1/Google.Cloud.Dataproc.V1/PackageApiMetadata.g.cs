@@ -80,6 +80,7 @@ namespace Google.Cloud.Dataproc.V1
             yield return SessionTemplatesReflection.Descriptor;
             yield return SessionsReflection.Descriptor;
             yield return SharedReflection.Descriptor;
+            yield return SparkCommonReflection.Descriptor;
             yield return WorkflowTemplatesReflection.Descriptor;
             yield return gciv::IamPolicyReflection.Descriptor;
             yield return gciv::OptionsReflection.Descriptor;

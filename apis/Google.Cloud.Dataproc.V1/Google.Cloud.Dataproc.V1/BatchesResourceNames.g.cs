@@ -322,4 +322,413 @@ namespace Google.Cloud.Dataproc.V1
             set => Name = value?.ToString() ?? "";
         }
     }
+
+    public partial class SearchSparkApplicationsRequest
+    {
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationJobsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationJobRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationStagesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationStageAttemptsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationStageAttemptRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationStageAttemptTasksRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationExecutorsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationExecutorStageSummaryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationSqlQueriesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationSqlQueryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationSqlSparkPlanGraphRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationStageRddOperationGraphRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationEnvironmentInfoRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSparkApplicationJobsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSparkApplicationStagesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSparkApplicationStageAttemptTasksRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SummarizeSparkApplicationExecutorsRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class SearchSparkApplicationNativeSqlQueriesRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationNativeSqlQueryRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class AccessSparkApplicationNativeBuildInfoRequest
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="BatchName"/>-typed view over the <see cref="Parent"/> resource name property.</summary>
+        public BatchName ParentAsBatchName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BatchName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
 }

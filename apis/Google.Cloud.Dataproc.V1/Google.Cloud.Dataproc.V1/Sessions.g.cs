@@ -28,92 +28,436 @@ namespace Google.Cloud.Dataproc.V1 {
             "b2dsZS5jbG91ZC5kYXRhcHJvYy52MRocZ29vZ2xlL2FwaS9hbm5vdGF0aW9u",
             "cy5wcm90bxoXZ29vZ2xlL2FwaS9jbGllbnQucHJvdG8aH2dvb2dsZS9hcGkv",
             "ZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJv",
-            "dG8aJWdvb2dsZS9jbG91ZC9kYXRhcHJvYy92MS9zaGFyZWQucHJvdG8aI2dv",
-            "b2dsZS9sb25ncnVubmluZy9vcGVyYXRpb25zLnByb3RvGh9nb29nbGUvcHJv",
-            "dG9idWYvdGltZXN0YW1wLnByb3RvIr4BChRDcmVhdGVTZXNzaW9uUmVxdWVz",
-            "dBI4CgZwYXJlbnQYASABKAlCKOJBAQL6QSESH2RhdGFwcm9jLmdvb2dsZWFw",
-            "aXMuY29tL1Nlc3Npb24SOAoHc2Vzc2lvbhgCIAEoCzIhLmdvb2dsZS5jbG91",
-            "ZC5kYXRhcHJvYy52MS5TZXNzaW9uQgTiQQECEhgKCnNlc3Npb25faWQYAyAB",
-            "KAlCBOJBAQISGAoKcmVxdWVzdF9pZBgEIAEoCUIE4kEBASJLChFHZXRTZXNz",
-            "aW9uUmVxdWVzdBI2CgRuYW1lGAEgASgJQijiQQEC+kEhCh9kYXRhcHJvYy5n",
-            "b29nbGVhcGlzLmNvbS9TZXNzaW9uIpgBChNMaXN0U2Vzc2lvbnNSZXF1ZXN0",
-            "EjgKBnBhcmVudBgBIAEoCUIo4kEBAvpBIRIfZGF0YXByb2MuZ29vZ2xlYXBp",
-            "cy5jb20vU2Vzc2lvbhIXCglwYWdlX3NpemUYAiABKAVCBOJBAQESGAoKcGFn",
-            "ZV90b2tlbhgDIAEoCUIE4kEBARIUCgZmaWx0ZXIYBCABKAlCBOJBAQEiagoU",
-            "TGlzdFNlc3Npb25zUmVzcG9uc2USOQoIc2Vzc2lvbnMYASADKAsyIS5nb29n",
-            "bGUuY2xvdWQuZGF0YXByb2MudjEuU2Vzc2lvbkIE4kEBAxIXCg9uZXh0X3Bh",
-            "Z2VfdG9rZW4YAiABKAkiawoXVGVybWluYXRlU2Vzc2lvblJlcXVlc3QSNgoE",
-            "bmFtZRgBIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20v",
-            "U2Vzc2lvbhIYCgpyZXF1ZXN0X2lkGAIgASgJQgTiQQEBImgKFERlbGV0ZVNl",
-            "c3Npb25SZXF1ZXN0EjYKBG5hbWUYASABKAlCKOJBAQL6QSEKH2RhdGFwcm9j",
-            "Lmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SGAoKcmVxdWVzdF9pZBgCIAEoCUIE",
-            "4kEBASK6CgoHU2Vzc2lvbhISCgRuYW1lGAEgASgJQgTiQQEIEhIKBHV1aWQY",
-            "AiABKAlCBOJBAQMSNQoLY3JlYXRlX3RpbWUYAyABKAsyGi5nb29nbGUucHJv",
-            "dG9idWYuVGltZXN0YW1wQgTiQQEDEkgKD2p1cHl0ZXJfc2Vzc2lvbhgEIAEo",
-            "CzInLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5KdXB5dGVyQ29uZmlnQgTi",
-            "QQEBSAASUwoVc3BhcmtfY29ubmVjdF9zZXNzaW9uGBEgASgLMiwuZ29vZ2xl",
-            "LmNsb3VkLmRhdGFwcm9jLnYxLlNwYXJrQ29ubmVjdENvbmZpZ0IE4kEBAUgA",
-            "EkEKDHJ1bnRpbWVfaW5mbxgGIAEoCzIlLmdvb2dsZS5jbG91ZC5kYXRhcHJv",
-            "Yy52MS5SdW50aW1lSW5mb0IE4kEBAxI8CgVzdGF0ZRgHIAEoDjInLmdvb2ds",
-            "ZS5jbG91ZC5kYXRhcHJvYy52MS5TZXNzaW9uLlN0YXRlQgTiQQEDEhsKDXN0",
-            "YXRlX21lc3NhZ2UYCCABKAlCBOJBAQMSNAoKc3RhdGVfdGltZRgJIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSFQoHY3JlYXRvchgK",
-            "IAEoCUIE4kEBAxJDCgZsYWJlbHMYCyADKAsyLS5nb29nbGUuY2xvdWQuZGF0",
-            "YXByb2MudjEuU2Vzc2lvbi5MYWJlbHNFbnRyeUIE4kEBARJFCg5ydW50aW1l",
-            "X2NvbmZpZxgMIAEoCzInLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5SdW50",
-            "aW1lQ29uZmlnQgTiQQEBEk0KEmVudmlyb25tZW50X2NvbmZpZxgNIAEoCzIr",
-            "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5FbnZpcm9ubWVudENvbmZpZ0IE",
-            "4kEBARISCgR1c2VyGA4gASgJQgTiQQEBElIKDXN0YXRlX2hpc3RvcnkYDyAD",
-            "KAsyNS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2Vzc2lvbi5TZXNzaW9u",
-            "U3RhdGVIaXN0b3J5QgTiQQEDEkoKEHNlc3Npb25fdGVtcGxhdGUYECABKAlC",
-            "MOJBAQH6QSkKJ2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Npb25UZW1w",
-            "bGF0ZRqsAQoTU2Vzc2lvblN0YXRlSGlzdG9yeRI8CgVzdGF0ZRgBIAEoDjIn",
-            "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TZXNzaW9uLlN0YXRlQgTiQQED",
-            "EhsKDXN0YXRlX21lc3NhZ2UYAiABKAlCBOJBAQMSOgoQc3RhdGVfc3RhcnRf",
-            "dGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMa",
-            "LQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4",
-            "ASJlCgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEgwKCENSRUFUSU5H",
-            "EAESCgoGQUNUSVZFEAISDwoLVEVSTUlOQVRJTkcQAxIOCgpURVJNSU5BVEVE",
-            "EAQSCgoGRkFJTEVEEAU6YOpBXQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20v",
-            "U2Vzc2lvbhI6cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRp",
-            "b259L3Nlc3Npb25zL3tzZXNzaW9ufUIQCg5zZXNzaW9uX2NvbmZpZyKqAQoN",
-            "SnVweXRlckNvbmZpZxJECgZrZXJuZWwYASABKA4yLi5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuSnVweXRlckNvbmZpZy5LZXJuZWxCBOJBAQESGgoMZGlz",
-            "cGxheV9uYW1lGAIgASgJQgTiQQEBIjcKBktlcm5lbBIWChJLRVJORUxfVU5T",
-            "UEVDSUZJRUQQABIKCgZQWVRIT04QARIJCgVTQ0FMQRACIhQKElNwYXJrQ29u",
-            "bmVjdENvbmZpZzLTCQoRU2Vzc2lvbkNvbnRyb2xsZXIS+QEKDUNyZWF0ZVNl",
-            "c3Npb24SLi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ3JlYXRlU2Vzc2lv",
-            "blJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIpgBykE8",
+            "dG8aJWdvb2dsZS9jbG91ZC9kYXRhcHJvYy92MS9zaGFyZWQucHJvdG8aK2dv",
+            "b2dsZS9jbG91ZC9kYXRhcHJvYy92MS9zcGFya19jb21tb24ucHJvdG8aI2dv",
+            "b2dsZS9sb25ncnVubmluZy9vcGVyYXRpb25zLnByb3RvGiBnb29nbGUvcHJv",
+            "dG9idWYvZmllbGRfbWFzay5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVz",
+            "dGFtcC5wcm90byK+AQoUQ3JlYXRlU2Vzc2lvblJlcXVlc3QSOAoGcGFyZW50",
+            "GAEgASgJQijiQQEC+kEhEh9kYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TZXNz",
+            "aW9uEjgKB3Nlc3Npb24YAiABKAsyIS5nb29nbGUuY2xvdWQuZGF0YXByb2Mu",
+            "djEuU2Vzc2lvbkIE4kEBAhIYCgpzZXNzaW9uX2lkGAMgASgJQgTiQQECEhgK",
+            "CnJlcXVlc3RfaWQYBCABKAlCBOJBAQEiSwoRR2V0U2Vzc2lvblJlcXVlc3QS",
+            "NgoEbmFtZRgBIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5j",
+            "b20vU2Vzc2lvbiKYAQoTTGlzdFNlc3Npb25zUmVxdWVzdBI4CgZwYXJlbnQY",
+            "ASABKAlCKOJBAQL6QSESH2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Np",
+            "b24SFwoJcGFnZV9zaXplGAIgASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4YAyAB",
+            "KAlCBOJBAQESFAoGZmlsdGVyGAQgASgJQgTiQQEBImoKFExpc3RTZXNzaW9u",
+            "c1Jlc3BvbnNlEjkKCHNlc3Npb25zGAEgAygLMiEuZ29vZ2xlLmNsb3VkLmRh",
+            "dGFwcm9jLnYxLlNlc3Npb25CBOJBAQMSFwoPbmV4dF9wYWdlX3Rva2VuGAIg",
+            "ASgJImsKF1Rlcm1pbmF0ZVNlc3Npb25SZXF1ZXN0EjYKBG5hbWUYASABKAlC",
+            "KOJBAQL6QSEKH2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SGAoK",
+            "cmVxdWVzdF9pZBgCIAEoCUIE4kEBASJoChREZWxldGVTZXNzaW9uUmVxdWVz",
+            "dBI2CgRuYW1lGAEgASgJQijiQQEC+kEhCh9kYXRhcHJvYy5nb29nbGVhcGlz",
+            "LmNvbS9TZXNzaW9uEhgKCnJlcXVlc3RfaWQYAiABKAlCBOJBAQEiugoKB1Nl",
+            "c3Npb24SEgoEbmFtZRgBIAEoCUIE4kEBCBISCgR1dWlkGAIgASgJQgTiQQED",
+            "EjUKC2NyZWF0ZV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxJICg9qdXB5dGVyX3Nlc3Npb24YBCABKAsyJy5nb29nbGUu",
+            "Y2xvdWQuZGF0YXByb2MudjEuSnVweXRlckNvbmZpZ0IE4kEBAUgAElMKFXNw",
+            "YXJrX2Nvbm5lY3Rfc2Vzc2lvbhgRIAEoCzIsLmdvb2dsZS5jbG91ZC5kYXRh",
+            "cHJvYy52MS5TcGFya0Nvbm5lY3RDb25maWdCBOJBAQFIABJBCgxydW50aW1l",
+            "X2luZm8YBiABKAsyJS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuUnVudGlt",
+            "ZUluZm9CBOJBAQMSPAoFc3RhdGUYByABKA4yJy5nb29nbGUuY2xvdWQuZGF0",
+            "YXByb2MudjEuU2Vzc2lvbi5TdGF0ZUIE4kEBAxIbCg1zdGF0ZV9tZXNzYWdl",
+            "GAggASgJQgTiQQEDEjQKCnN0YXRlX3RpbWUYCSABKAsyGi5nb29nbGUucHJv",
+            "dG9idWYuVGltZXN0YW1wQgTiQQEDEhUKB2NyZWF0b3IYCiABKAlCBOJBAQMS",
+            "QwoGbGFiZWxzGAsgAygLMi0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNl",
+            "c3Npb24uTGFiZWxzRW50cnlCBOJBAQESRQoOcnVudGltZV9jb25maWcYDCAB",
+            "KAsyJy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuUnVudGltZUNvbmZpZ0IE",
+            "4kEBARJNChJlbnZpcm9ubWVudF9jb25maWcYDSABKAsyKy5nb29nbGUuY2xv",
+            "dWQuZGF0YXByb2MudjEuRW52aXJvbm1lbnRDb25maWdCBOJBAQESEgoEdXNl",
+            "chgOIAEoCUIE4kEBARJSCg1zdGF0ZV9oaXN0b3J5GA8gAygLMjUuZ29vZ2xl",
+            "LmNsb3VkLmRhdGFwcm9jLnYxLlNlc3Npb24uU2Vzc2lvblN0YXRlSGlzdG9y",
+            "eUIE4kEBAxJKChBzZXNzaW9uX3RlbXBsYXRlGBAgASgJQjDiQQEB+kEpCidk",
+            "YXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TZXNzaW9uVGVtcGxhdGUarAEKE1Nl",
+            "c3Npb25TdGF0ZUhpc3RvcnkSPAoFc3RhdGUYASABKA4yJy5nb29nbGUuY2xv",
+            "dWQuZGF0YXByb2MudjEuU2Vzc2lvbi5TdGF0ZUIE4kEBAxIbCg1zdGF0ZV9t",
+            "ZXNzYWdlGAIgASgJQgTiQQEDEjoKEHN0YXRlX3N0YXJ0X3RpbWUYAyABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDGi0KC0xhYmVsc0Vu",
+            "dHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEiZQoFU3RhdGUS",
+            "FQoRU1RBVEVfVU5TUEVDSUZJRUQQABIMCghDUkVBVElORxABEgoKBkFDVElW",
+            "RRACEg8KC1RFUk1JTkFUSU5HEAMSDgoKVEVSTUlOQVRFRBAEEgoKBkZBSUxF",
+            "RBAFOmDqQV0KH2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SOnBy",
+            "b2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9zZXNzaW9u",
+            "cy97c2Vzc2lvbn1CEAoOc2Vzc2lvbl9jb25maWciqgEKDUp1cHl0ZXJDb25m",
+            "aWcSRAoGa2VybmVsGAEgASgOMi4uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYx",
+            "Lkp1cHl0ZXJDb25maWcuS2VybmVsQgTiQQEBEhoKDGRpc3BsYXlfbmFtZRgC",
+            "IAEoCUIE4kEBASI3CgZLZXJuZWwSFgoSS0VSTkVMX1VOU1BFQ0lGSUVEEAAS",
+            "CgoGUFlUSE9OEAESCQoFU0NBTEEQAiIUChJTcGFya0Nvbm5lY3RDb25maWci",
+            "lAEKJVNlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uc1JlcXVlc3QSOAoG",
+            "cGFyZW50GAEgASgJQijiQQEC+kEhCh9kYXRhcHJvYy5nb29nbGVhcGlzLmNv",
+            "bS9TZXNzaW9uEhcKCXBhZ2Vfc2l6ZRgHIAEoBUIE4kEBARIYCgpwYWdlX3Rv",
+            "a2VuGAggASgJQgTiQQEBIo8BCiZTZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNh",
+            "dGlvbnNSZXNwb25zZRJMChJzcGFya19hcHBsaWNhdGlvbnMYASADKAsyKi5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3BhcmtBcHBsaWNhdGlvbkIE4kEB",
+            "AxIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkioQEKJEFjY2Vzc1Nlc3Npb25T",
+            "cGFya0FwcGxpY2F0aW9uUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC+kEq",
+            "CihkYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9uEjgK",
+            "BnBhcmVudBgCIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5j",
+            "b20vU2Vzc2lvbiJtCiVBY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblJl",
+            "c3BvbnNlEkQKC2FwcGxpY2F0aW9uGAEgASgLMikuZ29vZ2xlLmNsb3VkLmRh",
+            "dGFwcm9jLnYxLkFwcGxpY2F0aW9uSW5mb0IE4kEBAyLLAgooU2VhcmNoU2Vz",
+            "c2lvblNwYXJrQXBwbGljYXRpb25Kb2JzUmVxdWVzdBI/CgRuYW1lGAEgASgJ",
+            "QjHiQQEC+kEqCihkYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxp",
+            "Y2F0aW9uEjgKBnBhcmVudBgCIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29v",
+            "Z2xlYXBpcy5jb20vU2Vzc2lvbhJLCgpqb2Jfc3RhdHVzGAMgASgOMiwuZ29v",
+            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkpvYkV4ZWN1dGlvblN0YXR1c0IE4kEB",
+            "AUgAiAEBEhcKCXBhZ2Vfc2l6ZRgEIAEoBUIE4kEBARIYCgpwYWdlX3Rva2Vu",
+            "GAUgASgJQgTiQQEBEhUKB2pvYl9pZHMYBiADKANCBOJBAQFCDQoLX2pvYl9z",
+            "dGF0dXMijQEKKVNlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uSm9ic1Jl",
+            "c3BvbnNlEkcKFnNwYXJrX2FwcGxpY2F0aW9uX2pvYnMYASADKAsyIS5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuSm9iRGF0YUIE4kEBAxIXCg9uZXh0X3Bh",
+            "Z2VfdG9rZW4YAiABKAkiugEKJ0FjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0",
+            "aW9uSm9iUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihkYXRhcHJv",
+            "Yy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBhcmVudBgC",
+            "IAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU2Vzc2lv",
+            "bhIUCgZqb2JfaWQYAyABKANCBOJBAQIiZQooQWNjZXNzU2Vzc2lvblNwYXJr",
+            "QXBwbGljYXRpb25Kb2JSZXNwb25zZRI5Cghqb2JfZGF0YRgBIAEoCzIhLmdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5Kb2JEYXRhQgTiQQEDIvYCCipTZWFy",
+            "Y2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0YWdlc1JlcXVlc3QSPwoEbmFt",
+            "ZRgBIAEoCUIx4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3Bh",
+            "cmtBcHBsaWNhdGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFw",
+            "cm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SQQoMc3RhZ2Vfc3RhdHVzGAMg",
+            "ASgOMiUuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN0YWdlU3RhdHVzQgTi",
+            "QQEBEhcKCXBhZ2Vfc2l6ZRgEIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAUg",
+            "ASgJQgTiQQEBEj4KFHN1bW1hcnlfbWV0cmljc19tYXNrGAYgASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLkZpZWxkTWFza0IE4kEBARIXCglzdGFnZV9pZHMYByAD",
+            "KANCBOJBAQEikwEKK1NlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uU3Rh",
+            "Z2VzUmVzcG9uc2USSwoYc3BhcmtfYXBwbGljYXRpb25fc3RhZ2VzGAEgAygL",
+            "MiMuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN0YWdlRGF0YUIE4kEBAxIX",
+            "Cg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiuQIKMVNlYXJjaFNlc3Npb25TcGFy",
+            "a0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0c1JlcXVlc3QSPwoEbmFtZRgBIAEo",
+            "CUIx4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBs",
+            "aWNhdGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdv",
+            "b2dsZWFwaXMuY29tL1Nlc3Npb24SFgoIc3RhZ2VfaWQYAyABKANCBOJBAQIS",
+            "FwoJcGFnZV9zaXplGAQgASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4YBSABKAlC",
+            "BOJBAQESPgoUc3VtbWFyeV9tZXRyaWNzX21hc2sYBiABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuRmllbGRNYXNrQgTiQQEBIqIBCjJTZWFyY2hTZXNzaW9uU3Bh",
+            "cmtBcHBsaWNhdGlvblN0YWdlQXR0ZW1wdHNSZXNwb25zZRJTCiBzcGFya19h",
+            "cHBsaWNhdGlvbl9zdGFnZV9hdHRlbXB0cxgBIAMoCzIjLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5TdGFnZURhdGFCBOJBAQMSFwoPbmV4dF9wYWdlX3Rv",
+            "a2VuGAIgASgJIqUCCjBBY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0",
+            "YWdlQXR0ZW1wdFJlcXVlc3QSPwoEbmFtZRgBIAEoCUIx4kEBAvpBKgooZGF0",
+            "YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBsaWNhdGlvbhI4CgZwYXJl",
+            "bnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nl",
+            "c3Npb24SFgoIc3RhZ2VfaWQYAyABKANCBOJBAQISHgoQc3RhZ2VfYXR0ZW1w",
+            "dF9pZBgEIAEoBUIE4kEBAhI+ChRzdW1tYXJ5X21ldHJpY3NfbWFzaxgGIAEo",
+            "CzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJBAQEicgoxQWNjZXNz",
+            "U2Vzc2lvblNwYXJrQXBwbGljYXRpb25TdGFnZUF0dGVtcHRSZXNwb25zZRI9",
+            "CgpzdGFnZV9kYXRhGAEgASgLMiMuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYx",
+            "LlN0YWdlRGF0YUIE4kEBAyKdAgo1U2VhcmNoU2Vzc2lvblNwYXJrQXBwbGlj",
+            "YXRpb25TdGFnZUF0dGVtcHRUYXNrc1JlcXVlc3QSPwoEbmFtZRgBIAEoCUIx",
+            "4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBsaWNh",
+            "dGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdvb2ds",
+            "ZWFwaXMuY29tL1Nlc3Npb24SFgoIc3RhZ2VfaWQYAyABKANCBOJBAQISHgoQ",
+            "c3RhZ2VfYXR0ZW1wdF9pZBgEIAEoBUIE4kEBAhIXCglwYWdlX3NpemUYByAB",
+            "KAVCBOJBAQESGAoKcGFnZV90b2tlbhgIIAEoCUIE4kEBASKqAQo2U2VhcmNo",
+            "U2Vzc2lvblNwYXJrQXBwbGljYXRpb25TdGFnZUF0dGVtcHRUYXNrc1Jlc3Bv",
+            "bnNlElcKJXNwYXJrX2FwcGxpY2F0aW9uX3N0YWdlX2F0dGVtcHRfdGFza3MY",
+            "ASADKAsyIi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuVGFza0RhdGFCBOJB",
+            "AQMSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIqYCCi1TZWFyY2hTZXNzaW9u",
+            "U3BhcmtBcHBsaWNhdGlvbkV4ZWN1dG9yc1JlcXVlc3QSPwoEbmFtZRgBIAEo",
+            "CUIx4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBs",
+            "aWNhdGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdv",
+            "b2dsZWFwaXMuY29tL1Nlc3Npb24SRwoPZXhlY3V0b3Jfc3RhdHVzGAMgASgO",
+            "MiguZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkV4ZWN1dG9yU3RhdHVzQgTi",
+            "QQEBEhcKCXBhZ2Vfc2l6ZRgEIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAUg",
+            "ASgJQgTiQQEBIpkBCi5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbkV4",
+            "ZWN1dG9yc1Jlc3BvbnNlEk4KG3NwYXJrX2FwcGxpY2F0aW9uX2V4ZWN1dG9y",
+            "cxgBIAMoCzIpLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5FeGVjdXRvclN1",
+            "bW1hcnkSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIqACCjhTZWFyY2hTZXNz",
+            "aW9uU3BhcmtBcHBsaWNhdGlvbkV4ZWN1dG9yU3RhZ2VTdW1tYXJ5UmVxdWVz",
+            "dBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihkYXRhcHJvYy5nb29nbGVhcGlz",
+            "LmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBhcmVudBgCIAEoCUIo4kEBAvpB",
+            "IQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU2Vzc2lvbhIWCghzdGFnZV9p",
+            "ZBgDIAEoA0IE4kEBAhIeChBzdGFnZV9hdHRlbXB0X2lkGAQgASgFQgTiQQEC",
+            "EhcKCXBhZ2Vfc2l6ZRgFIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAYgASgJ",
+            "QgTiQQEBIq8BCjlTZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbkV4ZWN1",
+            "dG9yU3RhZ2VTdW1tYXJ5UmVzcG9uc2USWQohc3BhcmtfYXBwbGljYXRpb25f",
+            "c3RhZ2VfZXhlY3V0b3JzGAEgAygLMi4uZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLkV4ZWN1dG9yU3RhZ2VTdW1tYXJ5EhcKD25leHRfcGFnZV90b2tlbhgC",
+            "IAEoCSKyAgouU2VhcmNoU2Vzc2lvblNwYXJrQXBwbGljYXRpb25TcWxRdWVy",
+            "aWVzUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihkYXRhcHJvYy5n",
+            "b29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBhcmVudBgCIAEo",
+            "CUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU2Vzc2lvbhIV",
+            "CgdkZXRhaWxzGAMgASgIQgTiQQEBEh4KEHBsYW5fZGVzY3JpcHRpb24YBCAB",
+            "KAhCBOJBAQESFwoJcGFnZV9zaXplGAUgASgFQgTiQQEBEhgKCnBhZ2VfdG9r",
+            "ZW4YBiABKAlCBOJBAQESGwoNb3BlcmF0aW9uX2lkcxgHIAMoCUIE4kEBASKl",
+            "AQovU2VhcmNoU2Vzc2lvblNwYXJrQXBwbGljYXRpb25TcWxRdWVyaWVzUmVz",
+            "cG9uc2USWQodc3BhcmtfYXBwbGljYXRpb25fc3FsX3F1ZXJpZXMYASADKAsy",
+            "LC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3FsRXhlY3V0aW9uVWlEYXRh",
+            "QgTiQQEDEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSL8AQosQWNjZXNzU2Vz",
+            "c2lvblNwYXJrQXBwbGljYXRpb25TcWxRdWVyeVJlcXVlc3QSPwoEbmFtZRgB",
+            "IAEoCUIx4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtB",
+            "cHBsaWNhdGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9j",
+            "Lmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SGgoMZXhlY3V0aW9uX2lkGAMgASgD",
+            "QgTiQQECEhUKB2RldGFpbHMYBCABKAhCBOJBAQESHgoQcGxhbl9kZXNjcmlw",
+            "dGlvbhgFIAEoCEIE4kEBASJ1Ci1BY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNh",
+            "dGlvblNxbFF1ZXJ5UmVzcG9uc2USRAoOZXhlY3V0aW9uX2RhdGEYASABKAsy",
+            "LC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3FsRXhlY3V0aW9uVWlEYXRh",
+            "Is4BCjVBY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblNxbFNwYXJrUGxh",
+            "bkdyYXBoUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihkYXRhcHJv",
+            "Yy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBhcmVudBgC",
+            "IAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU2Vzc2lv",
+            "bhIaCgxleGVjdXRpb25faWQYAyABKANCBOJBAQIifAo2QWNjZXNzU2Vzc2lv",
+            "blNwYXJrQXBwbGljYXRpb25TcWxTcGFya1BsYW5HcmFwaFJlc3BvbnNlEkIK",
+            "EHNwYXJrX3BsYW5fZ3JhcGgYASABKAsyKC5nb29nbGUuY2xvdWQuZGF0YXBy",
+            "b2MudjEuU3BhcmtQbGFuR3JhcGgizwEKOkFjY2Vzc1Nlc3Npb25TcGFya0Fw",
+            "cGxpY2F0aW9uU3RhZ2VSZGRPcGVyYXRpb25HcmFwaFJlcXVlc3QSPwoEbmFt",
+            "ZRgBIAEoCUIx4kEBAvpBKgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3Bh",
+            "cmtBcHBsaWNhdGlvbhI4CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFw",
+            "cm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Npb24SFgoIc3RhZ2VfaWQYAyABKANC",
+            "BOJBAQIihwEKO0FjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uU3RhZ2VS",
+            "ZGRPcGVyYXRpb25HcmFwaFJlc3BvbnNlEkgKE3JkZF9vcGVyYXRpb25fZ3Jh",
+            "cGgYASABKAsyKy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuUmRkT3BlcmF0",
+            "aW9uR3JhcGgisAEKM0FjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uRW52",
+            "aXJvbm1lbnRJbmZvUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihk",
+            "YXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBh",
+            "cmVudBgCIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20v",
+            "U2Vzc2lvbiKSAQo0QWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25FbnZp",
+            "cm9ubWVudEluZm9SZXNwb25zZRJaChxhcHBsaWNhdGlvbl9lbnZpcm9ubWVu",
+            "dF9pbmZvGAEgASgLMjQuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkFwcGxp",
+            "Y2F0aW9uRW52aXJvbm1lbnRJbmZvIr8BCitTdW1tYXJpemVTZXNzaW9uU3Bh",
+            "cmtBcHBsaWNhdGlvbkpvYnNSZXF1ZXN0Ej8KBG5hbWUYASABKAlCMeJBAQL6",
+            "QSoKKGRhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1NwYXJrQXBwbGljYXRpb24S",
+            "OAoGcGFyZW50GAIgASgJQijiQQEC+kEhCh9kYXRhcHJvYy5nb29nbGVhcGlz",
+            "LmNvbS9TZXNzaW9uEhUKB2pvYl9pZHMYAyADKANCBOJBAQEiawosU3VtbWFy",
+            "aXplU2Vzc2lvblNwYXJrQXBwbGljYXRpb25Kb2JzUmVzcG9uc2USOwoMam9i",
+            "c19zdW1tYXJ5GAEgASgLMiUuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkpv",
+            "YnNTdW1tYXJ5IsMBCi1TdW1tYXJpemVTZXNzaW9uU3BhcmtBcHBsaWNhdGlv",
+            "blN0YWdlc1JlcXVlc3QSPwoEbmFtZRgBIAEoCUIx4kEBAvpBKgooZGF0YXBy",
+            "b2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBsaWNhdGlvbhI4CgZwYXJlbnQY",
+            "AiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1Nlc3Np",
+            "b24SFwoJc3RhZ2VfaWRzGAMgAygDQgTiQQEBInEKLlN1bW1hcml6ZVNlc3Np",
+            "b25TcGFya0FwcGxpY2F0aW9uU3RhZ2VzUmVzcG9uc2USPwoOc3RhZ2VzX3N1",
+            "bW1hcnkYASABKAsyJy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3RhZ2Vz",
+            "U3VtbWFyeSLtAQo4U3VtbWFyaXplU2Vzc2lvblNwYXJrQXBwbGljYXRpb25T",
+            "dGFnZUF0dGVtcHRUYXNrc1JlcXVlc3QSPwoEbmFtZRgBIAEoCUIx4kEBAvpB",
+            "KgooZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU3BhcmtBcHBsaWNhdGlvbhI4",
+            "CgZwYXJlbnQYAiABKAlCKOJBAQL6QSEKH2RhdGFwcm9jLmdvb2dsZWFwaXMu",
+            "Y29tL1Nlc3Npb24SFgoIc3RhZ2VfaWQYAyABKANCBOJBAQISHgoQc3RhZ2Vf",
+            "YXR0ZW1wdF9pZBgEIAEoBUIE4kEBAiKUAQo5U3VtbWFyaXplU2Vzc2lvblNw",
+            "YXJrQXBwbGljYXRpb25TdGFnZUF0dGVtcHRUYXNrc1Jlc3BvbnNlElcKG3N0",
+            "YWdlX2F0dGVtcHRfdGFza3Nfc3VtbWFyeRgBIAEoCzIyLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5TdGFnZUF0dGVtcHRUYXNrc1N1bW1hcnkirQEKMFN1",
+            "bW1hcml6ZVNlc3Npb25TcGFya0FwcGxpY2F0aW9uRXhlY3V0b3JzUmVxdWVz",
+            "dBI/CgRuYW1lGAEgASgJQjHiQQEC+kEqCihkYXRhcHJvYy5nb29nbGVhcGlz",
+            "LmNvbS9TcGFya0FwcGxpY2F0aW9uEjgKBnBhcmVudBgCIAEoCUIo4kEBAvpB",
+            "IQofZGF0YXByb2MuZ29vZ2xlYXBpcy5jb20vU2Vzc2lvbiLQAgoxU3VtbWFy",
+            "aXplU2Vzc2lvblNwYXJrQXBwbGljYXRpb25FeGVjdXRvcnNSZXNwb25zZRIW",
+            "Cg5hcHBsaWNhdGlvbl9pZBgBIAEoCRJWChdhY3RpdmVfZXhlY3V0b3Jfc3Vt",
+            "bWFyeRgCIAEoCzI1Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5Db25zb2xp",
+            "ZGF0ZWRFeGVjdXRvclN1bW1hcnkSVAoVZGVhZF9leGVjdXRvcl9zdW1tYXJ5",
+            "GAMgASgLMjUuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNvbnNvbGlkYXRl",
+            "ZEV4ZWN1dG9yU3VtbWFyeRJVChZ0b3RhbF9leGVjdXRvcl9zdW1tYXJ5GAQg",
+            "ASgLMjUuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNvbnNvbGlkYXRlZEV4",
+            "ZWN1dG9yU3VtbWFyeSLkAQo0U2VhcmNoU2Vzc2lvblNwYXJrQXBwbGljYXRp",
+            "b25OYXRpdmVTcWxRdWVyaWVzUmVxdWVzdBI/CgRuYW1lGAEgASgJQjHiQQEC",
+            "+kEqCihkYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TcGFya0FwcGxpY2F0aW9u",
+            "EjgKBnBhcmVudBgCIAEoCUIo4kEBAvpBIQofZGF0YXByb2MuZ29vZ2xlYXBp",
+            "cy5jb20vU2Vzc2lvbhIXCglwYWdlX3NpemUYAyABKAVCBOJBAQESGAoKcGFn",
+            "ZV90b2tlbhgEIAEoCUIE4kEBASK4AQo1U2VhcmNoU2Vzc2lvblNwYXJrQXBw",
+            "bGljYXRpb25OYXRpdmVTcWxRdWVyaWVzUmVzcG9uc2USZgokc3BhcmtfYXBw",
+            "bGljYXRpb25fbmF0aXZlX3NxbF9xdWVyaWVzGAEgAygLMjIuZ29vZ2xlLmNs",
+            "b3VkLmRhdGFwcm9jLnYxLk5hdGl2ZVNxbEV4ZWN1dGlvblVpRGF0YUIE4kEB",
+            "AxIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiywEKMkFjY2Vzc1Nlc3Npb25T",
+            "cGFya0FwcGxpY2F0aW9uTmF0aXZlU3FsUXVlcnlSZXF1ZXN0Ej8KBG5hbWUY",
+            "ASABKAlCMeJBAQL6QSoKKGRhdGFwcm9jLmdvb2dsZWFwaXMuY29tL1NwYXJr",
+            "QXBwbGljYXRpb24SOAoGcGFyZW50GAIgASgJQijiQQEC+kEhCh9kYXRhcHJv",
+            "Yy5nb29nbGVhcGlzLmNvbS9TZXNzaW9uEhoKDGV4ZWN1dGlvbl9pZBgDIAEo",
+            "A0IE4kEBAiKBAQozQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25OYXRp",
+            "dmVTcWxRdWVyeVJlc3BvbnNlEkoKDmV4ZWN1dGlvbl9kYXRhGAEgASgLMjIu",
+            "Z29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLk5hdGl2ZVNxbEV4ZWN1dGlvblVp",
+            "RGF0YSKwAQozQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25OYXRpdmVC",
+            "dWlsZEluZm9SZXF1ZXN0Ej8KBG5hbWUYASABKAlCMeJBAQL6QSoKKGRhdGFw",
+            "cm9jLmdvb2dsZWFwaXMuY29tL1NwYXJrQXBwbGljYXRpb24SOAoGcGFyZW50",
+            "GAIgASgJQijiQQEC+kEhCh9kYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9TZXNz",
+            "aW9uIn8KNEFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uTmF0aXZlQnVp",
+            "bGRJbmZvUmVzcG9uc2USRwoOZXhlY3V0aW9uX2RhdGEYASABKAsyLy5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuTmF0aXZlQnVpbGRJbmZvVWlEYXRhMvo+",
+            "ChFTZXNzaW9uQ29udHJvbGxlchL5AQoNQ3JlYXRlU2Vzc2lvbhIuLmdvb2ds",
+            "ZS5jbG91ZC5kYXRhcHJvYy52MS5DcmVhdGVTZXNzaW9uUmVxdWVzdBodLmdv",
+            "b2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24imAHKQTwKB1Nlc3Npb24SMWdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TZXNzaW9uT3BlcmF0aW9uTWV0YWRh",
+            "dGHaQRlwYXJlbnQsc2Vzc2lvbixzZXNzaW9uX2lkgtPkkwI3IiwvdjEve3Bh",
+            "cmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9zZXNzaW9uczoHc2Vzc2lv",
+            "bhKZAQoKR2V0U2Vzc2lvbhIrLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5H",
+            "ZXRTZXNzaW9uUmVxdWVzdBohLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5T",
+            "ZXNzaW9uIjvaQQRuYW1lgtPkkwIuEiwvdjEve25hbWU9cHJvamVjdHMvKi9s",
+            "b2NhdGlvbnMvKi9zZXNzaW9ucy8qfRKsAQoMTGlzdFNlc3Npb25zEi0uZ29v",
+            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkxpc3RTZXNzaW9uc1JlcXVlc3QaLi5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuTGlzdFNlc3Npb25zUmVzcG9uc2Ui",
+            "PdpBBnBhcmVudILT5JMCLhIsL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2Nh",
+            "dGlvbnMvKn0vc2Vzc2lvbnMS7gEKEFRlcm1pbmF0ZVNlc3Npb24SMS5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuVGVybWluYXRlU2Vzc2lvblJlcXVlc3Qa",
+            "HS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIocBykE8CgdTZXNzaW9u",
+            "EjFnb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2Vzc2lvbk9wZXJhdGlvbk1l",
+            "dGFkYXRh2kEEbmFtZYLT5JMCOyI2L3YxL3tuYW1lPXByb2plY3RzLyovbG9j",
+            "YXRpb25zLyovc2Vzc2lvbnMvKn06dGVybWluYXRlOgEqEtoBCg1EZWxldGVT",
+            "ZXNzaW9uEi4uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkRlbGV0ZVNlc3Np",
+            "b25SZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiJ6ykE8",
             "CgdTZXNzaW9uEjFnb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2Vzc2lvbk9w",
-            "ZXJhdGlvbk1ldGFkYXRh2kEZcGFyZW50LHNlc3Npb24sc2Vzc2lvbl9pZILT",
-            "5JMCNyIsL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vc2Vz",
-            "c2lvbnM6B3Nlc3Npb24SmQEKCkdldFNlc3Npb24SKy5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuR2V0U2Vzc2lvblJlcXVlc3QaIS5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuU2Vzc2lvbiI72kEEbmFtZYLT5JMCLhIsL3YxL3tuYW1l",
-            "PXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKn0SrAEKDExpc3RT",
-            "ZXNzaW9ucxItLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5MaXN0U2Vzc2lv",
-            "bnNSZXF1ZXN0Gi4uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkxpc3RTZXNz",
-            "aW9uc1Jlc3BvbnNlIj3aQQZwYXJlbnSC0+STAi4SLC92MS97cGFyZW50PXBy",
-            "b2plY3RzLyovbG9jYXRpb25zLyp9L3Nlc3Npb25zEu4BChBUZXJtaW5hdGVT",
-            "ZXNzaW9uEjEuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlRlcm1pbmF0ZVNl",
-            "c3Npb25SZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKH",
-            "AcpBPAoHU2Vzc2lvbhIxZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlc3Np",
-            "b25PcGVyYXRpb25NZXRhZGF0YdpBBG5hbWWC0+STAjsiNi92MS97bmFtZT1w",
-            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Npb25zLyp9OnRlcm1pbmF0ZToB",
-            "KhLaAQoNRGVsZXRlU2Vzc2lvbhIuLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
-            "MS5EZWxldGVTZXNzaW9uUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5P",
-            "cGVyYXRpb24iespBPAoHU2Vzc2lvbhIxZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
-            "LnYxLlNlc3Npb25PcGVyYXRpb25NZXRhZGF0YdpBBG5hbWWC0+STAi4qLC92",
-            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Npb25zLyp9GqgB",
-            "ykEXZGF0YXByb2MuZ29vZ2xlYXBpcy5jb23SQYoBaHR0cHM6Ly93d3cuZ29v",
-            "Z2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5n",
-            "b29nbGVhcGlzLmNvbS9hdXRoL2RhdGFwcm9jLGh0dHBzOi8vd3d3Lmdvb2ds",
-            "ZWFwaXMuY29tL2F1dGgvZGF0YXByb2MucmVhZC1vbmx5QmwKHGNvbS5nb29n",
-            "bGUuY2xvdWQuZGF0YXByb2MudjFCDVNlc3Npb25zUHJvdG9QAVo7Y2xvdWQu",
-            "Z29vZ2xlLmNvbS9nby9kYXRhcHJvYy92Mi9hcGl2MS9kYXRhcHJvY3BiO2Rh",
-            "dGFwcm9jcGJiBnByb3RvMw=="));
+            "ZXJhdGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMCLiosL3YxL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKn0S/QEKHlNlYXJjaFNlc3Np",
+            "b25TcGFya0FwcGxpY2F0aW9ucxI/Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
+            "MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbnNSZXF1ZXN0GkAuZ29v",
+            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlYXJjaFNlc3Npb25TcGFya0FwcGxp",
+            "Y2F0aW9uc1Jlc3BvbnNlIljaQQZwYXJlbnSC0+STAkkSRy92MS97cGFyZW50",
+            "PXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKn0vc3BhcmtBcHBs",
+            "aWNhdGlvbnM6c2VhcmNoEv8BCh1BY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNh",
+            "dGlvbhI+Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BY2Nlc3NTZXNzaW9u",
+            "U3BhcmtBcHBsaWNhdGlvblJlcXVlc3QaPy5nb29nbGUuY2xvdWQuZGF0YXBy",
+            "b2MudjEuQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25SZXNwb25zZSJd",
+            "2kELbmFtZSxwYXJlbnSC0+STAkkSRy92MS97bmFtZT1wcm9qZWN0cy8qL2xv",
+            "Y2F0aW9ucy8qL3Nlc3Npb25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06YWNj",
+            "ZXNzEo8CCiFTZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbkpvYnMSQi5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2VhcmNoU2Vzc2lvblNwYXJrQXBw",
+            "bGljYXRpb25Kb2JzUmVxdWVzdBpDLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
+            "MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbkpvYnNSZXNwb25zZSJh",
+            "2kELbmFtZSxwYXJlbnSC0+STAk0SSy92MS97bmFtZT1wcm9qZWN0cy8qL2xv",
+            "Y2F0aW9ucy8qL3Nlc3Npb25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06c2Vh",
+            "cmNoSm9icxKSAgogQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25Kb2IS",
+            "QS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lvblNwYXJr",
+            "QXBwbGljYXRpb25Kb2JSZXF1ZXN0GkIuZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLkFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uSm9iUmVzcG9uc2Ui",
+            "Z9pBEm5hbWUscGFyZW50LGpvYl9pZILT5JMCTBJKL3YxL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0FwcGxpY2F0aW9u",
+            "cy8qfTphY2Nlc3NKb2ISlwIKI1NlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0",
+            "aW9uU3RhZ2VzEkQuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlYXJjaFNl",
+            "c3Npb25TcGFya0FwcGxpY2F0aW9uU3RhZ2VzUmVxdWVzdBpFLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlv",
+            "blN0YWdlc1Jlc3BvbnNlImPaQQtuYW1lLHBhcmVudILT5JMCTxJNL3YxL3tu",
+            "YW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0Fw",
+            "cGxpY2F0aW9ucy8qfTpzZWFyY2hTdGFnZXMSvAIKKlNlYXJjaFNlc3Npb25T",
+            "cGFya0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0cxJLLmdvb2dsZS5jbG91ZC5k",
+            "YXRhcHJvYy52MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0YWdl",
+            "QXR0ZW1wdHNSZXF1ZXN0GkwuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNl",
+            "YXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0c1Jlc3Bv",
+            "bnNlInPaQRRuYW1lLHBhcmVudCxzdGFnZV9pZILT5JMCVhJUL3YxL3tuYW1l",
+            "PXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0FwcGxp",
+            "Y2F0aW9ucy8qfTpzZWFyY2hTdGFnZUF0dGVtcHRzEsoCCilBY2Nlc3NTZXNz",
+            "aW9uU3BhcmtBcHBsaWNhdGlvblN0YWdlQXR0ZW1wdBJKLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5BY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0",
+            "YWdlQXR0ZW1wdFJlcXVlc3QaSy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
+            "QWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25TdGFnZUF0dGVtcHRSZXNw",
+            "b25zZSKDAdpBJW5hbWUscGFyZW50LHN0YWdlX2lkLHN0YWdlX2F0dGVtcHRf",
+            "aWSC0+STAlUSUy92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nl",
+            "c3Npb25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06YWNjZXNzU3RhZ2VBdHRl",
+            "bXB0Et4CCi5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0YWdlQXR0",
+            "ZW1wdFRhc2tzEk8uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlYXJjaFNl",
+            "c3Npb25TcGFya0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0VGFza3NSZXF1ZXN0",
+            "GlAuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlYXJjaFNlc3Npb25TcGFy",
+            "a0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0VGFza3NSZXNwb25zZSKIAdpBJW5h",
+            "bWUscGFyZW50LHN0YWdlX2lkLHN0YWdlX2F0dGVtcHRfaWSC0+STAloSWC92",
+            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Npb25zLyovc3Bh",
+            "cmtBcHBsaWNhdGlvbnMvKn06c2VhcmNoU3RhZ2VBdHRlbXB0VGFza3MSowIK",
+            "JlNlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uRXhlY3V0b3JzEkcuZ29v",
+            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLlNlYXJjaFNlc3Npb25TcGFya0FwcGxp",
+            "Y2F0aW9uRXhlY3V0b3JzUmVxdWVzdBpILmdvb2dsZS5jbG91ZC5kYXRhcHJv",
+            "Yy52MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbkV4ZWN1dG9yc1Jl",
+            "c3BvbnNlImbaQQtuYW1lLHBhcmVudILT5JMCUhJQL3YxL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0FwcGxpY2F0aW9u",
+            "cy8qfTpzZWFyY2hFeGVjdXRvcnMS6gIKMVNlYXJjaFNlc3Npb25TcGFya0Fw",
+            "cGxpY2F0aW9uRXhlY3V0b3JTdGFnZVN1bW1hcnkSUi5nb29nbGUuY2xvdWQu",
+            "ZGF0YXByb2MudjEuU2VhcmNoU2Vzc2lvblNwYXJrQXBwbGljYXRpb25FeGVj",
+            "dXRvclN0YWdlU3VtbWFyeVJlcXVlc3QaUy5nb29nbGUuY2xvdWQuZGF0YXBy",
+            "b2MudjEuU2VhcmNoU2Vzc2lvblNwYXJrQXBwbGljYXRpb25FeGVjdXRvclN0",
+            "YWdlU3VtbWFyeVJlc3BvbnNlIosB2kElbmFtZSxwYXJlbnQsc3RhZ2VfaWQs",
+            "c3RhZ2VfYXR0ZW1wdF9pZILT5JMCXRJbL3YxL3tuYW1lPXByb2plY3RzLyov",
+            "bG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0FwcGxpY2F0aW9ucy8qfTpz",
+            "ZWFyY2hFeGVjdXRvclN0YWdlU3VtbWFyeRKnAgonU2VhcmNoU2Vzc2lvblNw",
+            "YXJrQXBwbGljYXRpb25TcWxRdWVyaWVzEkguZ29vZ2xlLmNsb3VkLmRhdGFw",
+            "cm9jLnYxLlNlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uU3FsUXVlcmll",
+            "c1JlcXVlc3QaSS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2VhcmNoU2Vz",
+            "c2lvblNwYXJrQXBwbGljYXRpb25TcWxRdWVyaWVzUmVzcG9uc2UiZ9pBC25h",
+            "bWUscGFyZW50gtPkkwJTElEvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
+            "bnMvKi9zZXNzaW9ucy8qL3NwYXJrQXBwbGljYXRpb25zLyp9OnNlYXJjaFNx",
+            "bFF1ZXJpZXMSrAIKJUFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uU3Fs",
+            "UXVlcnkSRi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lv",
+            "blNwYXJrQXBwbGljYXRpb25TcWxRdWVyeVJlcXVlc3QaRy5nb29nbGUuY2xv",
+            "dWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25T",
+            "cWxRdWVyeVJlc3BvbnNlInLaQRhuYW1lLHBhcmVudCxleGVjdXRpb25faWSC",
+            "0+STAlESTy92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Np",
+            "b25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06YWNjZXNzU3FsUXVlcnkSxgIK",
+            "LkFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uU3FsU3BhcmtQbGFuR3Jh",
+            "cGgSTy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lvblNw",
+            "YXJrQXBwbGljYXRpb25TcWxTcGFya1BsYW5HcmFwaFJlcXVlc3QaUC5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGlj",
+            "YXRpb25TcWxTcGFya1BsYW5HcmFwaFJlc3BvbnNlInHaQRhuYW1lLHBhcmVu",
+            "dCxleGVjdXRpb25faWSC0+STAlASTi92MS97bmFtZT1wcm9qZWN0cy8qL2xv",
+            "Y2F0aW9ucy8qL3Nlc3Npb25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06YWNj",
+            "ZXNzU3FsUGxhbhLXAgozQWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25T",
+            "dGFnZVJkZE9wZXJhdGlvbkdyYXBoElQuZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLkFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uU3RhZ2VSZGRPcGVy",
+            "YXRpb25HcmFwaFJlcXVlc3QaVS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
+            "QWNjZXNzU2Vzc2lvblNwYXJrQXBwbGljYXRpb25TdGFnZVJkZE9wZXJhdGlv",
+            "bkdyYXBoUmVzcG9uc2Uic9pBFG5hbWUscGFyZW50LHN0YWdlX2lkgtPkkwJW",
+            "ElQvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9zZXNzaW9ucy8q",
+            "L3NwYXJrQXBwbGljYXRpb25zLyp9OmFjY2Vzc1N0YWdlUmRkR3JhcGgSuwIK",
+            "LEFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9uRW52aXJvbm1lbnRJbmZv",
+            "Ek0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkFjY2Vzc1Nlc3Npb25TcGFy",
+            "a0FwcGxpY2F0aW9uRW52aXJvbm1lbnRJbmZvUmVxdWVzdBpOLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5BY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlv",
+            "bkVudmlyb25tZW50SW5mb1Jlc3BvbnNlImzaQQtuYW1lLHBhcmVudILT5JMC",
+            "WBJWL3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMv",
+            "Ki9zcGFya0FwcGxpY2F0aW9ucy8qfTphY2Nlc3NFbnZpcm9ubWVudEluZm8S",
+            "mwIKJFN1bW1hcml6ZVNlc3Npb25TcGFya0FwcGxpY2F0aW9uSm9icxJFLmdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TdW1tYXJpemVTZXNzaW9uU3BhcmtB",
+            "cHBsaWNhdGlvbkpvYnNSZXF1ZXN0GkYuZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLlN1bW1hcml6ZVNlc3Npb25TcGFya0FwcGxpY2F0aW9uSm9ic1Jlc3Bv",
+            "bnNlImTaQQtuYW1lLHBhcmVudILT5JMCUBJOL3YxL3tuYW1lPXByb2plY3Rz",
+            "LyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFya0FwcGxpY2F0aW9ucy8q",
+            "fTpzdW1tYXJpemVKb2JzEqMCCiZTdW1tYXJpemVTZXNzaW9uU3BhcmtBcHBs",
+            "aWNhdGlvblN0YWdlcxJHLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TdW1t",
+            "YXJpemVTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0YWdlc1JlcXVlc3QaSC5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3VtbWFyaXplU2Vzc2lvblNwYXJr",
+            "QXBwbGljYXRpb25TdGFnZXNSZXNwb25zZSJm2kELbmFtZSxwYXJlbnSC0+ST",
+            "AlISUC92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Npb25z",
+            "Lyovc3BhcmtBcHBsaWNhdGlvbnMvKn06c3VtbWFyaXplU3RhZ2VzEuoCCjFT",
+            "dW1tYXJpemVTZXNzaW9uU3BhcmtBcHBsaWNhdGlvblN0YWdlQXR0ZW1wdFRh",
+            "c2tzElIuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN1bW1hcml6ZVNlc3Np",
+            "b25TcGFya0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0VGFza3NSZXF1ZXN0GlMu",
+            "Z29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN1bW1hcml6ZVNlc3Npb25TcGFy",
+            "a0FwcGxpY2F0aW9uU3RhZ2VBdHRlbXB0VGFza3NSZXNwb25zZSKLAdpBJW5h",
+            "bWUscGFyZW50LHN0YWdlX2lkLHN0YWdlX2F0dGVtcHRfaWSC0+STAl0SWy92",
+            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3Nlc3Npb25zLyovc3Bh",
+            "cmtBcHBsaWNhdGlvbnMvKn06c3VtbWFyaXplU3RhZ2VBdHRlbXB0VGFza3MS",
+            "rwIKKVN1bW1hcml6ZVNlc3Npb25TcGFya0FwcGxpY2F0aW9uRXhlY3V0b3Jz",
+            "EkouZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN1bW1hcml6ZVNlc3Npb25T",
+            "cGFya0FwcGxpY2F0aW9uRXhlY3V0b3JzUmVxdWVzdBpLLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5TdW1tYXJpemVTZXNzaW9uU3BhcmtBcHBsaWNhdGlv",
+            "bkV4ZWN1dG9yc1Jlc3BvbnNlImnaQQtuYW1lLHBhcmVudILT5JMCVRJTL3Yx",
+            "L3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9zcGFy",
+            "a0FwcGxpY2F0aW9ucy8qfTpzdW1tYXJpemVFeGVjdXRvcnMSvwIKLVNlYXJj",
+            "aFNlc3Npb25TcGFya0FwcGxpY2F0aW9uTmF0aXZlU3FsUXVlcmllcxJOLmdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TZWFyY2hTZXNzaW9uU3BhcmtBcHBs",
+            "aWNhdGlvbk5hdGl2ZVNxbFF1ZXJpZXNSZXF1ZXN0Gk8uZ29vZ2xlLmNsb3Vk",
+            "LmRhdGFwcm9jLnYxLlNlYXJjaFNlc3Npb25TcGFya0FwcGxpY2F0aW9uTmF0",
+            "aXZlU3FsUXVlcmllc1Jlc3BvbnNlIm3aQQtuYW1lLHBhcmVudILT5JMCWRJX",
+            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovc2Vzc2lvbnMvKi9z",
+            "cGFya0FwcGxpY2F0aW9ucy8qfTpzZWFyY2hOYXRpdmVTcWxRdWVyaWVzEsQC",
+            "CitBY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbk5hdGl2ZVNxbFF1ZXJ5",
+            "EkwuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkFjY2Vzc1Nlc3Npb25TcGFy",
+            "a0FwcGxpY2F0aW9uTmF0aXZlU3FsUXVlcnlSZXF1ZXN0Gk0uZ29vZ2xlLmNs",
+            "b3VkLmRhdGFwcm9jLnYxLkFjY2Vzc1Nlc3Npb25TcGFya0FwcGxpY2F0aW9u",
+            "TmF0aXZlU3FsUXVlcnlSZXNwb25zZSJ42kEYbmFtZSxwYXJlbnQsZXhlY3V0",
+            "aW9uX2lkgtPkkwJXElUvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Ki9zZXNzaW9ucy8qL3NwYXJrQXBwbGljYXRpb25zLyp9OmFjY2Vzc05hdGl2",
+            "ZVNxbFF1ZXJ5ErsCCixBY2Nlc3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbk5h",
+            "dGl2ZUJ1aWxkSW5mbxJNLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BY2Nl",
+            "c3NTZXNzaW9uU3BhcmtBcHBsaWNhdGlvbk5hdGl2ZUJ1aWxkSW5mb1JlcXVl",
+            "c3QaTi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQWNjZXNzU2Vzc2lvblNw",
+            "YXJrQXBwbGljYXRpb25OYXRpdmVCdWlsZEluZm9SZXNwb25zZSJs2kELbmFt",
+            "ZSxwYXJlbnSC0+STAlgSVi92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
+            "cy8qL3Nlc3Npb25zLyovc3BhcmtBcHBsaWNhdGlvbnMvKn06YWNjZXNzTmF0",
+            "aXZlQnVpbGRJbmZvGqgBykEXZGF0YXByb2MuZ29vZ2xlYXBpcy5jb23SQYoB",
+            "aHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9y",
+            "bSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2RhdGFwcm9jLGh0",
+            "dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZGF0YXByb2MucmVhZC1v",
+            "bmx5QmwKHGNvbS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjFCDVNlc3Npb25z",
+            "UHJvdG9QAVo7Y2xvdWQuZ29vZ2xlLmNvbS9nby9kYXRhcHJvYy92Mi9hcGl2",
+            "MS9kYXRhcHJvY3BiO2RhdGFwcm9jcGJiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Dataproc.V1.SharedReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Dataproc.V1.SharedReflection.Descriptor, global::Google.Cloud.Dataproc.V1.SparkCommonReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.CreateSessionRequest), global::Google.Cloud.Dataproc.V1.CreateSessionRequest.Parser, new[]{ "Parent", "Session", "SessionId", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.GetSessionRequest), global::Google.Cloud.Dataproc.V1.GetSessionRequest.Parser, new[]{ "Name" }, null, null, null, null),
@@ -124,7 +468,51 @@ namespace Google.Cloud.Dataproc.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.Session), global::Google.Cloud.Dataproc.V1.Session.Parser, new[]{ "Name", "Uuid", "CreateTime", "JupyterSession", "SparkConnectSession", "RuntimeInfo", "State", "StateMessage", "StateTime", "Creator", "Labels", "RuntimeConfig", "EnvironmentConfig", "User", "StateHistory", "SessionTemplate" }, new[]{ "SessionConfig" }, new[]{ typeof(global::Google.Cloud.Dataproc.V1.Session.Types.State) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.Session.Types.SessionStateHistory), global::Google.Cloud.Dataproc.V1.Session.Types.SessionStateHistory.Parser, new[]{ "State", "StateMessage", "StateStartTime" }, null, null, null, null),
             null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.JupyterConfig), global::Google.Cloud.Dataproc.V1.JupyterConfig.Parser, new[]{ "Kernel", "DisplayName" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.JupyterConfig.Types.Kernel) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SparkConnectConfig), global::Google.Cloud.Dataproc.V1.SparkConnectConfig.Parser, null, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SparkConnectConfig), global::Google.Cloud.Dataproc.V1.SparkConnectConfig.Parser, null, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationsResponse.Parser, new[]{ "SparkApplications", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationRequest.Parser, new[]{ "Name", "Parent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationResponse.Parser, new[]{ "Application" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsRequest.Parser, new[]{ "Name", "Parent", "JobStatus", "PageSize", "PageToken", "JobIds" }, new[]{ "JobStatus" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationJobsResponse.Parser, new[]{ "SparkApplicationJobs", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobRequest.Parser, new[]{ "Name", "Parent", "JobId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationJobResponse.Parser, new[]{ "JobData" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesRequest.Parser, new[]{ "Name", "Parent", "StageStatus", "PageSize", "PageToken", "SummaryMetricsMask", "StageIds" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStagesResponse.Parser, new[]{ "SparkApplicationStages", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsRequest.Parser, new[]{ "Name", "Parent", "StageId", "PageSize", "PageToken", "SummaryMetricsMask" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptsResponse.Parser, new[]{ "SparkApplicationStageAttempts", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptRequest.Parser, new[]{ "Name", "Parent", "StageId", "StageAttemptId", "SummaryMetricsMask" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageAttemptResponse.Parser, new[]{ "StageData" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksRequest.Parser, new[]{ "Name", "Parent", "StageId", "StageAttemptId", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationStageAttemptTasksResponse.Parser, new[]{ "SparkApplicationStageAttemptTasks", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsRequest.Parser, new[]{ "Name", "Parent", "ExecutorStatus", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorsResponse.Parser, new[]{ "SparkApplicationExecutors", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryRequest.Parser, new[]{ "Name", "Parent", "StageId", "StageAttemptId", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationExecutorStageSummaryResponse.Parser, new[]{ "SparkApplicationStageExecutors", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesRequest.Parser, new[]{ "Name", "Parent", "Details", "PlanDescription", "PageSize", "PageToken", "OperationIds" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationSqlQueriesResponse.Parser, new[]{ "SparkApplicationSqlQueries", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryRequest.Parser, new[]{ "Name", "Parent", "ExecutionId", "Details", "PlanDescription" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlQueryResponse.Parser, new[]{ "ExecutionData" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphRequest.Parser, new[]{ "Name", "Parent", "ExecutionId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationSqlSparkPlanGraphResponse.Parser, new[]{ "SparkPlanGraph" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphRequest.Parser, new[]{ "Name", "Parent", "StageId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationStageRddOperationGraphResponse.Parser, new[]{ "RddOperationGraph" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoRequest.Parser, new[]{ "Name", "Parent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationEnvironmentInfoResponse.Parser, new[]{ "ApplicationEnvironmentInfo" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsRequest.Parser, new[]{ "Name", "Parent", "JobIds" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationJobsResponse.Parser, new[]{ "JobsSummary" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesRequest.Parser, new[]{ "Name", "Parent", "StageIds" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStagesResponse.Parser, new[]{ "StagesSummary" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksRequest.Parser, new[]{ "Name", "Parent", "StageId", "StageAttemptId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationStageAttemptTasksResponse.Parser, new[]{ "StageAttemptTasksSummary" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsRequest.Parser, new[]{ "Name", "Parent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse), global::Google.Cloud.Dataproc.V1.SummarizeSessionSparkApplicationExecutorsResponse.Parser, new[]{ "ApplicationId", "ActiveExecutorSummary", "DeadExecutorSummary", "TotalExecutorSummary" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesRequest.Parser, new[]{ "Name", "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse), global::Google.Cloud.Dataproc.V1.SearchSessionSparkApplicationNativeSqlQueriesResponse.Parser, new[]{ "SparkApplicationNativeSqlQueries", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryRequest.Parser, new[]{ "Name", "Parent", "ExecutionId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeSqlQueryResponse.Parser, new[]{ "ExecutionData" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoRequest.Parser, new[]{ "Name", "Parent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse), global::Google.Cloud.Dataproc.V1.AccessSessionSparkApplicationNativeBuildInfoResponse.Parser, new[]{ "ExecutionData" }, null, null, null, null)
           }));
     }
     #endregion
@@ -3426,6 +3814,12334 @@ namespace Google.Cloud.Dataproc.V1 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get the summary of Spark Applications
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationsRequest : pb::IMessage<SearchSessionSparkApplicationsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationsRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationsRequest>(() => new SearchSessionSparkApplicationsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsRequest(SearchSessionSparkApplicationsRequest other) : this() {
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsRequest Clone() {
+      return new SearchSessionSparkApplicationsRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the session to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 7;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of applications to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 8;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplications` call. Provide this token to retrieve the
+    /// subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(56);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(56);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 56: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 56: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A list of summary of Spark Applications
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationsResponse : pb::IMessage<SearchSessionSparkApplicationsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationsResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationsResponse>(() => new SearchSessionSparkApplicationsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsResponse(SearchSessionSparkApplicationsResponse other) : this() {
+      sparkApplications_ = other.sparkApplications_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationsResponse Clone() {
+      return new SearchSessionSparkApplicationsResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_applications" field.</summary>
+    public const int SparkApplicationsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.SparkApplication> _repeated_sparkApplications_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.SparkApplication.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SparkApplication> sparkApplications_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SparkApplication>();
+    /// <summary>
+    /// Output only. High level information corresponding to an application.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SparkApplication> SparkApplications {
+      get { return sparkApplications_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// page_token in a subsequent SearchSessionSparkApplicationsRequest.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplications_.Equals(other.sparkApplications_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplications_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplications_.WriteTo(output, _repeated_sparkApplications_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplications_.WriteTo(ref output, _repeated_sparkApplications_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplications_.CalculateSize(_repeated_sparkApplications_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationsResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplications_.Add(other.sparkApplications_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplications_.AddEntriesFrom(input, _repeated_sparkApplications_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplications_.AddEntriesFrom(ref input, _repeated_sparkApplications_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get the summary of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationRequest : pb::IMessage<AccessSessionSparkApplicationRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationRequest>(() => new AccessSessionSparkApplicationRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[11]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationRequest(AccessSessionSparkApplicationRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationRequest Clone() {
+      return new AccessSessionSparkApplicationRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A summary of Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationResponse : pb::IMessage<AccessSessionSparkApplicationResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationResponse>(() => new AccessSessionSparkApplicationResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[12]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationResponse(AccessSessionSparkApplicationResponse other) : this() {
+      application_ = other.application_ != null ? other.application_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationResponse Clone() {
+      return new AccessSessionSparkApplicationResponse(this);
+    }
+
+    /// <summary>Field number for the "application" field.</summary>
+    public const int ApplicationFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.ApplicationInfo application_;
+    /// <summary>
+    /// Output only. High level information corresponding to an application.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ApplicationInfo Application {
+      get { return application_; }
+      set {
+        application_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Application, other.Application)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (application_ != null) hash ^= Application.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (application_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Application);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (application_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Application);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (application_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Application);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.application_ != null) {
+        if (application_ == null) {
+          Application = new global::Google.Cloud.Dataproc.V1.ApplicationInfo();
+        }
+        Application.MergeFrom(other.Application);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (application_ == null) {
+              Application = new global::Google.Cloud.Dataproc.V1.ApplicationInfo();
+            }
+            input.ReadMessage(Application);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (application_ == null) {
+              Application = new global::Google.Cloud.Dataproc.V1.ApplicationInfo();
+            }
+            input.ReadMessage(Application);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get the Jobs of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationJobsRequest : pb::IMessage<SearchSessionSparkApplicationJobsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationJobsRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationJobsRequest>(() => new SearchSessionSparkApplicationJobsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationJobsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[13]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsRequest(SearchSessionSparkApplicationJobsRequest other) : this() {
+      _hasBits0 = other._hasBits0;
+      name_ = other.name_;
+      parent_ = other.parent_;
+      jobStatus_ = other.jobStatus_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      jobIds_ = other.jobIds_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsRequest Clone() {
+      return new SearchSessionSparkApplicationJobsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "job_status" field.</summary>
+    public const int JobStatusFieldNumber = 3;
+    private readonly static global::Google.Cloud.Dataproc.V1.JobExecutionStatus JobStatusDefaultValue = global::Google.Cloud.Dataproc.V1.JobExecutionStatus.Unspecified;
+
+    private global::Google.Cloud.Dataproc.V1.JobExecutionStatus jobStatus_;
+    /// <summary>
+    /// Optional. List only jobs in the specific state.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.JobExecutionStatus JobStatus {
+      get { if ((_hasBits0 & 1) != 0) { return jobStatus_; } else { return JobStatusDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        jobStatus_ = value;
+      }
+    }
+    /// <summary>Gets whether the "job_status" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasJobStatus {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "job_status" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearJobStatus() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 4;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of jobs to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 5;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// SearchSessionSparkApplicationJobs call. Provide this token to retrieve the
+    /// subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "job_ids" field.</summary>
+    public const int JobIdsFieldNumber = 6;
+    private static readonly pb::FieldCodec<long> _repeated_jobIds_codec
+        = pb::FieldCodec.ForInt64(50);
+    private readonly pbc::RepeatedField<long> jobIds_ = new pbc::RepeatedField<long>();
+    /// <summary>
+    /// Optional. List of Job IDs to filter by if provided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<long> JobIds {
+      get { return jobIds_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationJobsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationJobsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (JobStatus != other.JobStatus) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      if(!jobIds_.Equals(other.jobIds_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (HasJobStatus) hash ^= JobStatus.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      hash ^= jobIds_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (HasJobStatus) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) JobStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      jobIds_.WriteTo(output, _repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (HasJobStatus) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) JobStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      jobIds_.WriteTo(ref output, _repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (HasJobStatus) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) JobStatus);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      size += jobIds_.CalculateSize(_repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationJobsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.HasJobStatus) {
+        JobStatus = other.JobStatus;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      jobIds_.Add(other.jobIds_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            JobStatus = (global::Google.Cloud.Dataproc.V1.JobExecutionStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50:
+          case 48: {
+            jobIds_.AddEntriesFrom(input, _repeated_jobIds_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            JobStatus = (global::Google.Cloud.Dataproc.V1.JobExecutionStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50:
+          case 48: {
+            jobIds_.AddEntriesFrom(ref input, _repeated_jobIds_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A list of Jobs associated with a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationJobsResponse : pb::IMessage<SearchSessionSparkApplicationJobsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationJobsResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationJobsResponse>(() => new SearchSessionSparkApplicationJobsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationJobsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[14]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsResponse(SearchSessionSparkApplicationJobsResponse other) : this() {
+      sparkApplicationJobs_ = other.sparkApplicationJobs_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationJobsResponse Clone() {
+      return new SearchSessionSparkApplicationJobsResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_jobs" field.</summary>
+    public const int SparkApplicationJobsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.JobData> _repeated_sparkApplicationJobs_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.JobData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.JobData> sparkApplicationJobs_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.JobData>();
+    /// <summary>
+    /// Output only. Data corresponding to a spark job.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.JobData> SparkApplicationJobs {
+      get { return sparkApplicationJobs_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// page_token in a subsequent SearchSessionSparkApplicationJobsRequest.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationJobsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationJobsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationJobs_.Equals(other.sparkApplicationJobs_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationJobs_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationJobs_.WriteTo(output, _repeated_sparkApplicationJobs_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationJobs_.WriteTo(ref output, _repeated_sparkApplicationJobs_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationJobs_.CalculateSize(_repeated_sparkApplicationJobs_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationJobsResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationJobs_.Add(other.sparkApplicationJobs_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationJobs_.AddEntriesFrom(input, _repeated_sparkApplicationJobs_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationJobs_.AddEntriesFrom(ref input, _repeated_sparkApplicationJobs_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get details of a particular job associated with a Spark
+  /// Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationJobRequest : pb::IMessage<AccessSessionSparkApplicationJobRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationJobRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationJobRequest>(() => new AccessSessionSparkApplicationJobRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationJobRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[15]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobRequest(AccessSessionSparkApplicationJobRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      jobId_ = other.jobId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobRequest Clone() {
+      return new AccessSessionSparkApplicationJobRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "job_id" field.</summary>
+    public const int JobIdFieldNumber = 3;
+    private long jobId_;
+    /// <summary>
+    /// Required. Job ID to fetch data for.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long JobId {
+      get { return jobId_; }
+      set {
+        jobId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationJobRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationJobRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (JobId != other.JobId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (JobId != 0L) hash ^= JobId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (JobId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (JobId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (JobId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(JobId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationJobRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.JobId != 0L) {
+        JobId = other.JobId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            JobId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            JobId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Details of a particular job associated with Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationJobResponse : pb::IMessage<AccessSessionSparkApplicationJobResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationJobResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationJobResponse>(() => new AccessSessionSparkApplicationJobResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationJobResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[16]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobResponse(AccessSessionSparkApplicationJobResponse other) : this() {
+      jobData_ = other.jobData_ != null ? other.jobData_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationJobResponse Clone() {
+      return new AccessSessionSparkApplicationJobResponse(this);
+    }
+
+    /// <summary>Field number for the "job_data" field.</summary>
+    public const int JobDataFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.JobData jobData_;
+    /// <summary>
+    /// Output only. Data corresponding to a spark job.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.JobData JobData {
+      get { return jobData_; }
+      set {
+        jobData_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationJobResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationJobResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(JobData, other.JobData)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (jobData_ != null) hash ^= JobData.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (jobData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(JobData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (jobData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(JobData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (jobData_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(JobData);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationJobResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.jobData_ != null) {
+        if (jobData_ == null) {
+          JobData = new global::Google.Cloud.Dataproc.V1.JobData();
+        }
+        JobData.MergeFrom(other.JobData);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (jobData_ == null) {
+              JobData = new global::Google.Cloud.Dataproc.V1.JobData();
+            }
+            input.ReadMessage(JobData);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (jobData_ == null) {
+              JobData = new global::Google.Cloud.Dataproc.V1.JobData();
+            }
+            input.ReadMessage(JobData);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get the Stages of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStagesRequest : pb::IMessage<SearchSessionSparkApplicationStagesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStagesRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationStagesRequest>(() => new SearchSessionSparkApplicationStagesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStagesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[17]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesRequest(SearchSessionSparkApplicationStagesRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageStatus_ = other.stageStatus_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      summaryMetricsMask_ = other.summaryMetricsMask_ != null ? other.summaryMetricsMask_.Clone() : null;
+      stageIds_ = other.stageIds_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesRequest Clone() {
+      return new SearchSessionSparkApplicationStagesRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_status" field.</summary>
+    public const int StageStatusFieldNumber = 3;
+    private global::Google.Cloud.Dataproc.V1.StageStatus stageStatus_ = global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified;
+    /// <summary>
+    /// Optional. List only stages in the given state.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.StageStatus StageStatus {
+      get { return stageStatus_; }
+      set {
+        stageStatus_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 4;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of stages (paging based on stage_id) to return in
+    /// each response. The service may return fewer than this. The default page
+    /// size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 5;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationStages` call. Provide this token to retrieve
+    /// the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "summary_metrics_mask" field.</summary>
+    public const int SummaryMetricsMaskFieldNumber = 6;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask summaryMetricsMask_;
+    /// <summary>
+    /// Optional. The list of summary metrics fields to include. Empty list will
+    /// default to skip all summary metrics fields. Example, if the response should
+    /// include TaskQuantileMetrics, the request should have
+    /// `task_quantile_metrics` in summary_metrics_mask field
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask SummaryMetricsMask {
+      get { return summaryMetricsMask_; }
+      set {
+        summaryMetricsMask_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "stage_ids" field.</summary>
+    public const int StageIdsFieldNumber = 7;
+    private static readonly pb::FieldCodec<long> _repeated_stageIds_codec
+        = pb::FieldCodec.ForInt64(58);
+    private readonly pbc::RepeatedField<long> stageIds_ = new pbc::RepeatedField<long>();
+    /// <summary>
+    /// Optional. List of Stage IDs to filter by if provided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<long> StageIds {
+      get { return stageIds_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStagesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStagesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageStatus != other.StageStatus) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      if (!object.Equals(SummaryMetricsMask, other.SummaryMetricsMask)) return false;
+      if(!stageIds_.Equals(other.stageIds_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageStatus != global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified) hash ^= StageStatus.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (summaryMetricsMask_ != null) hash ^= SummaryMetricsMask.GetHashCode();
+      hash ^= stageIds_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageStatus != global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) StageStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      stageIds_.WriteTo(output, _repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageStatus != global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) StageStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      stageIds_.WriteTo(ref output, _repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageStatus != global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) StageStatus);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SummaryMetricsMask);
+      }
+      size += stageIds_.CalculateSize(_repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStagesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageStatus != global::Google.Cloud.Dataproc.V1.StageStatus.Unspecified) {
+        StageStatus = other.StageStatus;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      if (other.summaryMetricsMask_ != null) {
+        if (summaryMetricsMask_ == null) {
+          SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        SummaryMetricsMask.MergeFrom(other.SummaryMetricsMask);
+      }
+      stageIds_.Add(other.stageIds_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageStatus = (global::Google.Cloud.Dataproc.V1.StageStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+          case 58:
+          case 56: {
+            stageIds_.AddEntriesFrom(input, _repeated_stageIds_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageStatus = (global::Google.Cloud.Dataproc.V1.StageStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+          case 58:
+          case 56: {
+            stageIds_.AddEntriesFrom(ref input, _repeated_stageIds_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A list of stages associated with a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStagesResponse : pb::IMessage<SearchSessionSparkApplicationStagesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStagesResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationStagesResponse>(() => new SearchSessionSparkApplicationStagesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStagesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[18]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesResponse(SearchSessionSparkApplicationStagesResponse other) : this() {
+      sparkApplicationStages_ = other.sparkApplicationStages_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStagesResponse Clone() {
+      return new SearchSessionSparkApplicationStagesResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_stages" field.</summary>
+    public const int SparkApplicationStagesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.StageData> _repeated_sparkApplicationStages_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.StageData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData> sparkApplicationStages_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData>();
+    /// <summary>
+    /// Output only. Data corresponding to a stage.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData> SparkApplicationStages {
+      get { return sparkApplicationStages_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// `page_token` in a subsequent `SearchSessionSparkApplicationStagesRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStagesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStagesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationStages_.Equals(other.sparkApplicationStages_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationStages_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationStages_.WriteTo(output, _repeated_sparkApplicationStages_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationStages_.WriteTo(ref output, _repeated_sparkApplicationStages_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationStages_.CalculateSize(_repeated_sparkApplicationStages_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStagesResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationStages_.Add(other.sparkApplicationStages_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationStages_.AddEntriesFrom(input, _repeated_sparkApplicationStages_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationStages_.AddEntriesFrom(ref input, _repeated_sparkApplicationStages_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get a list of Stage Attempts for a stage of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStageAttemptsRequest : pb::IMessage<SearchSessionSparkApplicationStageAttemptsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStageAttemptsRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationStageAttemptsRequest>(() => new SearchSessionSparkApplicationStageAttemptsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStageAttemptsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[19]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsRequest(SearchSessionSparkApplicationStageAttemptsRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      summaryMetricsMask_ = other.summaryMetricsMask_ != null ? other.summaryMetricsMask_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsRequest Clone() {
+      return new SearchSessionSparkApplicationStageAttemptsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID for which attempts are to be fetched
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 4;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of stage attempts (paging based on
+    /// stage_attempt_id) to return in each response. The service may return fewer
+    /// than this. The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 5;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationStageAttempts` call. Provide this token to
+    /// retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "summary_metrics_mask" field.</summary>
+    public const int SummaryMetricsMaskFieldNumber = 6;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask summaryMetricsMask_;
+    /// <summary>
+    /// Optional. The list of summary metrics fields to include. Empty list will
+    /// default to skip all summary metrics fields. Example, if the response should
+    /// include TaskQuantileMetrics, the request should have
+    /// `task_quantile_metrics` in summary_metrics_mask field
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask SummaryMetricsMask {
+      get { return summaryMetricsMask_; }
+      set {
+        summaryMetricsMask_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStageAttemptsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStageAttemptsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      if (!object.Equals(SummaryMetricsMask, other.SummaryMetricsMask)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (summaryMetricsMask_ != null) hash ^= SummaryMetricsMask.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (summaryMetricsMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStageAttemptsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      if (other.summaryMetricsMask_ != null) {
+        if (summaryMetricsMask_ == null) {
+          SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        SummaryMetricsMask.MergeFrom(other.SummaryMetricsMask);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A list of Stage Attempts for a Stage of a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStageAttemptsResponse : pb::IMessage<SearchSessionSparkApplicationStageAttemptsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStageAttemptsResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationStageAttemptsResponse>(() => new SearchSessionSparkApplicationStageAttemptsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStageAttemptsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[20]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsResponse(SearchSessionSparkApplicationStageAttemptsResponse other) : this() {
+      sparkApplicationStageAttempts_ = other.sparkApplicationStageAttempts_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptsResponse Clone() {
+      return new SearchSessionSparkApplicationStageAttemptsResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_stage_attempts" field.</summary>
+    public const int SparkApplicationStageAttemptsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.StageData> _repeated_sparkApplicationStageAttempts_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.StageData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData> sparkApplicationStageAttempts_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData>();
+    /// <summary>
+    /// Output only. Data corresponding to a stage attempts
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.StageData> SparkApplicationStageAttempts {
+      get { return sparkApplicationStageAttempts_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// `page_token` in a subsequent
+    /// `SearchSessionSparkApplicationStageAttemptsRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStageAttemptsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStageAttemptsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationStageAttempts_.Equals(other.sparkApplicationStageAttempts_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationStageAttempts_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationStageAttempts_.WriteTo(output, _repeated_sparkApplicationStageAttempts_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationStageAttempts_.WriteTo(ref output, _repeated_sparkApplicationStageAttempts_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationStageAttempts_.CalculateSize(_repeated_sparkApplicationStageAttempts_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStageAttemptsResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationStageAttempts_.Add(other.sparkApplicationStageAttempts_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationStageAttempts_.AddEntriesFrom(input, _repeated_sparkApplicationStageAttempts_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationStageAttempts_.AddEntriesFrom(ref input, _repeated_sparkApplicationStageAttempts_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A request to get a Stage Attempt for a stage of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationStageAttemptRequest : pb::IMessage<AccessSessionSparkApplicationStageAttemptRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationStageAttemptRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationStageAttemptRequest>(() => new AccessSessionSparkApplicationStageAttemptRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationStageAttemptRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[21]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptRequest(AccessSessionSparkApplicationStageAttemptRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      stageAttemptId_ = other.stageAttemptId_;
+      summaryMetricsMask_ = other.summaryMetricsMask_ != null ? other.summaryMetricsMask_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptRequest Clone() {
+      return new AccessSessionSparkApplicationStageAttemptRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "stage_attempt_id" field.</summary>
+    public const int StageAttemptIdFieldNumber = 4;
+    private int stageAttemptId_;
+    /// <summary>
+    /// Required. Stage Attempt ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int StageAttemptId {
+      get { return stageAttemptId_; }
+      set {
+        stageAttemptId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "summary_metrics_mask" field.</summary>
+    public const int SummaryMetricsMaskFieldNumber = 6;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask summaryMetricsMask_;
+    /// <summary>
+    /// Optional. The list of summary metrics fields to include. Empty list will
+    /// default to skip all summary metrics fields. Example, if the response should
+    /// include TaskQuantileMetrics, the request should have
+    /// `task_quantile_metrics` in summary_metrics_mask field
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask SummaryMetricsMask {
+      get { return summaryMetricsMask_; }
+      set {
+        summaryMetricsMask_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationStageAttemptRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationStageAttemptRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      if (StageAttemptId != other.StageAttemptId) return false;
+      if (!object.Equals(SummaryMetricsMask, other.SummaryMetricsMask)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (StageAttemptId != 0) hash ^= StageAttemptId.GetHashCode();
+      if (summaryMetricsMask_ != null) hash ^= SummaryMetricsMask.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (summaryMetricsMask_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (StageAttemptId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(StageAttemptId);
+      }
+      if (summaryMetricsMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SummaryMetricsMask);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationStageAttemptRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      if (other.StageAttemptId != 0) {
+        StageAttemptId = other.StageAttemptId;
+      }
+      if (other.summaryMetricsMask_ != null) {
+        if (summaryMetricsMask_ == null) {
+          SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        SummaryMetricsMask.MergeFrom(other.SummaryMetricsMask);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            if (summaryMetricsMask_ == null) {
+              SummaryMetricsMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(SummaryMetricsMask);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Stage Attempt for a Stage of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationStageAttemptResponse : pb::IMessage<AccessSessionSparkApplicationStageAttemptResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationStageAttemptResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationStageAttemptResponse>(() => new AccessSessionSparkApplicationStageAttemptResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationStageAttemptResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[22]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptResponse(AccessSessionSparkApplicationStageAttemptResponse other) : this() {
+      stageData_ = other.stageData_ != null ? other.stageData_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageAttemptResponse Clone() {
+      return new AccessSessionSparkApplicationStageAttemptResponse(this);
+    }
+
+    /// <summary>Field number for the "stage_data" field.</summary>
+    public const int StageDataFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.StageData stageData_;
+    /// <summary>
+    /// Output only. Data corresponding to a stage.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.StageData StageData {
+      get { return stageData_; }
+      set {
+        stageData_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationStageAttemptResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationStageAttemptResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(StageData, other.StageData)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (stageData_ != null) hash ^= StageData.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (stageData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StageData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (stageData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StageData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (stageData_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(StageData);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationStageAttemptResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.stageData_ != null) {
+        if (stageData_ == null) {
+          StageData = new global::Google.Cloud.Dataproc.V1.StageData();
+        }
+        StageData.MergeFrom(other.StageData);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (stageData_ == null) {
+              StageData = new global::Google.Cloud.Dataproc.V1.StageData();
+            }
+            input.ReadMessage(StageData);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (stageData_ == null) {
+              StageData = new global::Google.Cloud.Dataproc.V1.StageData();
+            }
+            input.ReadMessage(StageData);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get tasks for a stage of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStageAttemptTasksRequest : pb::IMessage<SearchSessionSparkApplicationStageAttemptTasksRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksRequest>(() => new SearchSessionSparkApplicationStageAttemptTasksRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[23]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksRequest(SearchSessionSparkApplicationStageAttemptTasksRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      stageAttemptId_ = other.stageAttemptId_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksRequest Clone() {
+      return new SearchSessionSparkApplicationStageAttemptTasksRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "stage_attempt_id" field.</summary>
+    public const int StageAttemptIdFieldNumber = 4;
+    private int stageAttemptId_;
+    /// <summary>
+    /// Required. Stage Attempt ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int StageAttemptId {
+      get { return stageAttemptId_; }
+      set {
+        stageAttemptId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 7;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of tasks to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 1000.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 8;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationStageAttemptTasks` call. Provide this token
+    /// to retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStageAttemptTasksRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStageAttemptTasksRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      if (StageAttemptId != other.StageAttemptId) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (StageAttemptId != 0) hash ^= StageAttemptId.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(56);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(56);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (StageAttemptId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStageAttemptTasksRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      if (other.StageAttemptId != 0) {
+        StageAttemptId = other.StageAttemptId;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 56: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 56: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// List of tasks for a stage of a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationStageAttemptTasksResponse : pb::IMessage<SearchSessionSparkApplicationStageAttemptTasksResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksResponse>(() => new SearchSessionSparkApplicationStageAttemptTasksResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationStageAttemptTasksResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[24]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksResponse(SearchSessionSparkApplicationStageAttemptTasksResponse other) : this() {
+      sparkApplicationStageAttemptTasks_ = other.sparkApplicationStageAttemptTasks_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationStageAttemptTasksResponse Clone() {
+      return new SearchSessionSparkApplicationStageAttemptTasksResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_stage_attempt_tasks" field.</summary>
+    public const int SparkApplicationStageAttemptTasksFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.TaskData> _repeated_sparkApplicationStageAttemptTasks_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.TaskData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.TaskData> sparkApplicationStageAttemptTasks_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.TaskData>();
+    /// <summary>
+    /// Output only. Data corresponding to tasks created by spark.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.TaskData> SparkApplicationStageAttemptTasks {
+      get { return sparkApplicationStageAttemptTasks_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// `page_token` in a subsequent
+    /// `SearchSessionSparkApplicationStageAttemptTasksRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationStageAttemptTasksResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationStageAttemptTasksResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationStageAttemptTasks_.Equals(other.sparkApplicationStageAttemptTasks_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationStageAttemptTasks_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationStageAttemptTasks_.WriteTo(output, _repeated_sparkApplicationStageAttemptTasks_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationStageAttemptTasks_.WriteTo(ref output, _repeated_sparkApplicationStageAttemptTasks_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationStageAttemptTasks_.CalculateSize(_repeated_sparkApplicationStageAttemptTasks_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationStageAttemptTasksResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationStageAttemptTasks_.Add(other.sparkApplicationStageAttemptTasks_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationStageAttemptTasks_.AddEntriesFrom(input, _repeated_sparkApplicationStageAttemptTasks_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationStageAttemptTasks_.AddEntriesFrom(ref input, _repeated_sparkApplicationStageAttemptTasks_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get executors for a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationExecutorsRequest : pb::IMessage<SearchSessionSparkApplicationExecutorsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationExecutorsRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationExecutorsRequest>(() => new SearchSessionSparkApplicationExecutorsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationExecutorsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[25]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsRequest(SearchSessionSparkApplicationExecutorsRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      executorStatus_ = other.executorStatus_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsRequest Clone() {
+      return new SearchSessionSparkApplicationExecutorsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "executor_status" field.</summary>
+    public const int ExecutorStatusFieldNumber = 3;
+    private global::Google.Cloud.Dataproc.V1.ExecutorStatus executorStatus_ = global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified;
+    /// <summary>
+    /// Optional. Filter to select whether active/ dead or all executors should be
+    /// selected.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ExecutorStatus ExecutorStatus {
+      get { return executorStatus_; }
+      set {
+        executorStatus_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 4;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of executors to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 5;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationExecutors` call. Provide this token to
+    /// retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationExecutorsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationExecutorsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (ExecutorStatus != other.ExecutorStatus) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (ExecutorStatus != global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified) hash ^= ExecutorStatus.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutorStatus != global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) ExecutorStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutorStatus != global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) ExecutorStatus);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (ExecutorStatus != global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ExecutorStatus);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationExecutorsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.ExecutorStatus != global::Google.Cloud.Dataproc.V1.ExecutorStatus.Unspecified) {
+        ExecutorStatus = other.ExecutorStatus;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutorStatus = (global::Google.Cloud.Dataproc.V1.ExecutorStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutorStatus = (global::Google.Cloud.Dataproc.V1.ExecutorStatus) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 42: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// List of Executors associated with a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationExecutorsResponse : pb::IMessage<SearchSessionSparkApplicationExecutorsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationExecutorsResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationExecutorsResponse>(() => new SearchSessionSparkApplicationExecutorsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationExecutorsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[26]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsResponse(SearchSessionSparkApplicationExecutorsResponse other) : this() {
+      sparkApplicationExecutors_ = other.sparkApplicationExecutors_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorsResponse Clone() {
+      return new SearchSessionSparkApplicationExecutorsResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_executors" field.</summary>
+    public const int SparkApplicationExecutorsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.ExecutorSummary> _repeated_sparkApplicationExecutors_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.ExecutorSummary.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorSummary> sparkApplicationExecutors_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorSummary>();
+    /// <summary>
+    /// Details about executors used by the application.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorSummary> SparkApplicationExecutors {
+      get { return sparkApplicationExecutors_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// `page_token` in a subsequent
+    /// `SearchSessionSparkApplicationExecutorsRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationExecutorsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationExecutorsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationExecutors_.Equals(other.sparkApplicationExecutors_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationExecutors_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationExecutors_.WriteTo(output, _repeated_sparkApplicationExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationExecutors_.WriteTo(ref output, _repeated_sparkApplicationExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationExecutors_.CalculateSize(_repeated_sparkApplicationExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationExecutorsResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationExecutors_.Add(other.sparkApplicationExecutors_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationExecutors_.AddEntriesFrom(input, _repeated_sparkApplicationExecutors_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationExecutors_.AddEntriesFrom(ref input, _repeated_sparkApplicationExecutors_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get executor summary with respect to a spark stage attempt.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationExecutorStageSummaryRequest : pb::IMessage<SearchSessionSparkApplicationExecutorStageSummaryRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryRequest>(() => new SearchSessionSparkApplicationExecutorStageSummaryRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[27]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryRequest(SearchSessionSparkApplicationExecutorStageSummaryRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      stageAttemptId_ = other.stageAttemptId_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryRequest Clone() {
+      return new SearchSessionSparkApplicationExecutorStageSummaryRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "stage_attempt_id" field.</summary>
+    public const int StageAttemptIdFieldNumber = 4;
+    private int stageAttemptId_;
+    /// <summary>
+    /// Required. Stage Attempt ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int StageAttemptId {
+      get { return stageAttemptId_; }
+      set {
+        stageAttemptId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 5;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of executors to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 6;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationExecutorStageSummary` call. Provide this
+    /// token to retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationExecutorStageSummaryRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationExecutorStageSummaryRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      if (StageAttemptId != other.StageAttemptId) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (StageAttemptId != 0) hash ^= StageAttemptId.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(40);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(40);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (StageAttemptId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(StageAttemptId);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationExecutorStageSummaryRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      if (other.StageAttemptId != 0) {
+        StageAttemptId = other.StageAttemptId;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// List of Executors associated with a Spark Application Stage.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationExecutorStageSummaryResponse : pb::IMessage<SearchSessionSparkApplicationExecutorStageSummaryResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryResponse>(() => new SearchSessionSparkApplicationExecutorStageSummaryResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationExecutorStageSummaryResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[28]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryResponse(SearchSessionSparkApplicationExecutorStageSummaryResponse other) : this() {
+      sparkApplicationStageExecutors_ = other.sparkApplicationStageExecutors_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationExecutorStageSummaryResponse Clone() {
+      return new SearchSessionSparkApplicationExecutorStageSummaryResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_stage_executors" field.</summary>
+    public const int SparkApplicationStageExecutorsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.ExecutorStageSummary> _repeated_sparkApplicationStageExecutors_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.ExecutorStageSummary.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorStageSummary> sparkApplicationStageExecutors_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorStageSummary>();
+    /// <summary>
+    /// Details about executors used by the application stage.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.ExecutorStageSummary> SparkApplicationStageExecutors {
+      get { return sparkApplicationStageExecutors_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    /// results to fetch. To fetch additional results, provide this value as the
+    /// `page_token` in a subsequent
+    /// `SearchSessionSparkApplicationExecutorStageSummaryRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationExecutorStageSummaryResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationExecutorStageSummaryResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationStageExecutors_.Equals(other.sparkApplicationStageExecutors_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationStageExecutors_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationStageExecutors_.WriteTo(output, _repeated_sparkApplicationStageExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationStageExecutors_.WriteTo(ref output, _repeated_sparkApplicationStageExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationStageExecutors_.CalculateSize(_repeated_sparkApplicationStageExecutors_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationExecutorStageSummaryResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationStageExecutors_.Add(other.sparkApplicationStageExecutors_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationStageExecutors_.AddEntriesFrom(input, _repeated_sparkApplicationStageExecutors_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationStageExecutors_.AddEntriesFrom(ref input, _repeated_sparkApplicationStageExecutors_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get all queries for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationSqlQueriesRequest : pb::IMessage<SearchSessionSparkApplicationSqlQueriesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationSqlQueriesRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationSqlQueriesRequest>(() => new SearchSessionSparkApplicationSqlQueriesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationSqlQueriesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[29]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesRequest(SearchSessionSparkApplicationSqlQueriesRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      details_ = other.details_;
+      planDescription_ = other.planDescription_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      operationIds_ = other.operationIds_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesRequest Clone() {
+      return new SearchSessionSparkApplicationSqlQueriesRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "details" field.</summary>
+    public const int DetailsFieldNumber = 3;
+    private bool details_;
+    /// <summary>
+    /// Optional. Lists/ hides details of Spark plan nodes. True is set to list and
+    /// false to hide.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Details {
+      get { return details_; }
+      set {
+        details_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "plan_description" field.</summary>
+    public const int PlanDescriptionFieldNumber = 4;
+    private bool planDescription_;
+    /// <summary>
+    /// Optional. Enables/ disables physical plan description on demand
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool PlanDescription {
+      get { return planDescription_; }
+      set {
+        planDescription_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 5;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of queries to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 6;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationSqlQueries` call. Provide this token to
+    /// retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "operation_ids" field.</summary>
+    public const int OperationIdsFieldNumber = 7;
+    private static readonly pb::FieldCodec<string> _repeated_operationIds_codec
+        = pb::FieldCodec.ForString(58);
+    private readonly pbc::RepeatedField<string> operationIds_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Optional. List of Spark Connect operation IDs to filter by if provided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> OperationIds {
+      get { return operationIds_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationSqlQueriesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationSqlQueriesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (Details != other.Details) return false;
+      if (PlanDescription != other.PlanDescription) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      if(!operationIds_.Equals(other.operationIds_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (Details != false) hash ^= Details.GetHashCode();
+      if (PlanDescription != false) hash ^= PlanDescription.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      hash ^= operationIds_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (Details != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(Details);
+      }
+      if (PlanDescription != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(PlanDescription);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(40);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(PageToken);
+      }
+      operationIds_.WriteTo(output, _repeated_operationIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (Details != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(Details);
+      }
+      if (PlanDescription != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(PlanDescription);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(40);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(PageToken);
+      }
+      operationIds_.WriteTo(ref output, _repeated_operationIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (Details != false) {
+        size += 1 + 1;
+      }
+      if (PlanDescription != false) {
+        size += 1 + 1;
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      size += operationIds_.CalculateSize(_repeated_operationIds_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationSqlQueriesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.Details != false) {
+        Details = other.Details;
+      }
+      if (other.PlanDescription != false) {
+        PlanDescription = other.PlanDescription;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      operationIds_.Add(other.operationIds_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            Details = input.ReadBool();
+            break;
+          }
+          case 32: {
+            PlanDescription = input.ReadBool();
+            break;
+          }
+          case 40: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 58: {
+            operationIds_.AddEntriesFrom(input, _repeated_operationIds_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            Details = input.ReadBool();
+            break;
+          }
+          case 32: {
+            PlanDescription = input.ReadBool();
+            break;
+          }
+          case 40: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 50: {
+            PageToken = input.ReadString();
+            break;
+          }
+          case 58: {
+            operationIds_.AddEntriesFrom(ref input, _repeated_operationIds_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// List of all queries for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationSqlQueriesResponse : pb::IMessage<SearchSessionSparkApplicationSqlQueriesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationSqlQueriesResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationSqlQueriesResponse>(() => new SearchSessionSparkApplicationSqlQueriesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationSqlQueriesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[30]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesResponse(SearchSessionSparkApplicationSqlQueriesResponse other) : this() {
+      sparkApplicationSqlQueries_ = other.sparkApplicationSqlQueries_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationSqlQueriesResponse Clone() {
+      return new SearchSessionSparkApplicationSqlQueriesResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_sql_queries" field.</summary>
+    public const int SparkApplicationSqlQueriesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.SqlExecutionUiData> _repeated_sparkApplicationSqlQueries_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.SqlExecutionUiData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SqlExecutionUiData> sparkApplicationSqlQueries_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SqlExecutionUiData>();
+    /// <summary>
+    /// Output only. SQL Execution Data
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.SqlExecutionUiData> SparkApplicationSqlQueries {
+      get { return sparkApplicationSqlQueries_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    ///  results to fetch. To fetch additional results, provide this value as the
+    ///  `page_token` in a subsequent
+    ///  `SearchSessionSparkApplicationSqlQueriesRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationSqlQueriesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationSqlQueriesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationSqlQueries_.Equals(other.sparkApplicationSqlQueries_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationSqlQueries_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationSqlQueries_.WriteTo(output, _repeated_sparkApplicationSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationSqlQueries_.WriteTo(ref output, _repeated_sparkApplicationSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationSqlQueries_.CalculateSize(_repeated_sparkApplicationSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationSqlQueriesResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationSqlQueries_.Add(other.sparkApplicationSqlQueries_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationSqlQueries_.AddEntriesFrom(input, _repeated_sparkApplicationSqlQueries_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationSqlQueries_.AddEntriesFrom(ref input, _repeated_sparkApplicationSqlQueries_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get a specific query for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationSqlQueryRequest : pb::IMessage<AccessSessionSparkApplicationSqlQueryRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationSqlQueryRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationSqlQueryRequest>(() => new AccessSessionSparkApplicationSqlQueryRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationSqlQueryRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[31]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryRequest(AccessSessionSparkApplicationSqlQueryRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      executionId_ = other.executionId_;
+      details_ = other.details_;
+      planDescription_ = other.planDescription_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryRequest Clone() {
+      return new AccessSessionSparkApplicationSqlQueryRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "execution_id" field.</summary>
+    public const int ExecutionIdFieldNumber = 3;
+    private long executionId_;
+    /// <summary>
+    /// Required. Execution ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long ExecutionId {
+      get { return executionId_; }
+      set {
+        executionId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "details" field.</summary>
+    public const int DetailsFieldNumber = 4;
+    private bool details_;
+    /// <summary>
+    /// Optional. Lists/ hides details of Spark plan nodes. True is set to list and
+    /// false to hide.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Details {
+      get { return details_; }
+      set {
+        details_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "plan_description" field.</summary>
+    public const int PlanDescriptionFieldNumber = 5;
+    private bool planDescription_;
+    /// <summary>
+    /// Optional. Enables/ disables physical plan description on demand
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool PlanDescription {
+      get { return planDescription_; }
+      set {
+        planDescription_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationSqlQueryRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationSqlQueryRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (ExecutionId != other.ExecutionId) return false;
+      if (Details != other.Details) return false;
+      if (PlanDescription != other.PlanDescription) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (ExecutionId != 0L) hash ^= ExecutionId.GetHashCode();
+      if (Details != false) hash ^= Details.GetHashCode();
+      if (PlanDescription != false) hash ^= PlanDescription.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (Details != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Details);
+      }
+      if (PlanDescription != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(PlanDescription);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (Details != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Details);
+      }
+      if (PlanDescription != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(PlanDescription);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (ExecutionId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExecutionId);
+      }
+      if (Details != false) {
+        size += 1 + 1;
+      }
+      if (PlanDescription != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationSqlQueryRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.ExecutionId != 0L) {
+        ExecutionId = other.ExecutionId;
+      }
+      if (other.Details != false) {
+        Details = other.Details;
+      }
+      if (other.PlanDescription != false) {
+        PlanDescription = other.PlanDescription;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            Details = input.ReadBool();
+            break;
+          }
+          case 40: {
+            PlanDescription = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            Details = input.ReadBool();
+            break;
+          }
+          case 40: {
+            PlanDescription = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Details of a query for a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationSqlQueryResponse : pb::IMessage<AccessSessionSparkApplicationSqlQueryResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationSqlQueryResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationSqlQueryResponse>(() => new AccessSessionSparkApplicationSqlQueryResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationSqlQueryResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[32]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryResponse(AccessSessionSparkApplicationSqlQueryResponse other) : this() {
+      executionData_ = other.executionData_ != null ? other.executionData_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlQueryResponse Clone() {
+      return new AccessSessionSparkApplicationSqlQueryResponse(this);
+    }
+
+    /// <summary>Field number for the "execution_data" field.</summary>
+    public const int ExecutionDataFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.SqlExecutionUiData executionData_;
+    /// <summary>
+    /// SQL Execution Data
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.SqlExecutionUiData ExecutionData {
+      get { return executionData_; }
+      set {
+        executionData_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationSqlQueryResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationSqlQueryResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ExecutionData, other.ExecutionData)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (executionData_ != null) hash ^= ExecutionData.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (executionData_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationSqlQueryResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.executionData_ != null) {
+        if (executionData_ == null) {
+          ExecutionData = new global::Google.Cloud.Dataproc.V1.SqlExecutionUiData();
+        }
+        ExecutionData.MergeFrom(other.ExecutionData);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.SqlExecutionUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.SqlExecutionUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request SparkPlanGraph for an execution
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationSqlSparkPlanGraphRequest : pb::IMessage<AccessSessionSparkApplicationSqlSparkPlanGraphRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphRequest>(() => new AccessSessionSparkApplicationSqlSparkPlanGraphRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[33]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphRequest(AccessSessionSparkApplicationSqlSparkPlanGraphRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      executionId_ = other.executionId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphRequest Clone() {
+      return new AccessSessionSparkApplicationSqlSparkPlanGraphRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "execution_id" field.</summary>
+    public const int ExecutionIdFieldNumber = 3;
+    private long executionId_;
+    /// <summary>
+    /// Required. Execution ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long ExecutionId {
+      get { return executionId_; }
+      set {
+        executionId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationSqlSparkPlanGraphRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationSqlSparkPlanGraphRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (ExecutionId != other.ExecutionId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (ExecutionId != 0L) hash ^= ExecutionId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (ExecutionId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationSqlSparkPlanGraphRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.ExecutionId != 0L) {
+        ExecutionId = other.ExecutionId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// SparkPlanGraph for a Spark Application execution limited to maximum 10000
+  /// clusters.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationSqlSparkPlanGraphResponse : pb::IMessage<AccessSessionSparkApplicationSqlSparkPlanGraphResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphResponse>(() => new AccessSessionSparkApplicationSqlSparkPlanGraphResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationSqlSparkPlanGraphResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[34]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphResponse(AccessSessionSparkApplicationSqlSparkPlanGraphResponse other) : this() {
+      sparkPlanGraph_ = other.sparkPlanGraph_ != null ? other.sparkPlanGraph_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationSqlSparkPlanGraphResponse Clone() {
+      return new AccessSessionSparkApplicationSqlSparkPlanGraphResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_plan_graph" field.</summary>
+    public const int SparkPlanGraphFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.SparkPlanGraph sparkPlanGraph_;
+    /// <summary>
+    /// SparkPlanGraph for a Spark Application execution.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.SparkPlanGraph SparkPlanGraph {
+      get { return sparkPlanGraph_; }
+      set {
+        sparkPlanGraph_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationSqlSparkPlanGraphResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationSqlSparkPlanGraphResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(SparkPlanGraph, other.SparkPlanGraph)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (sparkPlanGraph_ != null) hash ^= SparkPlanGraph.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (sparkPlanGraph_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SparkPlanGraph);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (sparkPlanGraph_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SparkPlanGraph);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (sparkPlanGraph_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SparkPlanGraph);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationSqlSparkPlanGraphResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.sparkPlanGraph_ != null) {
+        if (sparkPlanGraph_ == null) {
+          SparkPlanGraph = new global::Google.Cloud.Dataproc.V1.SparkPlanGraph();
+        }
+        SparkPlanGraph.MergeFrom(other.SparkPlanGraph);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (sparkPlanGraph_ == null) {
+              SparkPlanGraph = new global::Google.Cloud.Dataproc.V1.SparkPlanGraph();
+            }
+            input.ReadMessage(SparkPlanGraph);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (sparkPlanGraph_ == null) {
+              SparkPlanGraph = new global::Google.Cloud.Dataproc.V1.SparkPlanGraph();
+            }
+            input.ReadMessage(SparkPlanGraph);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get RDD operation graph for a Spark Application Stage
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationStageRddOperationGraphRequest : pb::IMessage<AccessSessionSparkApplicationStageRddOperationGraphRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphRequest>(() => new AccessSessionSparkApplicationStageRddOperationGraphRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[35]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphRequest(AccessSessionSparkApplicationStageRddOperationGraphRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphRequest Clone() {
+      return new AccessSessionSparkApplicationStageRddOperationGraphRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationStageRddOperationGraphRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationStageRddOperationGraphRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationStageRddOperationGraphRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RDD operation graph for a Spark Application Stage limited to maximum 10000
+  /// clusters.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationStageRddOperationGraphResponse : pb::IMessage<AccessSessionSparkApplicationStageRddOperationGraphResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphResponse>(() => new AccessSessionSparkApplicationStageRddOperationGraphResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationStageRddOperationGraphResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[36]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphResponse(AccessSessionSparkApplicationStageRddOperationGraphResponse other) : this() {
+      rddOperationGraph_ = other.rddOperationGraph_ != null ? other.rddOperationGraph_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationStageRddOperationGraphResponse Clone() {
+      return new AccessSessionSparkApplicationStageRddOperationGraphResponse(this);
+    }
+
+    /// <summary>Field number for the "rdd_operation_graph" field.</summary>
+    public const int RddOperationGraphFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.RddOperationGraph rddOperationGraph_;
+    /// <summary>
+    /// RDD operation graph for a Spark Application Stage.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.RddOperationGraph RddOperationGraph {
+      get { return rddOperationGraph_; }
+      set {
+        rddOperationGraph_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationStageRddOperationGraphResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationStageRddOperationGraphResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(RddOperationGraph, other.RddOperationGraph)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (rddOperationGraph_ != null) hash ^= RddOperationGraph.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (rddOperationGraph_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(RddOperationGraph);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (rddOperationGraph_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(RddOperationGraph);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (rddOperationGraph_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RddOperationGraph);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationStageRddOperationGraphResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.rddOperationGraph_ != null) {
+        if (rddOperationGraph_ == null) {
+          RddOperationGraph = new global::Google.Cloud.Dataproc.V1.RddOperationGraph();
+        }
+        RddOperationGraph.MergeFrom(other.RddOperationGraph);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (rddOperationGraph_ == null) {
+              RddOperationGraph = new global::Google.Cloud.Dataproc.V1.RddOperationGraph();
+            }
+            input.ReadMessage(RddOperationGraph);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (rddOperationGraph_ == null) {
+              RddOperationGraph = new global::Google.Cloud.Dataproc.V1.RddOperationGraph();
+            }
+            input.ReadMessage(RddOperationGraph);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get environment details of a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationEnvironmentInfoRequest : pb::IMessage<AccessSessionSparkApplicationEnvironmentInfoRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoRequest>(() => new AccessSessionSparkApplicationEnvironmentInfoRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[37]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoRequest(AccessSessionSparkApplicationEnvironmentInfoRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoRequest Clone() {
+      return new AccessSessionSparkApplicationEnvironmentInfoRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationEnvironmentInfoRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationEnvironmentInfoRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationEnvironmentInfoRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Environment details of a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationEnvironmentInfoResponse : pb::IMessage<AccessSessionSparkApplicationEnvironmentInfoResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoResponse>(() => new AccessSessionSparkApplicationEnvironmentInfoResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationEnvironmentInfoResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[38]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoResponse(AccessSessionSparkApplicationEnvironmentInfoResponse other) : this() {
+      applicationEnvironmentInfo_ = other.applicationEnvironmentInfo_ != null ? other.applicationEnvironmentInfo_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationEnvironmentInfoResponse Clone() {
+      return new AccessSessionSparkApplicationEnvironmentInfoResponse(this);
+    }
+
+    /// <summary>Field number for the "application_environment_info" field.</summary>
+    public const int ApplicationEnvironmentInfoFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.ApplicationEnvironmentInfo applicationEnvironmentInfo_;
+    /// <summary>
+    /// Details about the Environment that the application is running in.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ApplicationEnvironmentInfo ApplicationEnvironmentInfo {
+      get { return applicationEnvironmentInfo_; }
+      set {
+        applicationEnvironmentInfo_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationEnvironmentInfoResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationEnvironmentInfoResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ApplicationEnvironmentInfo, other.ApplicationEnvironmentInfo)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (applicationEnvironmentInfo_ != null) hash ^= ApplicationEnvironmentInfo.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (applicationEnvironmentInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ApplicationEnvironmentInfo);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (applicationEnvironmentInfo_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ApplicationEnvironmentInfo);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (applicationEnvironmentInfo_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ApplicationEnvironmentInfo);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationEnvironmentInfoResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.applicationEnvironmentInfo_ != null) {
+        if (applicationEnvironmentInfo_ == null) {
+          ApplicationEnvironmentInfo = new global::Google.Cloud.Dataproc.V1.ApplicationEnvironmentInfo();
+        }
+        ApplicationEnvironmentInfo.MergeFrom(other.ApplicationEnvironmentInfo);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (applicationEnvironmentInfo_ == null) {
+              ApplicationEnvironmentInfo = new global::Google.Cloud.Dataproc.V1.ApplicationEnvironmentInfo();
+            }
+            input.ReadMessage(ApplicationEnvironmentInfo);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (applicationEnvironmentInfo_ == null) {
+              ApplicationEnvironmentInfo = new global::Google.Cloud.Dataproc.V1.ApplicationEnvironmentInfo();
+            }
+            input.ReadMessage(ApplicationEnvironmentInfo);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get summary of a Spark Application Jobs.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationJobsRequest : pb::IMessage<SummarizeSessionSparkApplicationJobsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationJobsRequest> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationJobsRequest>(() => new SummarizeSessionSparkApplicationJobsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationJobsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[39]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsRequest(SummarizeSessionSparkApplicationJobsRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      jobIds_ = other.jobIds_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsRequest Clone() {
+      return new SummarizeSessionSparkApplicationJobsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "job_ids" field.</summary>
+    public const int JobIdsFieldNumber = 3;
+    private static readonly pb::FieldCodec<long> _repeated_jobIds_codec
+        = pb::FieldCodec.ForInt64(26);
+    private readonly pbc::RepeatedField<long> jobIds_ = new pbc::RepeatedField<long>();
+    /// <summary>
+    /// Optional. List of Job IDs to filter by if provided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<long> JobIds {
+      get { return jobIds_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationJobsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationJobsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if(!jobIds_.Equals(other.jobIds_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      hash ^= jobIds_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      jobIds_.WriteTo(output, _repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      jobIds_.WriteTo(ref output, _repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      size += jobIds_.CalculateSize(_repeated_jobIds_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationJobsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      jobIds_.Add(other.jobIds_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            jobIds_.AddEntriesFrom(input, _repeated_jobIds_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            jobIds_.AddEntriesFrom(ref input, _repeated_jobIds_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Summary of a Spark Application jobs.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationJobsResponse : pb::IMessage<SummarizeSessionSparkApplicationJobsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationJobsResponse> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationJobsResponse>(() => new SummarizeSessionSparkApplicationJobsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationJobsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[40]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsResponse(SummarizeSessionSparkApplicationJobsResponse other) : this() {
+      jobsSummary_ = other.jobsSummary_ != null ? other.jobsSummary_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationJobsResponse Clone() {
+      return new SummarizeSessionSparkApplicationJobsResponse(this);
+    }
+
+    /// <summary>Field number for the "jobs_summary" field.</summary>
+    public const int JobsSummaryFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.JobsSummary jobsSummary_;
+    /// <summary>
+    /// Summary of a Spark Application Jobs
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.JobsSummary JobsSummary {
+      get { return jobsSummary_; }
+      set {
+        jobsSummary_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationJobsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationJobsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(JobsSummary, other.JobsSummary)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (jobsSummary_ != null) hash ^= JobsSummary.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (jobsSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(JobsSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (jobsSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(JobsSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (jobsSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(JobsSummary);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationJobsResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.jobsSummary_ != null) {
+        if (jobsSummary_ == null) {
+          JobsSummary = new global::Google.Cloud.Dataproc.V1.JobsSummary();
+        }
+        JobsSummary.MergeFrom(other.JobsSummary);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (jobsSummary_ == null) {
+              JobsSummary = new global::Google.Cloud.Dataproc.V1.JobsSummary();
+            }
+            input.ReadMessage(JobsSummary);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (jobsSummary_ == null) {
+              JobsSummary = new global::Google.Cloud.Dataproc.V1.JobsSummary();
+            }
+            input.ReadMessage(JobsSummary);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get summary of a Spark Application Stages.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationStagesRequest : pb::IMessage<SummarizeSessionSparkApplicationStagesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationStagesRequest> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationStagesRequest>(() => new SummarizeSessionSparkApplicationStagesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationStagesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[41]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesRequest(SummarizeSessionSparkApplicationStagesRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageIds_ = other.stageIds_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesRequest Clone() {
+      return new SummarizeSessionSparkApplicationStagesRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_ids" field.</summary>
+    public const int StageIdsFieldNumber = 3;
+    private static readonly pb::FieldCodec<long> _repeated_stageIds_codec
+        = pb::FieldCodec.ForInt64(26);
+    private readonly pbc::RepeatedField<long> stageIds_ = new pbc::RepeatedField<long>();
+    /// <summary>
+    /// Optional. List of Stage IDs to filter by if provided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<long> StageIds {
+      get { return stageIds_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationStagesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationStagesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if(!stageIds_.Equals(other.stageIds_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      hash ^= stageIds_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      stageIds_.WriteTo(output, _repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      stageIds_.WriteTo(ref output, _repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      size += stageIds_.CalculateSize(_repeated_stageIds_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationStagesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      stageIds_.Add(other.stageIds_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            stageIds_.AddEntriesFrom(input, _repeated_stageIds_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 26:
+          case 24: {
+            stageIds_.AddEntriesFrom(ref input, _repeated_stageIds_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Summary of a Spark Application stages.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationStagesResponse : pb::IMessage<SummarizeSessionSparkApplicationStagesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationStagesResponse> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationStagesResponse>(() => new SummarizeSessionSparkApplicationStagesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationStagesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[42]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesResponse(SummarizeSessionSparkApplicationStagesResponse other) : this() {
+      stagesSummary_ = other.stagesSummary_ != null ? other.stagesSummary_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStagesResponse Clone() {
+      return new SummarizeSessionSparkApplicationStagesResponse(this);
+    }
+
+    /// <summary>Field number for the "stages_summary" field.</summary>
+    public const int StagesSummaryFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.StagesSummary stagesSummary_;
+    /// <summary>
+    /// Summary of a Spark Application Stages
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.StagesSummary StagesSummary {
+      get { return stagesSummary_; }
+      set {
+        stagesSummary_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationStagesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationStagesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(StagesSummary, other.StagesSummary)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (stagesSummary_ != null) hash ^= StagesSummary.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (stagesSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StagesSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (stagesSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StagesSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (stagesSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(StagesSummary);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationStagesResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.stagesSummary_ != null) {
+        if (stagesSummary_ == null) {
+          StagesSummary = new global::Google.Cloud.Dataproc.V1.StagesSummary();
+        }
+        StagesSummary.MergeFrom(other.StagesSummary);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (stagesSummary_ == null) {
+              StagesSummary = new global::Google.Cloud.Dataproc.V1.StagesSummary();
+            }
+            input.ReadMessage(StagesSummary);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (stagesSummary_ == null) {
+              StagesSummary = new global::Google.Cloud.Dataproc.V1.StagesSummary();
+            }
+            input.ReadMessage(StagesSummary);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get summary of tasks for a Spark Application Stage Attempt.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationStageAttemptTasksRequest : pb::IMessage<SummarizeSessionSparkApplicationStageAttemptTasksRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksRequest> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksRequest>(() => new SummarizeSessionSparkApplicationStageAttemptTasksRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[43]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksRequest(SummarizeSessionSparkApplicationStageAttemptTasksRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      stageId_ = other.stageId_;
+      stageAttemptId_ = other.stageAttemptId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksRequest Clone() {
+      return new SummarizeSessionSparkApplicationStageAttemptTasksRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "stage_id" field.</summary>
+    public const int StageIdFieldNumber = 3;
+    private long stageId_;
+    /// <summary>
+    /// Required. Stage ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long StageId {
+      get { return stageId_; }
+      set {
+        stageId_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "stage_attempt_id" field.</summary>
+    public const int StageAttemptIdFieldNumber = 4;
+    private int stageAttemptId_;
+    /// <summary>
+    /// Required. Stage Attempt ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int StageAttemptId {
+      get { return stageAttemptId_; }
+      set {
+        stageAttemptId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationStageAttemptTasksRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationStageAttemptTasksRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (StageId != other.StageId) return false;
+      if (StageAttemptId != other.StageAttemptId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (StageId != 0L) hash ^= StageId.GetHashCode();
+      if (StageAttemptId != 0) hash ^= StageAttemptId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (StageId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(StageId);
+      }
+      if (StageAttemptId != 0) {
+        output.WriteRawTag(32);
+        output.WriteInt32(StageAttemptId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (StageId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StageId);
+      }
+      if (StageAttemptId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(StageAttemptId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationStageAttemptTasksRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.StageId != 0L) {
+        StageId = other.StageId;
+      }
+      if (other.StageAttemptId != 0) {
+        StageAttemptId = other.StageAttemptId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            StageId = input.ReadInt64();
+            break;
+          }
+          case 32: {
+            StageAttemptId = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Summary of tasks for a Spark Application stage attempt.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationStageAttemptTasksResponse : pb::IMessage<SummarizeSessionSparkApplicationStageAttemptTasksResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksResponse> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksResponse>(() => new SummarizeSessionSparkApplicationStageAttemptTasksResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationStageAttemptTasksResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[44]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksResponse(SummarizeSessionSparkApplicationStageAttemptTasksResponse other) : this() {
+      stageAttemptTasksSummary_ = other.stageAttemptTasksSummary_ != null ? other.stageAttemptTasksSummary_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationStageAttemptTasksResponse Clone() {
+      return new SummarizeSessionSparkApplicationStageAttemptTasksResponse(this);
+    }
+
+    /// <summary>Field number for the "stage_attempt_tasks_summary" field.</summary>
+    public const int StageAttemptTasksSummaryFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.StageAttemptTasksSummary stageAttemptTasksSummary_;
+    /// <summary>
+    /// Summary of tasks for a Spark Application Stage Attempt
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.StageAttemptTasksSummary StageAttemptTasksSummary {
+      get { return stageAttemptTasksSummary_; }
+      set {
+        stageAttemptTasksSummary_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationStageAttemptTasksResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationStageAttemptTasksResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(StageAttemptTasksSummary, other.StageAttemptTasksSummary)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (stageAttemptTasksSummary_ != null) hash ^= StageAttemptTasksSummary.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (stageAttemptTasksSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StageAttemptTasksSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (stageAttemptTasksSummary_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(StageAttemptTasksSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (stageAttemptTasksSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(StageAttemptTasksSummary);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationStageAttemptTasksResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.stageAttemptTasksSummary_ != null) {
+        if (stageAttemptTasksSummary_ == null) {
+          StageAttemptTasksSummary = new global::Google.Cloud.Dataproc.V1.StageAttemptTasksSummary();
+        }
+        StageAttemptTasksSummary.MergeFrom(other.StageAttemptTasksSummary);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (stageAttemptTasksSummary_ == null) {
+              StageAttemptTasksSummary = new global::Google.Cloud.Dataproc.V1.StageAttemptTasksSummary();
+            }
+            input.ReadMessage(StageAttemptTasksSummary);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (stageAttemptTasksSummary_ == null) {
+              StageAttemptTasksSummary = new global::Google.Cloud.Dataproc.V1.StageAttemptTasksSummary();
+            }
+            input.ReadMessage(StageAttemptTasksSummary);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get consolidated summary of executors for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationExecutorsRequest : pb::IMessage<SummarizeSessionSparkApplicationExecutorsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationExecutorsRequest> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationExecutorsRequest>(() => new SummarizeSessionSparkApplicationExecutorsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationExecutorsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[45]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsRequest(SummarizeSessionSparkApplicationExecutorsRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsRequest Clone() {
+      return new SummarizeSessionSparkApplicationExecutorsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationExecutorsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationExecutorsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationExecutorsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Consolidated summary of executors for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SummarizeSessionSparkApplicationExecutorsResponse : pb::IMessage<SummarizeSessionSparkApplicationExecutorsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SummarizeSessionSparkApplicationExecutorsResponse> _parser = new pb::MessageParser<SummarizeSessionSparkApplicationExecutorsResponse>(() => new SummarizeSessionSparkApplicationExecutorsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SummarizeSessionSparkApplicationExecutorsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[46]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsResponse(SummarizeSessionSparkApplicationExecutorsResponse other) : this() {
+      applicationId_ = other.applicationId_;
+      activeExecutorSummary_ = other.activeExecutorSummary_ != null ? other.activeExecutorSummary_.Clone() : null;
+      deadExecutorSummary_ = other.deadExecutorSummary_ != null ? other.deadExecutorSummary_.Clone() : null;
+      totalExecutorSummary_ = other.totalExecutorSummary_ != null ? other.totalExecutorSummary_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SummarizeSessionSparkApplicationExecutorsResponse Clone() {
+      return new SummarizeSessionSparkApplicationExecutorsResponse(this);
+    }
+
+    /// <summary>Field number for the "application_id" field.</summary>
+    public const int ApplicationIdFieldNumber = 1;
+    private string applicationId_ = "";
+    /// <summary>
+    /// Spark Application Id
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ApplicationId {
+      get { return applicationId_; }
+      set {
+        applicationId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "active_executor_summary" field.</summary>
+    public const int ActiveExecutorSummaryFieldNumber = 2;
+    private global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary activeExecutorSummary_;
+    /// <summary>
+    /// Consolidated summary for active executors.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary ActiveExecutorSummary {
+      get { return activeExecutorSummary_; }
+      set {
+        activeExecutorSummary_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "dead_executor_summary" field.</summary>
+    public const int DeadExecutorSummaryFieldNumber = 3;
+    private global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary deadExecutorSummary_;
+    /// <summary>
+    /// Consolidated summary for dead executors.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary DeadExecutorSummary {
+      get { return deadExecutorSummary_; }
+      set {
+        deadExecutorSummary_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "total_executor_summary" field.</summary>
+    public const int TotalExecutorSummaryFieldNumber = 4;
+    private global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary totalExecutorSummary_;
+    /// <summary>
+    /// Overall consolidated summary for all executors.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary TotalExecutorSummary {
+      get { return totalExecutorSummary_; }
+      set {
+        totalExecutorSummary_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SummarizeSessionSparkApplicationExecutorsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SummarizeSessionSparkApplicationExecutorsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ApplicationId != other.ApplicationId) return false;
+      if (!object.Equals(ActiveExecutorSummary, other.ActiveExecutorSummary)) return false;
+      if (!object.Equals(DeadExecutorSummary, other.DeadExecutorSummary)) return false;
+      if (!object.Equals(TotalExecutorSummary, other.TotalExecutorSummary)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ApplicationId.Length != 0) hash ^= ApplicationId.GetHashCode();
+      if (activeExecutorSummary_ != null) hash ^= ActiveExecutorSummary.GetHashCode();
+      if (deadExecutorSummary_ != null) hash ^= DeadExecutorSummary.GetHashCode();
+      if (totalExecutorSummary_ != null) hash ^= TotalExecutorSummary.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ApplicationId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ApplicationId);
+      }
+      if (activeExecutorSummary_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ActiveExecutorSummary);
+      }
+      if (deadExecutorSummary_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(DeadExecutorSummary);
+      }
+      if (totalExecutorSummary_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(TotalExecutorSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ApplicationId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ApplicationId);
+      }
+      if (activeExecutorSummary_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ActiveExecutorSummary);
+      }
+      if (deadExecutorSummary_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(DeadExecutorSummary);
+      }
+      if (totalExecutorSummary_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(TotalExecutorSummary);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ApplicationId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ApplicationId);
+      }
+      if (activeExecutorSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ActiveExecutorSummary);
+      }
+      if (deadExecutorSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(DeadExecutorSummary);
+      }
+      if (totalExecutorSummary_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(TotalExecutorSummary);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SummarizeSessionSparkApplicationExecutorsResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ApplicationId.Length != 0) {
+        ApplicationId = other.ApplicationId;
+      }
+      if (other.activeExecutorSummary_ != null) {
+        if (activeExecutorSummary_ == null) {
+          ActiveExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+        }
+        ActiveExecutorSummary.MergeFrom(other.ActiveExecutorSummary);
+      }
+      if (other.deadExecutorSummary_ != null) {
+        if (deadExecutorSummary_ == null) {
+          DeadExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+        }
+        DeadExecutorSummary.MergeFrom(other.DeadExecutorSummary);
+      }
+      if (other.totalExecutorSummary_ != null) {
+        if (totalExecutorSummary_ == null) {
+          TotalExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+        }
+        TotalExecutorSummary.MergeFrom(other.TotalExecutorSummary);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ApplicationId = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (activeExecutorSummary_ == null) {
+              ActiveExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(ActiveExecutorSummary);
+            break;
+          }
+          case 26: {
+            if (deadExecutorSummary_ == null) {
+              DeadExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(DeadExecutorSummary);
+            break;
+          }
+          case 34: {
+            if (totalExecutorSummary_ == null) {
+              TotalExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(TotalExecutorSummary);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ApplicationId = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (activeExecutorSummary_ == null) {
+              ActiveExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(ActiveExecutorSummary);
+            break;
+          }
+          case 26: {
+            if (deadExecutorSummary_ == null) {
+              DeadExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(DeadExecutorSummary);
+            break;
+          }
+          case 34: {
+            if (totalExecutorSummary_ == null) {
+              TotalExecutorSummary = new global::Google.Cloud.Dataproc.V1.ConsolidatedExecutorSummary();
+            }
+            input.ReadMessage(TotalExecutorSummary);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get all Native queries for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationNativeSqlQueriesRequest : pb::IMessage<SearchSessionSparkApplicationNativeSqlQueriesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesRequest> _parser = new pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesRequest>(() => new SearchSessionSparkApplicationNativeSqlQueriesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[47]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesRequest(SearchSessionSparkApplicationNativeSqlQueriesRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesRequest Clone() {
+      return new SearchSessionSparkApplicationNativeSqlQueriesRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 3;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. Maximum number of queries to return in each response.
+    /// The service may return fewer than this.
+    /// The default page size is 10; the maximum page size is 100.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 4;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. A page token received from a previous
+    /// `SearchSessionSparkApplicationNativeSqlQueries` call. Provide this token to
+    /// retrieve the subsequent page.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationNativeSqlQueriesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationNativeSqlQueriesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationNativeSqlQueriesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// List of all Native queries for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SearchSessionSparkApplicationNativeSqlQueriesResponse : pb::IMessage<SearchSessionSparkApplicationNativeSqlQueriesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesResponse> _parser = new pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesResponse>(() => new SearchSessionSparkApplicationNativeSqlQueriesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SearchSessionSparkApplicationNativeSqlQueriesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[48]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesResponse(SearchSessionSparkApplicationNativeSqlQueriesResponse other) : this() {
+      sparkApplicationNativeSqlQueries_ = other.sparkApplicationNativeSqlQueries_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SearchSessionSparkApplicationNativeSqlQueriesResponse Clone() {
+      return new SearchSessionSparkApplicationNativeSqlQueriesResponse(this);
+    }
+
+    /// <summary>Field number for the "spark_application_native_sql_queries" field.</summary>
+    public const int SparkApplicationNativeSqlQueriesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData> _repeated_sparkApplicationNativeSqlQueries_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData> sparkApplicationNativeSqlQueries_ = new pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData>();
+    /// <summary>
+    /// Output only. Native SQL Execution Data
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData> SparkApplicationNativeSqlQueries {
+      get { return sparkApplicationNativeSqlQueries_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// This token is included in the response if there are more
+    ///  results to fetch. To fetch additional results, provide this value as the
+    ///  `page_token` in a subsequent
+    ///  `SearchSessionSparkApplicationNativeSqlQueriesRequest`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SearchSessionSparkApplicationNativeSqlQueriesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SearchSessionSparkApplicationNativeSqlQueriesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!sparkApplicationNativeSqlQueries_.Equals(other.sparkApplicationNativeSqlQueries_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= sparkApplicationNativeSqlQueries_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      sparkApplicationNativeSqlQueries_.WriteTo(output, _repeated_sparkApplicationNativeSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      sparkApplicationNativeSqlQueries_.WriteTo(ref output, _repeated_sparkApplicationNativeSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += sparkApplicationNativeSqlQueries_.CalculateSize(_repeated_sparkApplicationNativeSqlQueries_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SearchSessionSparkApplicationNativeSqlQueriesResponse other) {
+      if (other == null) {
+        return;
+      }
+      sparkApplicationNativeSqlQueries_.Add(other.sparkApplicationNativeSqlQueries_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            sparkApplicationNativeSqlQueries_.AddEntriesFrom(input, _repeated_sparkApplicationNativeSqlQueries_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            sparkApplicationNativeSqlQueries_.AddEntriesFrom(ref input, _repeated_sparkApplicationNativeSqlQueries_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get a specific native query for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationNativeSqlQueryRequest : pb::IMessage<AccessSessionSparkApplicationNativeSqlQueryRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryRequest>(() => new AccessSessionSparkApplicationNativeSqlQueryRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[49]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryRequest(AccessSessionSparkApplicationNativeSqlQueryRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      executionId_ = other.executionId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryRequest Clone() {
+      return new AccessSessionSparkApplicationNativeSqlQueryRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "execution_id" field.</summary>
+    public const int ExecutionIdFieldNumber = 3;
+    private long executionId_;
+    /// <summary>
+    /// Required. Execution ID
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long ExecutionId {
+      get { return executionId_; }
+      set {
+        executionId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationNativeSqlQueryRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationNativeSqlQueryRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      if (ExecutionId != other.ExecutionId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (ExecutionId != 0L) hash ^= ExecutionId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (ExecutionId != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (ExecutionId != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExecutionId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationNativeSqlQueryRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.ExecutionId != 0L) {
+        ExecutionId = other.ExecutionId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExecutionId = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Details of a native query for a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationNativeSqlQueryResponse : pb::IMessage<AccessSessionSparkApplicationNativeSqlQueryResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryResponse>(() => new AccessSessionSparkApplicationNativeSqlQueryResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationNativeSqlQueryResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[50]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryResponse(AccessSessionSparkApplicationNativeSqlQueryResponse other) : this() {
+      executionData_ = other.executionData_ != null ? other.executionData_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeSqlQueryResponse Clone() {
+      return new AccessSessionSparkApplicationNativeSqlQueryResponse(this);
+    }
+
+    /// <summary>Field number for the "execution_data" field.</summary>
+    public const int ExecutionDataFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData executionData_;
+    /// <summary>
+    /// Native SQL Execution Data
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData ExecutionData {
+      get { return executionData_; }
+      set {
+        executionData_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationNativeSqlQueryResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationNativeSqlQueryResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ExecutionData, other.ExecutionData)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (executionData_ != null) hash ^= ExecutionData.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (executionData_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationNativeSqlQueryResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.executionData_ != null) {
+        if (executionData_ == null) {
+          ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData();
+        }
+        ExecutionData.MergeFrom(other.ExecutionData);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeSqlExecutionUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to get a specific native build information for a Spark Application.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationNativeBuildInfoRequest : pb::IMessage<AccessSessionSparkApplicationNativeBuildInfoRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoRequest> _parser = new pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoRequest>(() => new AccessSessionSparkApplicationNativeBuildInfoRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[51]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoRequest(AccessSessionSparkApplicationNativeBuildInfoRequest other) : this() {
+      name_ = other.name_;
+      parent_ = other.parent_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoRequest Clone() {
+      return new AccessSessionSparkApplicationNativeBuildInfoRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The fully qualified name of the spark application to retrieve
+    /// in the format
+    /// "projects/PROJECT_ID/locations/DATAPROC_REGION/sessions/SESSION_ID/sparkApplications/APPLICATION_ID"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 2;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Parent (Session) resource reference.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationNativeBuildInfoRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationNativeBuildInfoRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (Parent != other.Parent) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationNativeBuildInfoRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Details of a native build info for a Spark Application
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AccessSessionSparkApplicationNativeBuildInfoResponse : pb::IMessage<AccessSessionSparkApplicationNativeBuildInfoResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoResponse> _parser = new pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoResponse>(() => new AccessSessionSparkApplicationNativeBuildInfoResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AccessSessionSparkApplicationNativeBuildInfoResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.SessionsReflection.Descriptor.MessageTypes[52]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoResponse(AccessSessionSparkApplicationNativeBuildInfoResponse other) : this() {
+      executionData_ = other.executionData_ != null ? other.executionData_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AccessSessionSparkApplicationNativeBuildInfoResponse Clone() {
+      return new AccessSessionSparkApplicationNativeBuildInfoResponse(this);
+    }
+
+    /// <summary>Field number for the "execution_data" field.</summary>
+    public const int ExecutionDataFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.NativeBuildInfoUiData executionData_;
+    /// <summary>
+    /// Native Build Info Data
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.NativeBuildInfoUiData ExecutionData {
+      get { return executionData_; }
+      set {
+        executionData_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AccessSessionSparkApplicationNativeBuildInfoResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AccessSessionSparkApplicationNativeBuildInfoResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ExecutionData, other.ExecutionData)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (executionData_ != null) hash ^= ExecutionData.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (executionData_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (executionData_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExecutionData);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AccessSessionSparkApplicationNativeBuildInfoResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.executionData_ != null) {
+        if (executionData_ == null) {
+          ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeBuildInfoUiData();
+        }
+        ExecutionData.MergeFrom(other.ExecutionData);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeBuildInfoUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (executionData_ == null) {
+              ExecutionData = new global::Google.Cloud.Dataproc.V1.NativeBuildInfoUiData();
+            }
+            input.ReadMessage(ExecutionData);
+            break;
+          }
         }
       }
     }
