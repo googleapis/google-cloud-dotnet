@@ -107,9 +107,49 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.RunBuildTriggerRequest> __Marshaller_google_devtools_cloudbuild_v1_RunBuildTriggerRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.RunBuildTriggerRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.WebhookRequest> __Marshaller_google_devtools_cloudbuild_v1_WebhookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.WebhookRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest> __Marshaller_google_devtools_cloudbuild_v1_RegionalWebhookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest> __Marshaller_google_devtools_cloudbuild_v1_ReceiveTriggerWebhookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse> __Marshaller_google_devtools_cloudbuild_v1_ReceiveTriggerWebhookResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_CreateBitbucketServerConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_UpdateBitbucketServerConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_GetBitbucketServerConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> __Marshaller_google_devtools_cloudbuild_v1_BitbucketServerConfig = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest> __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerConfigsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse> __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerConfigsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_DeleteBitbucketServerConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest> __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerRepositoriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse> __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerRepositoriesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest> __Marshaller_google_devtools_cloudbuild_v1_RemoveBitbucketServerConnectedRepositoryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest> __Marshaller_google_devtools_cloudbuild_v1_BatchCreateBitbucketServerConnectedRepositoriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_CreateGitHubEnterpriseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_UpdateGitHubEnterpriseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_GetGitHubEnterpriseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> __Marshaller_google_devtools_cloudbuild_v1_GitHubEnterpriseConfig = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest> __Marshaller_google_devtools_cloudbuild_v1_ListGithubEnterpriseConfigsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse> __Marshaller_google_devtools_cloudbuild_v1_ListGithubEnterpriseConfigsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest> __Marshaller_google_devtools_cloudbuild_v1_DeleteGitHubEnterpriseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest> __Marshaller_google_devtools_cloudbuild_v1_CreateWorkerPoolRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -226,12 +266,140 @@ namespace Google.Cloud.CloudBuild.V1 {
         __Marshaller_google_longrunning_Operation);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_ReceiveGitHubDotComWebhook = new grpc::Method<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ReceiveGitHubDotComWebhook",
+        __Marshaller_google_devtools_cloudbuild_v1_WebhookRequest,
+        __Marshaller_google_protobuf_Empty);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_ReceiveRegionalWebhook = new grpc::Method<global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ReceiveRegionalWebhook",
+        __Marshaller_google_devtools_cloudbuild_v1_RegionalWebhookRequest,
+        __Marshaller_google_protobuf_Empty);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_ReceiveWebhook = new grpc::Method<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ReceiveWebhook",
+        __Marshaller_google_devtools_cloudbuild_v1_WebhookRequest,
+        __Marshaller_google_protobuf_Empty);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest, global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse> __Method_ReceiveTriggerWebhook = new grpc::Method<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest, global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
         "ReceiveTriggerWebhook",
         __Marshaller_google_devtools_cloudbuild_v1_ReceiveTriggerWebhookRequest,
         __Marshaller_google_devtools_cloudbuild_v1_ReceiveTriggerWebhookResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest, global::Google.LongRunning.Operation> __Method_CreateBitbucketServerConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateBitbucketServerConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_CreateBitbucketServerConfigRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest, global::Google.LongRunning.Operation> __Method_UpdateBitbucketServerConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateBitbucketServerConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_UpdateBitbucketServerConfigRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest, global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> __Method_GetBitbucketServerConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest, global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetBitbucketServerConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_GetBitbucketServerConfigRequest,
+        __Marshaller_google_devtools_cloudbuild_v1_BitbucketServerConfig);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse> __Method_ListBitbucketServerConfigs = new grpc::Method<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListBitbucketServerConfigs",
+        __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerConfigsRequest,
+        __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerConfigsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest, global::Google.LongRunning.Operation> __Method_DeleteBitbucketServerConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteBitbucketServerConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_DeleteBitbucketServerConfigRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse> __Method_ListBitbucketServerRepositories = new grpc::Method<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListBitbucketServerRepositories",
+        __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerRepositoriesRequest,
+        __Marshaller_google_devtools_cloudbuild_v1_ListBitbucketServerRepositoriesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_RemoveBitbucketServerConnectedRepository = new grpc::Method<global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "RemoveBitbucketServerConnectedRepository",
+        __Marshaller_google_devtools_cloudbuild_v1_RemoveBitbucketServerConnectedRepositoryRequest,
+        __Marshaller_google_protobuf_Empty);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest, global::Google.LongRunning.Operation> __Method_BatchCreateBitbucketServerConnectedRepositories = new grpc::Method<global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "BatchCreateBitbucketServerConnectedRepositories",
+        __Marshaller_google_devtools_cloudbuild_v1_BatchCreateBitbucketServerConnectedRepositoriesRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation> __Method_CreateGitHubEnterpriseConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateGitHubEnterpriseConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_CreateGitHubEnterpriseConfigRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation> __Method_UpdateGitHubEnterpriseConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateGitHubEnterpriseConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_UpdateGitHubEnterpriseConfigRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest, global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> __Method_GetGitHubEnterpriseConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest, global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetGitHubEnterpriseConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_GetGitHubEnterpriseConfigRequest,
+        __Marshaller_google_devtools_cloudbuild_v1_GitHubEnterpriseConfig);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse> __Method_ListGitHubEnterpriseConfigs = new grpc::Method<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListGitHubEnterpriseConfigs",
+        __Marshaller_google_devtools_cloudbuild_v1_ListGithubEnterpriseConfigsRequest,
+        __Marshaller_google_devtools_cloudbuild_v1_ListGithubEnterpriseConfigsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation> __Method_DeleteGitHubEnterpriseConfig = new grpc::Method<global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteGitHubEnterpriseConfig",
+        __Marshaller_google_devtools_cloudbuild_v1_DeleteGitHubEnterpriseConfigRequest,
+        __Marshaller_google_longrunning_Operation);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest, global::Google.LongRunning.Operation> __Method_CreateWorkerPool = new grpc::Method<global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest, global::Google.LongRunning.Operation>(
@@ -297,6 +465,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// This method returns a long-running `Operation`, which includes the build
       /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
       /// `SUCCESS` or `FAILURE`).
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -312,6 +485,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// The `Build` that is returned includes its status (such as `SUCCESS`,
       /// `FAILURE`, or `WORKING`), and timing information.
+      ///
+      /// Note: This method only gets builds in the "global" region when using
+      /// the legacy resource path projects/{project_id}/builds/{id}. For all
+      /// regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -327,6 +506,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// Previously requested builds may still be in-progress, or may have finished
       /// successfully or unsuccessfully.
+      ///
+      /// Note: This method only lists builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -339,6 +523,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Cancels a build in progress.
+      ///
+      /// Note: This method only cancels builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -351,6 +540,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Creates a new build based on the specified build.
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
       ///
       /// This method creates a new build using the original build request, which may
       /// or may not result in an identical build.
@@ -394,6 +588,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// the LRO returned from a CreateBuild call.
       ///
       /// If rejected, the returned LRO will be immediately done.
+      ///
+      /// Note: This method only approves or rejects builds in the "global" region
+      /// when using the legacy resource path
+      /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+      /// regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -406,6 +606,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Creates a new `BuildTrigger`.
+      ///
+      /// Note: This method only creates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -418,6 +623,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Returns information about a `BuildTrigger`.
+      ///
+      /// Note: This method only gets triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -430,6 +640,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Lists existing `BuildTrigger`s.
+      ///
+      /// Note: This method only lists triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -442,6 +657,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only deletes triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -454,6 +674,11 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       /// <summary>
       /// Updates a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only updates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -483,6 +708,44 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
 
       /// <summary>
+      /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveGitHubDotComWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveRegionalWebhook(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ReceiveWebhook is called when the API receives a GitHub webhook.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// ReceiveTriggerWebhook [Experimental] is called when the API receives a
       /// webhook request targeted at a specific trigger.
       /// </summary>
@@ -491,6 +754,177 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse> ReceiveTriggerWebhook(global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Updates an existing `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> UpdateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Retrieve a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> GetBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// List all `BitbucketServerConfigs` for a given project.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse> ListBitbucketServerConfigs(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Delete a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// List all repositories for a given `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse> ListBitbucketServerRepositories(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Remove a Bitbucket Server repository from a given
+      /// BitbucketServerConfig's connected repositories.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Protobuf.WellKnownTypes.Empty> RemoveBitbucketServerConnectedRepository(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Batch connecting Bitbucket Server repositories to Cloud Build.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> BatchCreateBitbucketServerConnectedRepositories(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Create an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Update an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> UpdateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Retrieve a GitHubEnterpriseConfig.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> GetGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// List all GitHubEnterpriseConfigs for a given project.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigs(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Delete an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -602,6 +1036,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// This method returns a long-running `Operation`, which includes the build
       /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
       /// `SUCCESS` or `FAILURE`).
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -619,6 +1058,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// This method returns a long-running `Operation`, which includes the build
       /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
       /// `SUCCESS` or `FAILURE`).
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -634,6 +1078,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// This method returns a long-running `Operation`, which includes the build
       /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
       /// `SUCCESS` or `FAILURE`).
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -651,6 +1100,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// This method returns a long-running `Operation`, which includes the build
       /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
       /// `SUCCESS` or `FAILURE`).
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -665,6 +1119,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// The `Build` that is returned includes its status (such as `SUCCESS`,
       /// `FAILURE`, or `WORKING`), and timing information.
+      ///
+      /// Note: This method only gets builds in the "global" region when using
+      /// the legacy resource path projects/{project_id}/builds/{id}. For all
+      /// regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -681,6 +1141,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// The `Build` that is returned includes its status (such as `SUCCESS`,
       /// `FAILURE`, or `WORKING`), and timing information.
+      ///
+      /// Note: This method only gets builds in the "global" region when using
+      /// the legacy resource path projects/{project_id}/builds/{id}. For all
+      /// regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -695,6 +1161,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// The `Build` that is returned includes its status (such as `SUCCESS`,
       /// `FAILURE`, or `WORKING`), and timing information.
+      ///
+      /// Note: This method only gets builds in the "global" region when using
+      /// the legacy resource path projects/{project_id}/builds/{id}. For all
+      /// regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -711,6 +1183,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// The `Build` that is returned includes its status (such as `SUCCESS`,
       /// `FAILURE`, or `WORKING`), and timing information.
+      ///
+      /// Note: This method only gets builds in the "global" region when using
+      /// the legacy resource path projects/{project_id}/builds/{id}. For all
+      /// regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -725,6 +1203,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// Previously requested builds may still be in-progress, or may have finished
       /// successfully or unsuccessfully.
+      ///
+      /// Note: This method only lists builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -741,6 +1224,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// Previously requested builds may still be in-progress, or may have finished
       /// successfully or unsuccessfully.
+      ///
+      /// Note: This method only lists builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -755,6 +1243,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// Previously requested builds may still be in-progress, or may have finished
       /// successfully or unsuccessfully.
+      ///
+      /// Note: This method only lists builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -771,6 +1264,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       ///
       /// Previously requested builds may still be in-progress, or may have finished
       /// successfully or unsuccessfully.
+      ///
+      /// Note: This method only lists builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -782,6 +1280,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Cancels a build in progress.
+      ///
+      /// Note: This method only cancels builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -795,6 +1298,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Cancels a build in progress.
+      ///
+      /// Note: This method only cancels builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -806,6 +1314,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Cancels a build in progress.
+      ///
+      /// Note: This method only cancels builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -819,6 +1332,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Cancels a build in progress.
+      ///
+      /// Note: This method only cancels builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -830,6 +1348,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new build based on the specified build.
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
       ///
       /// This method creates a new build using the original build request, which may
       /// or may not result in an identical build.
@@ -870,6 +1393,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// <summary>
       /// Creates a new build based on the specified build.
       ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+      ///
       /// This method creates a new build using the original build request, which may
       /// or may not result in an identical build.
       ///
@@ -906,6 +1434,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new build based on the specified build.
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
       ///
       /// This method creates a new build using the original build request, which may
       /// or may not result in an identical build.
@@ -945,6 +1478,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new build based on the specified build.
+      ///
+      /// Note: This method only creates builds in the "global" region when using the
+      /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
       ///
       /// This method creates a new build using the original build request, which may
       /// or may not result in an identical build.
@@ -987,6 +1525,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// the LRO returned from a CreateBuild call.
       ///
       /// If rejected, the returned LRO will be immediately done.
+      ///
+      /// Note: This method only approves or rejects builds in the "global" region
+      /// when using the legacy resource path
+      /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+      /// regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1005,6 +1549,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// the LRO returned from a CreateBuild call.
       ///
       /// If rejected, the returned LRO will be immediately done.
+      ///
+      /// Note: This method only approves or rejects builds in the "global" region
+      /// when using the legacy resource path
+      /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+      /// regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1021,6 +1571,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// the LRO returned from a CreateBuild call.
       ///
       /// If rejected, the returned LRO will be immediately done.
+      ///
+      /// Note: This method only approves or rejects builds in the "global" region
+      /// when using the legacy resource path
+      /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+      /// regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1039,6 +1595,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       /// the LRO returned from a CreateBuild call.
       ///
       /// If rejected, the returned LRO will be immediately done.
+      ///
+      /// Note: This method only approves or rejects builds in the "global" region
+      /// when using the legacy resource path
+      /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+      /// regional resource path:
+      /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1050,6 +1612,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new `BuildTrigger`.
+      ///
+      /// Note: This method only creates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1063,6 +1630,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new `BuildTrigger`.
+      ///
+      /// Note: This method only creates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1074,6 +1646,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new `BuildTrigger`.
+      ///
+      /// Note: This method only creates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1087,6 +1664,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Creates a new `BuildTrigger`.
+      ///
+      /// Note: This method only creates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1098,6 +1680,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Returns information about a `BuildTrigger`.
+      ///
+      /// Note: This method only gets triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1111,6 +1698,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Returns information about a `BuildTrigger`.
+      ///
+      /// Note: This method only gets triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1122,6 +1714,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Returns information about a `BuildTrigger`.
+      ///
+      /// Note: This method only gets triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1135,6 +1732,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Returns information about a `BuildTrigger`.
+      ///
+      /// Note: This method only gets triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+      /// regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1146,6 +1748,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Lists existing `BuildTrigger`s.
+      ///
+      /// Note: This method only lists triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1159,6 +1766,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Lists existing `BuildTrigger`s.
+      ///
+      /// Note: This method only lists triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1170,6 +1782,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Lists existing `BuildTrigger`s.
+      ///
+      /// Note: This method only lists triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1183,6 +1800,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Lists existing `BuildTrigger`s.
+      ///
+      /// Note: This method only lists triggers in the "global" region when using the
+      /// legacy resource path projects/{project_id}/triggers. For all regions,
+      /// use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1194,6 +1816,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only deletes triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1207,6 +1834,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only deletes triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1218,6 +1850,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only deletes triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1231,6 +1868,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only deletes triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1242,6 +1884,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Updates a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only updates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1255,6 +1902,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Updates a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only updates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1266,6 +1918,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Updates a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only updates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1279,6 +1936,11 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       /// <summary>
       /// Updates a `BuildTrigger` by its project ID and trigger ID.
+      ///
+      /// Note: This method only updates triggers in the "global" region when using
+      /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+      /// all regions, use the regional resource path:
+      /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1361,6 +2023,158 @@ namespace Google.Cloud.CloudBuild.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_RunBuildTrigger, null, options, request);
       }
       /// <summary>
+      /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveGitHubDotComWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveGitHubDotComWebhook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveGitHubDotComWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ReceiveGitHubDotComWebhook, null, options, request);
+      }
+      /// <summary>
+      /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveGitHubDotComWebhookAsync(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveGitHubDotComWebhookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveGitHubDotComWebhookAsync(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ReceiveGitHubDotComWebhook, null, options, request);
+      }
+      /// <summary>
+      /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveRegionalWebhook(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveRegionalWebhook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveRegionalWebhook(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ReceiveRegionalWebhook, null, options, request);
+      }
+      /// <summary>
+      /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveRegionalWebhookAsync(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveRegionalWebhookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+      /// webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveRegionalWebhookAsync(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ReceiveRegionalWebhook, null, options, request);
+      }
+      /// <summary>
+      /// ReceiveWebhook is called when the API receives a GitHub webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveWebhook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveWebhook is called when the API receives a GitHub webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty ReceiveWebhook(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ReceiveWebhook, null, options, request);
+      }
+      /// <summary>
+      /// ReceiveWebhook is called when the API receives a GitHub webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveWebhookAsync(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReceiveWebhookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReceiveWebhook is called when the API receives a GitHub webhook.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> ReceiveWebhookAsync(global::Google.Cloud.CloudBuild.V1.WebhookRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ReceiveWebhook, null, options, request);
+      }
+      /// <summary>
       /// ReceiveTriggerWebhook [Experimental] is called when the API receives a
       /// webhook request targeted at a specific trigger.
       /// </summary>
@@ -1411,6 +2225,690 @@ namespace Google.Cloud.CloudBuild.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse> ReceiveTriggerWebhookAsync(global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_ReceiveTriggerWebhook, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateBitbucketServerConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateBitbucketServerConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Updates an existing `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateBitbucketServerConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates an existing `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Updates an existing `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateBitbucketServerConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates an existing `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Retrieve a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig GetBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetBitbucketServerConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Retrieve a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig GetBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Retrieve a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> GetBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetBitbucketServerConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Retrieve a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> GetBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// List all `BitbucketServerConfigs` for a given project.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse ListBitbucketServerConfigs(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBitbucketServerConfigs(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all `BitbucketServerConfigs` for a given project.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse ListBitbucketServerConfigs(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListBitbucketServerConfigs, null, options, request);
+      }
+      /// <summary>
+      /// List all `BitbucketServerConfigs` for a given project.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse> ListBitbucketServerConfigsAsync(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBitbucketServerConfigsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all `BitbucketServerConfigs` for a given project.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse> ListBitbucketServerConfigsAsync(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListBitbucketServerConfigs, null, options, request);
+      }
+      /// <summary>
+      /// Delete a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteBitbucketServerConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteBitbucketServerConfig(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// Delete a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteBitbucketServerConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete a `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteBitbucketServerConfigAsync(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteBitbucketServerConfig, null, options, request);
+      }
+      /// <summary>
+      /// List all repositories for a given `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse ListBitbucketServerRepositories(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBitbucketServerRepositories(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all repositories for a given `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse ListBitbucketServerRepositories(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListBitbucketServerRepositories, null, options, request);
+      }
+      /// <summary>
+      /// List all repositories for a given `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse> ListBitbucketServerRepositoriesAsync(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBitbucketServerRepositoriesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all repositories for a given `BitbucketServerConfig`.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse> ListBitbucketServerRepositoriesAsync(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListBitbucketServerRepositories, null, options, request);
+      }
+      /// <summary>
+      /// Remove a Bitbucket Server repository from a given
+      /// BitbucketServerConfig's connected repositories.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty RemoveBitbucketServerConnectedRepository(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveBitbucketServerConnectedRepository(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Remove a Bitbucket Server repository from a given
+      /// BitbucketServerConfig's connected repositories.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty RemoveBitbucketServerConnectedRepository(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_RemoveBitbucketServerConnectedRepository, null, options, request);
+      }
+      /// <summary>
+      /// Remove a Bitbucket Server repository from a given
+      /// BitbucketServerConfig's connected repositories.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> RemoveBitbucketServerConnectedRepositoryAsync(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveBitbucketServerConnectedRepositoryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Remove a Bitbucket Server repository from a given
+      /// BitbucketServerConfig's connected repositories.
+      ///
+      /// This API is experimental.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> RemoveBitbucketServerConnectedRepositoryAsync(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_RemoveBitbucketServerConnectedRepository, null, options, request);
+      }
+      /// <summary>
+      /// Batch connecting Bitbucket Server repositories to Cloud Build.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation BatchCreateBitbucketServerConnectedRepositories(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return BatchCreateBitbucketServerConnectedRepositories(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Batch connecting Bitbucket Server repositories to Cloud Build.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation BatchCreateBitbucketServerConnectedRepositories(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_BatchCreateBitbucketServerConnectedRepositories, null, options, request);
+      }
+      /// <summary>
+      /// Batch connecting Bitbucket Server repositories to Cloud Build.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> BatchCreateBitbucketServerConnectedRepositoriesAsync(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return BatchCreateBitbucketServerConnectedRepositoriesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Batch connecting Bitbucket Server repositories to Cloud Build.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> BatchCreateBitbucketServerConnectedRepositoriesAsync(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_BatchCreateBitbucketServerConnectedRepositories, null, options, request);
+      }
+      /// <summary>
+      /// Create an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateGitHubEnterpriseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Create an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Create an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateGitHubEnterpriseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Create an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Update an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateGitHubEnterpriseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Update an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Update an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateGitHubEnterpriseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Update an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Retrieve a GitHubEnterpriseConfig.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig GetGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetGitHubEnterpriseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Retrieve a GitHubEnterpriseConfig.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig GetGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Retrieve a GitHubEnterpriseConfig.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetGitHubEnterpriseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Retrieve a GitHubEnterpriseConfig.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// List all GitHubEnterpriseConfigs for a given project.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse ListGitHubEnterpriseConfigs(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListGitHubEnterpriseConfigs(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all GitHubEnterpriseConfigs for a given project.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse ListGitHubEnterpriseConfigs(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListGitHubEnterpriseConfigs, null, options, request);
+      }
+      /// <summary>
+      /// List all GitHubEnterpriseConfigs for a given project.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListGitHubEnterpriseConfigsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// List all GitHubEnterpriseConfigs for a given project.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListGitHubEnterpriseConfigs, null, options, request);
+      }
+      /// <summary>
+      /// Delete an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteGitHubEnterpriseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteGitHubEnterpriseConfig(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteGitHubEnterpriseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Delete an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteGitHubEnterpriseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete an association between a GCP project and a GitHub Enterprise server.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteGitHubEnterpriseConfigAsync(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteGitHubEnterpriseConfig, null, options, request);
       }
       /// <summary>
       /// Creates a `WorkerPool`.
@@ -1726,7 +3224,23 @@ namespace Google.Cloud.CloudBuild.V1 {
           .AddMethod(__Method_DeleteBuildTrigger, serviceImpl.DeleteBuildTrigger)
           .AddMethod(__Method_UpdateBuildTrigger, serviceImpl.UpdateBuildTrigger)
           .AddMethod(__Method_RunBuildTrigger, serviceImpl.RunBuildTrigger)
+          .AddMethod(__Method_ReceiveGitHubDotComWebhook, serviceImpl.ReceiveGitHubDotComWebhook)
+          .AddMethod(__Method_ReceiveRegionalWebhook, serviceImpl.ReceiveRegionalWebhook)
+          .AddMethod(__Method_ReceiveWebhook, serviceImpl.ReceiveWebhook)
           .AddMethod(__Method_ReceiveTriggerWebhook, serviceImpl.ReceiveTriggerWebhook)
+          .AddMethod(__Method_CreateBitbucketServerConfig, serviceImpl.CreateBitbucketServerConfig)
+          .AddMethod(__Method_UpdateBitbucketServerConfig, serviceImpl.UpdateBitbucketServerConfig)
+          .AddMethod(__Method_GetBitbucketServerConfig, serviceImpl.GetBitbucketServerConfig)
+          .AddMethod(__Method_ListBitbucketServerConfigs, serviceImpl.ListBitbucketServerConfigs)
+          .AddMethod(__Method_DeleteBitbucketServerConfig, serviceImpl.DeleteBitbucketServerConfig)
+          .AddMethod(__Method_ListBitbucketServerRepositories, serviceImpl.ListBitbucketServerRepositories)
+          .AddMethod(__Method_RemoveBitbucketServerConnectedRepository, serviceImpl.RemoveBitbucketServerConnectedRepository)
+          .AddMethod(__Method_BatchCreateBitbucketServerConnectedRepositories, serviceImpl.BatchCreateBitbucketServerConnectedRepositories)
+          .AddMethod(__Method_CreateGitHubEnterpriseConfig, serviceImpl.CreateGitHubEnterpriseConfig)
+          .AddMethod(__Method_UpdateGitHubEnterpriseConfig, serviceImpl.UpdateGitHubEnterpriseConfig)
+          .AddMethod(__Method_GetGitHubEnterpriseConfig, serviceImpl.GetGitHubEnterpriseConfig)
+          .AddMethod(__Method_ListGitHubEnterpriseConfigs, serviceImpl.ListGitHubEnterpriseConfigs)
+          .AddMethod(__Method_DeleteGitHubEnterpriseConfig, serviceImpl.DeleteGitHubEnterpriseConfig)
           .AddMethod(__Method_CreateWorkerPool, serviceImpl.CreateWorkerPool)
           .AddMethod(__Method_GetWorkerPool, serviceImpl.GetWorkerPool)
           .AddMethod(__Method_DeleteWorkerPool, serviceImpl.DeleteWorkerPool)
@@ -1754,7 +3268,23 @@ namespace Google.Cloud.CloudBuild.V1 {
       serviceBinder.AddMethod(__Method_DeleteBuildTrigger, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.DeleteBuildTriggerRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.DeleteBuildTrigger));
       serviceBinder.AddMethod(__Method_UpdateBuildTrigger, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.UpdateBuildTriggerRequest, global::Google.Cloud.CloudBuild.V1.BuildTrigger>(serviceImpl.UpdateBuildTrigger));
       serviceBinder.AddMethod(__Method_RunBuildTrigger, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.RunBuildTriggerRequest, global::Google.LongRunning.Operation>(serviceImpl.RunBuildTrigger));
+      serviceBinder.AddMethod(__Method_ReceiveGitHubDotComWebhook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.ReceiveGitHubDotComWebhook));
+      serviceBinder.AddMethod(__Method_ReceiveRegionalWebhook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.ReceiveRegionalWebhook));
+      serviceBinder.AddMethod(__Method_ReceiveWebhook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.WebhookRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.ReceiveWebhook));
       serviceBinder.AddMethod(__Method_ReceiveTriggerWebhook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest, global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse>(serviceImpl.ReceiveTriggerWebhook));
+      serviceBinder.AddMethod(__Method_CreateBitbucketServerConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateBitbucketServerConfig));
+      serviceBinder.AddMethod(__Method_UpdateBitbucketServerConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateBitbucketServerConfig));
+      serviceBinder.AddMethod(__Method_GetBitbucketServerConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest, global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig>(serviceImpl.GetBitbucketServerConfig));
+      serviceBinder.AddMethod(__Method_ListBitbucketServerConfigs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse>(serviceImpl.ListBitbucketServerConfigs));
+      serviceBinder.AddMethod(__Method_DeleteBitbucketServerConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteBitbucketServerConfig));
+      serviceBinder.AddMethod(__Method_ListBitbucketServerRepositories, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest, global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse>(serviceImpl.ListBitbucketServerRepositories));
+      serviceBinder.AddMethod(__Method_RemoveBitbucketServerConnectedRepository, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.RemoveBitbucketServerConnectedRepository));
+      serviceBinder.AddMethod(__Method_BatchCreateBitbucketServerConnectedRepositories, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest, global::Google.LongRunning.Operation>(serviceImpl.BatchCreateBitbucketServerConnectedRepositories));
+      serviceBinder.AddMethod(__Method_CreateGitHubEnterpriseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateGitHubEnterpriseConfig));
+      serviceBinder.AddMethod(__Method_UpdateGitHubEnterpriseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateGitHubEnterpriseConfig));
+      serviceBinder.AddMethod(__Method_GetGitHubEnterpriseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest, global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig>(serviceImpl.GetGitHubEnterpriseConfig));
+      serviceBinder.AddMethod(__Method_ListGitHubEnterpriseConfigs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest, global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse>(serviceImpl.ListGitHubEnterpriseConfigs));
+      serviceBinder.AddMethod(__Method_DeleteGitHubEnterpriseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteGitHubEnterpriseConfig));
       serviceBinder.AddMethod(__Method_CreateWorkerPool, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateWorkerPool));
       serviceBinder.AddMethod(__Method_GetWorkerPool, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.GetWorkerPoolRequest, global::Google.Cloud.CloudBuild.V1.WorkerPool>(serviceImpl.GetWorkerPool));
       serviceBinder.AddMethod(__Method_DeleteWorkerPool, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.CloudBuild.V1.DeleteWorkerPoolRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteWorkerPool));

@@ -27,342 +27,433 @@ namespace Google.Cloud.CloudBuild.V1 {
             "Ci5nb29nbGUvZGV2dG9vbHMvY2xvdWRidWlsZC92MS9jbG91ZGJ1aWxkLnBy",
             "b3RvEh1nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MRocZ29vZ2xlL2Fw",
             "aS9hbm5vdGF0aW9ucy5wcm90bxoXZ29vZ2xlL2FwaS9jbGllbnQucHJvdG8a",
-            "H2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkv",
-            "aHR0cGJvZHkucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8aGGdv",
-            "b2dsZS9hcGkvcm91dGluZy5wcm90bxojZ29vZ2xlL2xvbmdydW5uaW5nL29w",
-            "ZXJhdGlvbnMucHJvdG8aHmdvb2dsZS9wcm90b2J1Zi9kdXJhdGlvbi5wcm90",
-            "bxobZ29vZ2xlL3Byb3RvYnVmL2VtcHR5LnByb3RvGiBnb29nbGUvcHJvdG9i",
-            "dWYvZmllbGRfbWFzay5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFt",
-            "cC5wcm90byJpCh9HZXREZWZhdWx0U2VydmljZUFjY291bnRSZXF1ZXN0EkYK",
-            "BG5hbWUYASABKAlCOOJBAQL6QTEKL2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5j",
-            "b20vRGVmYXVsdFNlcnZpY2VBY2NvdW50IoQCChVEZWZhdWx0U2VydmljZUFj",
-            "Y291bnQSEgoEbmFtZRgBIAEoCUIE4kEBCBJJChVzZXJ2aWNlX2FjY291bnRf",
-            "ZW1haWwYAiABKAlCKuJBAQP6QSMKIWlhbS5nb29nbGVhcGlzLmNvbS9TZXJ2",
-            "aWNlQWNjb3VudDqLAepBhwEKL2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20v",
-            "RGVmYXVsdFNlcnZpY2VBY2NvdW50Ej1wcm9qZWN0cy97cHJvamVjdH0vbG9j",
-            "YXRpb25zL3tsb2NhdGlvbn0vZGVmYXVsdFNlcnZpY2VBY2NvdW50MhVkZWZh",
-            "dWx0U2VydmljZUFjY291bnQicwoRUmV0cnlCdWlsZFJlcXVlc3QSMgoEbmFt",
-            "ZRgDIAEoCUIk+kEhCh9jbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxk",
-            "EhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISEAoCaWQYAiABKAlCBOJBAQIi",
-            "wgEKFlJ1bkJ1aWxkVHJpZ2dlclJlcXVlc3QSOQoEbmFtZRgEIAEoCUIr+kEo",
-            "CiZjbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxkVHJpZ2dlchIYCgpw",
-            "cm9qZWN0X2lkGAEgASgJQgTiQQECEhgKCnRyaWdnZXJfaWQYAiABKAlCBOJB",
-            "AQISOQoGc291cmNlGAMgASgLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
-            "bGQudjEuUmVwb1NvdXJjZSL3AQoNU3RvcmFnZVNvdXJjZRIOCgZidWNrZXQY",
-            "ASABKAkSFAoGb2JqZWN0GAIgASgJQgTiQQECEhgKCmdlbmVyYXRpb24YAyAB",
-            "KANCBOJBAQESWAoOc291cmNlX2ZldGNoZXIYBSABKA4yOi5nb29nbGUuZGV2",
-            "dG9vbHMuY2xvdWRidWlsZC52MS5TdG9yYWdlU291cmNlLlNvdXJjZUZldGNo",
-            "ZXJCBOJBAQEiTAoNU291cmNlRmV0Y2hlchIeChpTT1VSQ0VfRkVUQ0hFUl9V",
-            "TlNQRUNJRklFRBAAEgoKBkdTVVRJTBABEg8KC0dDU19GRVRDSEVSEAIiSQoJ",
-            "R2l0U291cmNlEhEKA3VybBgBIAEoCUIE4kEBAhIRCgNkaXIYBSABKAlCBOJB",
-            "AQESFgoIcmV2aXNpb24YBiABKAlCBOJBAQEizAIKClJlcG9Tb3VyY2USGAoK",
-            "cHJvamVjdF9pZBgBIAEoCUIE4kEBARIXCglyZXBvX25hbWUYAiABKAlCBOJB",
-            "AQISFQoLYnJhbmNoX25hbWUYAyABKAlIABISCgh0YWdfbmFtZRgEIAEoCUgA",
-            "EhQKCmNvbW1pdF9zaGEYBSABKAlIABIRCgNkaXIYByABKAlCBOJBAQESGgoM",
-            "aW52ZXJ0X3JlZ2V4GAggASgIQgTiQQEBElkKDXN1YnN0aXR1dGlvbnMYCSAD",
-            "KAsyPC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXBvU291cmNl",
-            "LlN1YnN0aXR1dGlvbnNFbnRyeUIE4kEBARo0ChJTdWJzdGl0dXRpb25zRW50",
-            "cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4AUIKCghyZXZpc2lv",
-            "biJXChVTdG9yYWdlU291cmNlTWFuaWZlc3QSFAoGYnVja2V0GAEgASgJQgTi",
-            "QQECEhQKBm9iamVjdBgCIAEoCUIE4kEBAhISCgpnZW5lcmF0aW9uGAMgASgD",
-            "IoMBChNDb25uZWN0ZWRSZXBvc2l0b3J5EkEKCnJlcG9zaXRvcnkYASABKAlC",
-            "LeJBAQL6QSYKJGNsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vUmVwb3NpdG9y",
-            "eRIRCgNkaXIYAiABKAlCBOJBAQESFgoIcmV2aXNpb24YAyABKAlCBOJBAQIi",
-            "jwMKBlNvdXJjZRJGCg5zdG9yYWdlX3NvdXJjZRgCIAEoCzIsLmdvb2dsZS5k",
-            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlN0b3JhZ2VTb3VyY2VIABJACgtyZXBv",
-            "X3NvdXJjZRgDIAEoCzIpLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
-            "LlJlcG9Tb3VyY2VIABI+CgpnaXRfc291cmNlGAUgASgLMiguZ29vZ2xlLmRl",
-            "dnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0U291cmNlSAASVwoXc3RvcmFnZV9z",
-            "b3VyY2VfbWFuaWZlc3QYCCABKAsyNC5nb29nbGUuZGV2dG9vbHMuY2xvdWRi",
-            "dWlsZC52MS5TdG9yYWdlU291cmNlTWFuaWZlc3RIABJYChRjb25uZWN0ZWRf",
-            "cmVwb3NpdG9yeRgJIAEoCzIyLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLkNvbm5lY3RlZFJlcG9zaXRvcnlCBOJBAQFIAEIICgZzb3VyY2UilwEK",
-            "CkJ1aWx0SW1hZ2USDAoEbmFtZRgBIAEoCRIOCgZkaWdlc3QYAyABKAkSQgoL",
-            "cHVzaF90aW1pbmcYBCABKAsyJy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5UaW1lU3BhbkIE4kEBAxInChlhcnRpZmFjdF9yZWdpc3RyeV9wYWNr",
-            "YWdlGAUgASgJQgTiQQEDItEBChVVcGxvYWRlZFB5dGhvblBhY2thZ2USCwoD",
-            "dXJpGAEgASgJEj4KC2ZpbGVfaGFzaGVzGAIgASgLMikuZ29vZ2xlLmRldnRv",
-            "b2xzLmNsb3VkYnVpbGQudjEuRmlsZUhhc2hlcxJCCgtwdXNoX3RpbWluZxgD",
-            "IAEoCzInLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlRpbWVTcGFu",
-            "QgTiQQEDEicKGWFydGlmYWN0X3JlZ2lzdHJ5X3BhY2thZ2UYBCABKAlCBOJB",
-            "AQMi0QEKFVVwbG9hZGVkTWF2ZW5BcnRpZmFjdBILCgN1cmkYASABKAkSPgoL",
-            "ZmlsZV9oYXNoZXMYAiABKAsyKS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5GaWxlSGFzaGVzEkIKC3B1c2hfdGltaW5nGAMgASgLMicuZ29vZ2xl",
-            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuVGltZVNwYW5CBOJBAQMSJwoZYXJ0",
-            "aWZhY3RfcmVnaXN0cnlfcGFja2FnZRgEIAEoCUIE4kEBAyLMAQoQVXBsb2Fk",
-            "ZWRHb01vZHVsZRILCgN1cmkYASABKAkSPgoLZmlsZV9oYXNoZXMYAiABKAsy",
-            "KS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5GaWxlSGFzaGVzEkIK",
-            "C3B1c2hfdGltaW5nGAMgASgLMicuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
-            "bGQudjEuVGltZVNwYW5CBOJBAQMSJwoZYXJ0aWZhY3RfcmVnaXN0cnlfcGFj",
-            "a2FnZRgEIAEoCUIE4kEBAyLOAQoSVXBsb2FkZWROcG1QYWNrYWdlEgsKA3Vy",
-            "aRgBIAEoCRI+CgtmaWxlX2hhc2hlcxgCIAEoCzIpLmdvb2dsZS5kZXZ0b29s",
-            "cy5jbG91ZGJ1aWxkLnYxLkZpbGVIYXNoZXMSQgoLcHVzaF90aW1pbmcYAyAB",
-            "KAsyJy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5UaW1lU3BhbkIE",
-            "4kEBAxInChlhcnRpZmFjdF9yZWdpc3RyeV9wYWNrYWdlGAcgASgJQgTiQQED",
-            "IskECglCdWlsZFN0ZXASDAoEbmFtZRgBIAEoCRILCgNlbnYYAiADKAkSDAoE",
-            "YXJncxgDIAMoCRILCgNkaXIYBCABKAkSCgoCaWQYBSABKAkSEAoId2FpdF9m",
-            "b3IYBiADKAkSEgoKZW50cnlwb2ludBgHIAEoCRISCgpzZWNyZXRfZW52GAgg",
-            "AygJEjYKB3ZvbHVtZXMYCSADKAsyJS5nb29nbGUuZGV2dG9vbHMuY2xvdWRi",
-            "dWlsZC52MS5Wb2x1bWUSPQoGdGltaW5nGAogASgLMicuZ29vZ2xlLmRldnRv",
-            "b2xzLmNsb3VkYnVpbGQudjEuVGltZVNwYW5CBOJBAQMSQgoLcHVsbF90aW1p",
-            "bmcYDSABKAsyJy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5UaW1l",
-            "U3BhbkIE4kEBAxIqCgd0aW1lb3V0GAsgASgLMhkuZ29vZ2xlLnByb3RvYnVm",
-            "LkR1cmF0aW9uEkEKBnN0YXR1cxgMIAEoDjIrLmdvb2dsZS5kZXZ0b29scy5j",
-            "bG91ZGJ1aWxkLnYxLkJ1aWxkLlN0YXR1c0IE4kEBAxIVCg1hbGxvd19mYWls",
-            "dXJlGA4gASgIEhcKCWV4aXRfY29kZRgQIAEoBUIE4kEBAxIYChBhbGxvd19l",
-            "eGl0X2NvZGVzGBIgAygFEg4KBnNjcmlwdBgTIAEoCRIiChVhdXRvbWFwX3N1",
-            "YnN0aXR1dGlvbnMYFCABKAhIAIgBAUIYChZfYXV0b21hcF9zdWJzdGl0dXRp",
-            "b25zIiQKBlZvbHVtZRIMCgRuYW1lGAEgASgJEgwKBHBhdGgYAiABKAkioQQK",
-            "B1Jlc3VsdHMSOQoGaW1hZ2VzGAIgAygLMikuZ29vZ2xlLmRldnRvb2xzLmNs",
-            "b3VkYnVpbGQudjEuQnVpbHRJbWFnZRIZChFidWlsZF9zdGVwX2ltYWdlcxgD",
-            "IAMoCRIZChFhcnRpZmFjdF9tYW5pZmVzdBgEIAEoCRIVCg1udW1fYXJ0aWZh",
-            "Y3RzGAUgASgDEhoKEmJ1aWxkX3N0ZXBfb3V0cHV0cxgGIAMoDBJACg9hcnRp",
-            "ZmFjdF90aW1pbmcYByABKAsyJy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5UaW1lU3BhbhJNCg9weXRob25fcGFja2FnZXMYCCADKAsyNC5nb29n",
-            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5VcGxvYWRlZFB5dGhvblBhY2th",
-            "Z2USTQoPbWF2ZW5fYXJ0aWZhY3RzGAkgAygLMjQuZ29vZ2xlLmRldnRvb2xz",
-            "LmNsb3VkYnVpbGQudjEuVXBsb2FkZWRNYXZlbkFydGlmYWN0EkkKCmdvX21v",
-            "ZHVsZXMYCiADKAsyLy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5V",
-            "cGxvYWRlZEdvTW9kdWxlQgTiQQEBEkcKDG5wbV9wYWNrYWdlcxgMIAMoCzIx",
-            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlVwbG9hZGVkTnBtUGFj",
-            "a2FnZSJgCg5BcnRpZmFjdFJlc3VsdBIQCghsb2NhdGlvbhgBIAEoCRI8Cglm",
-            "aWxlX2hhc2gYAiADKAsyKS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
-            "MS5GaWxlSGFzaGVzItITCgVCdWlsZBISCgRuYW1lGC0gASgJQgTiQQEDEhAK",
-            "AmlkGAEgASgJQgTiQQEDEhgKCnByb2plY3RfaWQYECABKAlCBOJBAQMSQQoG",
-            "c3RhdHVzGAIgASgOMisuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
-            "QnVpbGQuU3RhdHVzQgTiQQEDEhsKDXN0YXR1c19kZXRhaWwYGCABKAlCBOJB",
-            "AQMSOwoGc291cmNlGAMgASgLMiUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
-            "bGQudjEuU291cmNlQgTiQQEBEjcKBXN0ZXBzGAsgAygLMiguZ29vZ2xlLmRl",
-            "dnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRTdGVwEj0KB3Jlc3VsdHMYCiAB",
-            "KAsyJi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXN1bHRzQgTi",
-            "QQEDEjUKC2NyZWF0ZV90aW1lGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRp",
-            "bWVzdGFtcEIE4kEBAxI0CgpzdGFydF90aW1lGAcgASgLMhouZ29vZ2xlLnBy",
-            "b3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI1CgtmaW5pc2hfdGltZRgIIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSKgoHdGltZW91dBgM",
-            "IAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhIOCgZpbWFnZXMYDSAD",
-            "KAkSLAoJcXVldWVfdHRsGCggASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0",
-            "aW9uEjsKCWFydGlmYWN0cxglIAEoCzIoLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLkFydGlmYWN0cxITCgtsb2dzX2J1Y2tldBgTIAEoCRJQChFz",
-            "b3VyY2VfcHJvdmVuYW5jZRgVIAEoCzIvLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLlNvdXJjZVByb3ZlbmFuY2VCBOJBAQMSHgoQYnVpbGRfdHJp",
-            "Z2dlcl9pZBgWIAEoCUIE4kEBAxI8CgdvcHRpb25zGBcgASgLMisuZ29vZ2xl",
-            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRPcHRpb25zEhUKB2xvZ191",
-            "cmwYGSABKAlCBOJBAQMSTgoNc3Vic3RpdHV0aW9ucxgdIAMoCzI3Lmdvb2ds",
-            "ZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkLlN1YnN0aXR1dGlvbnNF",
-            "bnRyeRIMCgR0YWdzGB8gAygJEjYKB3NlY3JldHMYICADKAsyJS5nb29nbGUu",
-            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5TZWNyZXQSRgoGdGltaW5nGCEgAygL",
-            "MjAuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGQuVGltaW5n",
-            "RW50cnlCBOJBAQMSRAoIYXBwcm92YWwYLCABKAsyLC5nb29nbGUuZGV2dG9v",
-            "bHMuY2xvdWRidWlsZC52MS5CdWlsZEFwcHJvdmFsQgTiQQEDEj8KD3NlcnZp",
-            "Y2VfYWNjb3VudBgqIAEoCUIm+kEjCiFpYW0uZ29vZ2xlYXBpcy5jb20vU2Vy",
-            "dmljZUFjY291bnQSQQoRYXZhaWxhYmxlX3NlY3JldHMYLyABKAsyJi5nb29n",
-            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5TZWNyZXRzEkQKCHdhcm5pbmdz",
-            "GDEgAygLMiwuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGQu",
-            "V2FybmluZ0IE4kEBAxJCCgpnaXRfY29uZmlnGDAgASgLMiguZ29vZ2xlLmRl",
-            "dnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0Q29uZmlnQgTiQQEBEkwKDGZhaWx1",
-            "cmVfaW5mbxgzIAEoCzIwLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
-            "LkJ1aWxkLkZhaWx1cmVJbmZvQgTiQQEDEkUKDGRlcGVuZGVuY2llcxg4IAMo",
-            "CzIpLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkRlcGVuZGVuY3lC",
-            "BOJBAQEaqAEKB1dhcm5pbmcSDAoEdGV4dBgBIAEoCRJHCghwcmlvcml0eRgC",
-            "IAEoDjI1Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkLldh",
-            "cm5pbmcuUHJpb3JpdHkiRgoIUHJpb3JpdHkSGAoUUFJJT1JJVFlfVU5TUEVD",
-            "SUZJRUQQABIICgRJTkZPEAESCwoHV0FSTklORxACEgkKBUFMRVJUEAMangIK",
-            "C0ZhaWx1cmVJbmZvEkoKBHR5cGUYASABKA4yPC5nb29nbGUuZGV2dG9vbHMu",
-            "Y2xvdWRidWlsZC52MS5CdWlsZC5GYWlsdXJlSW5mby5GYWlsdXJlVHlwZRIO",
-            "CgZkZXRhaWwYAiABKAkisgEKC0ZhaWx1cmVUeXBlEhwKGEZBSUxVUkVfVFlQ",
-            "RV9VTlNQRUNJRklFRBAAEg8KC1BVU0hfRkFJTEVEEAESGAoUUFVTSF9JTUFH",
-            "RV9OT1RfRk9VTkQQAhIXChNQVVNIX05PVF9BVVRIT1JJWkVEEAMSEwoPTE9H",
-            "R0lOR19GQUlMVVJFEAQSEwoPVVNFUl9CVUlMRF9TVEVQEAUSFwoTRkVUQ0hf",
-            "U09VUkNFX0ZBSUxFRBAGGjQKElN1YnN0aXR1dGlvbnNFbnRyeRILCgNrZXkY",
-            "ASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGlYKC1RpbWluZ0VudHJ5EgsKA2tl",
-            "eRgBIAEoCRI2CgV2YWx1ZRgCIAEoCzInLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLlRpbWVTcGFuOgI4ASKZAQoGU3RhdHVzEhIKDlNUQVRVU19V",
-            "TktOT1dOEAASCwoHUEVORElORxAKEgoKBlFVRVVFRBABEgsKB1dPUktJTkcQ",
-            "AhILCgdTVUNDRVNTEAMSCwoHRkFJTFVSRRAEEhIKDklOVEVSTkFMX0VSUk9S",
-            "EAUSCwoHVElNRU9VVBAGEg0KCUNBTkNFTExFRBAHEgsKB0VYUElSRUQQCTqP",
-            "AepBiwEKH2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vQnVpbGQSIXByb2pl",
-            "Y3RzL3twcm9qZWN0fS9idWlsZHMve2J1aWxkfRI2cHJvamVjdHMve3Byb2pl",
-            "Y3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2J1aWxkcy97YnVpbGR9KgZidWls",
-            "ZHMyBWJ1aWxkIvQDCgpEZXBlbmRlbmN5Eg8KBWVtcHR5GAEgASgISAASUwoK",
-            "Z2l0X3NvdXJjZRgCIAEoCzI9Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLkRlcGVuZGVuY3kuR2l0U291cmNlRGVwZW5kZW5jeUgAGvABChNHaXRT",
-            "b3VyY2VEZXBlbmRlbmN5ElcKCnJlcG9zaXRvcnkYASABKAsyPS5nb29nbGUu",
-            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZXBlbmRlbmN5LkdpdFNvdXJjZVJl",
-            "cG9zaXRvcnlCBOJBAQISFgoIcmV2aXNpb24YAiABKAlCBOJBAQISIAoScmVj",
-            "dXJzZV9zdWJtb2R1bGVzGAMgASgIQgTiQQEBEhMKBWRlcHRoGAQgASgDQgTi",
-            "QQEBEhcKCWRlc3RfcGF0aBgFIAEoCUIE4kEBAhIYCgpmZXRjaF90YWdzGAYg",
-            "ASgIQgTiQQEBGoUBChNHaXRTb3VyY2VSZXBvc2l0b3J5Eg0KA3VybBgBIAEo",
-            "CUgAElMKEWRldmVsb3Blcl9jb25uZWN0GAIgASgJQjb6QTMKMWRldmVsb3Bl",
-            "cmNvbm5lY3QuZ29vZ2xlYXBpcy5jb20vR2l0UmVwb3NpdG9yeUxpbmtIAEIK",
-            "CghyZXBvdHlwZUIFCgNkZXAisAEKCUdpdENvbmZpZxJBCgRodHRwGAEgASgL",
-            "MjMuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0Q29uZmlnLkh0",
-            "dHBDb25maWcaYAoKSHR0cENvbmZpZxJSChlwcm94eV9zZWNyZXRfdmVyc2lv",
-            "bl9uYW1lGAEgASgJQi/6QSwKKnNlY3JldG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vU2VjcmV0VmVyc2lvbiK+BwoJQXJ0aWZhY3RzEg4KBmltYWdlcxgBIAMo",
-            "CRJJCgdvYmplY3RzGAIgASgLMjguZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
-            "bGQudjEuQXJ0aWZhY3RzLkFydGlmYWN0T2JqZWN0cxJPCg9tYXZlbl9hcnRp",
-            "ZmFjdHMYAyADKAsyNi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5B",
-            "cnRpZmFjdHMuTWF2ZW5BcnRpZmFjdBJLCgpnb19tb2R1bGVzGAQgAygLMjEu",
-            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXJ0aWZhY3RzLkdvTW9k",
-            "dWxlQgTiQQEBEk8KD3B5dGhvbl9wYWNrYWdlcxgFIAMoCzI2Lmdvb2dsZS5k",
-            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkFydGlmYWN0cy5QeXRob25QYWNrYWdl",
-            "EkkKDG5wbV9wYWNrYWdlcxgGIAMoCzIzLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLkFydGlmYWN0cy5OcG1QYWNrYWdlGnEKD0FydGlmYWN0T2Jq",
-            "ZWN0cxIQCghsb2NhdGlvbhgBIAEoCRINCgVwYXRocxgCIAMoCRI9CgZ0aW1p",
+            "H2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aG2dvb2dsZS9hcGkv",
+            "ZmllbGRfaW5mby5wcm90bxoZZ29vZ2xlL2FwaS9odHRwYm9keS5wcm90bxoZ",
+            "Z29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90bxoYZ29vZ2xlL2FwaS9yb3V0aW5n",
+            "LnByb3RvGiNnb29nbGUvbG9uZ3J1bm5pbmcvb3BlcmF0aW9ucy5wcm90bxoe",
+            "Z29vZ2xlL3Byb3RvYnVmL2R1cmF0aW9uLnByb3RvGhtnb29nbGUvcHJvdG9i",
+            "dWYvZW1wdHkucHJvdG8aIGdvb2dsZS9wcm90b2J1Zi9maWVsZF9tYXNrLnBy",
+            "b3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvGhdnb29nbGUv",
+            "cnBjL3N0YXR1cy5wcm90byJpCh9HZXREZWZhdWx0U2VydmljZUFjY291bnRS",
+            "ZXF1ZXN0EkYKBG5hbWUYASABKAlCOOJBAQL6QTEKL2Nsb3VkYnVpbGQuZ29v",
+            "Z2xlYXBpcy5jb20vRGVmYXVsdFNlcnZpY2VBY2NvdW50IpwCChVEZWZhdWx0",
+            "U2VydmljZUFjY291bnQSEgoEbmFtZRgBIAEoCUIE4kEBCBJJChVzZXJ2aWNl",
+            "X2FjY291bnRfZW1haWwYAiABKAlCKuJBAQP6QSMKIWlhbS5nb29nbGVhcGlz",
+            "LmNvbS9TZXJ2aWNlQWNjb3VudDqjAepBnwEKL2Nsb3VkYnVpbGQuZ29vZ2xl",
+            "YXBpcy5jb20vRGVmYXVsdFNlcnZpY2VBY2NvdW50Ej1wcm9qZWN0cy97cHJv",
+            "amVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vZGVmYXVsdFNlcnZpY2VBY2Nv",
+            "dW50KhZkZWZhdWx0U2VydmljZUFjY291bnRzMhVkZWZhdWx0U2VydmljZUFj",
+            "Y291bnQicwoRUmV0cnlCdWlsZFJlcXVlc3QSMgoEbmFtZRgDIAEoCUIk+kEh",
+            "Ch9jbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxkEhgKCnByb2plY3Rf",
+            "aWQYASABKAlCBOJBAQISEAoCaWQYAiABKAlCBOJBAQIiwgEKFlJ1bkJ1aWxk",
+            "VHJpZ2dlclJlcXVlc3QSOQoEbmFtZRgEIAEoCUIr+kEoCiZjbG91ZGJ1aWxk",
+            "Lmdvb2dsZWFwaXMuY29tL0J1aWxkVHJpZ2dlchIYCgpwcm9qZWN0X2lkGAEg",
+            "ASgJQgTiQQECEhgKCnRyaWdnZXJfaWQYAiABKAlCBOJBAQISOQoGc291cmNl",
+            "GAMgASgLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUmVwb1Nv",
+            "dXJjZSL3AQoNU3RvcmFnZVNvdXJjZRIOCgZidWNrZXQYASABKAkSFAoGb2Jq",
+            "ZWN0GAIgASgJQgTiQQECEhgKCmdlbmVyYXRpb24YAyABKANCBOJBAQESWAoO",
+            "c291cmNlX2ZldGNoZXIYBSABKA4yOi5nb29nbGUuZGV2dG9vbHMuY2xvdWRi",
+            "dWlsZC52MS5TdG9yYWdlU291cmNlLlNvdXJjZUZldGNoZXJCBOJBAQEiTAoN",
+            "U291cmNlRmV0Y2hlchIeChpTT1VSQ0VfRkVUQ0hFUl9VTlNQRUNJRklFRBAA",
+            "EgoKBkdTVVRJTBABEg8KC0dDU19GRVRDSEVSEAIiSQoJR2l0U291cmNlEhEK",
+            "A3VybBgBIAEoCUIE4kEBAhIRCgNkaXIYBSABKAlCBOJBAQESFgoIcmV2aXNp",
+            "b24YBiABKAlCBOJBAQEizAIKClJlcG9Tb3VyY2USGAoKcHJvamVjdF9pZBgB",
+            "IAEoCUIE4kEBARIXCglyZXBvX25hbWUYAiABKAlCBOJBAQISFQoLYnJhbmNo",
+            "X25hbWUYAyABKAlIABISCgh0YWdfbmFtZRgEIAEoCUgAEhQKCmNvbW1pdF9z",
+            "aGEYBSABKAlIABIRCgNkaXIYByABKAlCBOJBAQESGgoMaW52ZXJ0X3JlZ2V4",
+            "GAggASgIQgTiQQEBElkKDXN1YnN0aXR1dGlvbnMYCSADKAsyPC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXBvU291cmNlLlN1YnN0aXR1dGlv",
+            "bnNFbnRyeUIE4kEBARo0ChJTdWJzdGl0dXRpb25zRW50cnkSCwoDa2V5GAEg",
+            "ASgJEg0KBXZhbHVlGAIgASgJOgI4AUIKCghyZXZpc2lvbiJXChVTdG9yYWdl",
+            "U291cmNlTWFuaWZlc3QSFAoGYnVja2V0GAEgASgJQgTiQQECEhQKBm9iamVj",
+            "dBgCIAEoCUIE4kEBAhISCgpnZW5lcmF0aW9uGAMgASgDIoMBChNDb25uZWN0",
+            "ZWRSZXBvc2l0b3J5EkEKCnJlcG9zaXRvcnkYASABKAlCLeJBAQL6QSYKJGNs",
+            "b3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vUmVwb3NpdG9yeRIRCgNkaXIYAiAB",
+            "KAlCBOJBAQESFgoIcmV2aXNpb24YAyABKAlCBOJBAQIi6gMKBlNvdXJjZRJG",
+            "Cg5zdG9yYWdlX3NvdXJjZRgCIAEoCzIsLmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLlN0b3JhZ2VTb3VyY2VIABJACgtyZXBvX3NvdXJjZRgDIAEo",
+            "CzIpLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlJlcG9Tb3VyY2VI",
+            "ABI+CgpnaXRfc291cmNlGAUgASgLMiguZ29vZ2xlLmRldnRvb2xzLmNsb3Vk",
+            "YnVpbGQudjEuR2l0U291cmNlSAASVwoXc3RvcmFnZV9zb3VyY2VfbWFuaWZl",
+            "c3QYCCABKAsyNC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5TdG9y",
+            "YWdlU291cmNlTWFuaWZlc3RIABJYChRjb25uZWN0ZWRfcmVwb3NpdG9yeRgJ",
+            "IAEoCzIyLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkNvbm5lY3Rl",
+            "ZFJlcG9zaXRvcnlCBOJBAQFIABJZChhkZXZlbG9wZXJfY29ubmVjdF9jb25m",
+            "aWcYCiABKAsyNS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZXZl",
+            "bG9wZXJDb25uZWN0Q29uZmlnSABCCAoGc291cmNlIpwBChZEZXZlbG9wZXJD",
+            "b25uZWN0Q29uZmlnElcKE2dpdF9yZXBvc2l0b3J5X2xpbmsYASABKAlCOuJB",
+            "AQL6QTMKMWRldmVsb3BlcmNvbm5lY3QuZ29vZ2xlYXBpcy5jb20vR2l0UmVw",
+            "b3NpdG9yeUxpbmsSEQoDZGlyGAIgASgJQgTiQQECEhYKCHJldmlzaW9uGAMg",
+            "ASgJQgTiQQECIsICCgpCdWlsdEltYWdlEgwKBG5hbWUYASABKAkSDgoGZGln",
+            "ZXN0GAMgASgJEkIKC3B1c2hfdGltaW5nGAQgASgLMicuZ29vZ2xlLmRldnRv",
+            "b2xzLmNsb3VkYnVpbGQudjEuVGltZVNwYW5CBOJBAQMSJwoZYXJ0aWZhY3Rf",
+            "cmVnaXN0cnlfcGFja2FnZRgFIAEoCUIE4kEBAxJUCg5vY2lfbWVkaWFfdHlw",
+            "ZRgGIAEoDjI2Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWx0",
+            "SW1hZ2UuT0NJTWVkaWFUeXBlQgTiQQEDIlMKDE9DSU1lZGlhVHlwZRIeChpP",
+            "Q0lfTUVESUFfVFlQRV9VTlNQRUNJRklFRBAAEhIKDklNQUdFX01BTklGRVNU",
+            "EAESDwoLSU1BR0VfSU5ERVgQAiLRAQoVVXBsb2FkZWRQeXRob25QYWNrYWdl",
+            "EgsKA3VyaRgBIAEoCRI+CgtmaWxlX2hhc2hlcxgCIAEoCzIpLmdvb2dsZS5k",
+            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkZpbGVIYXNoZXMSQgoLcHVzaF90aW1p",
             "bmcYAyABKAsyJy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5UaW1l",
-            "U3BhbkIE4kEBAxpvCg1NYXZlbkFydGlmYWN0EhIKCnJlcG9zaXRvcnkYASAB",
-            "KAkSEgoEcGF0aBgCIAEoCUIE4kEBARITCgthcnRpZmFjdF9pZBgDIAEoCRIQ",
-            "Cghncm91cF9pZBgEIAEoCRIPCgd2ZXJzaW9uGAUgASgJGsUBCghHb01vZHVs",
-            "ZRIdCg9yZXBvc2l0b3J5X25hbWUYASABKAlCBOJBAQESIQoTcmVwb3NpdG9y",
-            "eV9sb2NhdGlvbhgCIAEoCUIE4kEBARIjChVyZXBvc2l0b3J5X3Byb2plY3Rf",
-            "aWQYAyABKAlCBOJBAQESGQoLc291cmNlX3BhdGgYBCABKAlCBOJBAQESGQoL",
-            "bW9kdWxlX3BhdGgYBSABKAlCBOJBAQESHAoObW9kdWxlX3ZlcnNpb24YBiAB",
-            "KAlCBOJBAQEaMgoNUHl0aG9uUGFja2FnZRISCgpyZXBvc2l0b3J5GAEgASgJ",
-            "Eg0KBXBhdGhzGAIgAygJGjwKCk5wbVBhY2thZ2USEgoKcmVwb3NpdG9yeRgB",
-            "IAEoCRIaCgxwYWNrYWdlX3BhdGgYAiABKAlCBOJBAQEiaAoIVGltZVNwYW4S",
-            "LgoKc3RhcnRfdGltZRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
-            "bXASLAoIZW5kX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
-            "YW1wIk0KFkJ1aWxkT3BlcmF0aW9uTWV0YWRhdGESMwoFYnVpbGQYASABKAsy",
-            "JC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZCLyBAoQU291",
-            "cmNlUHJvdmVuYW5jZRJNChdyZXNvbHZlZF9zdG9yYWdlX3NvdXJjZRgDIAEo",
-            "CzIsLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlN0b3JhZ2VTb3Vy",
-            "Y2USRwoUcmVzb2x2ZWRfcmVwb19zb3VyY2UYBiABKAsyKS5nb29nbGUuZGV2",
-            "dG9vbHMuY2xvdWRidWlsZC52MS5SZXBvU291cmNlEl4KIHJlc29sdmVkX3N0",
-            "b3JhZ2Vfc291cmNlX21hbmlmZXN0GAkgASgLMjQuZ29vZ2xlLmRldnRvb2xz",
-            "LmNsb3VkYnVpbGQudjEuU3RvcmFnZVNvdXJjZU1hbmlmZXN0El8KHXJlc29s",
-            "dmVkX2Nvbm5lY3RlZF9yZXBvc2l0b3J5GAogASgLMjIuZ29vZ2xlLmRldnRv",
-            "b2xzLmNsb3VkYnVpbGQudjEuQ29ubmVjdGVkUmVwb3NpdG9yeUIE4kEBAxJL",
-            "ChNyZXNvbHZlZF9naXRfc291cmNlGAsgASgLMiguZ29vZ2xlLmRldnRvb2xz",
-            "LmNsb3VkYnVpbGQudjEuR2l0U291cmNlQgTiQQEDEloKC2ZpbGVfaGFzaGVz",
-            "GAQgAygLMj8uZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuU291cmNl",
-            "UHJvdmVuYW5jZS5GaWxlSGFzaGVzRW50cnlCBOJBAQMaXAoPRmlsZUhhc2hl",
-            "c0VudHJ5EgsKA2tleRgBIAEoCRI4CgV2YWx1ZRgCIAEoCzIpLmdvb2dsZS5k",
-            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkZpbGVIYXNoZXM6AjgBIkQKCkZpbGVI",
-            "YXNoZXMSNgoJZmlsZV9oYXNoGAEgAygLMiMuZ29vZ2xlLmRldnRvb2xzLmNs",
-            "b3VkYnVpbGQudjEuSGFzaCKaAQoESGFzaBI6CgR0eXBlGAEgASgOMiwuZ29v",
-            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuSGFzaC5IYXNoVHlwZRINCgV2",
-            "YWx1ZRgCIAEoDCJHCghIYXNoVHlwZRIICgROT05FEAASCgoGU0hBMjU2EAES",
-            "BwoDTUQ1EAISEAoMR09fTU9EVUxFX0gxEAMSCgoGU0hBNTEyEAQikgEKB1Nl",
-            "Y3JldHMSSgoOc2VjcmV0X21hbmFnZXIYASADKAsyMi5nb29nbGUuZGV2dG9v",
-            "bHMuY2xvdWRidWlsZC52MS5TZWNyZXRNYW5hZ2VyU2VjcmV0EjsKBmlubGlu",
-            "ZRgCIAMoCzIrLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLklubGlu",
-            "ZVNlY3JldCLFAQoMSW5saW5lU2VjcmV0EjwKDGttc19rZXlfbmFtZRgBIAEo",
-            "CUIm+kEjCiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9DcnlwdG9LZXkSSAoH",
-            "ZW52X21hcBgCIAMoCzI3Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
-            "LklubGluZVNlY3JldC5FbnZNYXBFbnRyeRotCgtFbnZNYXBFbnRyeRILCgNr",
-            "ZXkYASABKAkSDQoFdmFsdWUYAiABKAw6AjgBImkKE1NlY3JldE1hbmFnZXJT",
-            "ZWNyZXQSRQoMdmVyc2lvbl9uYW1lGAEgASgJQi/6QSwKKnNlY3JldG1hbmFn",
-            "ZXIuZ29vZ2xlYXBpcy5jb20vU2VjcmV0VmVyc2lvbhILCgNlbnYYAiABKAki",
-            "mgEKBlNlY3JldBIUCgxrbXNfa2V5X25hbWUYASABKAkSSAoKc2VjcmV0X2Vu",
-            "dhgDIAMoCzI0Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlNlY3Jl",
-            "dC5TZWNyZXRFbnZFbnRyeRowCg5TZWNyZXRFbnZFbnRyeRILCgNrZXkYASAB",
-            "KAkSDQoFdmFsdWUYAiABKAw6AjgBIp8BChJDcmVhdGVCdWlsZFJlcXVlc3QS",
-            "NAoGcGFyZW50GAQgASgJQiT6QSESH2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5j",
-            "b20vQnVpbGQSGAoKcHJvamVjdF9pZBgBIAEoCUIE4kEBAhI5CgVidWlsZBgC",
-            "IAEoCzIkLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkQgTi",
-            "QQECInEKD0dldEJ1aWxkUmVxdWVzdBIyCgRuYW1lGAQgASgJQiT6QSEKH2Ns",
-            "b3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vQnVpbGQSGAoKcHJvamVjdF9pZBgB",
-            "IAEoCUIE4kEBAhIQCgJpZBgCIAEoCUIE4kEBAiKaAQoRTGlzdEJ1aWxkc1Jl",
-            "cXVlc3QSNAoGcGFyZW50GAkgASgJQiT6QSESH2Nsb3VkYnVpbGQuZ29vZ2xl",
-            "YXBpcy5jb20vQnVpbGQSGAoKcHJvamVjdF9pZBgBIAEoCUIE4kEBAhIRCglw",
-            "YWdlX3NpemUYAiABKAUSEgoKcGFnZV90b2tlbhgDIAEoCRIOCgZmaWx0ZXIY",
-            "CCABKAkiYwoSTGlzdEJ1aWxkc1Jlc3BvbnNlEjQKBmJ1aWxkcxgBIAMoCzIk",
-            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkEhcKD25leHRf",
-            "cGFnZV90b2tlbhgCIAEoCSJ0ChJDYW5jZWxCdWlsZFJlcXVlc3QSMgoEbmFt",
-            "ZRgEIAEoCUIk+kEhCh9jbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxk",
-            "EhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISEAoCaWQYAiABKAlCBOJBAQIi",
-            "cQoTQXBwcm92ZUJ1aWxkUmVxdWVzdBISCgRuYW1lGAEgASgJQgTiQQECEkYK",
-            "D2FwcHJvdmFsX3Jlc3VsdBgCIAEoCzItLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLkFwcHJvdmFsUmVzdWx0IroCCg1CdWlsZEFwcHJvdmFsEkcK",
-            "BXN0YXRlGAEgASgOMjIuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
-            "QnVpbGRBcHByb3ZhbC5TdGF0ZUIE4kEBAxJDCgZjb25maWcYAiABKAsyLS5n",
-            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5BcHByb3ZhbENvbmZpZ0IE",
-            "4kEBAxJDCgZyZXN1bHQYAyABKAsyLS5nb29nbGUuZGV2dG9vbHMuY2xvdWRi",
-            "dWlsZC52MS5BcHByb3ZhbFJlc3VsdEIE4kEBAyJWCgVTdGF0ZRIVChFTVEFU",
-            "RV9VTlNQRUNJRklFRBAAEgsKB1BFTkRJTkcQARIMCghBUFBST1ZFRBACEgwK",
-            "CFJFSkVDVEVEEAMSDQoJQ0FOQ0VMTEVEEAUiKwoOQXBwcm92YWxDb25maWcS",
-            "GQoRYXBwcm92YWxfcmVxdWlyZWQYASABKAgipQIKDkFwcHJvdmFsUmVzdWx0",
-            "Eh4KEGFwcHJvdmVyX2FjY291bnQYAiABKAlCBOJBAQMSNwoNYXBwcm92YWxf",
-            "dGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMS",
-            "TgoIZGVjaXNpb24YBCABKA4yNi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5BcHByb3ZhbFJlc3VsdC5EZWNpc2lvbkIE4kEBAhIVCgdjb21tZW50",
-            "GAUgASgJQgTiQQEBEhEKA3VybBgGIAEoCUIE4kEBASJACghEZWNpc2lvbhIY",
-            "ChRERUNJU0lPTl9VTlNQRUNJRklFRBAAEgwKCEFQUFJPVkVEEAESDAoIUkVK",
-            "RUNURUQQAiKuAgoNR2l0UmVwb1NvdXJjZRILCgN1cmkYASABKAkSPwoKcmVw",
-            "b3NpdG9yeRgGIAEoCUIp+kEmCiRjbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29t",
-            "L1JlcG9zaXRvcnlIABILCgNyZWYYAiABKAkSSAoJcmVwb190eXBlGAMgASgO",
-            "MjUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0RmlsZVNvdXJj",
-            "ZS5SZXBvVHlwZRJZChhnaXRodWJfZW50ZXJwcmlzZV9jb25maWcYBCABKAlC",
-            "NfpBMgowY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9HaXRodWJFbnRlcnBy",
-            "aXNlQ29uZmlnSAFCCAoGc291cmNlQhMKEWVudGVycHJpc2VfY29uZmlnIqcD",
-            "Cg1HaXRGaWxlU291cmNlEgwKBHBhdGgYASABKAkSCwoDdXJpGAIgASgJEj8K",
-            "CnJlcG9zaXRvcnkYByABKAlCKfpBJgokY2xvdWRidWlsZC5nb29nbGVhcGlz",
-            "LmNvbS9SZXBvc2l0b3J5SAASSAoJcmVwb190eXBlGAMgASgOMjUuZ29vZ2xl",
-            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0RmlsZVNvdXJjZS5SZXBvVHlw",
-            "ZRIQCghyZXZpc2lvbhgEIAEoCRJZChhnaXRodWJfZW50ZXJwcmlzZV9jb25m",
-            "aWcYBSABKAlCNfpBMgowY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9HaXRo",
-            "dWJFbnRlcnByaXNlQ29uZmlnSAEiZAoIUmVwb1R5cGUSCwoHVU5LTk9XThAA",
-            "Eh0KGUNMT1VEX1NPVVJDRV9SRVBPU0lUT1JJRVMQARIKCgZHSVRIVUIQAhIU",
-            "ChBCSVRCVUNLRVRfU0VSVkVSEAMSCgoGR0lUTEFCEARCCAoGc291cmNlQhMK",
-            "EWVudGVycHJpc2VfY29uZmlnIp0KCgxCdWlsZFRyaWdnZXISFQoNcmVzb3Vy",
-            "Y2VfbmFtZRgiIAEoCRIQCgJpZBgBIAEoCUIE4kEBAxITCgtkZXNjcmlwdGlv",
-            "bhgKIAEoCRIMCgRuYW1lGBUgASgJEgwKBHRhZ3MYEyADKAkSQwoQdHJpZ2dl",
-            "cl90ZW1wbGF0ZRgHIAEoCzIpLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLlJlcG9Tb3VyY2USQQoGZ2l0aHViGA0gASgLMjEuZ29vZ2xlLmRldnRv",
-            "b2xzLmNsb3VkYnVpbGQudjEuR2l0SHViRXZlbnRzQ29uZmlnEkIKDXB1YnN1",
-            "Yl9jb25maWcYHSABKAsyKy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
-            "MS5QdWJzdWJDb25maWcSRAoOd2ViaG9va19jb25maWcYHyABKAsyLC5nb29n",
-            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5XZWJob29rQ29uZmlnEhQKCmF1",
-            "dG9kZXRlY3QYEiABKAhIABI1CgVidWlsZBgEIAEoCzIkLmdvb2dsZS5kZXZ0",
-            "b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkSAASEgoIZmlsZW5hbWUYCCABKAlI",
-            "ABJHCg9naXRfZmlsZV9zb3VyY2UYGCABKAsyLC5nb29nbGUuZGV2dG9vbHMu",
-            "Y2xvdWRidWlsZC52MS5HaXRGaWxlU291cmNlSAASNQoLY3JlYXRlX3RpbWUY",
-            "BSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEhAKCGRp",
-            "c2FibGVkGAkgASgIElUKDXN1YnN0aXR1dGlvbnMYCyADKAsyPi5nb29nbGUu",
-            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZFRyaWdnZXIuU3Vic3RpdHV0",
-            "aW9uc0VudHJ5EhUKDWlnbm9yZWRfZmlsZXMYDyADKAkSFgoOaW5jbHVkZWRf",
-            "ZmlsZXMYECADKAkSFAoGZmlsdGVyGB4gASgJQgTiQQEBEkUKD3NvdXJjZV90",
-            "b19idWlsZBgaIAEoCzIsLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
-            "LkdpdFJlcG9Tb3VyY2USRgoPYXBwcm92YWxfY29uZmlnGBwgASgLMi0uZ29v",
-            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXBwcm92YWxDb25maWcSPwoP",
-            "c2VydmljZV9hY2NvdW50GCEgASgJQib6QSMKIWlhbS5nb29nbGVhcGlzLmNv",
-            "bS9TZXJ2aWNlQWNjb3VudBJVChdyZXBvc2l0b3J5X2V2ZW50X2NvbmZpZxgn",
-            "IAEoCzI0Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlJlcG9zaXRv",
-            "cnlFdmVudENvbmZpZxo0ChJTdWJzdGl0dXRpb25zRW50cnkSCwoDa2V5GAEg",
-            "ASgJEg0KBXZhbHVlGAIgASgJOgI4ATqiAepBngEKJmNsb3VkYnVpbGQuZ29v",
-            "Z2xlYXBpcy5jb20vQnVpbGRUcmlnZ2VyEiVwcm9qZWN0cy97cHJvamVjdH0v",
-            "dHJpZ2dlcnMve3RyaWdnZXJ9Ejpwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRp",
-            "b25zL3tsb2NhdGlvbn0vdHJpZ2dlcnMve3RyaWdnZXJ9Kgh0cmlnZ2VyczIH",
-            "dHJpZ2dlckIQCg5idWlsZF90ZW1wbGF0ZSK2AwoVUmVwb3NpdG9yeUV2ZW50",
-            "Q29uZmlnEj0KCnJlcG9zaXRvcnkYASABKAlCKfpBJgokY2xvdWRidWlsZC5n",
-            "b29nbGVhcGlzLmNvbS9SZXBvc2l0b3J5EmIKD3JlcG9zaXRvcnlfdHlwZRgC",
-            "IAEoDjJDLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlJlcG9zaXRv",
-            "cnlFdmVudENvbmZpZy5SZXBvc2l0b3J5VHlwZUIE4kEBAxJICgxwdWxsX3Jl",
-            "cXVlc3QYAyABKAsyMC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5Q",
-            "dWxsUmVxdWVzdEZpbHRlckgAEjkKBHB1c2gYBCABKAsyKS5nb29nbGUuZGV2",
-            "dG9vbHMuY2xvdWRidWlsZC52MS5QdXNoRmlsdGVySAAiawoOUmVwb3NpdG9y",
-            "eVR5cGUSHwobUkVQT1NJVE9SWV9UWVBFX1VOU1BFQ0lGSUVEEAASCgoGR0lU",
-            "SFVCEAESFQoRR0lUSFVCX0VOVEVSUFJJU0UQAhIVChFHSVRMQUJfRU5URVJQ",
-            "UklTRRADQggKBmZpbHRlciLcAQoSR2l0SHViRXZlbnRzQ29uZmlnEhsKD2lu",
-            "c3RhbGxhdGlvbl9pZBgBIAEoA0ICGAESDQoFb3duZXIYBiABKAkSDAoEbmFt",
-            "ZRgHIAEoCRJICgxwdWxsX3JlcXVlc3QYBCABKAsyMC5nb29nbGUuZGV2dG9v",
-            "bHMuY2xvdWRidWlsZC52MS5QdWxsUmVxdWVzdEZpbHRlckgAEjkKBHB1c2gY",
-            "BSABKAsyKS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5QdXNoRmls",
-            "dGVySABCBwoFZXZlbnQihAMKDFB1YnN1YkNvbmZpZxJBCgxzdWJzY3JpcHRp",
-            "b24YASABKAlCK+JBAQP6QSQKInB1YnN1Yi5nb29nbGVhcGlzLmNvbS9TdWJz",
-            "Y3JpcHRpb24SMwoFdG9waWMYAiABKAlCJOJBAQH6QR0KG3B1YnN1Yi5nb29n",
-            "bGVhcGlzLmNvbS9Ub3BpYxJFChVzZXJ2aWNlX2FjY291bnRfZW1haWwYAyAB",
-            "KAlCJvpBIwohaWFtLmdvb2dsZWFwaXMuY29tL1NlcnZpY2VBY2NvdW50EkAK",
-            "BXN0YXRlGAQgASgOMjEuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
-            "UHVic3ViQ29uZmlnLlN0YXRlInMKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lG",
-            "SUVEEAASBgoCT0sQARIYChRTVUJTQ1JJUFRJT05fREVMRVRFRBACEhEKDVRP",
-            "UElDX0RFTEVURUQQAxIeChpTVUJTQ1JJUFRJT05fTUlTQ09ORklHVVJFRBAE",
-            "IuQBCg1XZWJob29rQ29uZmlnEkUKBnNlY3JldBgDIAEoCUIz4kEBAvpBLAoq",
-            "c2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRWZXJzaW9uSAAS",
-            "QQoFc3RhdGUYBCABKA4yMi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
-            "MS5XZWJob29rQ29uZmlnLlN0YXRlIjoKBVN0YXRlEhUKEVNUQVRFX1VOU1BF",
-            "Q0lGSUVEEAASBgoCT0sQARISCg5TRUNSRVRfREVMRVRFRBACQg0KC2F1dGhf",
-            "bWV0aG9kIpQCChFQdWxsUmVxdWVzdEZpbHRlchIQCgZicmFuY2gYAiABKAlI",
+            "U3BhbkIE4kEBAxInChlhcnRpZmFjdF9yZWdpc3RyeV9wYWNrYWdlGAQgASgJ",
+            "QgTiQQEDItEBChVVcGxvYWRlZE1hdmVuQXJ0aWZhY3QSCwoDdXJpGAEgASgJ",
+            "Ej4KC2ZpbGVfaGFzaGVzGAIgASgLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3Vk",
+            "YnVpbGQudjEuRmlsZUhhc2hlcxJCCgtwdXNoX3RpbWluZxgDIAEoCzInLmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlRpbWVTcGFuQgTiQQEDEicK",
+            "GWFydGlmYWN0X3JlZ2lzdHJ5X3BhY2thZ2UYBCABKAlCBOJBAQMizAEKEFVw",
+            "bG9hZGVkR29Nb2R1bGUSCwoDdXJpGAEgASgJEj4KC2ZpbGVfaGFzaGVzGAIg",
+            "ASgLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuRmlsZUhhc2hl",
+            "cxJCCgtwdXNoX3RpbWluZxgDIAEoCzInLmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLlRpbWVTcGFuQgTiQQEDEicKGWFydGlmYWN0X3JlZ2lzdHJ5",
+            "X3BhY2thZ2UYBCABKAlCBOJBAQMizgEKElVwbG9hZGVkTnBtUGFja2FnZRIL",
+            "CgN1cmkYASABKAkSPgoLZmlsZV9oYXNoZXMYAiABKAsyKS5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5GaWxlSGFzaGVzEkIKC3B1c2hfdGltaW5n",
+            "GAMgASgLMicuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuVGltZVNw",
+            "YW5CBOJBAQMSJwoZYXJ0aWZhY3RfcmVnaXN0cnlfcGFja2FnZRgHIAEoCUIE",
+            "4kEBAyKpAwoXVXBsb2FkZWRHZW5lcmljQXJ0aWZhY3QSEQoDdXJpGAEgASgJ",
+            "QgTiQQEDEk0KFGFydGlmYWN0X2ZpbmdlcnByaW50GAIgASgLMikuZ29vZ2xl",
+            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuRmlsZUhhc2hlc0IE4kEBAxJhCgtm",
+            "aWxlX2hhc2hlcxgDIAMoCzJGLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
+            "LnYxLlVwbG9hZGVkR2VuZXJpY0FydGlmYWN0LkZpbGVIYXNoZXNFbnRyeUIE",
+            "4kEBAxJCCgtwdXNoX3RpbWluZxgEIAEoCzInLmdvb2dsZS5kZXZ0b29scy5j",
+            "bG91ZGJ1aWxkLnYxLlRpbWVTcGFuQgTiQQEDEicKGWFydGlmYWN0X3JlZ2lz",
+            "dHJ5X3BhY2thZ2UYBSABKAlCBOJBAQMaXAoPRmlsZUhhc2hlc0VudHJ5EgsK",
+            "A2tleRgBIAEoCRI4CgV2YWx1ZRgCIAEoCzIpLmdvb2dsZS5kZXZ0b29scy5j",
+            "bG91ZGJ1aWxkLnYxLkZpbGVIYXNoZXM6AjgBIoUFCglCdWlsZFN0ZXASDAoE",
+            "bmFtZRgBIAEoCRILCgNlbnYYAiADKAkSDAoEYXJncxgDIAMoCRILCgNkaXIY",
+            "BCABKAkSCgoCaWQYBSABKAkSEAoId2FpdF9mb3IYBiADKAkSEgoKZW50cnlw",
+            "b2ludBgHIAEoCRISCgpzZWNyZXRfZW52GAggAygJEjYKB3ZvbHVtZXMYCSAD",
+            "KAsyJS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5Wb2x1bWUSPQoG",
+            "dGltaW5nGAogASgLMicuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
+            "VGltZVNwYW5CBOJBAQMSQgoLcHVsbF90aW1pbmcYDSABKAsyJy5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5UaW1lU3BhbkIE4kEBAxIqCgd0aW1l",
+            "b3V0GAsgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uEkEKBnN0YXR1",
+            "cxgMIAEoDjIrLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxk",
+            "LlN0YXR1c0IE4kEBAxIVCg1hbGxvd19mYWlsdXJlGA4gASgIEhcKCWV4aXRf",
+            "Y29kZRgQIAEoBUIE4kEBAxIYChBhbGxvd19leGl0X2NvZGVzGBIgAygFEg4K",
+            "BnNjcmlwdBgTIAEoCRIiChVhdXRvbWFwX3N1YnN0aXR1dGlvbnMYFCABKAhI",
+            "AIgBARI6CgdyZXN1bHRzGBUgAygLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3Vk",
+            "YnVpbGQudjEuU3RlcFJlc3VsdEIYChZfYXV0b21hcF9zdWJzdGl0dXRpb25z",
+            "ImMKClN0ZXBSZXN1bHQSEgoEbmFtZRgBIAEoCUIE4kEBAhIhChNhdHRlc3Rh",
+            "dGlvbl9jb250ZW50GAIgASgJQgTiQQEBEh4KEGF0dGVzdGF0aW9uX3R5cGUY",
+            "AyABKAlCBOJBAQEiJAoGVm9sdW1lEgwKBG5hbWUYASABKAkSDAoEcGF0aBgC",
+            "IAEoCSKPBwoHUmVzdWx0cxI5CgZpbWFnZXMYAiADKAsyKS5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsdEltYWdlEhkKEWJ1aWxkX3N0ZXBf",
+            "aW1hZ2VzGAMgAygJEhkKEWFydGlmYWN0X21hbmlmZXN0GAQgASgJEhUKDW51",
+            "bV9hcnRpZmFjdHMYBSABKAMSGgoSYnVpbGRfc3RlcF9vdXRwdXRzGAYgAygM",
+            "ElgKEmJ1aWxkX3N0ZXBfcmVzdWx0cxgPIAMoCzI8Lmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLlJlc3VsdHMuQnVpbGRTdGVwUmVzdWx0c0VudHJ5",
+            "EkAKD2FydGlmYWN0X3RpbWluZxgHIAEoCzInLmdvb2dsZS5kZXZ0b29scy5j",
+            "bG91ZGJ1aWxkLnYxLlRpbWVTcGFuEk0KD3B5dGhvbl9wYWNrYWdlcxgIIAMo",
+            "CzI0Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlVwbG9hZGVkUHl0",
+            "aG9uUGFja2FnZRJNCg9tYXZlbl9hcnRpZmFjdHMYCSADKAsyNC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5VcGxvYWRlZE1hdmVuQXJ0aWZhY3QS",
+            "SQoKZ29fbW9kdWxlcxgKIAMoCzIvLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLlVwbG9hZGVkR29Nb2R1bGVCBOJBAQESRwoMbnBtX3BhY2thZ2Vz",
+            "GAwgAygLMjEuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuVXBsb2Fk",
+            "ZWROcG1QYWNrYWdlElcKEWdlbmVyaWNfYXJ0aWZhY3RzGBEgAygLMjYuZ29v",
+            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuVXBsb2FkZWRHZW5lcmljQXJ0",
+            "aWZhY3RCBOJBAQMSTwoOcmVzb3VyY2VfdXNhZ2UYEiABKAsyMS5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZFJlc291cmNlVXNhZ2VCBOJB",
+            "AQMaaAoVQnVpbGRTdGVwUmVzdWx0c0VudHJ5EgsKA2tleRgBIAEoCRI+CgV2",
+            "YWx1ZRgCIAEoCzIvLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1",
+            "aWxkU3RlcFJlc3VsdHM6AjgBIu0BChJCdWlsZFJlc291cmNlVXNhZ2USOwoS",
+            "dG90YWxfY3B1X2R1cmF0aW9uGAEgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1",
+            "cmF0aW9uQgTiQQEDEiUKF2F2ZXJhZ2VfY3B1X3V0aWxpemF0aW9uGAIgASgC",
+            "QgTiQQEDEiIKFHBlYWtfY3B1X3V0aWxpemF0aW9uGAMgASgCQgTiQQEDEigK",
+            "GmF2ZXJhZ2VfbWVtb3J5X3V0aWxpemF0aW9uGAQgASgCQgTiQQEDEiUKF3Bl",
+            "YWtfbWVtb3J5X3V0aWxpemF0aW9uGAUgASgCQgTiQQEDIpEBChBCdWlsZFN0",
+            "ZXBSZXN1bHRzEk0KB3Jlc3VsdHMYASADKAsyPC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5CdWlsZFN0ZXBSZXN1bHRzLlJlc3VsdHNFbnRyeRou",
+            "CgxSZXN1bHRzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4",
+            "ASJgCg5BcnRpZmFjdFJlc3VsdBIQCghsb2NhdGlvbhgBIAEoCRI8CglmaWxl",
+            "X2hhc2gYAiADKAsyKS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5G",
+            "aWxlSGFzaGVzItITCgVCdWlsZBISCgRuYW1lGC0gASgJQgTiQQEDEhAKAmlk",
+            "GAEgASgJQgTiQQEDEhgKCnByb2plY3RfaWQYECABKAlCBOJBAQMSQQoGc3Rh",
+            "dHVzGAIgASgOMisuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVp",
+            "bGQuU3RhdHVzQgTiQQEDEhsKDXN0YXR1c19kZXRhaWwYGCABKAlCBOJBAQMS",
+            "OwoGc291cmNlGAMgASgLMiUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQu",
+            "djEuU291cmNlQgTiQQEBEjcKBXN0ZXBzGAsgAygLMiguZ29vZ2xlLmRldnRv",
+            "b2xzLmNsb3VkYnVpbGQudjEuQnVpbGRTdGVwEj0KB3Jlc3VsdHMYCiABKAsy",
+            "Ji5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXN1bHRzQgTiQQED",
+            "EjUKC2NyZWF0ZV90aW1lGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxI0CgpzdGFydF90aW1lGAcgASgLMhouZ29vZ2xlLnByb3Rv",
+            "YnVmLlRpbWVzdGFtcEIE4kEBAxI1CgtmaW5pc2hfdGltZRgIIAEoCzIaLmdv",
+            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSKgoHdGltZW91dBgMIAEo",
+            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhIOCgZpbWFnZXMYDSADKAkS",
+            "LAoJcXVldWVfdHRsGCggASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9u",
+            "EjsKCWFydGlmYWN0cxglIAEoCzIoLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLkFydGlmYWN0cxITCgtsb2dzX2J1Y2tldBgTIAEoCRJQChFzb3Vy",
+            "Y2VfcHJvdmVuYW5jZRgVIAEoCzIvLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLlNvdXJjZVByb3ZlbmFuY2VCBOJBAQMSHgoQYnVpbGRfdHJpZ2dl",
+            "cl9pZBgWIAEoCUIE4kEBAxI8CgdvcHRpb25zGBcgASgLMisuZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRPcHRpb25zEhUKB2xvZ191cmwY",
+            "GSABKAlCBOJBAQMSTgoNc3Vic3RpdHV0aW9ucxgdIAMoCzI3Lmdvb2dsZS5k",
+            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkLlN1YnN0aXR1dGlvbnNFbnRy",
+            "eRIMCgR0YWdzGB8gAygJEjYKB3NlY3JldHMYICADKAsyJS5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5TZWNyZXQSRgoGdGltaW5nGCEgAygLMjAu",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGQuVGltaW5nRW50",
+            "cnlCBOJBAQMSRAoIYXBwcm92YWwYLCABKAsyLC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5CdWlsZEFwcHJvdmFsQgTiQQEDEj8KD3NlcnZpY2Vf",
+            "YWNjb3VudBgqIAEoCUIm+kEjCiFpYW0uZ29vZ2xlYXBpcy5jb20vU2Vydmlj",
+            "ZUFjY291bnQSQQoRYXZhaWxhYmxlX3NlY3JldHMYLyABKAsyJi5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5TZWNyZXRzEkQKCHdhcm5pbmdzGDEg",
+            "AygLMiwuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGQuV2Fy",
+            "bmluZ0IE4kEBAxJCCgpnaXRfY29uZmlnGDAgASgLMiguZ29vZ2xlLmRldnRv",
+            "b2xzLmNsb3VkYnVpbGQudjEuR2l0Q29uZmlnQgTiQQEBEkwKDGZhaWx1cmVf",
+            "aW5mbxgzIAEoCzIwLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1",
+            "aWxkLkZhaWx1cmVJbmZvQgTiQQEDEkUKDGRlcGVuZGVuY2llcxg4IAMoCzIp",
+            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkRlcGVuZGVuY3lCBOJB",
+            "AQEaqAEKB1dhcm5pbmcSDAoEdGV4dBgBIAEoCRJHCghwcmlvcml0eRgCIAEo",
+            "DjI1Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkLldhcm5p",
+            "bmcuUHJpb3JpdHkiRgoIUHJpb3JpdHkSGAoUUFJJT1JJVFlfVU5TUEVDSUZJ",
+            "RUQQABIICgRJTkZPEAESCwoHV0FSTklORxACEgkKBUFMRVJUEAMangIKC0Zh",
+            "aWx1cmVJbmZvEkoKBHR5cGUYASABKA4yPC5nb29nbGUuZGV2dG9vbHMuY2xv",
+            "dWRidWlsZC52MS5CdWlsZC5GYWlsdXJlSW5mby5GYWlsdXJlVHlwZRIOCgZk",
+            "ZXRhaWwYAiABKAkisgEKC0ZhaWx1cmVUeXBlEhwKGEZBSUxVUkVfVFlQRV9V",
+            "TlNQRUNJRklFRBAAEg8KC1BVU0hfRkFJTEVEEAESGAoUUFVTSF9JTUFHRV9O",
+            "T1RfRk9VTkQQAhIXChNQVVNIX05PVF9BVVRIT1JJWkVEEAMSEwoPTE9HR0lO",
+            "R19GQUlMVVJFEAQSEwoPVVNFUl9CVUlMRF9TVEVQEAUSFwoTRkVUQ0hfU09V",
+            "UkNFX0ZBSUxFRBAGGjQKElN1YnN0aXR1dGlvbnNFbnRyeRILCgNrZXkYASAB",
+            "KAkSDQoFdmFsdWUYAiABKAk6AjgBGlYKC1RpbWluZ0VudHJ5EgsKA2tleRgB",
+            "IAEoCRI2CgV2YWx1ZRgCIAEoCzInLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLlRpbWVTcGFuOgI4ASKZAQoGU3RhdHVzEhIKDlNUQVRVU19VTktO",
+            "T1dOEAASCwoHUEVORElORxAKEgoKBlFVRVVFRBABEgsKB1dPUktJTkcQAhIL",
+            "CgdTVUNDRVNTEAMSCwoHRkFJTFVSRRAEEhIKDklOVEVSTkFMX0VSUk9SEAUS",
+            "CwoHVElNRU9VVBAGEg0KCUNBTkNFTExFRBAHEgsKB0VYUElSRUQQCTqPAepB",
+            "iwEKH2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vQnVpbGQSIXByb2plY3Rz",
+            "L3twcm9qZWN0fS9idWlsZHMve2J1aWxkfRI2cHJvamVjdHMve3Byb2plY3R9",
+            "L2xvY2F0aW9ucy97bG9jYXRpb259L2J1aWxkcy97YnVpbGR9KgZidWlsZHMy",
+            "BWJ1aWxkIqMFCgpEZXBlbmRlbmN5Eg8KBWVtcHR5GAEgASgISAASUwoKZ2l0",
+            "X3NvdXJjZRgCIAEoCzI9Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
+            "LkRlcGVuZGVuY3kuR2l0U291cmNlRGVwZW5kZW5jeUgAEl8KEGdlbmVyaWNf",
+            "YXJ0aWZhY3QYAyABKAsyQy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
+            "MS5EZXBlbmRlbmN5LkdlbmVyaWNBcnRpZmFjdERlcGVuZGVuY3lIABpMChlH",
+            "ZW5lcmljQXJ0aWZhY3REZXBlbmRlbmN5EhYKCHJlc291cmNlGAEgASgJQgTi",
+            "QQECEhcKCWRlc3RfcGF0aBgCIAEoCUIE4kEBARrwAQoTR2l0U291cmNlRGVw",
+            "ZW5kZW5jeRJXCgpyZXBvc2l0b3J5GAEgASgLMj0uZ29vZ2xlLmRldnRvb2xz",
+            "LmNsb3VkYnVpbGQudjEuRGVwZW5kZW5jeS5HaXRTb3VyY2VSZXBvc2l0b3J5",
+            "QgTiQQECEhYKCHJldmlzaW9uGAIgASgJQgTiQQECEiAKEnJlY3Vyc2Vfc3Vi",
+            "bW9kdWxlcxgDIAEoCEIE4kEBARITCgVkZXB0aBgEIAEoA0IE4kEBARIXCglk",
+            "ZXN0X3BhdGgYBSABKAlCBOJBAQISGAoKZmV0Y2hfdGFncxgGIAEoCEIE4kEB",
+            "ARqFAQoTR2l0U291cmNlUmVwb3NpdG9yeRINCgN1cmwYASABKAlIABJTChFk",
+            "ZXZlbG9wZXJfY29ubmVjdBgCIAEoCUI2+kEzCjFkZXZlbG9wZXJjb25uZWN0",
+            "Lmdvb2dsZWFwaXMuY29tL0dpdFJlcG9zaXRvcnlMaW5rSABCCgoIcmVwb3R5",
+            "cGVCBQoDZGVwIrABCglHaXRDb25maWcSQQoEaHR0cBgBIAEoCzIzLmdvb2ds",
+            "ZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkdpdENvbmZpZy5IdHRwQ29uZmln",
+            "GmAKCkh0dHBDb25maWcSUgoZcHJveHlfc2VjcmV0X3ZlcnNpb25fbmFtZRgB",
+            "IAEoCUIv+kEsCipzZWNyZXRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1NlY3Jl",
+            "dFZlcnNpb24iigoKCUFydGlmYWN0cxIOCgZpbWFnZXMYASADKAkSSQoHb2Jq",
+            "ZWN0cxgCIAEoCzI4Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkFy",
+            "dGlmYWN0cy5BcnRpZmFjdE9iamVjdHMSTwoPbWF2ZW5fYXJ0aWZhY3RzGAMg",
+            "AygLMjYuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXJ0aWZhY3Rz",
+            "Lk1hdmVuQXJ0aWZhY3QSSwoKZ29fbW9kdWxlcxgEIAMoCzIxLmdvb2dsZS5k",
+            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkFydGlmYWN0cy5Hb01vZHVsZUIE4kEB",
+            "ARJPCg9weXRob25fcGFja2FnZXMYBSADKAsyNi5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5BcnRpZmFjdHMuUHl0aG9uUGFja2FnZRJJCgxucG1f",
+            "cGFja2FnZXMYBiADKAsyMy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
+            "MS5BcnRpZmFjdHMuTnBtUGFja2FnZRI/CgNvY2kYCCADKAsyLC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5BcnRpZmFjdHMuT2NpQgTiQQEBElkK",
+            "EWdlbmVyaWNfYXJ0aWZhY3RzGAkgAygLMjguZ29vZ2xlLmRldnRvb2xzLmNs",
+            "b3VkYnVpbGQudjEuQXJ0aWZhY3RzLkdlbmVyaWNBcnRpZmFjdEIE4kEBARpx",
+            "Cg9BcnRpZmFjdE9iamVjdHMSEAoIbG9jYXRpb24YASABKAkSDQoFcGF0aHMY",
+            "AiADKAkSPQoGdGltaW5nGAMgASgLMicuZ29vZ2xlLmRldnRvb2xzLmNsb3Vk",
+            "YnVpbGQudjEuVGltZVNwYW5CBOJBAQMajAEKDU1hdmVuQXJ0aWZhY3QSEgoK",
+            "cmVwb3NpdG9yeRgBIAEoCRISCgRwYXRoGAIgASgJQgTiQQEBEhMKC2FydGlm",
+            "YWN0X2lkGAMgASgJEhAKCGdyb3VwX2lkGAQgASgJEg8KB3ZlcnNpb24YBSAB",
+            "KAkSGwoNZGVwbG95X2ZvbGRlchgHIAEoCUIE4kEBARrFAQoIR29Nb2R1bGUS",
+            "HQoPcmVwb3NpdG9yeV9uYW1lGAEgASgJQgTiQQEBEiEKE3JlcG9zaXRvcnlf",
+            "bG9jYXRpb24YAiABKAlCBOJBAQESIwoVcmVwb3NpdG9yeV9wcm9qZWN0X2lk",
+            "GAMgASgJQgTiQQEBEhkKC3NvdXJjZV9wYXRoGAQgASgJQgTiQQEBEhkKC21v",
+            "ZHVsZV9wYXRoGAUgASgJQgTiQQEBEhwKDm1vZHVsZV92ZXJzaW9uGAYgASgJ",
+            "QgTiQQEBGjIKDVB5dGhvblBhY2thZ2USEgoKcmVwb3NpdG9yeRgBIAEoCRIN",
+            "CgVwYXRocxgCIAMoCRo8CgpOcG1QYWNrYWdlEhIKCnJlcG9zaXRvcnkYASAB",
+            "KAkSGgoMcGFja2FnZV9wYXRoGAIgASgJQgTiQQEBGkoKA09jaRISCgRmaWxl",
+            "GAEgASgJQgTiQQECEhsKDXJlZ2lzdHJ5X3BhdGgYAiABKAlCBOJBAQISEgoE",
+            "dGFncxgDIAMoCUIE4kEBARpECg9HZW5lcmljQXJ0aWZhY3QSGwoNcmVnaXN0",
+            "cnlfcGF0aBgBIAEoCUIE4kEBAhIUCgZmb2xkZXIYAiABKAlCBOJBAQIiaAoI",
+            "VGltZVNwYW4SLgoKc3RhcnRfdGltZRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXASLAoIZW5kX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9i",
+            "dWYuVGltZXN0YW1wIk0KFkJ1aWxkT3BlcmF0aW9uTWV0YWRhdGESMwoFYnVp",
+            "bGQYASABKAsyJC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CdWls",
+            "ZCLyBAoQU291cmNlUHJvdmVuYW5jZRJNChdyZXNvbHZlZF9zdG9yYWdlX3Nv",
+            "dXJjZRgDIAEoCzIsLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlN0",
+            "b3JhZ2VTb3VyY2USRwoUcmVzb2x2ZWRfcmVwb19zb3VyY2UYBiABKAsyKS5n",
+            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXBvU291cmNlEl4KIHJl",
+            "c29sdmVkX3N0b3JhZ2Vfc291cmNlX21hbmlmZXN0GAkgASgLMjQuZ29vZ2xl",
+            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuU3RvcmFnZVNvdXJjZU1hbmlmZXN0",
+            "El8KHXJlc29sdmVkX2Nvbm5lY3RlZF9yZXBvc2l0b3J5GAogASgLMjIuZ29v",
+            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQ29ubmVjdGVkUmVwb3NpdG9y",
+            "eUIE4kEBAxJLChNyZXNvbHZlZF9naXRfc291cmNlGAsgASgLMiguZ29vZ2xl",
+            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2l0U291cmNlQgTiQQEDEloKC2Zp",
+            "bGVfaGFzaGVzGAQgAygLMj8uZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQu",
+            "djEuU291cmNlUHJvdmVuYW5jZS5GaWxlSGFzaGVzRW50cnlCBOJBAQMaXAoP",
+            "RmlsZUhhc2hlc0VudHJ5EgsKA2tleRgBIAEoCRI4CgV2YWx1ZRgCIAEoCzIp",
+            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkZpbGVIYXNoZXM6AjgB",
+            "IkQKCkZpbGVIYXNoZXMSNgoJZmlsZV9oYXNoGAEgAygLMiMuZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuSGFzaCKtAQoESGFzaBI6CgR0eXBlGAEg",
+            "ASgOMiwuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuSGFzaC5IYXNo",
+            "VHlwZRINCgV2YWx1ZRgCIAEoDCJaCghIYXNoVHlwZRIICgROT05FEAASCgoG",
+            "U0hBMjU2EAESBwoDTUQ1EAISEAoMR09fTU9EVUxFX0gxEAMSCgoGU0hBNTEy",
+            "EAQSEQoNRElSU1VNX1NIQTI1NhAFIpIBCgdTZWNyZXRzEkoKDnNlY3JldF9t",
+            "YW5hZ2VyGAEgAygLMjIuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
+            "U2VjcmV0TWFuYWdlclNlY3JldBI7CgZpbmxpbmUYAiADKAsyKy5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5JbmxpbmVTZWNyZXQixQEKDElubGlu",
+            "ZVNlY3JldBI8CgxrbXNfa2V5X25hbWUYASABKAlCJvpBIwohY2xvdWRrbXMu",
+            "Z29vZ2xlYXBpcy5jb20vQ3J5cHRvS2V5EkgKB2Vudl9tYXAYAiADKAsyNy5n",
+            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5JbmxpbmVTZWNyZXQuRW52",
+            "TWFwRW50cnkaLQoLRW52TWFwRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVl",
+            "GAIgASgMOgI4ASJpChNTZWNyZXRNYW5hZ2VyU2VjcmV0EkUKDHZlcnNpb25f",
+            "bmFtZRgBIAEoCUIv+kEsCipzZWNyZXRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
+            "L1NlY3JldFZlcnNpb24SCwoDZW52GAIgASgJIpoBCgZTZWNyZXQSFAoMa21z",
+            "X2tleV9uYW1lGAEgASgJEkgKCnNlY3JldF9lbnYYAyADKAsyNC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5TZWNyZXQuU2VjcmV0RW52RW50cnka",
+            "MAoOU2VjcmV0RW52RW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgM",
+            "OgI4ASKfAQoSQ3JlYXRlQnVpbGRSZXF1ZXN0EjQKBnBhcmVudBgEIAEoCUIk",
+            "+kEhEh9jbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxkEhgKCnByb2pl",
+            "Y3RfaWQYASABKAlCBOJBAQISOQoFYnVpbGQYAiABKAsyJC5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZEIE4kEBAiJxCg9HZXRCdWlsZFJl",
+            "cXVlc3QSMgoEbmFtZRgEIAEoCUIk+kEhCh9jbG91ZGJ1aWxkLmdvb2dsZWFw",
+            "aXMuY29tL0J1aWxkEhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISEAoCaWQY",
+            "AiABKAlCBOJBAQIimgEKEUxpc3RCdWlsZHNSZXF1ZXN0EjQKBnBhcmVudBgJ",
+            "IAEoCUIk+kEhEh9jbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0J1aWxkEhgK",
+            "CnByb2plY3RfaWQYASABKAlCBOJBAQISEQoJcGFnZV9zaXplGAIgASgFEhIK",
+            "CnBhZ2VfdG9rZW4YAyABKAkSDgoGZmlsdGVyGAggASgJImMKEkxpc3RCdWls",
+            "ZHNSZXNwb25zZRI0CgZidWlsZHMYASADKAsyJC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5CdWlsZBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAki",
+            "dAoSQ2FuY2VsQnVpbGRSZXF1ZXN0EjIKBG5hbWUYBCABKAlCJPpBIQofY2xv",
+            "dWRidWlsZC5nb29nbGVhcGlzLmNvbS9CdWlsZBIYCgpwcm9qZWN0X2lkGAEg",
+            "ASgJQgTiQQECEhAKAmlkGAIgASgJQgTiQQECInEKE0FwcHJvdmVCdWlsZFJl",
+            "cXVlc3QSEgoEbmFtZRgBIAEoCUIE4kEBAhJGCg9hcHByb3ZhbF9yZXN1bHQY",
+            "AiABKAsyLS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5BcHByb3Zh",
+            "bFJlc3VsdCK6AgoNQnVpbGRBcHByb3ZhbBJHCgVzdGF0ZRgBIAEoDjIyLmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkQXBwcm92YWwuU3Rh",
+            "dGVCBOJBAQMSQwoGY29uZmlnGAIgASgLMi0uZ29vZ2xlLmRldnRvb2xzLmNs",
+            "b3VkYnVpbGQudjEuQXBwcm92YWxDb25maWdCBOJBAQMSQwoGcmVzdWx0GAMg",
+            "ASgLMi0uZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXBwcm92YWxS",
+            "ZXN1bHRCBOJBAQMiVgoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIL",
+            "CgdQRU5ESU5HEAESDAoIQVBQUk9WRUQQAhIMCghSRUpFQ1RFRBADEg0KCUNB",
+            "TkNFTExFRBAFIisKDkFwcHJvdmFsQ29uZmlnEhkKEWFwcHJvdmFsX3JlcXVp",
+            "cmVkGAEgASgIIqUCCg5BcHByb3ZhbFJlc3VsdBIeChBhcHByb3Zlcl9hY2Nv",
+            "dW50GAIgASgJQgTiQQEDEjcKDWFwcHJvdmFsX3RpbWUYAyABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEk4KCGRlY2lzaW9uGAQgASgO",
+            "MjYuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXBwcm92YWxSZXN1",
+            "bHQuRGVjaXNpb25CBOJBAQISFQoHY29tbWVudBgFIAEoCUIE4kEBARIRCgN1",
+            "cmwYBiABKAlCBOJBAQEiQAoIRGVjaXNpb24SGAoUREVDSVNJT05fVU5TUEVD",
+            "SUZJRUQQABIMCghBUFBST1ZFRBABEgwKCFJFSkVDVEVEEAIihwMKDUdpdFJl",
+            "cG9Tb3VyY2USCwoDdXJpGAEgASgJEj8KCnJlcG9zaXRvcnkYBiABKAlCKfpB",
+            "JgokY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9SZXBvc2l0b3J5SAASCwoD",
+            "cmVmGAIgASgJEkgKCXJlcG9fdHlwZRgDIAEoDjI1Lmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLkdpdEZpbGVTb3VyY2UuUmVwb1R5cGUSWQoYZ2l0",
+            "aHViX2VudGVycHJpc2VfY29uZmlnGAQgASgJQjX6QTIKMGNsb3VkYnVpbGQu",
+            "Z29vZ2xlYXBpcy5jb20vR2l0aHViRW50ZXJwcmlzZUNvbmZpZ0gBElcKF2Jp",
+            "dGJ1Y2tldF9zZXJ2ZXJfY29uZmlnGAUgASgJQjT6QTEKL2Nsb3VkYnVpbGQu",
+            "Z29vZ2xlYXBpcy5jb20vQml0YnVja2V0U2VydmVyQ29uZmlnSAFCCAoGc291",
+            "cmNlQhMKEWVudGVycHJpc2VfY29uZmlnIpUECg1HaXRGaWxlU291cmNlEgwK",
+            "BHBhdGgYASABKAkSCwoDdXJpGAIgASgJEj8KCnJlcG9zaXRvcnkYByABKAlC",
+            "KfpBJgokY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9SZXBvc2l0b3J5SAAS",
+            "SAoJcmVwb190eXBlGAMgASgOMjUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
+            "bGQudjEuR2l0RmlsZVNvdXJjZS5SZXBvVHlwZRIQCghyZXZpc2lvbhgEIAEo",
+            "CRJZChhnaXRodWJfZW50ZXJwcmlzZV9jb25maWcYBSABKAlCNfpBMgowY2xv",
+            "dWRidWlsZC5nb29nbGVhcGlzLmNvbS9HaXRodWJFbnRlcnByaXNlQ29uZmln",
+            "SAESVwoXYml0YnVja2V0X3NlcnZlcl9jb25maWcYBiABKAlCNPpBMQovY2xv",
+            "dWRidWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNrZXRTZXJ2ZXJDb25maWdI",
+            "ASJ5CghSZXBvVHlwZRILCgdVTktOT1dOEAASHQoZQ0xPVURfU09VUkNFX1JF",
+            "UE9TSVRPUklFUxABEgoKBkdJVEhVQhACEhQKEEJJVEJVQ0tFVF9TRVJWRVIQ",
+            "AxIKCgZHSVRMQUIQBBITCg9CSVRCVUNLRVRfQ0xPVUQQBUIICgZzb3VyY2VC",
+            "EwoRZW50ZXJwcmlzZV9jb25maWci2w0KDEJ1aWxkVHJpZ2dlchIVCg1yZXNv",
+            "dXJjZV9uYW1lGCIgASgJEhAKAmlkGAEgASgJQgTiQQEDEhMKC2Rlc2NyaXB0",
+            "aW9uGAogASgJEgwKBG5hbWUYFSABKAkSDAoEdGFncxgTIAMoCRJDChB0cmln",
+            "Z2VyX3RlbXBsYXRlGAcgASgLMikuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
+            "bGQudjEuUmVwb1NvdXJjZRJBCgZnaXRodWIYDSABKAsyMS5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5HaXRIdWJFdmVudHNDb25maWcSQgoNcHVi",
+            "c3ViX2NvbmZpZxgdIAEoCzIrLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
+            "LnYxLlB1YnN1YkNvbmZpZxJECg53ZWJob29rX2NvbmZpZxgfIAEoCzIsLmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldlYmhvb2tDb25maWcSZAof",
+            "Yml0YnVja2V0X3NlcnZlcl90cmlnZ2VyX2NvbmZpZxggIAEoCzI7Lmdvb2ds",
+            "ZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJpdGJ1Y2tldFNlcnZlclRyaWdn",
+            "ZXJDb25maWcSFAoKYXV0b2RldGVjdBgSIAEoCEgAEjUKBWJ1aWxkGAQgASgL",
+            "MiQuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRIABISCghm",
+            "aWxlbmFtZRgIIAEoCUgAEkcKD2dpdF9maWxlX3NvdXJjZRgYIAEoCzIsLmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkdpdEZpbGVTb3VyY2VIABI1",
+            "CgtjcmVhdGVfdGltZRgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
+            "bXBCBOJBAQMSEAoIZGlzYWJsZWQYCSABKAgSVQoNc3Vic3RpdHV0aW9ucxgL",
+            "IAMoCzI+Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJ1aWxkVHJp",
+            "Z2dlci5TdWJzdGl0dXRpb25zRW50cnkSFQoNaWdub3JlZF9maWxlcxgPIAMo",
+            "CRIWCg5pbmNsdWRlZF9maWxlcxgQIAMoCRJFCg9zb3VyY2VfdG9fYnVpbGQY",
+            "GiABKAsyLC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HaXRSZXBv",
+            "U291cmNlEkYKD2FwcHJvdmFsX2NvbmZpZxgcIAEoCzItLmdvb2dsZS5kZXZ0",
+            "b29scy5jbG91ZGJ1aWxkLnYxLkFwcHJvdmFsQ29uZmlnEg4KBmZpbHRlchge",
+            "IAEoCRI/Cg9zZXJ2aWNlX2FjY291bnQYISABKAlCJvpBIwohaWFtLmdvb2ds",
+            "ZWFwaXMuY29tL1NlcnZpY2VBY2NvdW50EjwKCmV2ZW50X3R5cGUYJSABKA4y",
+            "KC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5FdmVudFR5cGUSWAoS",
+            "aW5jbHVkZV9idWlsZF9sb2dzGCYgASgOMjwuZ29vZ2xlLmRldnRvb2xzLmNs",
+            "b3VkYnVpbGQudjEuQnVpbGRUcmlnZ2VyLkluY2x1ZGVCdWlsZExvZ3MSVQoX",
+            "cmVwb3NpdG9yeV9ldmVudF9jb25maWcYJyABKAsyNC5nb29nbGUuZGV2dG9v",
+            "bHMuY2xvdWRidWlsZC52MS5SZXBvc2l0b3J5RXZlbnRDb25maWcSaAoeZGV2",
+            "ZWxvcGVyX2Nvbm5lY3RfZXZlbnRfY29uZmlnGCggASgLMjouZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuRGV2ZWxvcGVyQ29ubmVjdEV2ZW50Q29u",
+            "ZmlnQgTiQQEBGjQKElN1YnN0aXR1dGlvbnNFbnRyeRILCgNrZXkYASABKAkS",
+            "DQoFdmFsdWUYAiABKAk6AjgBIloKEEluY2x1ZGVCdWlsZExvZ3MSIgoeSU5D",
+            "TFVERV9CVUlMRF9MT0dTX1VOU1BFQ0lGSUVEEAASIgoeSU5DTFVERV9CVUlM",
+            "RF9MT0dTX1dJVEhfU1RBVFVTEAE6ogHqQZ4BCiZjbG91ZGJ1aWxkLmdvb2ds",
+            "ZWFwaXMuY29tL0J1aWxkVHJpZ2dlchIlcHJvamVjdHMve3Byb2plY3R9L3Ry",
+            "aWdnZXJzL3t0cmlnZ2VyfRI6cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9u",
+            "cy97bG9jYXRpb259L3RyaWdnZXJzL3t0cmlnZ2VyfSoIdHJpZ2dlcnMyB3Ry",
+            "aWdnZXJCEAoOYnVpbGRfdGVtcGxhdGUi5wMKFVJlcG9zaXRvcnlFdmVudENv",
+            "bmZpZxI9CgpyZXBvc2l0b3J5GAEgASgJQin6QSYKJGNsb3VkYnVpbGQuZ29v",
+            "Z2xlYXBpcy5jb20vUmVwb3NpdG9yeRJiCg9yZXBvc2l0b3J5X3R5cGUYAiAB",
+            "KA4yQy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZXBvc2l0b3J5",
+            "RXZlbnRDb25maWcuUmVwb3NpdG9yeVR5cGVCBOJBAQMSSAoMcHVsbF9yZXF1",
+            "ZXN0GAMgASgLMjAuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHVs",
+            "bFJlcXVlc3RGaWx0ZXJIABI5CgRwdXNoGAQgASgLMikuZ29vZ2xlLmRldnRv",
+            "b2xzLmNsb3VkYnVpbGQudjEuUHVzaEZpbHRlckgAIpsBCg5SZXBvc2l0b3J5",
+            "VHlwZRIfChtSRVBPU0lUT1JZX1RZUEVfVU5TUEVDSUZJRUQQABIKCgZHSVRI",
+            "VUIQARIVChFHSVRIVUJfRU5URVJQUklTRRACEhUKEUdJVExBQl9FTlRFUlBS",
+            "SVNFEAMSGQoVQklUQlVDS0VUX0RBVEFfQ0VOVEVSEAQSEwoPQklUQlVDS0VU",
+            "X0NMT1VEEAVCCAoGZmlsdGVyIrkEChtEZXZlbG9wZXJDb25uZWN0RXZlbnRD",
+            "b25maWcSVwoTZ2l0X3JlcG9zaXRvcnlfbGluaxgBIAEoCUI64kEBAvpBMwox",
+            "ZGV2ZWxvcGVyY29ubmVjdC5nb29nbGVhcGlzLmNvbS9HaXRSZXBvc2l0b3J5",
+            "TGluaxJ4ChhnaXRfcmVwb3NpdG9yeV9saW5rX3R5cGUYAiABKA4yUC5nb29n",
+            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZXZlbG9wZXJDb25uZWN0RXZl",
+            "bnRDb25maWcuR2l0UmVwb3NpdG9yeUxpbmtUeXBlQgTiQQEDEkgKDHB1bGxf",
+            "cmVxdWVzdBgDIAEoCzIwLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
+            "LlB1bGxSZXF1ZXN0RmlsdGVySAASOQoEcHVzaBgEIAEoCzIpLmdvb2dsZS5k",
+            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlB1c2hGaWx0ZXJIACK3AQoVR2l0UmVw",
+            "b3NpdG9yeUxpbmtUeXBlEigKJEdJVF9SRVBPU0lUT1JZX0xJTktfVFlQRV9V",
+            "TlNQRUNJRklFRBAAEgoKBkdJVEhVQhABEhUKEUdJVEhVQl9FTlRFUlBSSVNF",
+            "EAISCgoGR0lUTEFCEAMSFQoRR0lUTEFCX0VOVEVSUFJJU0UQBBIZChVCSVRC",
+            "VUNLRVRfREFUQV9DRU5URVIQBRITCg9CSVRCVUNLRVRfQ0xPVUQQBkIICgZm",
+            "aWx0ZXIihQIKEkdpdEh1YkV2ZW50c0NvbmZpZxIbCg9pbnN0YWxsYXRpb25f",
+            "aWQYASABKANCAhgBEg0KBW93bmVyGAYgASgJEgwKBG5hbWUYByABKAkSSAoM",
+            "cHVsbF9yZXF1ZXN0GAQgASgLMjAuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
+            "bGQudjEuUHVsbFJlcXVlc3RGaWx0ZXJIABI5CgRwdXNoGAUgASgLMikuZ29v",
+            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHVzaEZpbHRlckgAEicKH2Vu",
+            "dGVycHJpc2VfY29uZmlnX3Jlc291cmNlX25hbWUYCiABKAlCBwoFZXZlbnQi",
+            "hAMKDFB1YnN1YkNvbmZpZxJBCgxzdWJzY3JpcHRpb24YASABKAlCK+JBAQP6",
+            "QSQKInB1YnN1Yi5nb29nbGVhcGlzLmNvbS9TdWJzY3JpcHRpb24SMwoFdG9w",
+            "aWMYAiABKAlCJOJBAQH6QR0KG3B1YnN1Yi5nb29nbGVhcGlzLmNvbS9Ub3Bp",
+            "YxJFChVzZXJ2aWNlX2FjY291bnRfZW1haWwYAyABKAlCJvpBIwohaWFtLmdv",
+            "b2dsZWFwaXMuY29tL1NlcnZpY2VBY2NvdW50EkAKBXN0YXRlGAQgASgOMjEu",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHVic3ViQ29uZmlnLlN0",
+            "YXRlInMKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASBgoCT0sQARIY",
+            "ChRTVUJTQ1JJUFRJT05fREVMRVRFRBACEhEKDVRPUElDX0RFTEVURUQQAxIe",
+            "ChpTVUJTQ1JJUFRJT05fTUlTQ09ORklHVVJFRBAEIuQBCg1XZWJob29rQ29u",
+            "ZmlnEkUKBnNlY3JldBgDIAEoCUIz4kEBAvpBLAoqc2VjcmV0bWFuYWdlci5n",
+            "b29nbGVhcGlzLmNvbS9TZWNyZXRWZXJzaW9uSAASQQoFc3RhdGUYBCABKA4y",
+            "Mi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5XZWJob29rQ29uZmln",
+            "LlN0YXRlIjoKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASBgoCT0sQ",
+            "ARISCg5TRUNSRVRfREVMRVRFRBACQg0KC2F1dGhfbWV0aG9kIqEDChxCaXRi",
+            "dWNrZXRTZXJ2ZXJUcmlnZ2VyQ29uZmlnEhcKCXJlcG9fc2x1ZxgBIAEoCUIE",
+            "4kEBAhIZCgtwcm9qZWN0X2tleRgCIAEoCUIE4kEBAhJICgxwdWxsX3JlcXVl",
+            "c3QYAyABKAsyMC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5QdWxs",
+            "UmVxdWVzdEZpbHRlckgAEjkKBHB1c2gYBCABKAsyKS5nb29nbGUuZGV2dG9v",
+            "bHMuY2xvdWRidWlsZC52MS5QdXNoRmlsdGVySAASYgogYml0YnVja2V0X3Nl",
+            "cnZlcl9jb25maWdfcmVzb3VyY2UYBSABKAlCOOJBAQL6QTEKL2Nsb3VkYnVp",
+            "bGQuZ29vZ2xlYXBpcy5jb20vQml0YnVja2V0U2VydmVyQ29uZmlnElsKF2Jp",
+            "dGJ1Y2tldF9zZXJ2ZXJfY29uZmlnGAYgASgLMjQuZ29vZ2xlLmRldnRvb2xz",
+            "LmNsb3VkYnVpbGQudjEuQml0YnVja2V0U2VydmVyQ29uZmlnQgTiQQEDQgcK",
+            "BWV2ZW50IpQCChFQdWxsUmVxdWVzdEZpbHRlchIQCgZicmFuY2gYAiABKAlI",
             "ABJYCg9jb21tZW50X2NvbnRyb2wYBSABKA4yPy5nb29nbGUuZGV2dG9vbHMu",
             "Y2xvdWRidWlsZC52MS5QdWxsUmVxdWVzdEZpbHRlci5Db21tZW50Q29udHJv",
             "bBIUCgxpbnZlcnRfcmVnZXgYBiABKAgicgoOQ29tbWVudENvbnRyb2wSFQoR",
@@ -390,7 +481,7 @@ namespace Google.Cloud.CloudBuild.V1 {
             "ZXF1ZXN0EhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISGAoKdHJpZ2dlcl9p",
             "ZBgCIAEoCUIE4kEBAhJCCgd0cmlnZ2VyGAMgASgLMisuZ29vZ2xlLmRldnRv",
             "b2xzLmNsb3VkYnVpbGQudjEuQnVpbGRUcmlnZ2VyQgTiQQECEi8KC3VwZGF0",
-            "ZV9tYXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayLiDQoM",
+            "ZV9tYXNrGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayLzDgoM",
             "QnVpbGRPcHRpb25zEkwKFnNvdXJjZV9wcm92ZW5hbmNlX2hhc2gYASADKA4y",
             "LC5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5IYXNoLkhhc2hUeXBl",
             "ElkKF3JlcXVlc3RlZF92ZXJpZnlfb3B0aW9uGAIgASgOMjguZ29vZ2xlLmRl",
@@ -412,285 +503,578 @@ namespace Google.Cloud.CloudBuild.V1 {
             "c19idWNrZXRfYmVoYXZpb3IYFSABKA4yRS5nb29nbGUuZGV2dG9vbHMuY2xv",
             "dWRidWlsZC52MS5CdWlsZE9wdGlvbnMuRGVmYXVsdExvZ3NCdWNrZXRCZWhh",
             "dmlvckIE4kEBARInChllbmFibGVfc3RydWN0dXJlZF9sb2dnaW5nGBcgASgI",
-            "QgTiQQEBEhwKDndvcmtlcl9yZWxlYXNlGBkgASgJQgTiQQEBEiUKF3Jlc29s",
-            "dmVkX3dvcmtlcl9yZWxlYXNlGBogASgJQgTiQQEDGooBCgpQb29sT3B0aW9u",
-            "EjcKBG5hbWUYASABKAlCKfpBJgokY2xvdWRidWlsZC5nb29nbGVhcGlzLmNv",
-            "bS9Xb3JrZXJQb29sEhwKDndvcmtlcl9yZWxlYXNlGAQgASgJQgTiQQEDEiUK",
-            "F3Jlc29sdmVkX3dvcmtlcl9yZWxlYXNlGAUgASgJQgTiQQEDIj8KDFZlcmlm",
-            "eU9wdGlvbhIQCgxOT1RfVkVSSUZJRUQQABIMCghWRVJJRklFRBABEg8KC0JF",
-            "U1RfRUZGT1JUEAMikgEKC01hY2hpbmVUeXBlEg8KC1VOU1BFQ0lGSUVEEAAS",
-            "FAoMTjFfSElHSENQVV84EAEaAggBEhUKDU4xX0hJR0hDUFVfMzIQAhoCCAES",
-            "EAoMRTJfSElHSENQVV84EAUSEQoNRTJfSElHSENQVV8zMhAGEg0KCUUyX01F",
-            "RElVTRAHEhEKDUUyX1NUQU5EQVJEXzIQCyI1ChJTdWJzdGl0dXRpb25PcHRp",
-            "b24SDgoKTVVTVF9NQVRDSBAAEg8KC0FMTE9XX0xPT1NFEAEiRwoSTG9nU3Ry",
-            "ZWFtaW5nT3B0aW9uEhIKDlNUUkVBTV9ERUZBVUxUEAASDQoJU1RSRUFNX09O",
-            "EAESDgoKU1RSRUFNX09GRhACInwKC0xvZ2dpbmdNb2RlEhcKE0xPR0dJTkdf",
-            "VU5TUEVDSUZJRUQQABIKCgZMRUdBQ1kQARIMCghHQ1NfT05MWRACEhgKEFNU",
-            "QUNLRFJJVkVSX09OTFkQAxoCCAESFgoSQ0xPVURfTE9HR0lOR19PTkxZEAUS",
-            "CAoETk9ORRAEIoABChlEZWZhdWx0TG9nc0J1Y2tldEJlaGF2aW9yEiwKKERF",
-            "RkFVTFRfTE9HU19CVUNLRVRfQkVIQVZJT1JfVU5TUEVDSUZJRUQQABIeChpS",
-            "RUdJT05BTF9VU0VSX09XTkVEX0JVQ0tFVBABEhUKDUxFR0FDWV9CVUNLRVQQ",
-            "AhoCCAEihQEKHFJlY2VpdmVUcmlnZ2VyV2ViaG9va1JlcXVlc3QSDAoEbmFt",
-            "ZRgFIAEoCRIiCgRib2R5GAEgASgLMhQuZ29vZ2xlLmFwaS5IdHRwQm9keRIS",
-            "Cgpwcm9qZWN0X2lkGAIgASgJEg8KB3RyaWdnZXIYAyABKAkSDgoGc2VjcmV0",
-            "GAQgASgJIh8KHVJlY2VpdmVUcmlnZ2VyV2ViaG9va1Jlc3BvbnNlIpQEChZH",
-            "aXRIdWJFbnRlcnByaXNlQ29uZmlnEgwKBG5hbWUYByABKAkSEAoIaG9zdF91",
-            "cmwYAyABKAkSFAoGYXBwX2lkGAQgASgDQgTiQQECEjUKC2NyZWF0ZV90aW1l",
-            "GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxITCgt3",
-            "ZWJob29rX2tleRgIIAEoCRI/Cg5wZWVyZWRfbmV0d29yaxgJIAEoCUIn4kEB",
-            "AfpBIAoeY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEk0KB3NlY3Jl",
-            "dHMYCiABKAsyNi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HaXRI",
-            "dWJFbnRlcnByaXNlU2VjcmV0c0IE4kEBARIaCgxkaXNwbGF5X25hbWUYCyAB",
-            "KAlCBOJBAQESFAoGc3NsX2NhGAwgASgJQgTiQQEBOrUB6kGxAQowY2xvdWRi",
-            "dWlsZC5nb29nbGVhcGlzLmNvbS9HaXRodWJFbnRlcnByaXNlQ29uZmlnEjNw",
-            "cm9qZWN0cy97cHJvamVjdH0vZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3Mve2Nv",
-            "bmZpZ30SSHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9u",
-            "fS9naXRodWJFbnRlcnByaXNlQ29uZmlncy97Y29uZmlnfSLtAgoXR2l0SHVi",
-            "RW50ZXJwcmlzZVNlY3JldHMSUQoYcHJpdmF0ZV9rZXlfdmVyc2lvbl9uYW1l",
-            "GAUgASgJQi/6QSwKKnNlY3JldG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vU2Vj",
-            "cmV0VmVyc2lvbhJUCht3ZWJob29rX3NlY3JldF92ZXJzaW9uX25hbWUYBiAB",
-            "KAlCL/pBLAoqc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRW",
-            "ZXJzaW9uElIKGW9hdXRoX3NlY3JldF92ZXJzaW9uX25hbWUYByABKAlCL/pB",
-            "LAoqc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRWZXJzaW9u",
-            "ElUKHG9hdXRoX2NsaWVudF9pZF92ZXJzaW9uX25hbWUYCCABKAlCL/pBLAoq",
-            "c2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRWZXJzaW9uIp0G",
-            "CgpXb3JrZXJQb29sEhIKBG5hbWUYASABKAlCBOJBAQMSFAoMZGlzcGxheV9u",
-            "YW1lGAIgASgJEhEKA3VpZBgDIAEoCUIE4kEBAxJPCgthbm5vdGF0aW9ucxgE",
-            "IAMoCzI6Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldvcmtlclBv",
-            "b2wuQW5ub3RhdGlvbnNFbnRyeRI1CgtjcmVhdGVfdGltZRgFIAEoCzIaLmdv",
-            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRlX3RpbWUY",
-            "BiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC2Rl",
-            "bGV0ZV90aW1lGAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE",
-            "4kEBAxJECgVzdGF0ZRgIIAEoDjIvLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
-            "aWxkLnYxLldvcmtlclBvb2wuU3RhdGVCBOJBAQMSVAoWcHJpdmF0ZV9wb29s",
-            "X3YxX2NvbmZpZxgMIAEoCzIyLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLlByaXZhdGVQb29sVjFDb25maWdIABISCgRldGFnGAsgASgJQgTiQQED",
-            "GjIKEEFubm90YXRpb25zRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIg",
-            "ASgJOgI4ASJiCgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEgwKCENS",
-            "RUFUSU5HEAESCwoHUlVOTklORxACEgwKCERFTEVUSU5HEAMSCwoHREVMRVRF",
-            "RBAEEgwKCFVQREFUSU5HEAU6iQHqQYUBCiRjbG91ZGJ1aWxkLmdvb2dsZWFw",
-            "aXMuY29tL1dvcmtlclBvb2wSQXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlv",
-            "bnMve2xvY2F0aW9ufS93b3JrZXJQb29scy97d29ya2VyX3Bvb2x9Kgt3b3Jr",
-            "ZXJQb29sczIKd29ya2VyUG9vbFIBAUIICgZjb25maWci4AcKE1ByaXZhdGVQ",
-            "b29sVjFDb25maWcSVgoNd29ya2VyX2NvbmZpZxgBIAEoCzI/Lmdvb2dsZS5k",
-            "ZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlByaXZhdGVQb29sVjFDb25maWcuV29y",
-            "a2VyQ29uZmlnElgKDm5ldHdvcmtfY29uZmlnGAIgASgLMkAuZ29vZ2xlLmRl",
-            "dnRvb2xzLmNsb3VkYnVpbGQudjEuUHJpdmF0ZVBvb2xWMUNvbmZpZy5OZXR3",
-            "b3JrQ29uZmlnEnEKF3ByaXZhdGVfc2VydmljZV9jb25uZWN0GAUgASgLMkgu",
-            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHJpdmF0ZVBvb2xWMUNv",
-            "bmZpZy5Qcml2YXRlU2VydmljZUNvbm5lY3RCBhgB4kEBBRqwAQoMV29ya2Vy",
-            "Q29uZmlnEhoKDG1hY2hpbmVfdHlwZRgBIAEoCUIE4kEBARIUCgxkaXNrX3Np",
-            "emVfZ2IYAiABKAMSLwocZW5hYmxlX25lc3RlZF92aXJ0dWFsaXphdGlvbhgD",
-            "IAEoCEIE4kEBAUgAiAEBEhwKDndvcmtlcl9yZWxlYXNlGAQgASgJQgTiQQEB",
-            "Qh8KHV9lbmFibGVfbmVzdGVkX3ZpcnR1YWxpemF0aW9uGrYCCg1OZXR3b3Jr",
-            "Q29uZmlnEkAKDnBlZXJlZF9uZXR3b3JrGAEgASgJQijiQQIFAvpBIAoeY29t",
-            "cHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEmQKDWVncmVzc19vcHRpb24Y",
-            "AiABKA4yTS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5Qcml2YXRl",
-            "UG9vbFYxQ29uZmlnLk5ldHdvcmtDb25maWcuRWdyZXNzT3B0aW9uEiUKF3Bl",
-            "ZXJlZF9uZXR3b3JrX2lwX3JhbmdlGAMgASgJQgTiQQEFIlYKDEVncmVzc09w",
-            "dGlvbhIdChlFR1JFU1NfT1BUSU9OX1VOU1BFQ0lGSUVEEAASFAoQTk9fUFVC",
-            "TElDX0VHUkVTUxABEhEKDVBVQkxJQ19FR1JFU1MQAhq3AQoVUHJpdmF0ZVNl",
-            "cnZpY2VDb25uZWN0Ek4KEm5ldHdvcmtfYXR0YWNobWVudBgBIAEoCUIy4kEC",
-            "BQL6QSoKKGNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vTmV0d29ya0F0dGFjaG1l",
-            "bnQSKQoacHVibGljX2lwX2FkZHJlc3NfZGlzYWJsZWQYAiABKAhCBeJBAgIF",
-            "Eh8KEXJvdXRlX2FsbF90cmFmZmljGAMgASgIQgTiQQEFOgIYASLRAQoXQ3Jl",
-            "YXRlV29ya2VyUG9vbFJlcXVlc3QSOgoGcGFyZW50GAEgASgJQiriQQEC+kEj",
-            "CiFsb2NhdGlvbnMuZ29vZ2xlYXBpcy5jb20vTG9jYXRpb24SRAoLd29ya2Vy",
-            "X3Bvb2wYAiABKAsyKS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5X",
-            "b3JrZXJQb29sQgTiQQECEh0KDndvcmtlcl9wb29sX2lkGAMgASgJQgXiQQIF",
-            "AhIVCg12YWxpZGF0ZV9vbmx5GAQgASgIIlMKFEdldFdvcmtlclBvb2xSZXF1",
-            "ZXN0EjsKBG5hbWUYASABKAlCLeJBAQL6QSYKJGNsb3VkYnVpbGQuZ29vZ2xl",
-            "YXBpcy5jb20vV29ya2VyUG9vbCKYAQoXRGVsZXRlV29ya2VyUG9vbFJlcXVl",
+            "QgTiQQEBEjoKDHB1YnN1Yl90b3BpYxgYIAEoCUIk4kEBAfpBHQobcHVic3Vi",
+            "Lmdvb2dsZWFwaXMuY29tL1RvcGljEhwKDndvcmtlcl9yZWxlYXNlGBkgASgJ",
+            "QgTiQQEBEiUKF3Jlc29sdmVkX3dvcmtlcl9yZWxlYXNlGBogASgJQgTiQQED",
+            "ElMKFXJhbmtlZF9tYWNoaW5lX3NlcmllcxgeIAMoDjIsLmdvb2dsZS5kZXZ0",
+            "b29scy5jbG91ZGJ1aWxkLnYxLk1hY2hpbmVTZXJpZXNCBhgB4kEBARqKAQoK",
+            "UG9vbE9wdGlvbhI3CgRuYW1lGAEgASgJQin6QSYKJGNsb3VkYnVpbGQuZ29v",
+            "Z2xlYXBpcy5jb20vV29ya2VyUG9vbBIcCg53b3JrZXJfcmVsZWFzZRgEIAEo",
+            "CUIE4kEBAxIlChdyZXNvbHZlZF93b3JrZXJfcmVsZWFzZRgFIAEoCUIE4kEB",
+            "AyI/CgxWZXJpZnlPcHRpb24SEAoMTk9UX1ZFUklGSUVEEAASDAoIVkVSSUZJ",
+            "RUQQARIPCgtCRVNUX0VGRk9SVBADIpIBCgtNYWNoaW5lVHlwZRIPCgtVTlNQ",
+            "RUNJRklFRBAAEhQKDE4xX0hJR0hDUFVfOBABGgIIARIVCg1OMV9ISUdIQ1BV",
+            "XzMyEAIaAggBEhAKDEUyX0hJR0hDUFVfOBAFEhEKDUUyX0hJR0hDUFVfMzIQ",
+            "BhINCglFMl9NRURJVU0QBxIRCg1FMl9TVEFOREFSRF8yEAsiNQoSU3Vic3Rp",
+            "dHV0aW9uT3B0aW9uEg4KCk1VU1RfTUFUQ0gQABIPCgtBTExPV19MT09TRRAB",
+            "IkcKEkxvZ1N0cmVhbWluZ09wdGlvbhISCg5TVFJFQU1fREVGQVVMVBAAEg0K",
+            "CVNUUkVBTV9PThABEg4KClNUUkVBTV9PRkYQAiJ8CgtMb2dnaW5nTW9kZRIX",
+            "ChNMT0dHSU5HX1VOU1BFQ0lGSUVEEAASCgoGTEVHQUNZEAESDAoIR0NTX09O",
+            "TFkQAhIYChBTVEFDS0RSSVZFUl9PTkxZEAMaAggBEhYKEkNMT1VEX0xPR0dJ",
+            "TkdfT05MWRAFEggKBE5PTkUQBCKAAQoZRGVmYXVsdExvZ3NCdWNrZXRCZWhh",
+            "dmlvchIsCihERUZBVUxUX0xPR1NfQlVDS0VUX0JFSEFWSU9SX1VOU1BFQ0lG",
+            "SUVEEAASHgoaUkVHSU9OQUxfVVNFUl9PV05FRF9CVUNLRVQQARIVCg1MRUdB",
+            "Q1lfQlVDS0VUEAIaAggBIkkKDldlYmhvb2tSZXF1ZXN0EiIKBGJvZHkYAiAB",
+            "KAsyFC5nb29nbGUuYXBpLkh0dHBCb2R5EhMKC3dlYmhvb2tfa2V5GAMgASgJ",
+            "ImkKFlJlZ2lvbmFsV2ViaG9va1JlcXVlc3QSFgoIbG9jYXRpb24YASABKAlC",
+            "BOJBAQISIgoEYm9keRgCIAEoCzIULmdvb2dsZS5hcGkuSHR0cEJvZHkSEwoL",
+            "d2ViaG9va19rZXkYAyABKAkihQEKHFJlY2VpdmVUcmlnZ2VyV2ViaG9va1Jl",
+            "cXVlc3QSDAoEbmFtZRgFIAEoCRIiCgRib2R5GAEgASgLMhQuZ29vZ2xlLmFw",
+            "aS5IdHRwQm9keRISCgpwcm9qZWN0X2lkGAIgASgJEg8KB3RyaWdnZXIYAyAB",
+            "KAkSDgoGc2VjcmV0GAQgASgJIh8KHVJlY2VpdmVUcmlnZ2VyV2ViaG9va1Jl",
+            "c3BvbnNlIucEChVCaXRidWNrZXRTZXJ2ZXJDb25maWcSEgoEbmFtZRgBIAEo",
+            "CUIE4kEBCBIXCghob3N0X3VyaRgCIAEoCUIF4kECAgUSTAoHc2VjcmV0cxgD",
+            "IAEoCzI1Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJpdGJ1Y2tl",
+            "dFNlcnZlclNlY3JldHNCBOJBAQISLwoLY3JlYXRlX3RpbWUYBCABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wEhAKCHVzZXJuYW1lGAUgASgJEhkK",
+            "C3dlYmhvb2tfa2V5GAYgASgJQgTiQQEDEhYKB2FwaV9rZXkYByABKAlCBeJB",
+            "AgIFEmAKFmNvbm5lY3RlZF9yZXBvc2l0b3JpZXMYCCADKAsyOi5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CaXRidWNrZXRTZXJ2ZXJSZXBvc2l0",
+            "b3J5SWRCBOJBAQMSPwoOcGVlcmVkX25ldHdvcmsYCSABKAlCJ+JBAQH6QSAK",
+            "HmNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxIUCgZzc2xfY2EYDCAB",
+            "KAlCBOJBAQESJQoXcGVlcmVkX25ldHdvcmtfaXBfcmFuZ2UYDSABKAlCBOJB",
+            "AQU6fepBegovY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNrZXRT",
+            "ZXJ2ZXJDb25maWcSR3Byb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xv",
+            "Y2F0aW9ufS9iaXRidWNrZXRTZXJ2ZXJDb25maWdzL3tjb25maWd9Iq4CChZC",
+            "aXRidWNrZXRTZXJ2ZXJTZWNyZXRzElwKH2FkbWluX2FjY2Vzc190b2tlbl92",
+            "ZXJzaW9uX25hbWUYASABKAlCM+JBAQL6QSwKKnNlY3JldG1hbmFnZXIuZ29v",
+            "Z2xlYXBpcy5jb20vU2VjcmV0VmVyc2lvbhJbCh5yZWFkX2FjY2Vzc190b2tl",
+            "bl92ZXJzaW9uX25hbWUYAiABKAlCM+JBAQL6QSwKKnNlY3JldG1hbmFnZXIu",
+            "Z29vZ2xlYXBpcy5jb20vU2VjcmV0VmVyc2lvbhJZCht3ZWJob29rX3NlY3Jl",
+            "dF92ZXJzaW9uX25hbWUYAyABKAlCNOJBAgIF+kEsCipzZWNyZXRtYW5hZ2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1NlY3JldFZlcnNpb24i5wEKIkNyZWF0ZUJpdGJ1",
+            "Y2tldFNlcnZlckNvbmZpZ1JlcXVlc3QSOgoGcGFyZW50GAEgASgJQiriQQEC",
+            "+kEjCiFsb2NhdGlvbnMuZ29vZ2xlYXBpcy5jb20vTG9jYXRpb24SWwoXYml0",
+            "YnVja2V0X3NlcnZlcl9jb25maWcYAiABKAsyNC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5CaXRidWNrZXRTZXJ2ZXJDb25maWdCBOJBAQISKAoa",
+            "Yml0YnVja2V0X3NlcnZlcl9jb25maWdfaWQYAyABKAlCBOJBAQEisgEKIlVw",
+            "ZGF0ZUJpdGJ1Y2tldFNlcnZlckNvbmZpZ1JlcXVlc3QSWwoXYml0YnVja2V0",
+            "X3NlcnZlcl9jb25maWcYASABKAsyNC5nb29nbGUuZGV2dG9vbHMuY2xvdWRi",
+            "dWlsZC52MS5CaXRidWNrZXRTZXJ2ZXJDb25maWdCBOJBAQISLwoLdXBkYXRl",
+            "X21hc2sYAiABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrImkKH0dl",
+            "dEJpdGJ1Y2tldFNlcnZlckNvbmZpZ1JlcXVlc3QSRgoEbmFtZRgBIAEoCUI4",
+            "4kEBAvpBMQovY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNrZXRT",
+            "ZXJ2ZXJDb25maWcihgEKIUxpc3RCaXRidWNrZXRTZXJ2ZXJDb25maWdzUmVx",
+            "dWVzdBI6CgZwYXJlbnQYASABKAlCKuJBAQL6QSMKIWxvY2F0aW9ucy5nb29n",
+            "bGVhcGlzLmNvbS9Mb2NhdGlvbhIRCglwYWdlX3NpemUYAiABKAUSEgoKcGFn",
+            "ZV90b2tlbhgDIAEoCSKVAQoiTGlzdEJpdGJ1Y2tldFNlcnZlckNvbmZpZ3NS",
+            "ZXNwb25zZRJWChhiaXRidWNrZXRfc2VydmVyX2NvbmZpZ3MYASADKAsyNC5n",
+            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CaXRidWNrZXRTZXJ2ZXJD",
+            "b25maWcSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJItUBCi9SZW1vdmVCaXRi",
+            "dWNrZXRTZXJ2ZXJDb25uZWN0ZWRSZXBvc2l0b3J5UmVxdWVzdBJICgZjb25m",
+            "aWcYASABKAlCOOJBAQL6QTEKL2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20v",
+            "Qml0YnVja2V0U2VydmVyQ29uZmlnElgKFGNvbm5lY3RlZF9yZXBvc2l0b3J5",
+            "GAIgASgLMjouZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQml0YnVj",
+            "a2V0U2VydmVyUmVwb3NpdG9yeUlkImwKIkRlbGV0ZUJpdGJ1Y2tldFNlcnZl",
+            "ckNvbmZpZ1JlcXVlc3QSRgoEbmFtZRgBIAEoCUI44kEBAvpBMQovY2xvdWRi",
+            "dWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNrZXRTZXJ2ZXJDb25maWci5gEK",
+            "NkJhdGNoQ3JlYXRlQml0YnVja2V0U2VydmVyQ29ubmVjdGVkUmVwb3NpdG9y",
+            "aWVzUmVxdWVzdBJECgZwYXJlbnQYASABKAlCNPpBMQovY2xvdWRidWlsZC5n",
+            "b29nbGVhcGlzLmNvbS9CaXRidWNrZXRTZXJ2ZXJDb25maWcSZgoIcmVxdWVz",
+            "dHMYAiADKAsyTi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5DcmVh",
+            "dGVCaXRidWNrZXRTZXJ2ZXJDb25uZWN0ZWRSZXBvc2l0b3J5UmVxdWVzdEIE",
+            "4kEBAiLzAQovQ3JlYXRlQml0YnVja2V0U2VydmVyQ29ubmVjdGVkUmVwb3Np",
+            "dG9yeVJlcXVlc3QSSAoGcGFyZW50GAEgASgJQjjiQQEC+kExCi9jbG91ZGJ1",
+            "aWxkLmdvb2dsZWFwaXMuY29tL0JpdGJ1Y2tldFNlcnZlckNvbmZpZxJ2CiVi",
+            "aXRidWNrZXRfc2VydmVyX2Nvbm5lY3RlZF9yZXBvc2l0b3J5GAIgASgLMkEu",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQml0YnVja2V0U2VydmVy",
+            "Q29ubmVjdGVkUmVwb3NpdG9yeUIE4kEBAiKtAQo3QmF0Y2hDcmVhdGVCaXRi",
+            "dWNrZXRTZXJ2ZXJDb25uZWN0ZWRSZXBvc2l0b3JpZXNSZXNwb25zZRJyCidi",
+            "aXRidWNrZXRfc2VydmVyX2Nvbm5lY3RlZF9yZXBvc2l0b3JpZXMYASADKAsy",
+            "QS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CaXRidWNrZXRTZXJ2",
+            "ZXJDb25uZWN0ZWRSZXBvc2l0b3J5It4BCiJCaXRidWNrZXRTZXJ2ZXJDb25u",
+            "ZWN0ZWRSZXBvc2l0b3J5EkQKBnBhcmVudBgBIAEoCUI0+kExCi9jbG91ZGJ1",
+            "aWxkLmdvb2dsZWFwaXMuY29tL0JpdGJ1Y2tldFNlcnZlckNvbmZpZxJICgRy",
+            "ZXBvGAIgASgLMjouZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQml0",
+            "YnVja2V0U2VydmVyUmVwb3NpdG9yeUlkEigKBnN0YXR1cxgDIAEoCzISLmdv",
+            "b2dsZS5ycGMuU3RhdHVzQgTiQQEDIusBCj9CYXRjaENyZWF0ZUJpdGJ1Y2tl",
+            "dFNlcnZlckNvbm5lY3RlZFJlcG9zaXRvcmllc1Jlc3BvbnNlTWV0YWRhdGES",
+            "RAoGY29uZmlnGAEgASgJQjT6QTEKL2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5j",
+            "b20vQml0YnVja2V0U2VydmVyQ29uZmlnEi8KC2NyZWF0ZV90aW1lGAIgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIxCg1jb21wbGV0ZV90aW1l",
+            "GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCJrChtCaXRidWNr",
+            "ZXRTZXJ2ZXJSZXBvc2l0b3J5SWQSGQoLcHJvamVjdF9rZXkYASABKAlCBOJB",
+            "AQISFwoJcmVwb19zbHVnGAIgASgJQgTiQQECEhgKCndlYmhvb2tfaWQYAyAB",
+            "KAVCBOJBAQMixwIKGUJpdGJ1Y2tldFNlcnZlclJlcG9zaXRvcnkSDAoEbmFt",
+            "ZRgBIAEoCRIUCgxkaXNwbGF5X25hbWUYAiABKAkSEwoLZGVzY3JpcHRpb24Y",
+            "AyABKAkSEgoKYnJvd3NlX3VyaRgEIAEoCRJLCgdyZXBvX2lkGAcgASgLMjou",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQml0YnVja2V0U2VydmVy",
+            "UmVwb3NpdG9yeUlkOo8B6kGLAQozY2xvdWRidWlsZC5nb29nbGVhcGlzLmNv",
+            "bS9CaXRidWNrZXRTZXJ2ZXJSZXBvc2l0b3J5ElRwcm9qZWN0cy97cHJvamVj",
+            "dH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vYml0YnVja2V0U2VydmVyQ29uZmln",
+            "cy97Y29uZmlnfS9yZXBvcy97cmVwb30imQEKJkxpc3RCaXRidWNrZXRTZXJ2",
+            "ZXJSZXBvc2l0b3JpZXNSZXF1ZXN0EkgKBnBhcmVudBgBIAEoCUI44kEBAvpB",
+            "MQovY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNrZXRTZXJ2ZXJD",
+            "b25maWcSEQoJcGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9rZW4YAyABKAki",
+            "owEKJ0xpc3RCaXRidWNrZXRTZXJ2ZXJSZXBvc2l0b3JpZXNSZXNwb25zZRJf",
+            "Ch1iaXRidWNrZXRfc2VydmVyX3JlcG9zaXRvcmllcxgBIAMoCzI4Lmdvb2ds",
+            "ZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkJpdGJ1Y2tldFNlcnZlclJlcG9z",
+            "aXRvcnkSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIpoEChZHaXRIdWJFbnRl",
+            "cnByaXNlQ29uZmlnEhIKBG5hbWUYByABKAlCBOJBAQgSEAoIaG9zdF91cmwY",
+            "AyABKAkSFAoGYXBwX2lkGAQgASgDQgTiQQECEjUKC2NyZWF0ZV90aW1lGAYg",
+            "ASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxITCgt3ZWJo",
+            "b29rX2tleRgIIAEoCRI/Cg5wZWVyZWRfbmV0d29yaxgJIAEoCUIn4kEBAfpB",
+            "IAoeY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEk0KB3NlY3JldHMY",
+            "CiABKAsyNi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HaXRIdWJF",
+            "bnRlcnByaXNlU2VjcmV0c0IE4kEBARIaCgxkaXNwbGF5X25hbWUYCyABKAlC",
+            "BOJBAQESFAoGc3NsX2NhGAwgASgJQgTiQQEBOrUB6kGxAQowY2xvdWRidWls",
+            "ZC5nb29nbGVhcGlzLmNvbS9HaXRodWJFbnRlcnByaXNlQ29uZmlnEjNwcm9q",
+            "ZWN0cy97cHJvamVjdH0vZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3Mve2NvbmZp",
+            "Z30SSHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9n",
+            "aXRodWJFbnRlcnByaXNlQ29uZmlncy97Y29uZmlnfSKNBQoXR2l0SHViRW50",
+            "ZXJwcmlzZVNlY3JldHMSRAoQcHJpdmF0ZV9rZXlfbmFtZRgBIAEoCUIqGAH6",
+            "QSUKI3NlY3JldG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vU2VjcmV0EkcKE3dl",
+            "Ymhvb2tfc2VjcmV0X25hbWUYAiABKAlCKhgB+kElCiNzZWNyZXRtYW5hZ2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1NlY3JldBJFChFvYXV0aF9zZWNyZXRfbmFtZRgD",
+            "IAEoCUIqGAH6QSUKI3NlY3JldG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vU2Vj",
+            "cmV0EkgKFG9hdXRoX2NsaWVudF9pZF9uYW1lGAQgASgJQioYAfpBJQojc2Vj",
+            "cmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXQSUQoYcHJpdmF0ZV9r",
+            "ZXlfdmVyc2lvbl9uYW1lGAUgASgJQi/6QSwKKnNlY3JldG1hbmFnZXIuZ29v",
+            "Z2xlYXBpcy5jb20vU2VjcmV0VmVyc2lvbhJUCht3ZWJob29rX3NlY3JldF92",
+            "ZXJzaW9uX25hbWUYBiABKAlCL/pBLAoqc2VjcmV0bWFuYWdlci5nb29nbGVh",
+            "cGlzLmNvbS9TZWNyZXRWZXJzaW9uElIKGW9hdXRoX3NlY3JldF92ZXJzaW9u",
+            "X25hbWUYByABKAlCL/pBLAoqc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNv",
+            "bS9TZWNyZXRWZXJzaW9uElUKHG9hdXRoX2NsaWVudF9pZF92ZXJzaW9uX25h",
+            "bWUYCCABKAlCL/pBLAoqc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9T",
+            "ZWNyZXRWZXJzaW9uIrcBCiNDcmVhdGVHaXRIdWJFbnRlcnByaXNlQ29uZmln",
+            "UmVxdWVzdBIWCgpwcm9qZWN0X2lkGAEgASgJQgIYARIOCgZwYXJlbnQYAyAB",
+            "KAkSSwoGY29uZmlnGAIgASgLMjUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
+            "bGQudjEuR2l0SHViRW50ZXJwcmlzZUNvbmZpZ0IE4kEBAhIbCg1naGVfY29u",
+            "ZmlnX2lkGAQgASgJQgTiQQEBIrUBCiNVcGRhdGVHaXRIdWJFbnRlcnByaXNl",
+            "Q29uZmlnUmVxdWVzdBJdChhnaXRodWJfZW50ZXJwcmlzZV9jb25maWcYASAB",
+            "KAsyNS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HaXRIdWJFbnRl",
+            "cnByaXNlQ29uZmlnQgTiQQECEi8KC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLkZpZWxkTWFzayJfCiBHZXRHaXRIdWJFbnRlcnByaXNl",
+            "Q29uZmlnUmVxdWVzdBIWCgpwcm9qZWN0X2lkGAEgASgJQgIYARIVCgljb25m",
+            "aWdfaWQYAiABKAlCAhgBEgwKBG5hbWUYAyABKAkiTAoiTGlzdEdpdGh1YkVu",
+            "dGVycHJpc2VDb25maWdzUmVxdWVzdBIWCgpwcm9qZWN0X2lkGAEgASgJQgIY",
+            "ARIOCgZwYXJlbnQYAyABKAkibQojTGlzdEdpdGh1YkVudGVycHJpc2VDb25m",
+            "aWdzUmVzcG9uc2USRgoHY29uZmlncxgBIAMoCzI1Lmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLkdpdEh1YkVudGVycHJpc2VDb25maWciYgojRGVs",
+            "ZXRlR2l0SHViRW50ZXJwcmlzZUNvbmZpZ1JlcXVlc3QSFgoKcHJvamVjdF9p",
+            "ZBgBIAEoCUICGAESFQoJY29uZmlnX2lkGAIgASgJQgIYARIMCgRuYW1lGAMg",
+            "ASgJIp0GCgpXb3JrZXJQb29sEhIKBG5hbWUYASABKAlCBOJBAQMSFAoMZGlz",
+            "cGxheV9uYW1lGAIgASgJEhEKA3VpZBgDIAEoCUIE4kEBAxJPCgthbm5vdGF0",
+            "aW9ucxgEIAMoCzI6Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldv",
+            "cmtlclBvb2wuQW5ub3RhdGlvbnNFbnRyeRI1CgtjcmVhdGVfdGltZRgFIAEo",
+            "CzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRl",
+            "X3RpbWUYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQED",
+            "EjUKC2RlbGV0ZV90aW1lGAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxJECgVzdGF0ZRgIIAEoDjIvLmdvb2dsZS5kZXZ0b29scy5j",
+            "bG91ZGJ1aWxkLnYxLldvcmtlclBvb2wuU3RhdGVCBOJBAQMSVAoWcHJpdmF0",
+            "ZV9wb29sX3YxX2NvbmZpZxgMIAEoCzIyLmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLlByaXZhdGVQb29sVjFDb25maWdIABISCgRldGFnGAsgASgJ",
+            "QgTiQQEDGjIKEEFubm90YXRpb25zRW50cnkSCwoDa2V5GAEgASgJEg0KBXZh",
+            "bHVlGAIgASgJOgI4ASJiCgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAA",
+            "EgwKCENSRUFUSU5HEAESCwoHUlVOTklORxACEgwKCERFTEVUSU5HEAMSCwoH",
+            "REVMRVRFRBAEEgwKCFVQREFUSU5HEAU6iQHqQYUBCiRjbG91ZGJ1aWxkLmdv",
+            "b2dsZWFwaXMuY29tL1dvcmtlclBvb2wSQXByb2plY3RzL3twcm9qZWN0fS9s",
+            "b2NhdGlvbnMve2xvY2F0aW9ufS93b3JrZXJQb29scy97d29ya2VyX3Bvb2x9",
+            "Kgt3b3JrZXJQb29sczIKd29ya2VyUG9vbFIBAUIICgZjb25maWciswgKE1By",
+            "aXZhdGVQb29sVjFDb25maWcSVgoNd29ya2VyX2NvbmZpZxgBIAEoCzI/Lmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlByaXZhdGVQb29sVjFDb25m",
+            "aWcuV29ya2VyQ29uZmlnElgKDm5ldHdvcmtfY29uZmlnGAIgASgLMkAuZ29v",
+            "Z2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHJpdmF0ZVBvb2xWMUNvbmZp",
+            "Zy5OZXR3b3JrQ29uZmlnEnEKF3ByaXZhdGVfc2VydmljZV9jb25uZWN0GAUg",
+            "ASgLMkguZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUHJpdmF0ZVBv",
+            "b2xWMUNvbmZpZy5Qcml2YXRlU2VydmljZUNvbm5lY3RCBhgB4kEBBRqDAgoM",
+            "V29ya2VyQ29uZmlnEhoKDG1hY2hpbmVfdHlwZRgBIAEoCUIE4kEBARJRChVy",
+            "YW5rZWRfbWFjaGluZV9zZXJpZXMYBiADKA4yLC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5NYWNoaW5lU2VyaWVzQgTiQQEBEhQKDGRpc2tfc2l6",
+            "ZV9nYhgCIAEoAxIvChxlbmFibGVfbmVzdGVkX3ZpcnR1YWxpemF0aW9uGAMg",
+            "ASgIQgTiQQEBSACIAQESHAoOd29ya2VyX3JlbGVhc2UYBCABKAlCBOJBAQFC",
+            "HwodX2VuYWJsZV9uZXN0ZWRfdmlydHVhbGl6YXRpb24atgIKDU5ldHdvcmtD",
+            "b25maWcSQAoOcGVlcmVkX25ldHdvcmsYASABKAlCKOJBAgUC+kEgCh5jb21w",
+            "dXRlLmdvb2dsZWFwaXMuY29tL05ldHdvcmsSZAoNZWdyZXNzX29wdGlvbhgC",
+            "IAEoDjJNLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlByaXZhdGVQ",
+            "b29sVjFDb25maWcuTmV0d29ya0NvbmZpZy5FZ3Jlc3NPcHRpb24SJQoXcGVl",
+            "cmVkX25ldHdvcmtfaXBfcmFuZ2UYAyABKAlCBOJBAQUiVgoMRWdyZXNzT3B0",
+            "aW9uEh0KGUVHUkVTU19PUFRJT05fVU5TUEVDSUZJRUQQABIUChBOT19QVUJM",
+            "SUNfRUdSRVNTEAESEQoNUFVCTElDX0VHUkVTUxACGrcBChVQcml2YXRlU2Vy",
+            "dmljZUNvbm5lY3QSTgoSbmV0d29ya19hdHRhY2htZW50GAEgASgJQjLiQQIF",
+            "AvpBKgooY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrQXR0YWNobWVu",
+            "dBIpChpwdWJsaWNfaXBfYWRkcmVzc19kaXNhYmxlZBgCIAEoCEIF4kECAgUS",
+            "HwoRcm91dGVfYWxsX3RyYWZmaWMYAyABKAhCBOJBAQU6AhgBItEBChdDcmVh",
+            "dGVXb3JrZXJQb29sUmVxdWVzdBI6CgZwYXJlbnQYASABKAlCKuJBAQL6QSMK",
+            "IWxvY2F0aW9ucy5nb29nbGVhcGlzLmNvbS9Mb2NhdGlvbhJECgt3b3JrZXJf",
+            "cG9vbBgCIAEoCzIpLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldv",
+            "cmtlclBvb2xCBOJBAQISHQoOd29ya2VyX3Bvb2xfaWQYAyABKAlCBeJBAgUC",
+            "EhUKDXZhbGlkYXRlX29ubHkYBCABKAgiUwoUR2V0V29ya2VyUG9vbFJlcXVl",
             "c3QSOwoEbmFtZRgBIAEoCUIt4kEBAvpBJgokY2xvdWRidWlsZC5nb29nbGVh",
-            "cGlzLmNvbS9Xb3JrZXJQb29sEhIKBGV0YWcYAiABKAlCBOJBAQESFQoNYWxs",
-            "b3dfbWlzc2luZxgDIAEoCBIVCg12YWxpZGF0ZV9vbmx5GAQgASgIIq0BChdV",
-            "cGRhdGVXb3JrZXJQb29sUmVxdWVzdBJECgt3b3JrZXJfcG9vbBgBIAEoCzIp",
-            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldvcmtlclBvb2xCBOJB",
-            "AQISNQoLdXBkYXRlX21hc2sYAiABKAsyGi5nb29nbGUucHJvdG9idWYuRmll",
-            "bGRNYXNrQgTiQQEBEhUKDXZhbGlkYXRlX29ubHkYBCABKAgiewoWTGlzdFdv",
-            "cmtlclBvb2xzUmVxdWVzdBI6CgZwYXJlbnQYASABKAlCKuJBAQL6QSMKIWxv",
-            "Y2F0aW9ucy5nb29nbGVhcGlzLmNvbS9Mb2NhdGlvbhIRCglwYWdlX3NpemUY",
-            "AiABKAUSEgoKcGFnZV90b2tlbhgDIAEoCSJzChdMaXN0V29ya2VyUG9vbHNS",
-            "ZXNwb25zZRI/Cgx3b3JrZXJfcG9vbHMYASADKAsyKS5nb29nbGUuZGV2dG9v",
-            "bHMuY2xvdWRidWlsZC52MS5Xb3JrZXJQb29sEhcKD25leHRfcGFnZV90b2tl",
-            "bhgCIAEoCSLHAQohQ3JlYXRlV29ya2VyUG9vbE9wZXJhdGlvbk1ldGFkYXRh",
-            "Ej4KC3dvcmtlcl9wb29sGAEgASgJQin6QSYKJGNsb3VkYnVpbGQuZ29vZ2xl",
-            "YXBpcy5jb20vV29ya2VyUG9vbBIvCgtjcmVhdGVfdGltZRgCIAEoCzIaLmdv",
-            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASMQoNY29tcGxldGVfdGltZRgDIAEo",
-            "CzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAixwEKIVVwZGF0ZVdvcmtl",
-            "clBvb2xPcGVyYXRpb25NZXRhZGF0YRI+Cgt3b3JrZXJfcG9vbBgBIAEoCUIp",
-            "+kEmCiRjbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL1dvcmtlclBvb2wSLwoL",
-            "Y3JlYXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1w",
-            "EjEKDWNvbXBsZXRlX3RpbWUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
-            "ZXN0YW1wIscBCiFEZWxldGVXb3JrZXJQb29sT3BlcmF0aW9uTWV0YWRhdGES",
+            "cGlzLmNvbS9Xb3JrZXJQb29sIpgBChdEZWxldGVXb3JrZXJQb29sUmVxdWVz",
+            "dBI7CgRuYW1lGAEgASgJQi3iQQEC+kEmCiRjbG91ZGJ1aWxkLmdvb2dsZWFw",
+            "aXMuY29tL1dvcmtlclBvb2wSEgoEZXRhZxgCIAEoCUIE4kEBARIVCg1hbGxv",
+            "d19taXNzaW5nGAMgASgIEhUKDXZhbGlkYXRlX29ubHkYBCABKAgirQEKF1Vw",
+            "ZGF0ZVdvcmtlclBvb2xSZXF1ZXN0EkQKC3dvcmtlcl9wb29sGAEgASgLMiku",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuV29ya2VyUG9vbEIE4kEB",
+            "AhI1Cgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVs",
+            "ZE1hc2tCBOJBAQESFQoNdmFsaWRhdGVfb25seRgEIAEoCCJ7ChZMaXN0V29y",
+            "a2VyUG9vbHNSZXF1ZXN0EjoKBnBhcmVudBgBIAEoCUIq4kEBAvpBIwohbG9j",
+            "YXRpb25zLmdvb2dsZWFwaXMuY29tL0xvY2F0aW9uEhEKCXBhZ2Vfc2l6ZRgC",
+            "IAEoBRISCgpwYWdlX3Rva2VuGAMgASgJInMKF0xpc3RXb3JrZXJQb29sc1Jl",
+            "c3BvbnNlEj8KDHdvcmtlcl9wb29scxgBIAMoCzIpLmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLldvcmtlclBvb2wSFwoPbmV4dF9wYWdlX3Rva2Vu",
+            "GAIgASgJIscBCiFDcmVhdGVXb3JrZXJQb29sT3BlcmF0aW9uTWV0YWRhdGES",
             "PgoLd29ya2VyX3Bvb2wYASABKAlCKfpBJgokY2xvdWRidWlsZC5nb29nbGVh",
             "cGlzLmNvbS9Xb3JrZXJQb29sEi8KC2NyZWF0ZV90aW1lGAIgASgLMhouZ29v",
             "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcBIxCg1jb21wbGV0ZV90aW1lGAMgASgL",
-            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcDL5LQoKQ2xvdWRCdWlsZBK3",
-            "AgoLQ3JlYXRlQnVpbGQSMS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
-            "MS5DcmVhdGVCdWlsZFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3Bl",
-            "cmF0aW9uItUBykEfCgVCdWlsZBIWQnVpbGRPcGVyYXRpb25NZXRhZGF0YdpB",
-            "EHByb2plY3RfaWQsYnVpbGTaQQZwYXJlbnSC0+STAl4iIC92MS9wcm9qZWN0",
-            "cy97cHJvamVjdF9pZH0vYnVpbGRzOgVidWlsZFozIiovdjEve3BhcmVudD1w",
-            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9idWlsZHM6BWJ1aWxkitPkkwItEisK",
-            "BnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9Eo8C",
-            "CghHZXRCdWlsZBIuLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkdl",
-            "dEJ1aWxkUmVxdWVzdBokLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYx",
-            "LkJ1aWxkIqwB2kENcHJvamVjdF9pZCxpZNpBBG5hbWWC0+STAlUSJS92MS9w",
-            "cm9qZWN0cy97cHJvamVjdF9pZH0vYnVpbGRzL3tpZH1aLBIqL3YxL3tuYW1l",
-            "PXByb2plY3RzLyovbG9jYXRpb25zLyovYnVpbGRzLyp9itPkkwI0EjIKBG5h",
-            "bWUSKnByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS9idWlsZHMv",
-            "KhKRAgoKTGlzdEJ1aWxkcxIwLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLkxpc3RCdWlsZHNSZXF1ZXN0GjEuZ29vZ2xlLmRldnRvb2xzLmNsb3Vk",
-            "YnVpbGQudjEuTGlzdEJ1aWxkc1Jlc3BvbnNlIp0B2kERcHJvamVjdF9pZCxm",
-            "aWx0ZXKC0+STAlASIC92MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vYnVpbGRz",
-            "WiwSKi92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L2J1aWxk",
-            "c4rT5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25zL3tsb2Nh",
-            "dGlvbj0qfRKpAgoLQ2FuY2VsQnVpbGQSMS5nb29nbGUuZGV2dG9vbHMuY2xv",
-            "dWRidWlsZC52MS5DYW5jZWxCdWlsZFJlcXVlc3QaJC5nb29nbGUuZGV2dG9v",
-            "bHMuY2xvdWRidWlsZC52MS5CdWlsZCLAAdpBDXByb2plY3RfaWQsaWTaQQRu",
-            "YW1lgtPkkwJpIiwvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L2J1aWxkcy97",
-            "aWR9OmNhbmNlbDoBKlo2IjEvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
-            "bnMvKi9idWlsZHMvKn06Y2FuY2VsOgEqitPkkwI0EjIKBG5hbWUSKnByb2pl",
-            "Y3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS9idWlsZHMvKhLAAgoKUmV0",
-            "cnlCdWlsZBIwLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLlJldHJ5",
-            "QnVpbGRSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLg",
-            "AcpBHwoFQnVpbGQSFkJ1aWxkT3BlcmF0aW9uTWV0YWRhdGHaQQ1wcm9qZWN0",
-            "X2lkLGlk2kEEbmFtZYLT5JMCZyIrL3YxL3Byb2plY3RzL3twcm9qZWN0X2lk",
-            "fS9idWlsZHMve2lkfTpyZXRyeToBKlo1IjAvdjEve25hbWU9cHJvamVjdHMv",
-            "Ki9sb2NhdGlvbnMvKi9idWlsZHMvKn06cmV0cnk6ASqK0+STAjQSMgoEbmFt",
-            "ZRIqcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L2J1aWxkcy8q",
-            "EsECCgxBcHByb3ZlQnVpbGQSMi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5BcHByb3ZlQnVpbGRSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5n",
-            "Lk9wZXJhdGlvbiLdAcpBHwoFQnVpbGQSFkJ1aWxkT3BlcmF0aW9uTWV0YWRh",
-            "dGHaQRRuYW1lLGFwcHJvdmFsX3Jlc3VsdILT5JMCZCImL3YxL3tuYW1lPXBy",
-            "b2plY3RzLyovYnVpbGRzLyp9OmFwcHJvdmU6ASpaNyIyL3YxL3tuYW1lPXBy",
-            "b2plY3RzLyovbG9jYXRpb25zLyovYnVpbGRzLyp9OmFwcHJvdmU6ASqK0+ST",
-            "AjQSMgoEbmFtZRIqcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9",
-            "L2J1aWxkcy8qErsCChJDcmVhdGVCdWlsZFRyaWdnZXISOC5nb29nbGUuZGV2",
-            "dG9vbHMuY2xvdWRidWlsZC52MS5DcmVhdGVCdWlsZFRyaWdnZXJSZXF1ZXN0",
-            "GisuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRUcmlnZ2Vy",
-            "Ir0B2kEScHJvamVjdF9pZCx0cmlnZ2Vy2kEGcGFyZW50gtPkkwJmIiIvdjEv",
-            "cHJvamVjdHMve3Byb2plY3RfaWR9L3RyaWdnZXJzOgd0cmlnZ2VyWjciLC92",
-            "MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3RyaWdnZXJzOgd0",
-            "cmlnZ2VyitPkkwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMv",
-            "e2xvY2F0aW9uPSp9EroCCg9HZXRCdWlsZFRyaWdnZXISNS5nb29nbGUuZGV2",
-            "dG9vbHMuY2xvdWRidWlsZC52MS5HZXRCdWlsZFRyaWdnZXJSZXF1ZXN0Gisu",
-            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGRUcmlnZ2VyIsIB",
-            "2kEVcHJvamVjdF9pZCx0cmlnZ2VyX2lk2kEEbmFtZYLT5JMCYRIvL3YxL3By",
-            "b2plY3RzL3twcm9qZWN0X2lkfS90cmlnZ2Vycy97dHJpZ2dlcl9pZH1aLhIs",
-            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovdHJpZ2dlcnMvKn2K",
-            "0+STAjYSNAoEbmFtZRIscHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9u",
-            "PSp9L3RyaWdnZXJzLyoSowIKEUxpc3RCdWlsZFRyaWdnZXJzEjcuZ29vZ2xl",
-            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuTGlzdEJ1aWxkVHJpZ2dlcnNSZXF1",
-            "ZXN0GjguZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuTGlzdEJ1aWxk",
-            "VHJpZ2dlcnNSZXNwb25zZSKaAdpBCnByb2plY3RfaWSC0+STAlQSIi92MS9w",
-            "cm9qZWN0cy97cHJvamVjdF9pZH0vdHJpZ2dlcnNaLhIsL3YxL3twYXJlbnQ9",
-            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vdHJpZ2dlcnOK0+STAi0SKwoGcGFy",
-            "ZW50EiFwcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRpb249Kn0SqwIKEkRl",
-            "bGV0ZUJ1aWxkVHJpZ2dlchI4Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLkRlbGV0ZUJ1aWxkVHJpZ2dlclJlcXVlc3QaFi5nb29nbGUucHJvdG9i",
-            "dWYuRW1wdHkiwgHaQRVwcm9qZWN0X2lkLHRyaWdnZXJfaWTaQQRuYW1lgtPk",
-            "kwJhKi8vdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3RyaWdnZXJzL3t0cmln",
-            "Z2VyX2lkfVouKiwvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90",
-            "cmlnZ2Vycy8qfYrT5JMCNhI0CgRuYW1lEixwcm9qZWN0cy8qL2xvY2F0aW9u",
-            "cy97bG9jYXRpb249Kn0vdHJpZ2dlcnMvKhL2AgoSVXBkYXRlQnVpbGRUcmln",
-            "Z2VyEjguZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuVXBkYXRlQnVp",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCLHAQohVXBkYXRlV29ya2Vy",
+            "UG9vbE9wZXJhdGlvbk1ldGFkYXRhEj4KC3dvcmtlcl9wb29sGAEgASgJQin6",
+            "QSYKJGNsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vV29ya2VyUG9vbBIvCgtj",
+            "cmVhdGVfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAS",
+            "MQoNY29tcGxldGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXAixwEKIURlbGV0ZVdvcmtlclBvb2xPcGVyYXRpb25NZXRhZGF0YRI+",
+            "Cgt3b3JrZXJfcG9vbBgBIAEoCUIp+kEmCiRjbG91ZGJ1aWxkLmdvb2dsZWFw",
+            "aXMuY29tL1dvcmtlclBvb2wSLwoLY3JlYXRlX3RpbWUYAiABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wEjEKDWNvbXBsZXRlX3RpbWUYAyABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wIuwBCi1DcmVhdGVHaXRIdWJF",
+            "bnRlcnByaXNlQ29uZmlnT3BlcmF0aW9uTWV0YWRhdGESVwoYZ2l0aHViX2Vu",
+            "dGVycHJpc2VfY29uZmlnGAEgASgJQjX6QTIKMGNsb3VkYnVpbGQuZ29vZ2xl",
+            "YXBpcy5jb20vR2l0aHViRW50ZXJwcmlzZUNvbmZpZxIvCgtjcmVhdGVfdGlt",
+            "ZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASMQoNY29tcGxl",
+            "dGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAi7AEK",
+            "LVVwZGF0ZUdpdEh1YkVudGVycHJpc2VDb25maWdPcGVyYXRpb25NZXRhZGF0",
+            "YRJXChhnaXRodWJfZW50ZXJwcmlzZV9jb25maWcYASABKAlCNfpBMgowY2xv",
+            "dWRidWlsZC5nb29nbGVhcGlzLmNvbS9HaXRodWJFbnRlcnByaXNlQ29uZmln",
+            "Ei8KC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcBIxCg1jb21wbGV0ZV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3RvYnVm",
+            "LlRpbWVzdGFtcCLsAQotRGVsZXRlR2l0SHViRW50ZXJwcmlzZUNvbmZpZ09w",
+            "ZXJhdGlvbk1ldGFkYXRhElcKGGdpdGh1Yl9lbnRlcnByaXNlX2NvbmZpZxgB",
+            "IAEoCUI1+kEyCjBjbG91ZGJ1aWxkLmdvb2dsZWFwaXMuY29tL0dpdGh1YkVu",
+            "dGVycHJpc2VDb25maWcSLwoLY3JlYXRlX3RpbWUYAiABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wEjEKDWNvbXBsZXRlX3RpbWUYAyABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wIuoBCitQcm9jZXNzQXBwTWFuaWZl",
+            "c3RDYWxsYmFja09wZXJhdGlvbk1ldGFkYXRhElcKGGdpdGh1Yl9lbnRlcnBy",
+            "aXNlX2NvbmZpZxgBIAEoCUI1+kEyCjBjbG91ZGJ1aWxkLmdvb2dsZWFwaXMu",
+            "Y29tL0dpdGh1YkVudGVycHJpc2VDb25maWcSLwoLY3JlYXRlX3RpbWUYAiAB",
+            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjEKDWNvbXBsZXRlX3Rp",
+            "bWUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wIukBCixDcmVh",
+            "dGVCaXRidWNrZXRTZXJ2ZXJDb25maWdPcGVyYXRpb25NZXRhZGF0YRJVChdi",
+            "aXRidWNrZXRfc2VydmVyX2NvbmZpZxgBIAEoCUI0+kExCi9jbG91ZGJ1aWxk",
+            "Lmdvb2dsZWFwaXMuY29tL0JpdGJ1Y2tldFNlcnZlckNvbmZpZxIvCgtjcmVh",
+            "dGVfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASMQoN",
+            "Y29tcGxldGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
+            "bXAi6QEKLFVwZGF0ZUJpdGJ1Y2tldFNlcnZlckNvbmZpZ09wZXJhdGlvbk1l",
+            "dGFkYXRhElUKF2JpdGJ1Y2tldF9zZXJ2ZXJfY29uZmlnGAEgASgJQjT6QTEK",
+            "L2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vQml0YnVja2V0U2VydmVyQ29u",
+            "ZmlnEi8KC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRp",
+            "bWVzdGFtcBIxCg1jb21wbGV0ZV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3Rv",
+            "YnVmLlRpbWVzdGFtcCLpAQosRGVsZXRlQml0YnVja2V0U2VydmVyQ29uZmln",
+            "T3BlcmF0aW9uTWV0YWRhdGESVQoXYml0YnVja2V0X3NlcnZlcl9jb25maWcY",
+            "ASABKAlCNPpBMQovY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CaXRidWNr",
+            "ZXRTZXJ2ZXJDb25maWcSLwoLY3JlYXRlX3RpbWUYAiABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wEjEKDWNvbXBsZXRlX3RpbWUYAyABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wKlYKCUV2ZW50VHlwZRIaChZFVkVO",
+            "VF9UWVBFX1VOU1BFQ0lGSUVEEAASCAoEUkVQTxABEgsKB1dFQkhPT0sQAhIK",
+            "CgZQVUJTVUIQAxIKCgZNQU5VQUwQBCpxCg1NYWNoaW5lU2VyaWVzEh4KGk1B",
+            "Q0hJTkVfU0VSSUVTX1VOU1BFQ0lGSUVEEAASFAoQTUFDSElORV9TRVJJRVNf",
+            "RRABEhQKEE1BQ0hJTkVfU0VSSUVTX04QAhIUChBNQUNISU5FX1NFUklFU19D",
+            "EAMyilkKCkNsb3VkQnVpbGQStwIKC0NyZWF0ZUJ1aWxkEjEuZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuQ3JlYXRlQnVpbGRSZXF1ZXN0Gh0uZ29v",
+            "Z2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLVAcpBHwoFQnVpbGQSFkJ1aWxk",
+            "T3BlcmF0aW9uTWV0YWRhdGHaQRBwcm9qZWN0X2lkLGJ1aWxk2kEGcGFyZW50",
+            "gtPkkwJeIiAvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L2J1aWxkczoFYnVp",
+            "bGRaMyIqL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vYnVp",
+            "bGRzOgVidWlsZIrT5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyovbG9jYXRp",
+            "b25zL3tsb2NhdGlvbj0qfRKPAgoIR2V0QnVpbGQSLi5nb29nbGUuZGV2dG9v",
+            "bHMuY2xvdWRidWlsZC52MS5HZXRCdWlsZFJlcXVlc3QaJC5nb29nbGUuZGV2",
+            "dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZCKsAdpBDXByb2plY3RfaWQsaWTa",
+            "QQRuYW1lgtPkkwJVEiUvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L2J1aWxk",
+            "cy97aWR9WiwSKi92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2J1",
+            "aWxkcy8qfYrT5JMCNBIyCgRuYW1lEipwcm9qZWN0cy8qL2xvY2F0aW9ucy97",
+            "bG9jYXRpb249Kn0vYnVpbGRzLyoSkQIKCkxpc3RCdWlsZHMSMC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5MaXN0QnVpbGRzUmVxdWVzdBoxLmdv",
+            "b2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkxpc3RCdWlsZHNSZXNwb25z",
+            "ZSKdAdpBEXByb2plY3RfaWQsZmlsdGVygtPkkwJQEiAvdjEvcHJvamVjdHMv",
+            "e3Byb2plY3RfaWR9L2J1aWxkc1osEiovdjEve3BhcmVudD1wcm9qZWN0cy8q",
+            "L2xvY2F0aW9ucy8qfS9idWlsZHOK0+STAi0SKwoGcGFyZW50EiFwcm9qZWN0",
+            "cy8qL2xvY2F0aW9ucy97bG9jYXRpb249Kn0SqQIKC0NhbmNlbEJ1aWxkEjEu",
+            "Z29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQ2FuY2VsQnVpbGRSZXF1",
+            "ZXN0GiQuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQnVpbGQiwAHa",
+            "QQ1wcm9qZWN0X2lkLGlk2kEEbmFtZYLT5JMCaSIsL3YxL3Byb2plY3RzL3tw",
+            "cm9qZWN0X2lkfS9idWlsZHMve2lkfTpjYW5jZWw6ASpaNiIxL3YxL3tuYW1l",
+            "PXByb2plY3RzLyovbG9jYXRpb25zLyovYnVpbGRzLyp9OmNhbmNlbDoBKorT",
+            "5JMCNBIyCgRuYW1lEipwcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRpb249",
+            "Kn0vYnVpbGRzLyoSwAIKClJldHJ5QnVpbGQSMC5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5SZXRyeUJ1aWxkUmVxdWVzdBodLmdvb2dsZS5sb25n",
+            "cnVubmluZy5PcGVyYXRpb24i4AHKQR8KBUJ1aWxkEhZCdWlsZE9wZXJhdGlv",
+            "bk1ldGFkYXRh2kENcHJvamVjdF9pZCxpZNpBBG5hbWWC0+STAmciKy92MS9w",
+            "cm9qZWN0cy97cHJvamVjdF9pZH0vYnVpbGRzL3tpZH06cmV0cnk6ASpaNSIw",
+            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovYnVpbGRzLyp9OnJl",
+            "dHJ5OgEqitPkkwI0EjIKBG5hbWUSKnByb2plY3RzLyovbG9jYXRpb25zL3ts",
+            "b2NhdGlvbj0qfS9idWlsZHMvKhLBAgoMQXBwcm92ZUJ1aWxkEjIuZ29vZ2xl",
+            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQXBwcm92ZUJ1aWxkUmVxdWVzdBod",
+            "Lmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24i3QHKQR8KBUJ1aWxkEhZC",
+            "dWlsZE9wZXJhdGlvbk1ldGFkYXRh2kEUbmFtZSxhcHByb3ZhbF9yZXN1bHSC",
+            "0+STAmQiJi92MS97bmFtZT1wcm9qZWN0cy8qL2J1aWxkcy8qfTphcHByb3Zl",
+            "OgEqWjciMi92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2J1aWxk",
+            "cy8qfTphcHByb3ZlOgEqitPkkwI0EjIKBG5hbWUSKnByb2plY3RzLyovbG9j",
+            "YXRpb25zL3tsb2NhdGlvbj0qfS9idWlsZHMvKhK7AgoSQ3JlYXRlQnVpbGRU",
+            "cmlnZ2VyEjguZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuQ3JlYXRl",
+            "QnVpbGRUcmlnZ2VyUmVxdWVzdBorLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLkJ1aWxkVHJpZ2dlciK9AdpBEnByb2plY3RfaWQsdHJpZ2dlctpB",
+            "BnBhcmVudILT5JMCZiIiL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS90cmln",
+            "Z2VyczoHdHJpZ2dlclo3IiwvdjEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0",
+            "aW9ucy8qfS90cmlnZ2VyczoHdHJpZ2dlcorT5JMCLRIrCgZwYXJlbnQSIXBy",
+            "b2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfRK6AgoPR2V0QnVpbGRU",
+            "cmlnZ2VyEjUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2V0QnVp",
             "bGRUcmlnZ2VyUmVxdWVzdBorLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxk",
-            "LnYxLkJ1aWxkVHJpZ2dlciL4AdpBHXByb2plY3RfaWQsdHJpZ2dlcl9pZCx0",
-            "cmlnZ2VygtPkkwKEATIvL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS90cmln",
-            "Z2Vycy97dHJpZ2dlcl9pZH06B3RyaWdnZXJaSDI9L3YxL3t0cmlnZ2VyLnJl",
-            "c291cmNlX25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90cmlnZ2Vycy8q",
-            "fToHdHJpZ2dlcorT5JMCRxJFChV0cmlnZ2VyLnJlc291cmNlX25hbWUSLHBy",
-            "b2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS90cmlnZ2Vycy8qEuEC",
-            "Cg9SdW5CdWlsZFRyaWdnZXISNS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
-            "ZC52MS5SdW5CdWlsZFRyaWdnZXJSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5u",
-            "aW5nLk9wZXJhdGlvbiL3AcpBHwoFQnVpbGQSFkJ1aWxkT3BlcmF0aW9uTWV0",
-            "YWRhdGHaQRxwcm9qZWN0X2lkLHRyaWdnZXJfaWQsc291cmNlgtPkkwJ0IjMv",
-            "djEvcHJvamVjdHMve3Byb2plY3RfaWR9L3RyaWdnZXJzL3t0cmlnZ2VyX2lk",
-            "fTpydW46BnNvdXJjZVo1IjAvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
-            "bnMvKi90cmlnZ2Vycy8qfTpydW46ASqK0+STAjYSNAoEbmFtZRIscHJvamVj",
-            "dHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L3RyaWdnZXJzLyoSlQIKFVJl",
-            "Y2VpdmVUcmlnZ2VyV2ViaG9vaxI7Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
-            "aWxkLnYxLlJlY2VpdmVUcmlnZ2VyV2ViaG9va1JlcXVlc3QaPC5nb29nbGUu",
-            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZWNlaXZlVHJpZ2dlcldlYmhvb2tS",
-            "ZXNwb25zZSKAAYLT5JMCeiI0L3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS90",
-            "cmlnZ2Vycy97dHJpZ2dlcn06d2ViaG9vazoEYm9keVo8IjQvdjEve25hbWU9",
-            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90cmlnZ2Vycy8qfTp3ZWJob29rOgRi",
-            "b2R5ErkCChBDcmVhdGVXb3JrZXJQb29sEjYuZ29vZ2xlLmRldnRvb2xzLmNs",
-            "b3VkYnVpbGQudjEuQ3JlYXRlV29ya2VyUG9vbFJlcXVlc3QaHS5nb29nbGUu",
-            "bG9uZ3J1bm5pbmcuT3BlcmF0aW9uIs0BykEvCgpXb3JrZXJQb29sEiFDcmVh",
-            "dGVXb3JrZXJQb29sT3BlcmF0aW9uTWV0YWRhdGHaQSFwYXJlbnQsd29ya2Vy",
-            "X3Bvb2wsd29ya2VyX3Bvb2xfaWSC0+STAj4iLy92MS97cGFyZW50PXByb2pl",
-            "Y3RzLyovbG9jYXRpb25zLyp9L3dvcmtlclBvb2xzOgt3b3JrZXJfcG9vbIrT",
-            "5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlv",
-            "bj0qfRLuAQoNR2V0V29ya2VyUG9vbBIzLmdvb2dsZS5kZXZ0b29scy5jbG91",
-            "ZGJ1aWxkLnYxLkdldFdvcmtlclBvb2xSZXF1ZXN0GikuZ29vZ2xlLmRldnRv",
-            "b2xzLmNsb3VkYnVpbGQudjEuV29ya2VyUG9vbCJ92kEEbmFtZYLT5JMCMRIv",
-            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovd29ya2VyUG9vbHMv",
-            "Kn2K0+STAjkSNwoEbmFtZRIvcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0",
-            "aW9uPSp9L3dvcmtlclBvb2xzLyoSpgIKEERlbGV0ZVdvcmtlclBvb2wSNi5n",
-            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZWxldGVXb3JrZXJQb29s",
-            "UmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24iugHKQToK",
-            "FWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIhRGVsZXRlV29ya2VyUG9vbE9wZXJh",
-            "dGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMCMSovL3YxL3tuYW1lPXByb2plY3Rz",
-            "LyovbG9jYXRpb25zLyovd29ya2VyUG9vbHMvKn2K0+STAjkSNwoEbmFtZRIv",
-            "cHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L3dvcmtlclBvb2xz",
-            "LyoS0wIKEFVwZGF0ZVdvcmtlclBvb2wSNi5nb29nbGUuZGV2dG9vbHMuY2xv",
-            "dWRidWlsZC52MS5VcGRhdGVXb3JrZXJQb29sUmVxdWVzdBodLmdvb2dsZS5s",
-            "b25ncnVubmluZy5PcGVyYXRpb24i5wHKQS8KCldvcmtlclBvb2wSIVVwZGF0",
-            "ZVdvcmtlclBvb2xPcGVyYXRpb25NZXRhZGF0YdpBF3dvcmtlcl9wb29sLHVw",
-            "ZGF0ZV9tYXNrgtPkkwJKMjsvdjEve3dvcmtlcl9wb29sLm5hbWU9cHJvamVj",
-            "dHMvKi9sb2NhdGlvbnMvKi93b3JrZXJQb29scy8qfToLd29ya2VyX3Bvb2yK",
-            "0+STAkUSQwoQd29ya2VyX3Bvb2wubmFtZRIvcHJvamVjdHMvKi9sb2NhdGlv",
-            "bnMve2xvY2F0aW9uPSp9L3dvcmtlclBvb2xzLyoS9QEKD0xpc3RXb3JrZXJQ",
-            "b29scxI1Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkxpc3RXb3Jr",
-            "ZXJQb29sc1JlcXVlc3QaNi5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52",
-            "MS5MaXN0V29ya2VyUG9vbHNSZXNwb25zZSJz2kEGcGFyZW50gtPkkwIxEi8v",
-            "djEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qfS93b3JrZXJQb29s",
-            "c4rT5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25zL3tsb2Nh",
-            "dGlvbj0qfRKgAgoYR2V0RGVmYXVsdFNlcnZpY2VBY2NvdW50Ej4uZ29vZ2xl",
-            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2V0RGVmYXVsdFNlcnZpY2VBY2Nv",
-            "dW50UmVxdWVzdBo0Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkRl",
-            "ZmF1bHRTZXJ2aWNlQWNjb3VudCKNAdpBBG5hbWWC0+STAjkSNy92MS97bmFt",
-            "ZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2RlZmF1bHRTZXJ2aWNlQWNjb3Vu",
-            "dH2K0+STAkESPwoEbmFtZRI3cHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0",
-            "aW9uPSp9L2RlZmF1bHRTZXJ2aWNlQWNjb3VudBpNykEZY2xvdWRidWlsZC5n",
-            "b29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1",
-            "dGgvY2xvdWQtcGxhdGZvcm1CrgoKGGNvbS5nb29nbGUuY2xvdWRidWlsZC52",
-            "MVABWkFjbG91ZC5nb29nbGUuY29tL2dvL2Nsb3VkYnVpbGQvYXBpdjEvdjIv",
-            "Y2xvdWRidWlsZHBiO2Nsb3VkYnVpbGRwYqICA0dDQqoCGkdvb2dsZS5DbG91",
-            "ZC5DbG91ZEJ1aWxkLlYxygIVR29vZ2xlXENsb3VkXEJ1aWxkXFYx6gIYR29v",
-            "Z2xlOjpDbG91ZDo6QnVpbGQ6OlYx6kFOCh5jb21wdXRlLmdvb2dsZWFwaXMu",
-            "Y29tL05ldHdvcmsSLHByb2plY3RzL3twcm9qZWN0fS9nbG9iYWwvbmV0d29y",
-            "a3Mve25ldHdvcmt96kFZCiFpYW0uZ29vZ2xlYXBpcy5jb20vU2VydmljZUFj",
-            "Y291bnQSNHByb2plY3RzL3twcm9qZWN0fS9zZXJ2aWNlQWNjb3VudHMve3Nl",
-            "cnZpY2VfYWNjb3VudH3qQUoKI3NlY3JldG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vU2VjcmV0EiNwcm9qZWN0cy97cHJvamVjdH0vc2VjcmV0cy97c2VjcmV0",
-            "fepBZAoqc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRWZXJz",
-            "aW9uEjZwcm9qZWN0cy97cHJvamVjdH0vc2VjcmV0cy97c2VjcmV0fS92ZXJz",
-            "aW9ucy97dmVyc2lvbn3qQWYKIGdrZWh1Yi5nb29nbGVhcGlzLmNvbS9NZW1i",
-            "ZXJzaGlwEkJwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlv",
-            "bn0vbWVtYmVyc2hpcHMve2NsdXN0ZXJfbmFtZX3qQXAKIWNsb3Vka21zLmdv",
-            "b2dsZWFwaXMuY29tL0NyeXB0b0tleRJLcHJvamVjdHMve3Byb2plY3R9L2xv",
-            "Y2F0aW9ucy97bG9jYXRpb259L2tleVJpbmdzL3trZXlyaW5nfS9jcnlwdG9L",
-            "ZXlzL3trZXl96kFVCiJwdWJzdWIuZ29vZ2xlYXBpcy5jb20vU3Vic2NyaXB0",
-            "aW9uEi9wcm9qZWN0cy97cHJvamVjdH0vc3Vic2NyaXB0aW9ucy97c3Vic2Ny",
-            "aXB0aW9ufepBQAobcHVic3ViLmdvb2dsZWFwaXMuY29tL1RvcGljEiFwcm9q",
-            "ZWN0cy97cHJvamVjdH0vdG9waWNzL3t0b3BpY33qQXYKKGNvbXB1dGUuZ29v",
-            "Z2xlYXBpcy5jb20vTmV0d29ya0F0dGFjaG1lbnQSSnByb2plY3RzL3twcm9q",
-            "ZWN0fS9yZWdpb25zL3tyZWdpb259L25ldHdvcmtBdHRhY2htZW50cy97bmV0",
-            "d29ya2F0dGFjaG1lbnR96kGeAQoxZGV2ZWxvcGVyY29ubmVjdC5nb29nbGVh",
-            "cGlzLmNvbS9HaXRSZXBvc2l0b3J5TGluaxJpcHJvamVjdHMve3Byb2plY3R9",
-            "L2xvY2F0aW9ucy97bG9jYXRpb259L2Nvbm5lY3Rpb25zL3tjb25uZWN0aW9u",
-            "fS9naXRSZXBvc2l0b3J5TGlua3Mve2dpdF9yZXBvc2l0b3J5X2xpbmt96kGC",
-            "AQokY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9SZXBvc2l0b3J5Elpwcm9q",
-            "ZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vY29ubmVjdGlv",
-            "bnMve2Nvbm5lY3Rpb259L3JlcG9zaXRvcmllcy97cmVwb3NpdG9yeX1iBnBy",
-            "b3RvMw=="));
+            "LnYxLkJ1aWxkVHJpZ2dlciLCAdpBFXByb2plY3RfaWQsdHJpZ2dlcl9pZNpB",
+            "BG5hbWWC0+STAmESLy92MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vdHJpZ2dl",
+            "cnMve3RyaWdnZXJfaWR9Wi4SLC92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0",
+            "aW9ucy8qL3RyaWdnZXJzLyp9itPkkwI2EjQKBG5hbWUSLHByb2plY3RzLyov",
+            "bG9jYXRpb25zL3tsb2NhdGlvbj0qfS90cmlnZ2Vycy8qEqMCChFMaXN0QnVp",
+            "bGRUcmlnZ2VycxI3Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkxp",
+            "c3RCdWlsZFRyaWdnZXJzUmVxdWVzdBo4Lmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLkxpc3RCdWlsZFRyaWdnZXJzUmVzcG9uc2UimgHaQQpwcm9q",
+            "ZWN0X2lkgtPkkwJUEiIvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3RyaWdn",
+            "ZXJzWi4SLC92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3Ry",
+            "aWdnZXJzitPkkwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "e2xvY2F0aW9uPSp9EqsCChJEZWxldGVCdWlsZFRyaWdnZXISOC5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZWxldGVCdWlsZFRyaWdnZXJSZXF1",
+            "ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5IsIB2kEVcHJvamVjdF9pZCx0",
+            "cmlnZ2VyX2lk2kEEbmFtZYLT5JMCYSovL3YxL3Byb2plY3RzL3twcm9qZWN0",
+            "X2lkfS90cmlnZ2Vycy97dHJpZ2dlcl9pZH1aLiosL3YxL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovdHJpZ2dlcnMvKn2K0+STAjYSNAoEbmFtZRIs",
+            "cHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L3RyaWdnZXJzLyoS",
+            "9gIKElVwZGF0ZUJ1aWxkVHJpZ2dlchI4Lmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLlVwZGF0ZUJ1aWxkVHJpZ2dlclJlcXVlc3QaKy5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5CdWlsZFRyaWdnZXIi+AHaQR1wcm9q",
+            "ZWN0X2lkLHRyaWdnZXJfaWQsdHJpZ2dlcoLT5JMChAEyLy92MS9wcm9qZWN0",
+            "cy97cHJvamVjdF9pZH0vdHJpZ2dlcnMve3RyaWdnZXJfaWR9Ogd0cmlnZ2Vy",
+            "WkgyPS92MS97dHJpZ2dlci5yZXNvdXJjZV9uYW1lPXByb2plY3RzLyovbG9j",
+            "YXRpb25zLyovdHJpZ2dlcnMvKn06B3RyaWdnZXKK0+STAkcSRQoVdHJpZ2dl",
+            "ci5yZXNvdXJjZV9uYW1lEixwcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRp",
+            "b249Kn0vdHJpZ2dlcnMvKhLhAgoPUnVuQnVpbGRUcmlnZ2VyEjUuZ29vZ2xl",
+            "LmRldnRvb2xzLmNsb3VkYnVpbGQudjEuUnVuQnVpbGRUcmlnZ2VyUmVxdWVz",
+            "dBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24i9wHKQR8KBUJ1aWxk",
+            "EhZCdWlsZE9wZXJhdGlvbk1ldGFkYXRh2kEccHJvamVjdF9pZCx0cmlnZ2Vy",
+            "X2lkLHNvdXJjZYLT5JMCdCIzL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS90",
+            "cmlnZ2Vycy97dHJpZ2dlcl9pZH06cnVuOgZzb3VyY2VaNSIwL3YxL3tuYW1l",
+            "PXByb2plY3RzLyovbG9jYXRpb25zLyovdHJpZ2dlcnMvKn06cnVuOgEqitPk",
+            "kwI2EjQKBG5hbWUSLHByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0q",
+            "fS90cmlnZ2Vycy8qEpIBChpSZWNlaXZlR2l0SHViRG90Q29tV2ViaG9vaxIt",
+            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLldlYmhvb2tSZXF1ZXN0",
+            "GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5Ii2C0+STAiciHy92MS9naXRodWJE",
+            "b3RDb21XZWJob29rOnJlY2VpdmU6BGJvZHkSoQEKFlJlY2VpdmVSZWdpb25h",
+            "bFdlYmhvb2sSNS5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5SZWdp",
+            "b25hbFdlYmhvb2tSZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5IjiC",
+            "0+STAjIiKi92MS97bG9jYXRpb249bG9jYXRpb25zLyp9L3JlZ2lvbmFsV2Vi",
+            "aG9vazoEYm9keRJyCg5SZWNlaXZlV2ViaG9vaxItLmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLldlYmhvb2tSZXF1ZXN0GhYuZ29vZ2xlLnByb3Rv",
+            "YnVmLkVtcHR5IhmC0+STAhMiCy92MS93ZWJob29rOgRib2R5EpUCChVSZWNl",
+            "aXZlVHJpZ2dlcldlYmhvb2sSOy5nb29nbGUuZGV2dG9vbHMuY2xvdWRidWls",
+            "ZC52MS5SZWNlaXZlVHJpZ2dlcldlYmhvb2tSZXF1ZXN0GjwuZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuUmVjZWl2ZVRyaWdnZXJXZWJob29rUmVz",
+            "cG9uc2UigAGC0+STAnoiNC92MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vdHJp",
+            "Z2dlcnMve3RyaWdnZXJ9OndlYmhvb2s6BGJvZHlaPCI0L3YxL3tuYW1lPXBy",
+            "b2plY3RzLyovbG9jYXRpb25zLyovdHJpZ2dlcnMvKn06d2ViaG9vazoEYm9k",
+            "eRKUAwobQ3JlYXRlQml0YnVja2V0U2VydmVyQ29uZmlnEkEuZ29vZ2xlLmRl",
+            "dnRvb2xzLmNsb3VkYnVpbGQudjEuQ3JlYXRlQml0YnVja2V0U2VydmVyQ29u",
+            "ZmlnUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24ikgLK",
+            "QUUKFUJpdGJ1Y2tldFNlcnZlckNvbmZpZxIsQ3JlYXRlQml0YnVja2V0U2Vy",
+            "dmVyQ29uZmlnT3BlcmF0aW9uTWV0YWRhdGHaQTlwYXJlbnQsYml0YnVja2V0",
+            "X3NlcnZlcl9jb25maWcsYml0YnVja2V0X3NlcnZlcl9jb25maWdfaWSC0+ST",
+            "AlUiOi92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L2JpdGJ1",
+            "Y2tldFNlcnZlckNvbmZpZ3M6F2JpdGJ1Y2tldF9zZXJ2ZXJfY29uZmlnitPk",
+            "kwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9u",
+            "PSp9EsUDChtVcGRhdGVCaXRidWNrZXRTZXJ2ZXJDb25maWcSQS5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5VcGRhdGVCaXRidWNrZXRTZXJ2ZXJD",
+            "b25maWdSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLD",
+            "AspBRQoVQml0YnVja2V0U2VydmVyQ29uZmlnEixVcGRhdGVCaXRidWNrZXRT",
+            "ZXJ2ZXJDb25maWdPcGVyYXRpb25NZXRhZGF0YdpBI2JpdGJ1Y2tldF9zZXJ2",
+            "ZXJfY29uZmlnLHVwZGF0ZV9tYXNrgtPkkwJtMlIvdjEve2JpdGJ1Y2tldF9z",
+            "ZXJ2ZXJfY29uZmlnLm5hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9iaXRi",
+            "dWNrZXRTZXJ2ZXJDb25maWdzLyp9OhdiaXRidWNrZXRfc2VydmVyX2NvbmZp",
+            "Z4rT5JMCXBJaChxiaXRidWNrZXRfc2VydmVyX2NvbmZpZy5uYW1lEjpwcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRpb249Kn0vYml0YnVja2V0U2VydmVy",
+            "Q29uZmlncy8qEqYCChhHZXRCaXRidWNrZXRTZXJ2ZXJDb25maWcSPi5nb29n",
+            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HZXRCaXRidWNrZXRTZXJ2ZXJD",
+            "b25maWdSZXF1ZXN0GjQuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEu",
+            "Qml0YnVja2V0U2VydmVyQ29uZmlnIpMB2kEEbmFtZYLT5JMCPBI6L3YxL3tu",
+            "YW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovYml0YnVja2V0U2VydmVyQ29u",
+            "Zmlncy8qfYrT5JMCRBJCCgRuYW1lEjpwcm9qZWN0cy8qL2xvY2F0aW9ucy97",
+            "bG9jYXRpb249Kn0vYml0YnVja2V0U2VydmVyQ29uZmlncy8qEqECChpMaXN0",
+            "Qml0YnVja2V0U2VydmVyQ29uZmlncxJALmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLkxpc3RCaXRidWNrZXRTZXJ2ZXJDb25maWdzUmVxdWVzdBpB",
+            "Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkxpc3RCaXRidWNrZXRT",
+            "ZXJ2ZXJDb25maWdzUmVzcG9uc2UiftpBBnBhcmVudILT5JMCPBI6L3YxL3tw",
+            "YXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vYml0YnVja2V0U2VydmVy",
+            "Q29uZmlnc4rT5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25z",
+            "L3tsb2NhdGlvbj0qfRLdAgobRGVsZXRlQml0YnVja2V0U2VydmVyQ29uZmln",
+            "EkEuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuRGVsZXRlQml0YnVj",
+            "a2V0U2VydmVyQ29uZmlnUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5P",
+            "cGVyYXRpb24i2wHKQUUKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIsRGVsZXRl",
+            "Qml0YnVja2V0U2VydmVyQ29uZmlnT3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1l",
+            "gtPkkwI8KjovdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9iaXRi",
+            "dWNrZXRTZXJ2ZXJDb25maWdzLyp9itPkkwJEEkIKBG5hbWUSOnByb2plY3Rz",
+            "LyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS9iaXRidWNrZXRTZXJ2ZXJDb25m",
+            "aWdzLyoS0gIKH0xpc3RCaXRidWNrZXRTZXJ2ZXJSZXBvc2l0b3JpZXMSRS5n",
+            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5MaXN0Qml0YnVja2V0U2Vy",
+            "dmVyUmVwb3NpdG9yaWVzUmVxdWVzdBpGLmdvb2dsZS5kZXZ0b29scy5jbG91",
+            "ZGJ1aWxkLnYxLkxpc3RCaXRidWNrZXRTZXJ2ZXJSZXBvc2l0b3JpZXNSZXNw",
+            "b25zZSKfAdpBBnBhcmVudILT5JMCRBJCL3YxL3twYXJlbnQ9cHJvamVjdHMv",
+            "Ki9sb2NhdGlvbnMvKi9iaXRidWNrZXRTZXJ2ZXJDb25maWdzLyp9L3JlcG9z",
+            "itPkkwJGEkQKBnBhcmVudBI6cHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0",
+            "aW9uPSp9L2JpdGJ1Y2tldFNlcnZlckNvbmZpZ3MvKhLRAgooUmVtb3ZlQml0",
+            "YnVja2V0U2VydmVyQ29ubmVjdGVkUmVwb3NpdG9yeRJOLmdvb2dsZS5kZXZ0",
+            "b29scy5jbG91ZGJ1aWxkLnYxLlJlbW92ZUJpdGJ1Y2tldFNlcnZlckNvbm5l",
+            "Y3RlZFJlcG9zaXRvcnlSZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5",
+            "IrwBgtPkkwJqImUvdjEve2NvbmZpZz1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
+            "L2JpdGJ1Y2tldFNlcnZlckNvbmZpZ3MvKn06cmVtb3ZlQml0YnVja2V0U2Vy",
+            "dmVyQ29ubmVjdGVkUmVwb3NpdG9yeToBKorT5JMCRhJECgZjb25maWcSOnBy",
+            "b2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS9iaXRidWNrZXRTZXJ2",
+            "ZXJDb25maWdzLyoS5QMKL0JhdGNoQ3JlYXRlQml0YnVja2V0U2VydmVyQ29u",
+            "bmVjdGVkUmVwb3NpdG9yaWVzElUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVp",
+            "bGQudjEuQmF0Y2hDcmVhdGVCaXRidWNrZXRTZXJ2ZXJDb25uZWN0ZWRSZXBv",
+            "c2l0b3JpZXNSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlv",
+            "biK7AspBego3QmF0Y2hDcmVhdGVCaXRidWNrZXRTZXJ2ZXJDb25uZWN0ZWRS",
+            "ZXBvc2l0b3JpZXNSZXNwb25zZRI/QmF0Y2hDcmVhdGVCaXRidWNrZXRTZXJ2",
+            "ZXJDb25uZWN0ZWRSZXBvc2l0b3JpZXNSZXNwb25zZU1ldGFkYXRh2kEGcGFy",
+            "ZW50gtPkkwJjIl4vdjEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
+            "L2JpdGJ1Y2tldFNlcnZlckNvbmZpZ3MvKn0vY29ubmVjdGVkUmVwb3NpdG9y",
+            "aWVzOmJhdGNoQ3JlYXRlOgEqitPkkwJGEkQKBnBhcmVudBI6cHJvamVjdHMv",
+            "Ki9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L2JpdGJ1Y2tldFNlcnZlckNvbmZp",
+            "Z3MvKhK2AwocQ3JlYXRlR2l0SHViRW50ZXJwcmlzZUNvbmZpZxJCLmdvb2ds",
+            "ZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkNyZWF0ZUdpdEh1YkVudGVycHJp",
+            "c2VDb25maWdSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlv",
+            "biKyAspBRwoWR2l0SHViRW50ZXJwcmlzZUNvbmZpZxItQ3JlYXRlR2l0SHVi",
+            "RW50ZXJwcmlzZUNvbmZpZ09wZXJhdGlvbk1ldGFkYXRh2kENcGFyZW50LGNv",
+            "bmZpZ9pBG3BhcmVudCxjb25maWcsZ2hlX2NvbmZpZ19pZILT5JMCgAEiLy92",
+            "MS97cGFyZW50PXByb2plY3RzLyp9L2dpdGh1YkVudGVycHJpc2VDb25maWdz",
+            "OgZjb25maWdaRSI7L3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Kn0vZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3M6BmNvbmZpZ4rT5JMCLRIrCgZw",
+            "YXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfRK2BAoc",
+            "VXBkYXRlR2l0SHViRW50ZXJwcmlzZUNvbmZpZxJCLmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLlVwZGF0ZUdpdEh1YkVudGVycHJpc2VDb25maWdS",
+            "ZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKyA8pBRwoW",
+            "R2l0SHViRW50ZXJwcmlzZUNvbmZpZxItVXBkYXRlR2l0SHViRW50ZXJwcmlz",
+            "ZUNvbmZpZ09wZXJhdGlvbk1ldGFkYXRh2kEkZ2l0aHViX2VudGVycHJpc2Vf",
+            "Y29uZmlnLHVwZGF0ZV9tYXNrgtPkkwLWATJIL3YxL3tnaXRodWJfZW50ZXJw",
+            "cmlzZV9jb25maWcubmFtZT1wcm9qZWN0cy8qL2dpdGh1YkVudGVycHJpc2VD",
+            "b25maWdzLyp9OhhnaXRodWJfZW50ZXJwcmlzZV9jb25maWdacDJUL3YxL3tn",
+            "aXRodWJfZW50ZXJwcmlzZV9jb25maWcubmFtZT1wcm9qZWN0cy8qL2xvY2F0",
+            "aW9ucy8qL2dpdGh1YkVudGVycHJpc2VDb25maWdzLyp9OhhnaXRodWJfZW50",
+            "ZXJwcmlzZV9jb25maWeK0+STAl4SXAodZ2l0aHViX2VudGVycHJpc2VfY29u",
+            "ZmlnLm5hbWUSO3Byb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS9n",
+            "aXRodWJFbnRlcnByaXNlQ29uZmlncy8qEt4CChlHZXRHaXRIdWJFbnRlcnBy",
+            "aXNlQ29uZmlnEj8uZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuR2V0",
+            "R2l0SHViRW50ZXJwcmlzZUNvbmZpZ1JlcXVlc3QaNS5nb29nbGUuZGV2dG9v",
+            "bHMuY2xvdWRidWlsZC52MS5HaXRIdWJFbnRlcnByaXNlQ29uZmlnIsgB2kEE",
+            "bmFtZYLT5JMCcBIvL3YxL3tuYW1lPXByb2plY3RzLyovZ2l0aHViRW50ZXJw",
+            "cmlzZUNvbmZpZ3MvKn1aPRI7L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRp",
+            "b25zLyovZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3MvKn2K0+STAkUSQwoEbmFt",
+            "ZRI7cHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L2dpdGh1YkVu",
+            "dGVycHJpc2VDb25maWdzLyoS2QIKG0xpc3RHaXRIdWJFbnRlcnByaXNlQ29u",
+            "ZmlncxJBLmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkxpc3RHaXRo",
+            "dWJFbnRlcnByaXNlQ29uZmlnc1JlcXVlc3QaQi5nb29nbGUuZGV2dG9vbHMu",
+            "Y2xvdWRidWlsZC52MS5MaXN0R2l0aHViRW50ZXJwcmlzZUNvbmZpZ3NSZXNw",
+            "b25zZSKyAdpBBnBhcmVudILT5JMCcBIvL3YxL3twYXJlbnQ9cHJvamVjdHMv",
+            "Kn0vZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3NaPRI7L3YxL3twYXJlbnQ9cHJv",
+            "amVjdHMvKi9sb2NhdGlvbnMvKn0vZ2l0aHViRW50ZXJwcmlzZUNvbmZpZ3OK",
+            "0+STAi0SKwoGcGFyZW50EiFwcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRp",
+            "b249Kn0SlQMKHERlbGV0ZUdpdEh1YkVudGVycHJpc2VDb25maWcSQi5nb29n",
+            "bGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5EZWxldGVHaXRIdWJFbnRlcnBy",
+            "aXNlQ29uZmlnUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRp",
+            "b24ikQLKQUYKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRItRGVsZXRlR2l0SHVi",
+            "RW50ZXJwcmlzZUNvbmZpZ09wZXJhdGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMC",
+            "cCovL3YxL3tuYW1lPXByb2plY3RzLyovZ2l0aHViRW50ZXJwcmlzZUNvbmZp",
+            "Z3MvKn1aPSo7L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovZ2l0",
+            "aHViRW50ZXJwcmlzZUNvbmZpZ3MvKn2K0+STAkUSQwoEbmFtZRI7cHJvamVj",
+            "dHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9L2dpdGh1YkVudGVycHJpc2VD",
+            "b25maWdzLyoSuQIKEENyZWF0ZVdvcmtlclBvb2wSNi5nb29nbGUuZGV2dG9v",
+            "bHMuY2xvdWRidWlsZC52MS5DcmVhdGVXb3JrZXJQb29sUmVxdWVzdBodLmdv",
+            "b2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24izQHKQS8KCldvcmtlclBvb2wS",
+            "IUNyZWF0ZVdvcmtlclBvb2xPcGVyYXRpb25NZXRhZGF0YdpBIXBhcmVudCx3",
+            "b3JrZXJfcG9vbCx3b3JrZXJfcG9vbF9pZILT5JMCPiIvL3YxL3twYXJlbnQ9",
+            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vd29ya2VyUG9vbHM6C3dvcmtlcl9w",
+            "b29sitPkkwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMve2xv",
+            "Y2F0aW9uPSp9Eu4BCg1HZXRXb3JrZXJQb29sEjMuZ29vZ2xlLmRldnRvb2xz",
+            "LmNsb3VkYnVpbGQudjEuR2V0V29ya2VyUG9vbFJlcXVlc3QaKS5nb29nbGUu",
+            "ZGV2dG9vbHMuY2xvdWRidWlsZC52MS5Xb3JrZXJQb29sIn3aQQRuYW1lgtPk",
+            "kwIxEi8vdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi93b3JrZXJQ",
+            "b29scy8qfYrT5JMCORI3CgRuYW1lEi9wcm9qZWN0cy8qL2xvY2F0aW9ucy97",
+            "bG9jYXRpb249Kn0vd29ya2VyUG9vbHMvKhKmAgoQRGVsZXRlV29ya2VyUG9v",
+            "bBI2Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1aWxkLnYxLkRlbGV0ZVdvcmtl",
+            "clBvb2xSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiK6",
+            "AcpBOgoVZ29vZ2xlLnByb3RvYnVmLkVtcHR5EiFEZWxldGVXb3JrZXJQb29s",
+            "T3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1lgtPkkwIxKi8vdjEve25hbWU9cHJv",
+            "amVjdHMvKi9sb2NhdGlvbnMvKi93b3JrZXJQb29scy8qfYrT5JMCORI3CgRu",
+            "YW1lEi9wcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRpb249Kn0vd29ya2Vy",
+            "UG9vbHMvKhLTAgoQVXBkYXRlV29ya2VyUG9vbBI2Lmdvb2dsZS5kZXZ0b29s",
+            "cy5jbG91ZGJ1aWxkLnYxLlVwZGF0ZVdvcmtlclBvb2xSZXF1ZXN0Gh0uZ29v",
+            "Z2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLnAcpBLwoKV29ya2VyUG9vbBIh",
+            "VXBkYXRlV29ya2VyUG9vbE9wZXJhdGlvbk1ldGFkYXRh2kEXd29ya2VyX3Bv",
+            "b2wsdXBkYXRlX21hc2uC0+STAkoyOy92MS97d29ya2VyX3Bvb2wubmFtZT1w",
+            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qL3dvcmtlclBvb2xzLyp9Ogt3b3JrZXJf",
+            "cG9vbIrT5JMCRRJDChB3b3JrZXJfcG9vbC5uYW1lEi9wcm9qZWN0cy8qL2xv",
+            "Y2F0aW9ucy97bG9jYXRpb249Kn0vd29ya2VyUG9vbHMvKhL1AQoPTGlzdFdv",
+            "cmtlclBvb2xzEjUuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQudjEuTGlz",
+            "dFdvcmtlclBvb2xzUmVxdWVzdBo2Lmdvb2dsZS5kZXZ0b29scy5jbG91ZGJ1",
+            "aWxkLnYxLkxpc3RXb3JrZXJQb29sc1Jlc3BvbnNlInPaQQZwYXJlbnSC0+ST",
+            "AjESLy92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3dvcmtl",
+            "clBvb2xzitPkkwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "e2xvY2F0aW9uPSp9EqACChhHZXREZWZhdWx0U2VydmljZUFjY291bnQSPi5n",
+            "b29nbGUuZGV2dG9vbHMuY2xvdWRidWlsZC52MS5HZXREZWZhdWx0U2Vydmlj",
+            "ZUFjY291bnRSZXF1ZXN0GjQuZ29vZ2xlLmRldnRvb2xzLmNsb3VkYnVpbGQu",
+            "djEuRGVmYXVsdFNlcnZpY2VBY2NvdW50Io0B2kEEbmFtZYLT5JMCORI3L3Yx",
+            "L3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovZGVmYXVsdFNlcnZpY2VB",
+            "Y2NvdW50fYrT5JMCQRI/CgRuYW1lEjdwcm9qZWN0cy8qL2xvY2F0aW9ucy97",
+            "bG9jYXRpb249Kn0vZGVmYXVsdFNlcnZpY2VBY2NvdW50Gk3KQRljbG91ZGJ1",
+            "aWxkLmdvb2dsZWFwaXMuY29t0kEuaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5j",
+            "b20vYXV0aC9jbG91ZC1wbGF0Zm9ybULWDQoYY29tLmdvb2dsZS5jbG91ZGJ1",
+            "aWxkLnYxUAFaQWNsb3VkLmdvb2dsZS5jb20vZ28vY2xvdWRidWlsZC9hcGl2",
+            "MS92Mi9jbG91ZGJ1aWxkcGI7Y2xvdWRidWlsZHBiogIDR0NCqgIaR29vZ2xl",
+            "LkNsb3VkLkNsb3VkQnVpbGQuVjHKAhVHb29nbGVcQ2xvdWRcQnVpbGRcVjHq",
+            "AhhHb29nbGU6OkNsb3VkOjpCdWlsZDo6VjHqQU4KHmNvbXB1dGUuZ29vZ2xl",
+            "YXBpcy5jb20vTmV0d29yaxIscHJvamVjdHMve3Byb2plY3R9L2dsb2JhbC9u",
+            "ZXR3b3Jrcy97bmV0d29ya33qQVYKHmNsb3VkYnVpbGQuZ29vZ2xlYXBpcy5j",
+            "b20vUmVwbxI0cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRp",
+            "b259L3JlcG9zL3tyZXBvfepBagogY2xvdWRidWlsZC5nb29nbGVhcGlzLmNv",
+            "bS9CcmFuY2gSRnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0",
+            "aW9ufS9yZXBvcy97cmVwb30vYnJhbmNoZXMve2JyYW5jaH3qQWAKHWNsb3Vk",
+            "YnVpbGQuZ29vZ2xlYXBpcy5jb20vVGFnEj9wcm9qZWN0cy97cHJvamVjdH0v",
+            "bG9jYXRpb25zL3tsb2NhdGlvbn0vcmVwb3Mve3JlcG99L3RhZ3Mve3RhZ33q",
+            "QVkKIWlhbS5nb29nbGVhcGlzLmNvbS9TZXJ2aWNlQWNjb3VudBI0cHJvamVj",
+            "dHMve3Byb2plY3R9L3NlcnZpY2VBY2NvdW50cy97c2VydmljZV9hY2NvdW50",
+            "fepBSgojc2VjcmV0bWFuYWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXQSI3By",
+            "b2plY3RzL3twcm9qZWN0fS9zZWNyZXRzL3tzZWNyZXR96kFkCipzZWNyZXRt",
+            "YW5hZ2VyLmdvb2dsZWFwaXMuY29tL1NlY3JldFZlcnNpb24SNnByb2plY3Rz",
+            "L3twcm9qZWN0fS9zZWNyZXRzL3tzZWNyZXR9L3ZlcnNpb25zL3t2ZXJzaW9u",
+            "fepBZgogZ2tlaHViLmdvb2dsZWFwaXMuY29tL01lbWJlcnNoaXASQnByb2pl",
+            "Y3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9tZW1iZXJzaGlw",
+            "cy97Y2x1c3Rlcl9uYW1lfepBcAohY2xvdWRrbXMuZ29vZ2xlYXBpcy5jb20v",
+            "Q3J5cHRvS2V5Ektwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2Nh",
+            "dGlvbn0va2V5UmluZ3Mve2tleXJpbmd9L2NyeXB0b0tleXMve2tleX3qQVUK",
+            "InB1YnN1Yi5nb29nbGVhcGlzLmNvbS9TdWJzY3JpcHRpb24SL3Byb2plY3Rz",
+            "L3twcm9qZWN0fS9zdWJzY3JpcHRpb25zL3tzdWJzY3JpcHRpb2596kFAChtw",
+            "dWJzdWIuZ29vZ2xlYXBpcy5jb20vVG9waWMSIXByb2plY3RzL3twcm9qZWN0",
+            "fS90b3BpY3Mve3RvcGljfepBdgooY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9O",
+            "ZXR3b3JrQXR0YWNobWVudBJKcHJvamVjdHMve3Byb2plY3R9L3JlZ2lvbnMv",
+            "e3JlZ2lvbn0vbmV0d29ya0F0dGFjaG1lbnRzL3tuZXR3b3JrYXR0YWNobWVu",
+            "dH3qQZ4BCjFkZXZlbG9wZXJjb25uZWN0Lmdvb2dsZWFwaXMuY29tL0dpdFJl",
+            "cG9zaXRvcnlMaW5rEmlwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3ts",
+            "b2NhdGlvbn0vY29ubmVjdGlvbnMve2Nvbm5lY3Rpb259L2dpdFJlcG9zaXRv",
+            "cnlMaW5rcy97Z2l0X3JlcG9zaXRvcnlfbGlua33qQXwKJ3NlcnZpY2VkaXJl",
+            "Y3RvcnkuZ29vZ2xlYXBpcy5jb20vU2VydmljZRJRcHJvamVjdHMve3Byb2pl",
+            "Y3R9L2xvY2F0aW9ucy97bG9jYXRpb259L25hbWVzcGFjZXMve25hbWVzcGFj",
+            "ZX0vc2VydmljZXMve3NlcnZpY2V96kGCAQokY2xvdWRidWlsZC5nb29nbGVh",
+            "cGlzLmNvbS9SZXBvc2l0b3J5Elpwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRp",
+            "b25zL3tsb2NhdGlvbn0vY29ubmVjdGlvbnMve2Nvbm5lY3Rpb259L3JlcG9z",
+            "aXRvcmllcy97cmVwb3NpdG9yeX1iBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.HttpbodyReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Api.RoutingReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.FieldInfoReflection.Descriptor, global::Google.Api.HttpbodyReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Api.RoutingReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.CloudBuild.V1.EventType), typeof(global::Google.Cloud.CloudBuild.V1.MachineSeries), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GetDefaultServiceAccountRequest), global::Google.Cloud.CloudBuild.V1.GetDefaultServiceAccountRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DefaultServiceAccount), global::Google.Cloud.CloudBuild.V1.DefaultServiceAccount.Parser, new[]{ "Name", "ServiceAccountEmail" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.RetryBuildRequest), global::Google.Cloud.CloudBuild.V1.RetryBuildRequest.Parser, new[]{ "Name", "ProjectId", "Id" }, null, null, null, null),
@@ -700,27 +1084,35 @@ namespace Google.Cloud.CloudBuild.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.RepoSource), global::Google.Cloud.CloudBuild.V1.RepoSource.Parser, new[]{ "ProjectId", "RepoName", "BranchName", "TagName", "CommitSha", "Dir", "InvertRegex", "Substitutions" }, new[]{ "Revision" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.StorageSourceManifest), global::Google.Cloud.CloudBuild.V1.StorageSourceManifest.Parser, new[]{ "Bucket", "Object", "Generation" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ConnectedRepository), global::Google.Cloud.CloudBuild.V1.ConnectedRepository.Parser, new[]{ "Repository", "Dir", "Revision" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Source), global::Google.Cloud.CloudBuild.V1.Source.Parser, new[]{ "StorageSource", "RepoSource", "GitSource", "StorageSourceManifest", "ConnectedRepository" }, new[]{ "Source" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuiltImage), global::Google.Cloud.CloudBuild.V1.BuiltImage.Parser, new[]{ "Name", "Digest", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Source), global::Google.Cloud.CloudBuild.V1.Source.Parser, new[]{ "StorageSource", "RepoSource", "GitSource", "StorageSourceManifest", "ConnectedRepository", "DeveloperConnectConfig" }, new[]{ "Source" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig), global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig.Parser, new[]{ "GitRepositoryLink", "Dir", "Revision" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuiltImage), global::Google.Cloud.CloudBuild.V1.BuiltImage.Parser, new[]{ "Name", "Digest", "PushTiming", "ArtifactRegistryPackage", "OciMediaType" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UploadedPythonPackage), global::Google.Cloud.CloudBuild.V1.UploadedPythonPackage.Parser, new[]{ "Uri", "FileHashes", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UploadedMavenArtifact), global::Google.Cloud.CloudBuild.V1.UploadedMavenArtifact.Parser, new[]{ "Uri", "FileHashes", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UploadedGoModule), global::Google.Cloud.CloudBuild.V1.UploadedGoModule.Parser, new[]{ "Uri", "FileHashes", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UploadedNpmPackage), global::Google.Cloud.CloudBuild.V1.UploadedNpmPackage.Parser, new[]{ "Uri", "FileHashes", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildStep), global::Google.Cloud.CloudBuild.V1.BuildStep.Parser, new[]{ "Name", "Env", "Args", "Dir", "Id", "WaitFor", "Entrypoint", "SecretEnv", "Volumes", "Timing", "PullTiming", "Timeout", "Status", "AllowFailure", "ExitCode", "AllowExitCodes", "Script", "AutomapSubstitutions" }, new[]{ "AutomapSubstitutions" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact), global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact.Parser, new[]{ "Uri", "ArtifactFingerprint", "FileHashes", "PushTiming", "ArtifactRegistryPackage" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildStep), global::Google.Cloud.CloudBuild.V1.BuildStep.Parser, new[]{ "Name", "Env", "Args", "Dir", "Id", "WaitFor", "Entrypoint", "SecretEnv", "Volumes", "Timing", "PullTiming", "Timeout", "Status", "AllowFailure", "ExitCode", "AllowExitCodes", "Script", "AutomapSubstitutions", "Results" }, new[]{ "AutomapSubstitutions" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.StepResult), global::Google.Cloud.CloudBuild.V1.StepResult.Parser, new[]{ "Name", "AttestationContent", "AttestationType" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Volume), global::Google.Cloud.CloudBuild.V1.Volume.Parser, new[]{ "Name", "Path" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Results), global::Google.Cloud.CloudBuild.V1.Results.Parser, new[]{ "Images", "BuildStepImages", "ArtifactManifest", "NumArtifacts", "BuildStepOutputs", "ArtifactTiming", "PythonPackages", "MavenArtifacts", "GoModules", "NpmPackages" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Results), global::Google.Cloud.CloudBuild.V1.Results.Parser, new[]{ "Images", "BuildStepImages", "ArtifactManifest", "NumArtifacts", "BuildStepOutputs", "BuildStepResults", "ArtifactTiming", "PythonPackages", "MavenArtifacts", "GoModules", "NpmPackages", "GenericArtifacts", "ResourceUsage" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildResourceUsage), global::Google.Cloud.CloudBuild.V1.BuildResourceUsage.Parser, new[]{ "TotalCpuDuration", "AverageCpuUtilization", "PeakCpuUtilization", "AverageMemoryUtilization", "PeakMemoryUtilization" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildStepResults), global::Google.Cloud.CloudBuild.V1.BuildStepResults.Parser, new[]{ "Results" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ArtifactResult), global::Google.Cloud.CloudBuild.V1.ArtifactResult.Parser, new[]{ "Location", "FileHash" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Build), global::Google.Cloud.CloudBuild.V1.Build.Parser, new[]{ "Name", "Id", "ProjectId", "Status", "StatusDetail", "Source", "Steps", "Results", "CreateTime", "StartTime", "FinishTime", "Timeout", "Images", "QueueTtl", "Artifacts", "LogsBucket", "SourceProvenance", "BuildTriggerId", "Options", "LogUrl", "Substitutions", "Tags", "Secrets", "Timing", "Approval", "ServiceAccount", "AvailableSecrets", "Warnings", "GitConfig", "FailureInfo", "Dependencies" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.Build.Types.Status) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Build.Types.Warning), global::Google.Cloud.CloudBuild.V1.Build.Types.Warning.Parser, new[]{ "Text", "Priority" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.Build.Types.Warning.Types.Priority) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Build.Types.FailureInfo), global::Google.Cloud.CloudBuild.V1.Build.Types.FailureInfo.Parser, new[]{ "Type", "Detail" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.Build.Types.FailureInfo.Types.FailureType) }, null, null),
             null, null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency), global::Google.Cloud.CloudBuild.V1.Dependency.Parser, new[]{ "Empty", "GitSource" }, new[]{ "Dep" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceDependency), global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceDependency.Parser, new[]{ "Repository", "Revision", "RecurseSubmodules", "Depth", "DestPath", "FetchTags" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency), global::Google.Cloud.CloudBuild.V1.Dependency.Parser, new[]{ "Empty", "GitSource", "GenericArtifact" }, new[]{ "Dep" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency), global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency.Parser, new[]{ "Resource", "DestPath" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceDependency), global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceDependency.Parser, new[]{ "Repository", "Revision", "RecurseSubmodules", "Depth", "DestPath", "FetchTags" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceRepository), global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceRepository.Parser, new[]{ "Url", "DeveloperConnect" }, new[]{ "Repotype" }, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitConfig), global::Google.Cloud.CloudBuild.V1.GitConfig.Parser, new[]{ "Http" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitConfig.Types.HttpConfig), global::Google.Cloud.CloudBuild.V1.GitConfig.Types.HttpConfig.Parser, new[]{ "ProxySecretVersionName" }, null, null, null, null)}),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts), global::Google.Cloud.CloudBuild.V1.Artifacts.Parser, new[]{ "Images", "Objects", "MavenArtifacts", "GoModules", "PythonPackages", "NpmPackages" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.ArtifactObjects), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.ArtifactObjects.Parser, new[]{ "Location", "Paths", "Timing" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.MavenArtifact), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.MavenArtifact.Parser, new[]{ "Repository", "Path", "ArtifactId", "GroupId", "Version" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts), global::Google.Cloud.CloudBuild.V1.Artifacts.Parser, new[]{ "Images", "Objects", "MavenArtifacts", "GoModules", "PythonPackages", "NpmPackages", "Oci", "GenericArtifacts" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.ArtifactObjects), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.ArtifactObjects.Parser, new[]{ "Location", "Paths", "Timing" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.MavenArtifact), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.MavenArtifact.Parser, new[]{ "Repository", "Path", "ArtifactId", "GroupId", "Version", "DeployFolder" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GoModule), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GoModule.Parser, new[]{ "RepositoryName", "RepositoryLocation", "RepositoryProjectId", "SourcePath", "ModulePath", "ModuleVersion" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.PythonPackage), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.PythonPackage.Parser, new[]{ "Repository", "Paths" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.NpmPackage), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.NpmPackage.Parser, new[]{ "Repository", "PackagePath" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.NpmPackage), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.NpmPackage.Parser, new[]{ "Repository", "PackagePath" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci.Parser, new[]{ "File", "RegistryPath", "Tags" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact), global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact.Parser, new[]{ "RegistryPath", "Folder" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.TimeSpan), global::Google.Cloud.CloudBuild.V1.TimeSpan.Parser, new[]{ "StartTime", "EndTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildOperationMetadata), global::Google.Cloud.CloudBuild.V1.BuildOperationMetadata.Parser, new[]{ "Build" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.SourceProvenance), global::Google.Cloud.CloudBuild.V1.SourceProvenance.Parser, new[]{ "ResolvedStorageSource", "ResolvedRepoSource", "ResolvedStorageSourceManifest", "ResolvedConnectedRepository", "ResolvedGitSource", "FileHashes" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
@@ -739,13 +1131,15 @@ namespace Google.Cloud.CloudBuild.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildApproval), global::Google.Cloud.CloudBuild.V1.BuildApproval.Parser, new[]{ "State", "Config", "Result" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.BuildApproval.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ApprovalConfig), global::Google.Cloud.CloudBuild.V1.ApprovalConfig.Parser, new[]{ "ApprovalRequired" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ApprovalResult), global::Google.Cloud.CloudBuild.V1.ApprovalResult.Parser, new[]{ "ApproverAccount", "ApprovalTime", "Decision", "Comment", "Url" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.ApprovalResult.Types.Decision) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitRepoSource), global::Google.Cloud.CloudBuild.V1.GitRepoSource.Parser, new[]{ "Uri", "Repository", "Ref", "RepoType", "GithubEnterpriseConfig" }, new[]{ "Source", "EnterpriseConfig" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitFileSource), global::Google.Cloud.CloudBuild.V1.GitFileSource.Parser, new[]{ "Path", "Uri", "Repository", "RepoType", "Revision", "GithubEnterpriseConfig" }, new[]{ "Source", "EnterpriseConfig" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.GitFileSource.Types.RepoType) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildTrigger), global::Google.Cloud.CloudBuild.V1.BuildTrigger.Parser, new[]{ "ResourceName", "Id", "Description", "Name", "Tags", "TriggerTemplate", "Github", "PubsubConfig", "WebhookConfig", "Autodetect", "Build", "Filename", "GitFileSource", "CreateTime", "Disabled", "Substitutions", "IgnoredFiles", "IncludedFiles", "Filter", "SourceToBuild", "ApprovalConfig", "ServiceAccount", "RepositoryEventConfig" }, new[]{ "BuildTemplate" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitRepoSource), global::Google.Cloud.CloudBuild.V1.GitRepoSource.Parser, new[]{ "Uri", "Repository", "Ref", "RepoType", "GithubEnterpriseConfig", "BitbucketServerConfig" }, new[]{ "Source", "EnterpriseConfig" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitFileSource), global::Google.Cloud.CloudBuild.V1.GitFileSource.Parser, new[]{ "Path", "Uri", "Repository", "RepoType", "Revision", "GithubEnterpriseConfig", "BitbucketServerConfig" }, new[]{ "Source", "EnterpriseConfig" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.GitFileSource.Types.RepoType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildTrigger), global::Google.Cloud.CloudBuild.V1.BuildTrigger.Parser, new[]{ "ResourceName", "Id", "Description", "Name", "Tags", "TriggerTemplate", "Github", "PubsubConfig", "WebhookConfig", "BitbucketServerTriggerConfig", "Autodetect", "Build", "Filename", "GitFileSource", "CreateTime", "Disabled", "Substitutions", "IgnoredFiles", "IncludedFiles", "SourceToBuild", "ApprovalConfig", "Filter", "ServiceAccount", "EventType", "IncludeBuildLogs", "RepositoryEventConfig", "DeveloperConnectEventConfig" }, new[]{ "BuildTemplate" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs) }, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.RepositoryEventConfig), global::Google.Cloud.CloudBuild.V1.RepositoryEventConfig.Parser, new[]{ "Repository", "RepositoryType", "PullRequest", "Push" }, new[]{ "Filter" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.RepositoryEventConfig.Types.RepositoryType) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitHubEventsConfig), global::Google.Cloud.CloudBuild.V1.GitHubEventsConfig.Parser, new[]{ "InstallationId", "Owner", "Name", "PullRequest", "Push" }, new[]{ "Event" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig), global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Parser, new[]{ "GitRepositoryLink", "GitRepositoryLinkType", "PullRequest", "Push" }, new[]{ "Filter" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitHubEventsConfig), global::Google.Cloud.CloudBuild.V1.GitHubEventsConfig.Parser, new[]{ "InstallationId", "Owner", "Name", "PullRequest", "Push", "EnterpriseConfigResourceName" }, new[]{ "Event" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PubsubConfig), global::Google.Cloud.CloudBuild.V1.PubsubConfig.Parser, new[]{ "Subscription", "Topic", "ServiceAccountEmail", "State" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.PubsubConfig.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.WebhookConfig), global::Google.Cloud.CloudBuild.V1.WebhookConfig.Parser, new[]{ "Secret", "State" }, new[]{ "AuthMethod" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.WebhookConfig.Types.State) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig), global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig.Parser, new[]{ "RepoSlug", "ProjectKey", "PullRequest", "Push", "BitbucketServerConfigResource", "BitbucketServerConfig" }, new[]{ "Event" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PullRequestFilter), global::Google.Cloud.CloudBuild.V1.PullRequestFilter.Parser, new[]{ "Branch", "CommentControl", "InvertRegex" }, new[]{ "GitRef" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.PullRequestFilter.Types.CommentControl) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PushFilter), global::Google.Cloud.CloudBuild.V1.PushFilter.Parser, new[]{ "Branch", "Tag", "InvertRegex" }, new[]{ "GitRef" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateBuildTriggerRequest), global::Google.Cloud.CloudBuild.V1.CreateBuildTriggerRequest.Parser, new[]{ "Parent", "ProjectId", "Trigger" }, null, null, null, null),
@@ -754,13 +1148,39 @@ namespace Google.Cloud.CloudBuild.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListBuildTriggersResponse), global::Google.Cloud.CloudBuild.V1.ListBuildTriggersResponse.Parser, new[]{ "Triggers", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteBuildTriggerRequest), global::Google.Cloud.CloudBuild.V1.DeleteBuildTriggerRequest.Parser, new[]{ "Name", "ProjectId", "TriggerId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateBuildTriggerRequest), global::Google.Cloud.CloudBuild.V1.UpdateBuildTriggerRequest.Parser, new[]{ "ProjectId", "TriggerId", "Trigger", "UpdateMask" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions), global::Google.Cloud.CloudBuild.V1.BuildOptions.Parser, new[]{ "SourceProvenanceHash", "RequestedVerifyOption", "MachineType", "DiskSizeGb", "SubstitutionOption", "DynamicSubstitutions", "AutomapSubstitutions", "LogStreamingOption", "WorkerPool", "Pool", "Logging", "Env", "SecretEnv", "Volumes", "DefaultLogsBucketBehavior", "EnableStructuredLogging", "WorkerRelease", "ResolvedWorkerRelease" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.VerifyOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.MachineType), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.SubstitutionOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.LogStreamingOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.LoggingMode), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.DefaultLogsBucketBehavior) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.PoolOption), global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.PoolOption.Parser, new[]{ "Name", "WorkerRelease", "ResolvedWorkerRelease" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions), global::Google.Cloud.CloudBuild.V1.BuildOptions.Parser, new[]{ "SourceProvenanceHash", "RequestedVerifyOption", "MachineType", "DiskSizeGb", "SubstitutionOption", "DynamicSubstitutions", "AutomapSubstitutions", "LogStreamingOption", "WorkerPool", "Pool", "Logging", "Env", "SecretEnv", "Volumes", "DefaultLogsBucketBehavior", "EnableStructuredLogging", "PubsubTopic", "WorkerRelease", "ResolvedWorkerRelease", "RankedMachineSeries" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.VerifyOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.MachineType), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.SubstitutionOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.LogStreamingOption), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.LoggingMode), typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.DefaultLogsBucketBehavior) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.PoolOption), global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.PoolOption.Parser, new[]{ "Name", "WorkerRelease", "ResolvedWorkerRelease" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.WebhookRequest), global::Google.Cloud.CloudBuild.V1.WebhookRequest.Parser, new[]{ "Body", "WebhookKey" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest), global::Google.Cloud.CloudBuild.V1.RegionalWebhookRequest.Parser, new[]{ "Location", "Body", "WebhookKey" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest), global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookRequest.Parser, new[]{ "Name", "Body", "ProjectId", "Trigger", "Secret" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse), global::Google.Cloud.CloudBuild.V1.ReceiveTriggerWebhookResponse.Parser, null, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig), global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig.Parser, new[]{ "Name", "HostUri", "Secrets", "CreateTime", "Username", "WebhookKey", "ApiKey", "ConnectedRepositories", "PeeredNetwork", "SslCa", "PeeredNetworkIpRange" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets), global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets.Parser, new[]{ "AdminAccessTokenVersionName", "ReadAccessTokenVersionName", "WebhookSecretVersionName" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest), global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest.Parser, new[]{ "Parent", "BitbucketServerConfig", "BitbucketServerConfigId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest), global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest.Parser, new[]{ "BitbucketServerConfig", "UpdateMask" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest), global::Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest.Parser, new[]{ "Name" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest), global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse), global::Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse.Parser, new[]{ "BitbucketServerConfigs", "NextPageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest), global::Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest.Parser, new[]{ "Config", "ConnectedRepository" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest), global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest.Parser, new[]{ "Name" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest), global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest.Parser, new[]{ "Parent", "Requests" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest), global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest.Parser, new[]{ "Parent", "BitbucketServerConnectedRepository" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse), global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse.Parser, new[]{ "BitbucketServerConnectedRepositories" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository), global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository.Parser, new[]{ "Parent", "Repo", "Status" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata), global::Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata.Parser, new[]{ "Config", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId), global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId.Parser, new[]{ "ProjectKey", "RepoSlug", "WebhookId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository), global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository.Parser, new[]{ "Name", "DisplayName", "Description", "BrowseUri", "RepoId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest), global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse), global::Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse.Parser, new[]{ "BitbucketServerRepositories", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig), global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig.Parser, new[]{ "Name", "HostUrl", "AppId", "CreateTime", "WebhookKey", "PeeredNetwork", "Secrets", "DisplayName", "SslCa" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseSecrets), global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseSecrets.Parser, new[]{ "PrivateKeyVersionName", "WebhookSecretVersionName", "OauthSecretVersionName", "OauthClientIdVersionName" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseSecrets), global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseSecrets.Parser, new[]{ "PrivateKeyName", "WebhookSecretName", "OauthSecretName", "OauthClientIdName", "PrivateKeyVersionName", "WebhookSecretVersionName", "OauthSecretVersionName", "OauthClientIdVersionName" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest), global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest.Parser, new[]{ "ProjectId", "Parent", "Config", "GheConfigId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest), global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest.Parser, new[]{ "GithubEnterpriseConfig", "UpdateMask" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest), global::Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest.Parser, new[]{ "ProjectId", "ConfigId", "Name" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest), global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest.Parser, new[]{ "ProjectId", "Parent" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse), global::Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse.Parser, new[]{ "Configs" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest), global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest.Parser, new[]{ "ProjectId", "ConfigId", "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.WorkerPool), global::Google.Cloud.CloudBuild.V1.WorkerPool.Parser, new[]{ "Name", "DisplayName", "Uid", "Annotations", "CreateTime", "UpdateTime", "DeleteTime", "State", "PrivatePoolV1Config", "Etag" }, new[]{ "Config" }, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.WorkerPool.Types.State) }, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Parser, new[]{ "WorkerConfig", "NetworkConfig", "PrivateServiceConnect" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.WorkerConfig), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.WorkerConfig.Parser, new[]{ "MachineType", "DiskSizeGb", "EnableNestedVirtualization", "WorkerRelease" }, new[]{ "EnableNestedVirtualization" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Parser, new[]{ "WorkerConfig", "NetworkConfig", "PrivateServiceConnect" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.WorkerConfig), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.WorkerConfig.Parser, new[]{ "MachineType", "RankedMachineSeries", "DiskSizeGb", "EnableNestedVirtualization", "WorkerRelease" }, new[]{ "EnableNestedVirtualization" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.NetworkConfig), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.NetworkConfig.Parser, new[]{ "PeeredNetwork", "EgressOption", "PeeredNetworkIpRange" }, null, new[]{ typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.NetworkConfig.Types.EgressOption) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.PrivateServiceConnect), global::Google.Cloud.CloudBuild.V1.PrivatePoolV1Config.Types.PrivateServiceConnect.Parser, new[]{ "NetworkAttachment", "PublicIpAddressDisabled", "RouteAllTraffic" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest), global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolRequest.Parser, new[]{ "Parent", "WorkerPool", "WorkerPoolId", "ValidateOnly" }, null, null, null, null),
@@ -771,12 +1191,78 @@ namespace Google.Cloud.CloudBuild.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ListWorkerPoolsResponse), global::Google.Cloud.CloudBuild.V1.ListWorkerPoolsResponse.Parser, new[]{ "WorkerPools", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolOperationMetadata), global::Google.Cloud.CloudBuild.V1.CreateWorkerPoolOperationMetadata.Parser, new[]{ "WorkerPool", "CreateTime", "CompleteTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateWorkerPoolOperationMetadata), global::Google.Cloud.CloudBuild.V1.UpdateWorkerPoolOperationMetadata.Parser, new[]{ "WorkerPool", "CreateTime", "CompleteTime" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteWorkerPoolOperationMetadata), global::Google.Cloud.CloudBuild.V1.DeleteWorkerPoolOperationMetadata.Parser, new[]{ "WorkerPool", "CreateTime", "CompleteTime" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteWorkerPoolOperationMetadata), global::Google.Cloud.CloudBuild.V1.DeleteWorkerPoolOperationMetadata.Parser, new[]{ "WorkerPool", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata.Parser, new[]{ "GithubEnterpriseConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata.Parser, new[]{ "GithubEnterpriseConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata.Parser, new[]{ "GithubEnterpriseConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.ProcessAppManifestCallbackOperationMetadata), global::Google.Cloud.CloudBuild.V1.ProcessAppManifestCallbackOperationMetadata.Parser, new[]{ "GithubEnterpriseConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata.Parser, new[]{ "BitbucketServerConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata.Parser, new[]{ "BitbucketServerConfig", "CreateTime", "CompleteTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata), global::Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata.Parser, new[]{ "BitbucketServerConfig", "CreateTime", "CompleteTime" }, null, null, null, null)
           }));
     }
     #endregion
 
   }
+  #region Enums
+  /// <summary>
+  /// EventType represents the type of event to which
+  /// a BuildTrigger responds.
+  /// </summary>
+  public enum EventType {
+    /// <summary>
+    /// EVENT_TYPE_UNSPECIFIED event_types are ignored.
+    /// </summary>
+    [pbr::OriginalName("EVENT_TYPE_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// REPO corresponds to the supported VCS
+    /// integrations.
+    /// </summary>
+    [pbr::OriginalName("REPO")] Repo = 1,
+    /// <summary>
+    /// WEBHOOK corresponds to webhook triggers.
+    /// </summary>
+    [pbr::OriginalName("WEBHOOK")] Webhook = 2,
+    /// <summary>
+    /// PUBSUB corresponds to pubsub triggers.
+    /// </summary>
+    [pbr::OriginalName("PUBSUB")] Pubsub = 3,
+    /// <summary>
+    /// MANUAL corresponds to manual-only invoked
+    /// triggers.
+    /// </summary>
+    [pbr::OriginalName("MANUAL")] Manual = 4,
+  }
+
+  /// <summary>
+  /// A collection of VM machine types. Each series includes all machine
+  /// generations and processor variants for that machine type. For example,
+  /// `MACHINE_SERIES_N` includes N4 (Intel), N4D (AMD), N4A (Axion), and older
+  /// generations like N2 and N2D.
+  ///
+  /// This enum is not frozen; new values may be added in the future.
+  /// </summary>
+  public enum MachineSeries {
+    /// <summary>
+    /// Should not be used.
+    /// </summary>
+    [pbr::OriginalName("MACHINE_SERIES_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// Cost-optimized machines such as E2.
+    /// </summary>
+    [pbr::OriginalName("MACHINE_SERIES_E")] E = 1,
+    /// <summary>
+    /// General-purpose machines such as N4.
+    /// </summary>
+    [pbr::OriginalName("MACHINE_SERIES_N")] N = 2,
+    /// <summary>
+    /// Performance-optimized machines such as C4.
+    /// </summary>
+    [pbr::OriginalName("MACHINE_SERIES_C")] C = 3,
+  }
+
+  #endregion
+
   #region Messages
   /// <summary>
   /// Returns the default service account that will be used for `Builds`.
@@ -1038,7 +1524,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     private string name_ = "";
     /// <summary>
     /// Identifier. Format:
-    /// `projects/{project}/locations/{location}/defaultServiceAccount`
+    /// `projects/{project}/locations/{location}/defaultServiceAccount`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3710,6 +4196,9 @@ namespace Google.Cloud.CloudBuild.V1 {
         case SourceOneofCase.ConnectedRepository:
           ConnectedRepository = other.ConnectedRepository.Clone();
           break;
+        case SourceOneofCase.DeveloperConnectConfig:
+          DeveloperConnectConfig = other.DeveloperConnectConfig.Clone();
+          break;
       }
 
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -3800,6 +4289,21 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "developer_connect_config" field.</summary>
+    public const int DeveloperConnectConfigFieldNumber = 10;
+    /// <summary>
+    /// If provided, get the source from this Developer Connect config.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig DeveloperConnectConfig {
+      get { return sourceCase_ == SourceOneofCase.DeveloperConnectConfig ? (global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig) source_ : null; }
+      set {
+        source_ = value;
+        sourceCase_ = value == null ? SourceOneofCase.None : SourceOneofCase.DeveloperConnectConfig;
+      }
+    }
+
     private object source_;
     /// <summary>Enum of possible cases for the "source" oneof.</summary>
     public enum SourceOneofCase {
@@ -3809,6 +4313,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       GitSource = 5,
       StorageSourceManifest = 8,
       ConnectedRepository = 9,
+      DeveloperConnectConfig = 10,
     }
     private SourceOneofCase sourceCase_ = SourceOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3844,6 +4349,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (!object.Equals(GitSource, other.GitSource)) return false;
       if (!object.Equals(StorageSourceManifest, other.StorageSourceManifest)) return false;
       if (!object.Equals(ConnectedRepository, other.ConnectedRepository)) return false;
+      if (!object.Equals(DeveloperConnectConfig, other.DeveloperConnectConfig)) return false;
       if (SourceCase != other.SourceCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -3857,6 +4363,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (sourceCase_ == SourceOneofCase.GitSource) hash ^= GitSource.GetHashCode();
       if (sourceCase_ == SourceOneofCase.StorageSourceManifest) hash ^= StorageSourceManifest.GetHashCode();
       if (sourceCase_ == SourceOneofCase.ConnectedRepository) hash ^= ConnectedRepository.GetHashCode();
+      if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) hash ^= DeveloperConnectConfig.GetHashCode();
       hash ^= (int) sourceCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -3896,6 +4403,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(74);
         output.WriteMessage(ConnectedRepository);
       }
+      if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) {
+        output.WriteRawTag(82);
+        output.WriteMessage(DeveloperConnectConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3926,6 +4437,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(74);
         output.WriteMessage(ConnectedRepository);
       }
+      if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) {
+        output.WriteRawTag(82);
+        output.WriteMessage(DeveloperConnectConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3950,6 +4465,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (sourceCase_ == SourceOneofCase.ConnectedRepository) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConnectedRepository);
+      }
+      if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(DeveloperConnectConfig);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -3993,6 +4511,12 @@ namespace Google.Cloud.CloudBuild.V1 {
             ConnectedRepository = new global::Google.Cloud.CloudBuild.V1.ConnectedRepository();
           }
           ConnectedRepository.MergeFrom(other.ConnectedRepository);
+          break;
+        case SourceOneofCase.DeveloperConnectConfig:
+          if (DeveloperConnectConfig == null) {
+            DeveloperConnectConfig = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig();
+          }
+          DeveloperConnectConfig.MergeFrom(other.DeveloperConnectConfig);
           break;
       }
 
@@ -4060,6 +4584,15 @@ namespace Google.Cloud.CloudBuild.V1 {
             ConnectedRepository = subBuilder;
             break;
           }
+          case 82: {
+            global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig subBuilder = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig();
+            if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) {
+              subBuilder.MergeFrom(DeveloperConnectConfig);
+            }
+            input.ReadMessage(subBuilder);
+            DeveloperConnectConfig = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -4124,6 +4657,302 @@ namespace Google.Cloud.CloudBuild.V1 {
             ConnectedRepository = subBuilder;
             break;
           }
+          case 82: {
+            global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig subBuilder = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectConfig();
+            if (sourceCase_ == SourceOneofCase.DeveloperConnectConfig) {
+              subBuilder.MergeFrom(DeveloperConnectConfig);
+            }
+            input.ReadMessage(subBuilder);
+            DeveloperConnectConfig = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// This config defines the location of a source through Developer Connect.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeveloperConnectConfig : pb::IMessage<DeveloperConnectConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeveloperConnectConfig> _parser = new pb::MessageParser<DeveloperConnectConfig>(() => new DeveloperConnectConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeveloperConnectConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectConfig(DeveloperConnectConfig other) : this() {
+      gitRepositoryLink_ = other.gitRepositoryLink_;
+      dir_ = other.dir_;
+      revision_ = other.revision_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectConfig Clone() {
+      return new DeveloperConnectConfig(this);
+    }
+
+    /// <summary>Field number for the "git_repository_link" field.</summary>
+    public const int GitRepositoryLinkFieldNumber = 1;
+    private string gitRepositoryLink_ = "";
+    /// <summary>
+    /// Required. The Developer Connect Git repository link, formatted as
+    /// `projects/*/locations/*/connections/*/gitRepositoryLink/*`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GitRepositoryLink {
+      get { return gitRepositoryLink_; }
+      set {
+        gitRepositoryLink_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "dir" field.</summary>
+    public const int DirFieldNumber = 2;
+    private string dir_ = "";
+    /// <summary>
+    /// Required. Directory, relative to the source root, in which to run the
+    /// build.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Dir {
+      get { return dir_; }
+      set {
+        dir_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "revision" field.</summary>
+    public const int RevisionFieldNumber = 3;
+    private string revision_ = "";
+    /// <summary>
+    /// Required. The revision to fetch from the Git repository such as a branch, a
+    /// tag, a commit SHA, or any Git ref.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Revision {
+      get { return revision_; }
+      set {
+        revision_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeveloperConnectConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeveloperConnectConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GitRepositoryLink != other.GitRepositoryLink) return false;
+      if (Dir != other.Dir) return false;
+      if (Revision != other.Revision) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GitRepositoryLink.Length != 0) hash ^= GitRepositoryLink.GetHashCode();
+      if (Dir.Length != 0) hash ^= Dir.GetHashCode();
+      if (Revision.Length != 0) hash ^= Revision.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GitRepositoryLink.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GitRepositoryLink);
+      }
+      if (Dir.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Dir);
+      }
+      if (Revision.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Revision);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GitRepositoryLink.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GitRepositoryLink);
+      }
+      if (Dir.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Dir);
+      }
+      if (Revision.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Revision);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GitRepositoryLink.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GitRepositoryLink);
+      }
+      if (Dir.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Dir);
+      }
+      if (Revision.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Revision);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeveloperConnectConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GitRepositoryLink.Length != 0) {
+        GitRepositoryLink = other.GitRepositoryLink;
+      }
+      if (other.Dir.Length != 0) {
+        Dir = other.Dir;
+      }
+      if (other.Revision.Length != 0) {
+        Revision = other.Revision;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GitRepositoryLink = input.ReadString();
+            break;
+          }
+          case 18: {
+            Dir = input.ReadString();
+            break;
+          }
+          case 26: {
+            Revision = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GitRepositoryLink = input.ReadString();
+            break;
+          }
+          case 18: {
+            Dir = input.ReadString();
+            break;
+          }
+          case 26: {
+            Revision = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -4149,7 +4978,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4173,6 +5002,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       digest_ = other.digest_;
       pushTiming_ = other.pushTiming_ != null ? other.pushTiming_.Clone() : null;
       artifactRegistryPackage_ = other.artifactRegistryPackage_;
+      ociMediaType_ = other.ociMediaType_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4243,6 +5073,22 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "oci_media_type" field.</summary>
+    public const int OciMediaTypeFieldNumber = 6;
+    private global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType ociMediaType_ = global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified;
+    /// <summary>
+    /// Output only. The OCI media type of the artifact. Non-OCI images, such as
+    /// Docker images, will have an unspecified value.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType OciMediaType {
+      get { return ociMediaType_; }
+      set {
+        ociMediaType_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4262,6 +5108,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Digest != other.Digest) return false;
       if (!object.Equals(PushTiming, other.PushTiming)) return false;
       if (ArtifactRegistryPackage != other.ArtifactRegistryPackage) return false;
+      if (OciMediaType != other.OciMediaType) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4273,6 +5120,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Digest.Length != 0) hash ^= Digest.GetHashCode();
       if (pushTiming_ != null) hash ^= PushTiming.GetHashCode();
       if (ArtifactRegistryPackage.Length != 0) hash ^= ArtifactRegistryPackage.GetHashCode();
+      if (OciMediaType != global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified) hash ^= OciMediaType.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4307,6 +5155,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(42);
         output.WriteString(ArtifactRegistryPackage);
       }
+      if (OciMediaType != global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) OciMediaType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4333,6 +5185,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(42);
         output.WriteString(ArtifactRegistryPackage);
       }
+      if (OciMediaType != global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) OciMediaType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4354,6 +5210,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (ArtifactRegistryPackage.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ArtifactRegistryPackage);
+      }
+      if (OciMediaType != global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) OciMediaType);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -4381,6 +5240,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (other.ArtifactRegistryPackage.Length != 0) {
         ArtifactRegistryPackage = other.ArtifactRegistryPackage;
+      }
+      if (other.OciMediaType != global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType.Unspecified) {
+        OciMediaType = other.OciMediaType;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4418,6 +5280,10 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 42: {
             ArtifactRegistryPackage = input.ReadString();
+            break;
+          }
+          case 48: {
+            OciMediaType = (global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType) input.ReadEnum();
             break;
           }
         }
@@ -4458,10 +5324,44 @@ namespace Google.Cloud.CloudBuild.V1 {
             ArtifactRegistryPackage = input.ReadString();
             break;
           }
+          case 48: {
+            OciMediaType = (global::Google.Cloud.CloudBuild.V1.BuiltImage.Types.OCIMediaType) input.ReadEnum();
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the BuiltImage message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Possible values for the OCI media type of the artifact.
+      /// See https://specs.opencontainers.org/image-spec/media-types/ for more
+      /// details.
+      /// </summary>
+      public enum OCIMediaType {
+        /// <summary>
+        /// Default value.
+        /// </summary>
+        [pbr::OriginalName("OCI_MEDIA_TYPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The artifact is an image manifest, which represents a single image with
+        /// all its layers.
+        /// </summary>
+        [pbr::OriginalName("IMAGE_MANIFEST")] ImageManifest = 1,
+        /// <summary>
+        /// The artifact is an image index, which can contain a list of image
+        /// manifests.
+        /// </summary>
+        [pbr::OriginalName("IMAGE_INDEX")] ImageIndex = 2,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -4483,7 +5383,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4825,7 +5725,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5168,7 +6068,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5511,7 +6411,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5836,6 +6736,379 @@ namespace Google.Cloud.CloudBuild.V1 {
   }
 
   /// <summary>
+  /// A generic artifact uploaded to Artifact Registry using the GenericArtifact
+  /// directive.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UploadedGenericArtifact : pb::IMessage<UploadedGenericArtifact>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UploadedGenericArtifact> _parser = new pb::MessageParser<UploadedGenericArtifact>(() => new UploadedGenericArtifact());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UploadedGenericArtifact> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[16]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UploadedGenericArtifact() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UploadedGenericArtifact(UploadedGenericArtifact other) : this() {
+      uri_ = other.uri_;
+      artifactFingerprint_ = other.artifactFingerprint_ != null ? other.artifactFingerprint_.Clone() : null;
+      fileHashes_ = other.fileHashes_.Clone();
+      pushTiming_ = other.pushTiming_ != null ? other.pushTiming_.Clone() : null;
+      artifactRegistryPackage_ = other.artifactRegistryPackage_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UploadedGenericArtifact Clone() {
+      return new UploadedGenericArtifact(this);
+    }
+
+    /// <summary>Field number for the "uri" field.</summary>
+    public const int UriFieldNumber = 1;
+    private string uri_ = "";
+    /// <summary>
+    /// Output only. URI of the uploaded artifact. Ex:
+    /// projects/p1/locations/us/repositories/r1/packages/p1/versions/v1
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Uri {
+      get { return uri_; }
+      set {
+        uri_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "artifact_fingerprint" field.</summary>
+    public const int ArtifactFingerprintFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.FileHashes artifactFingerprint_;
+    /// <summary>
+    /// Output only. The hash of the whole artifact.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.FileHashes ArtifactFingerprint {
+      get { return artifactFingerprint_; }
+      set {
+        artifactFingerprint_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "file_hashes" field.</summary>
+    public const int FileHashesFieldNumber = 3;
+    private static readonly pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.FileHashes>.Codec _map_fileHashes_codec
+        = new pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.FileHashes>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Cloud.CloudBuild.V1.FileHashes.Parser), 26);
+    private readonly pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.FileHashes> fileHashes_ = new pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.FileHashes>();
+    /// <summary>
+    /// Output only. The file hashes that make up the generic artifact.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.FileHashes> FileHashes {
+      get { return fileHashes_; }
+    }
+
+    /// <summary>Field number for the "push_timing" field.</summary>
+    public const int PushTimingFieldNumber = 4;
+    private global::Google.Cloud.CloudBuild.V1.TimeSpan pushTiming_;
+    /// <summary>
+    /// Output only. Stores timing information for pushing the specified artifact.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.TimeSpan PushTiming {
+      get { return pushTiming_; }
+      set {
+        pushTiming_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "artifact_registry_package" field.</summary>
+    public const int ArtifactRegistryPackageFieldNumber = 5;
+    private string artifactRegistryPackage_ = "";
+    /// <summary>
+    /// Output only. Path to the artifact in Artifact Registry.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ArtifactRegistryPackage {
+      get { return artifactRegistryPackage_; }
+      set {
+        artifactRegistryPackage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UploadedGenericArtifact);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UploadedGenericArtifact other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Uri != other.Uri) return false;
+      if (!object.Equals(ArtifactFingerprint, other.ArtifactFingerprint)) return false;
+      if (!FileHashes.Equals(other.FileHashes)) return false;
+      if (!object.Equals(PushTiming, other.PushTiming)) return false;
+      if (ArtifactRegistryPackage != other.ArtifactRegistryPackage) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Uri.Length != 0) hash ^= Uri.GetHashCode();
+      if (artifactFingerprint_ != null) hash ^= ArtifactFingerprint.GetHashCode();
+      hash ^= FileHashes.GetHashCode();
+      if (pushTiming_ != null) hash ^= PushTiming.GetHashCode();
+      if (ArtifactRegistryPackage.Length != 0) hash ^= ArtifactRegistryPackage.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Uri.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Uri);
+      }
+      if (artifactFingerprint_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ArtifactFingerprint);
+      }
+      fileHashes_.WriteTo(output, _map_fileHashes_codec);
+      if (pushTiming_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(PushTiming);
+      }
+      if (ArtifactRegistryPackage.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ArtifactRegistryPackage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Uri.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Uri);
+      }
+      if (artifactFingerprint_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ArtifactFingerprint);
+      }
+      fileHashes_.WriteTo(ref output, _map_fileHashes_codec);
+      if (pushTiming_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(PushTiming);
+      }
+      if (ArtifactRegistryPackage.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ArtifactRegistryPackage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Uri.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Uri);
+      }
+      if (artifactFingerprint_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ArtifactFingerprint);
+      }
+      size += fileHashes_.CalculateSize(_map_fileHashes_codec);
+      if (pushTiming_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PushTiming);
+      }
+      if (ArtifactRegistryPackage.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ArtifactRegistryPackage);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UploadedGenericArtifact other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Uri.Length != 0) {
+        Uri = other.Uri;
+      }
+      if (other.artifactFingerprint_ != null) {
+        if (artifactFingerprint_ == null) {
+          ArtifactFingerprint = new global::Google.Cloud.CloudBuild.V1.FileHashes();
+        }
+        ArtifactFingerprint.MergeFrom(other.ArtifactFingerprint);
+      }
+      fileHashes_.MergeFrom(other.fileHashes_);
+      if (other.pushTiming_ != null) {
+        if (pushTiming_ == null) {
+          PushTiming = new global::Google.Cloud.CloudBuild.V1.TimeSpan();
+        }
+        PushTiming.MergeFrom(other.PushTiming);
+      }
+      if (other.ArtifactRegistryPackage.Length != 0) {
+        ArtifactRegistryPackage = other.ArtifactRegistryPackage;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Uri = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (artifactFingerprint_ == null) {
+              ArtifactFingerprint = new global::Google.Cloud.CloudBuild.V1.FileHashes();
+            }
+            input.ReadMessage(ArtifactFingerprint);
+            break;
+          }
+          case 26: {
+            fileHashes_.AddEntriesFrom(input, _map_fileHashes_codec);
+            break;
+          }
+          case 34: {
+            if (pushTiming_ == null) {
+              PushTiming = new global::Google.Cloud.CloudBuild.V1.TimeSpan();
+            }
+            input.ReadMessage(PushTiming);
+            break;
+          }
+          case 42: {
+            ArtifactRegistryPackage = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Uri = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (artifactFingerprint_ == null) {
+              ArtifactFingerprint = new global::Google.Cloud.CloudBuild.V1.FileHashes();
+            }
+            input.ReadMessage(ArtifactFingerprint);
+            break;
+          }
+          case 26: {
+            fileHashes_.AddEntriesFrom(ref input, _map_fileHashes_codec);
+            break;
+          }
+          case 34: {
+            if (pushTiming_ == null) {
+              PushTiming = new global::Google.Cloud.CloudBuild.V1.TimeSpan();
+            }
+            input.ReadMessage(PushTiming);
+            break;
+          }
+          case 42: {
+            ArtifactRegistryPackage = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// A step in the build pipeline.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -5854,7 +7127,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5893,6 +7166,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       allowExitCodes_ = other.allowExitCodes_.Clone();
       script_ = other.script_;
       automapSubstitutions_ = other.automapSubstitutions_;
+      results_ = other.results_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -6244,6 +7518,20 @@ namespace Google.Cloud.CloudBuild.V1 {
       _hasBits0 &= ~1;
     }
 
+    /// <summary>Field number for the "results" field.</summary>
+    public const int ResultsFieldNumber = 21;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.StepResult> _repeated_results_codec
+        = pb::FieldCodec.ForMessage(170, global::Google.Cloud.CloudBuild.V1.StepResult.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.StepResult> results_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.StepResult>();
+    /// <summary>
+    /// Declaration of results for this build step.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.StepResult> Results {
+      get { return results_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -6277,6 +7565,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if(!allowExitCodes_.Equals(other.allowExitCodes_)) return false;
       if (Script != other.Script) return false;
       if (AutomapSubstitutions != other.AutomapSubstitutions) return false;
+      if(!results_.Equals(other.results_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -6302,6 +7591,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       hash ^= allowExitCodes_.GetHashCode();
       if (Script.Length != 0) hash ^= Script.GetHashCode();
       if (HasAutomapSubstitutions) hash ^= AutomapSubstitutions.GetHashCode();
+      hash ^= results_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -6374,6 +7664,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(160, 1);
         output.WriteBool(AutomapSubstitutions);
       }
+      results_.WriteTo(output, _repeated_results_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -6438,6 +7729,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(160, 1);
         output.WriteBool(AutomapSubstitutions);
       }
+      results_.WriteTo(ref output, _repeated_results_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -6490,6 +7782,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (HasAutomapSubstitutions) {
         size += 2 + 1;
       }
+      size += results_.CalculateSize(_repeated_results_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -6553,6 +7846,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (other.HasAutomapSubstitutions) {
         AutomapSubstitutions = other.AutomapSubstitutions;
       }
+      results_.Add(other.results_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -6652,6 +7946,10 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 160: {
             AutomapSubstitutions = input.ReadBool();
+            break;
+          }
+          case 170: {
+            results_.AddEntriesFrom(input, _repeated_results_codec);
             break;
           }
         }
@@ -6755,6 +8053,294 @@ namespace Google.Cloud.CloudBuild.V1 {
             AutomapSubstitutions = input.ReadBool();
             break;
           }
+          case 170: {
+            results_.AddEntriesFrom(ref input, _repeated_results_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// StepResult is the declaration of a result for a build step.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StepResult : pb::IMessage<StepResult>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StepResult> _parser = new pb::MessageParser<StepResult>(() => new StepResult());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StepResult> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[18]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StepResult() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StepResult(StepResult other) : this() {
+      name_ = other.name_;
+      attestationContent_ = other.attestationContent_;
+      attestationType_ = other.attestationType_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StepResult Clone() {
+      return new StepResult(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The name of the result.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "attestation_content" field.</summary>
+    public const int AttestationContentFieldNumber = 2;
+    private string attestationContent_ = "";
+    /// <summary>
+    /// Optional. The content of the attestation to be generated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AttestationContent {
+      get { return attestationContent_; }
+      set {
+        attestationContent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "attestation_type" field.</summary>
+    public const int AttestationTypeFieldNumber = 3;
+    private string attestationType_ = "";
+    /// <summary>
+    /// Optional. The type of attestation to be generated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AttestationType {
+      get { return attestationType_; }
+      set {
+        attestationType_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StepResult);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StepResult other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (AttestationContent != other.AttestationContent) return false;
+      if (AttestationType != other.AttestationType) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (AttestationContent.Length != 0) hash ^= AttestationContent.GetHashCode();
+      if (AttestationType.Length != 0) hash ^= AttestationType.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (AttestationContent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AttestationContent);
+      }
+      if (AttestationType.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(AttestationType);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (AttestationContent.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AttestationContent);
+      }
+      if (AttestationType.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(AttestationType);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (AttestationContent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AttestationContent);
+      }
+      if (AttestationType.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AttestationType);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StepResult other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.AttestationContent.Length != 0) {
+        AttestationContent = other.AttestationContent;
+      }
+      if (other.AttestationType.Length != 0) {
+        AttestationType = other.AttestationType;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            AttestationContent = input.ReadString();
+            break;
+          }
+          case 26: {
+            AttestationType = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            AttestationContent = input.ReadString();
+            break;
+          }
+          case 26: {
+            AttestationType = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -6781,7 +8367,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7031,7 +8617,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7056,11 +8642,14 @@ namespace Google.Cloud.CloudBuild.V1 {
       artifactManifest_ = other.artifactManifest_;
       numArtifacts_ = other.numArtifacts_;
       buildStepOutputs_ = other.buildStepOutputs_.Clone();
+      buildStepResults_ = other.buildStepResults_.Clone();
       artifactTiming_ = other.artifactTiming_ != null ? other.artifactTiming_.Clone() : null;
       pythonPackages_ = other.pythonPackages_.Clone();
       mavenArtifacts_ = other.mavenArtifacts_.Clone();
       goModules_ = other.goModules_.Clone();
       npmPackages_ = other.npmPackages_.Clone();
+      genericArtifacts_ = other.genericArtifacts_.Clone();
+      resourceUsage_ = other.resourceUsage_ != null ? other.resourceUsage_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -7151,6 +8740,21 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return buildStepOutputs_; }
     }
 
+    /// <summary>Field number for the "build_step_results" field.</summary>
+    public const int BuildStepResultsFieldNumber = 15;
+    private static readonly pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.BuildStepResults>.Codec _map_buildStepResults_codec
+        = new pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.BuildStepResults>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Cloud.CloudBuild.V1.BuildStepResults.Parser), 122);
+    private readonly pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.BuildStepResults> buildStepResults_ = new pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.BuildStepResults>();
+    /// <summary>
+    /// Results for build steps.
+    /// step_id -> &lt;key, value>
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, global::Google.Cloud.CloudBuild.V1.BuildStepResults> BuildStepResults {
+      get { return buildStepResults_; }
+    }
+
     /// <summary>Field number for the "artifact_timing" field.</summary>
     public const int ArtifactTimingFieldNumber = 7;
     private global::Google.Cloud.CloudBuild.V1.TimeSpan artifactTiming_;
@@ -7223,6 +8827,36 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return npmPackages_; }
     }
 
+    /// <summary>Field number for the "generic_artifacts" field.</summary>
+    public const int GenericArtifactsFieldNumber = 17;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact> _repeated_genericArtifacts_codec
+        = pb::FieldCodec.ForMessage(138, global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact> genericArtifacts_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact>();
+    /// <summary>
+    /// Output only. Generic artifacts uploaded to Artifact Registry at the end of
+    /// the build.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.UploadedGenericArtifact> GenericArtifacts {
+      get { return genericArtifacts_; }
+    }
+
+    /// <summary>Field number for the "resource_usage" field.</summary>
+    public const int ResourceUsageFieldNumber = 18;
+    private global::Google.Cloud.CloudBuild.V1.BuildResourceUsage resourceUsage_;
+    /// <summary>
+    /// Output only. Aggregated metrics for the build.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BuildResourceUsage ResourceUsage {
+      get { return resourceUsage_; }
+      set {
+        resourceUsage_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -7243,11 +8877,14 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (ArtifactManifest != other.ArtifactManifest) return false;
       if (NumArtifacts != other.NumArtifacts) return false;
       if(!buildStepOutputs_.Equals(other.buildStepOutputs_)) return false;
+      if (!BuildStepResults.Equals(other.BuildStepResults)) return false;
       if (!object.Equals(ArtifactTiming, other.ArtifactTiming)) return false;
       if(!pythonPackages_.Equals(other.pythonPackages_)) return false;
       if(!mavenArtifacts_.Equals(other.mavenArtifacts_)) return false;
       if(!goModules_.Equals(other.goModules_)) return false;
       if(!npmPackages_.Equals(other.npmPackages_)) return false;
+      if(!genericArtifacts_.Equals(other.genericArtifacts_)) return false;
+      if (!object.Equals(ResourceUsage, other.ResourceUsage)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -7260,11 +8897,14 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (ArtifactManifest.Length != 0) hash ^= ArtifactManifest.GetHashCode();
       if (NumArtifacts != 0L) hash ^= NumArtifacts.GetHashCode();
       hash ^= buildStepOutputs_.GetHashCode();
+      hash ^= BuildStepResults.GetHashCode();
       if (artifactTiming_ != null) hash ^= ArtifactTiming.GetHashCode();
       hash ^= pythonPackages_.GetHashCode();
       hash ^= mavenArtifacts_.GetHashCode();
       hash ^= goModules_.GetHashCode();
       hash ^= npmPackages_.GetHashCode();
+      hash ^= genericArtifacts_.GetHashCode();
+      if (resourceUsage_ != null) hash ^= ResourceUsage.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -7302,6 +8942,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       mavenArtifacts_.WriteTo(output, _repeated_mavenArtifacts_codec);
       goModules_.WriteTo(output, _repeated_goModules_codec);
       npmPackages_.WriteTo(output, _repeated_npmPackages_codec);
+      buildStepResults_.WriteTo(output, _map_buildStepResults_codec);
+      genericArtifacts_.WriteTo(output, _repeated_genericArtifacts_codec);
+      if (resourceUsage_ != null) {
+        output.WriteRawTag(146, 1);
+        output.WriteMessage(ResourceUsage);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -7331,6 +8977,12 @@ namespace Google.Cloud.CloudBuild.V1 {
       mavenArtifacts_.WriteTo(ref output, _repeated_mavenArtifacts_codec);
       goModules_.WriteTo(ref output, _repeated_goModules_codec);
       npmPackages_.WriteTo(ref output, _repeated_npmPackages_codec);
+      buildStepResults_.WriteTo(ref output, _map_buildStepResults_codec);
+      genericArtifacts_.WriteTo(ref output, _repeated_genericArtifacts_codec);
+      if (resourceUsage_ != null) {
+        output.WriteRawTag(146, 1);
+        output.WriteMessage(ResourceUsage);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -7350,6 +9002,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(NumArtifacts);
       }
       size += buildStepOutputs_.CalculateSize(_repeated_buildStepOutputs_codec);
+      size += buildStepResults_.CalculateSize(_map_buildStepResults_codec);
       if (artifactTiming_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ArtifactTiming);
       }
@@ -7357,6 +9010,10 @@ namespace Google.Cloud.CloudBuild.V1 {
       size += mavenArtifacts_.CalculateSize(_repeated_mavenArtifacts_codec);
       size += goModules_.CalculateSize(_repeated_goModules_codec);
       size += npmPackages_.CalculateSize(_repeated_npmPackages_codec);
+      size += genericArtifacts_.CalculateSize(_repeated_genericArtifacts_codec);
+      if (resourceUsage_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(ResourceUsage);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -7378,6 +9035,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         NumArtifacts = other.NumArtifacts;
       }
       buildStepOutputs_.Add(other.buildStepOutputs_);
+      buildStepResults_.MergeFrom(other.buildStepResults_);
       if (other.artifactTiming_ != null) {
         if (artifactTiming_ == null) {
           ArtifactTiming = new global::Google.Cloud.CloudBuild.V1.TimeSpan();
@@ -7388,6 +9046,13 @@ namespace Google.Cloud.CloudBuild.V1 {
       mavenArtifacts_.Add(other.mavenArtifacts_);
       goModules_.Add(other.goModules_);
       npmPackages_.Add(other.npmPackages_);
+      genericArtifacts_.Add(other.genericArtifacts_);
+      if (other.resourceUsage_ != null) {
+        if (resourceUsage_ == null) {
+          ResourceUsage = new global::Google.Cloud.CloudBuild.V1.BuildResourceUsage();
+        }
+        ResourceUsage.MergeFrom(other.ResourceUsage);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -7448,6 +9113,21 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 98: {
             npmPackages_.AddEntriesFrom(input, _repeated_npmPackages_codec);
+            break;
+          }
+          case 122: {
+            buildStepResults_.AddEntriesFrom(input, _map_buildStepResults_codec);
+            break;
+          }
+          case 138: {
+            genericArtifacts_.AddEntriesFrom(input, _repeated_genericArtifacts_codec);
+            break;
+          }
+          case 146: {
+            if (resourceUsage_ == null) {
+              ResourceUsage = new global::Google.Cloud.CloudBuild.V1.BuildResourceUsage();
+            }
+            input.ReadMessage(ResourceUsage);
             break;
           }
         }
@@ -7512,6 +9192,593 @@ namespace Google.Cloud.CloudBuild.V1 {
             npmPackages_.AddEntriesFrom(ref input, _repeated_npmPackages_codec);
             break;
           }
+          case 122: {
+            buildStepResults_.AddEntriesFrom(ref input, _map_buildStepResults_codec);
+            break;
+          }
+          case 138: {
+            genericArtifacts_.AddEntriesFrom(ref input, _repeated_genericArtifacts_codec);
+            break;
+          }
+          case 146: {
+            if (resourceUsage_ == null) {
+              ResourceUsage = new global::Google.Cloud.CloudBuild.V1.BuildResourceUsage();
+            }
+            input.ReadMessage(ResourceUsage);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Aggregated/summary metrics over the entire build lifecycle.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BuildResourceUsage : pb::IMessage<BuildResourceUsage>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BuildResourceUsage> _parser = new pb::MessageParser<BuildResourceUsage>(() => new BuildResourceUsage());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BuildResourceUsage> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[21]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildResourceUsage() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildResourceUsage(BuildResourceUsage other) : this() {
+      totalCpuDuration_ = other.totalCpuDuration_ != null ? other.totalCpuDuration_.Clone() : null;
+      averageCpuUtilization_ = other.averageCpuUtilization_;
+      peakCpuUtilization_ = other.peakCpuUtilization_;
+      averageMemoryUtilization_ = other.averageMemoryUtilization_;
+      peakMemoryUtilization_ = other.peakMemoryUtilization_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildResourceUsage Clone() {
+      return new BuildResourceUsage(this);
+    }
+
+    /// <summary>Field number for the "total_cpu_duration" field.</summary>
+    public const int TotalCpuDurationFieldNumber = 1;
+    private global::Google.Protobuf.WellKnownTypes.Duration totalCpuDuration_;
+    /// <summary>
+    /// Output only. Total CPU execution time consumed across all cores during
+    /// build execution.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration TotalCpuDuration {
+      get { return totalCpuDuration_; }
+      set {
+        totalCpuDuration_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "average_cpu_utilization" field.</summary>
+    public const int AverageCpuUtilizationFieldNumber = 2;
+    private float averageCpuUtilization_;
+    /// <summary>
+    /// Output only. The average CPU utilization ratio across all vCPUs over the
+    /// duration of the build, expressed as a fraction in the range [0.0, 1.0].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float AverageCpuUtilization {
+      get { return averageCpuUtilization_; }
+      set {
+        averageCpuUtilization_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "peak_cpu_utilization" field.</summary>
+    public const int PeakCpuUtilizationFieldNumber = 3;
+    private float peakCpuUtilization_;
+    /// <summary>
+    /// Output only. The highest CPU utilization ratio across all vCPUs observed
+    /// over the duration of the build, expressed as a fraction in the range
+    /// [0.0, 1.0].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float PeakCpuUtilization {
+      get { return peakCpuUtilization_; }
+      set {
+        peakCpuUtilization_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "average_memory_utilization" field.</summary>
+    public const int AverageMemoryUtilizationFieldNumber = 4;
+    private float averageMemoryUtilization_;
+    /// <summary>
+    /// Output only. The average memory utilization ratio over the duration of the
+    /// build, expressed as a fraction in the range [0.0, 1.0].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float AverageMemoryUtilization {
+      get { return averageMemoryUtilization_; }
+      set {
+        averageMemoryUtilization_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "peak_memory_utilization" field.</summary>
+    public const int PeakMemoryUtilizationFieldNumber = 5;
+    private float peakMemoryUtilization_;
+    /// <summary>
+    /// Output only. The highest memory utilization ratio observed over the
+    /// duration of the build, expressed as a fraction in the range [0.0, 1.0].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float PeakMemoryUtilization {
+      get { return peakMemoryUtilization_; }
+      set {
+        peakMemoryUtilization_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BuildResourceUsage);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BuildResourceUsage other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(TotalCpuDuration, other.TotalCpuDuration)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AverageCpuUtilization, other.AverageCpuUtilization)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PeakCpuUtilization, other.PeakCpuUtilization)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AverageMemoryUtilization, other.AverageMemoryUtilization)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PeakMemoryUtilization, other.PeakMemoryUtilization)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (totalCpuDuration_ != null) hash ^= TotalCpuDuration.GetHashCode();
+      if (AverageCpuUtilization != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(AverageCpuUtilization);
+      if (PeakCpuUtilization != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(PeakCpuUtilization);
+      if (AverageMemoryUtilization != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(AverageMemoryUtilization);
+      if (PeakMemoryUtilization != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(PeakMemoryUtilization);
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (totalCpuDuration_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(TotalCpuDuration);
+      }
+      if (AverageCpuUtilization != 0F) {
+        output.WriteRawTag(21);
+        output.WriteFloat(AverageCpuUtilization);
+      }
+      if (PeakCpuUtilization != 0F) {
+        output.WriteRawTag(29);
+        output.WriteFloat(PeakCpuUtilization);
+      }
+      if (AverageMemoryUtilization != 0F) {
+        output.WriteRawTag(37);
+        output.WriteFloat(AverageMemoryUtilization);
+      }
+      if (PeakMemoryUtilization != 0F) {
+        output.WriteRawTag(45);
+        output.WriteFloat(PeakMemoryUtilization);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (totalCpuDuration_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(TotalCpuDuration);
+      }
+      if (AverageCpuUtilization != 0F) {
+        output.WriteRawTag(21);
+        output.WriteFloat(AverageCpuUtilization);
+      }
+      if (PeakCpuUtilization != 0F) {
+        output.WriteRawTag(29);
+        output.WriteFloat(PeakCpuUtilization);
+      }
+      if (AverageMemoryUtilization != 0F) {
+        output.WriteRawTag(37);
+        output.WriteFloat(AverageMemoryUtilization);
+      }
+      if (PeakMemoryUtilization != 0F) {
+        output.WriteRawTag(45);
+        output.WriteFloat(PeakMemoryUtilization);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (totalCpuDuration_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(TotalCpuDuration);
+      }
+      if (AverageCpuUtilization != 0F) {
+        size += 1 + 4;
+      }
+      if (PeakCpuUtilization != 0F) {
+        size += 1 + 4;
+      }
+      if (AverageMemoryUtilization != 0F) {
+        size += 1 + 4;
+      }
+      if (PeakMemoryUtilization != 0F) {
+        size += 1 + 4;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BuildResourceUsage other) {
+      if (other == null) {
+        return;
+      }
+      if (other.totalCpuDuration_ != null) {
+        if (totalCpuDuration_ == null) {
+          TotalCpuDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        TotalCpuDuration.MergeFrom(other.TotalCpuDuration);
+      }
+      if (other.AverageCpuUtilization != 0F) {
+        AverageCpuUtilization = other.AverageCpuUtilization;
+      }
+      if (other.PeakCpuUtilization != 0F) {
+        PeakCpuUtilization = other.PeakCpuUtilization;
+      }
+      if (other.AverageMemoryUtilization != 0F) {
+        AverageMemoryUtilization = other.AverageMemoryUtilization;
+      }
+      if (other.PeakMemoryUtilization != 0F) {
+        PeakMemoryUtilization = other.PeakMemoryUtilization;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (totalCpuDuration_ == null) {
+              TotalCpuDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(TotalCpuDuration);
+            break;
+          }
+          case 21: {
+            AverageCpuUtilization = input.ReadFloat();
+            break;
+          }
+          case 29: {
+            PeakCpuUtilization = input.ReadFloat();
+            break;
+          }
+          case 37: {
+            AverageMemoryUtilization = input.ReadFloat();
+            break;
+          }
+          case 45: {
+            PeakMemoryUtilization = input.ReadFloat();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (totalCpuDuration_ == null) {
+              TotalCpuDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(TotalCpuDuration);
+            break;
+          }
+          case 21: {
+            AverageCpuUtilization = input.ReadFloat();
+            break;
+          }
+          case 29: {
+            PeakCpuUtilization = input.ReadFloat();
+            break;
+          }
+          case 37: {
+            AverageMemoryUtilization = input.ReadFloat();
+            break;
+          }
+          case 45: {
+            PeakMemoryUtilization = input.ReadFloat();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Results for a build step.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BuildStepResults : pb::IMessage<BuildStepResults>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BuildStepResults> _parser = new pb::MessageParser<BuildStepResults>(() => new BuildStepResults());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BuildStepResults> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[22]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildStepResults() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildStepResults(BuildStepResults other) : this() {
+      results_ = other.results_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BuildStepResults Clone() {
+      return new BuildStepResults(this);
+    }
+
+    /// <summary>Field number for the "results" field.</summary>
+    public const int ResultsFieldNumber = 1;
+    private static readonly pbc::MapField<string, string>.Codec _map_results_codec
+        = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 10);
+    private readonly pbc::MapField<string, string> results_ = new pbc::MapField<string, string>();
+    /// <summary>
+    /// Results for a build step.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, string> Results {
+      get { return results_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BuildStepResults);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BuildStepResults other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!Results.Equals(other.Results)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= Results.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      results_.WriteTo(output, _map_results_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      results_.WriteTo(ref output, _map_results_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += results_.CalculateSize(_map_results_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BuildStepResults other) {
+      if (other == null) {
+        return;
+      }
+      results_.MergeFrom(other.results_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            results_.AddEntriesFrom(input, _map_results_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            results_.AddEntriesFrom(ref input, _map_results_codec);
+            break;
+          }
         }
       }
     }
@@ -7538,7 +9805,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7791,7 +10058,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9898,7 +12165,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9924,6 +12191,9 @@ namespace Google.Cloud.CloudBuild.V1 {
           break;
         case DepOneofCase.GitSource:
           GitSource = other.GitSource.Clone();
+          break;
+        case DepOneofCase.GenericArtifact:
+          GenericArtifact = other.GenericArtifact.Clone();
           break;
       }
 
@@ -9981,12 +12251,28 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "generic_artifact" field.</summary>
+    public const int GenericArtifactFieldNumber = 3;
+    /// <summary>
+    /// Represents a generic artifact as a build dependency.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency GenericArtifact {
+      get { return depCase_ == DepOneofCase.GenericArtifact ? (global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency) dep_ : null; }
+      set {
+        dep_ = value;
+        depCase_ = value == null ? DepOneofCase.None : DepOneofCase.GenericArtifact;
+      }
+    }
+
     private object dep_;
     /// <summary>Enum of possible cases for the "dep" oneof.</summary>
     public enum DepOneofCase {
       None = 0,
       Empty = 1,
       GitSource = 2,
+      GenericArtifact = 3,
     }
     private DepOneofCase depCase_ = DepOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10019,6 +12305,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (Empty != other.Empty) return false;
       if (!object.Equals(GitSource, other.GitSource)) return false;
+      if (!object.Equals(GenericArtifact, other.GenericArtifact)) return false;
       if (DepCase != other.DepCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -10029,6 +12316,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       int hash = 1;
       if (HasEmpty) hash ^= Empty.GetHashCode();
       if (depCase_ == DepOneofCase.GitSource) hash ^= GitSource.GetHashCode();
+      if (depCase_ == DepOneofCase.GenericArtifact) hash ^= GenericArtifact.GetHashCode();
       hash ^= (int) depCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -10056,6 +12344,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(18);
         output.WriteMessage(GitSource);
       }
+      if (depCase_ == DepOneofCase.GenericArtifact) {
+        output.WriteRawTag(26);
+        output.WriteMessage(GenericArtifact);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -10074,6 +12366,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(18);
         output.WriteMessage(GitSource);
       }
+      if (depCase_ == DepOneofCase.GenericArtifact) {
+        output.WriteRawTag(26);
+        output.WriteMessage(GenericArtifact);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -10089,6 +12385,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (depCase_ == DepOneofCase.GitSource) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(GitSource);
+      }
+      if (depCase_ == DepOneofCase.GenericArtifact) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(GenericArtifact);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -10111,6 +12410,12 @@ namespace Google.Cloud.CloudBuild.V1 {
             GitSource = new global::Google.Cloud.CloudBuild.V1.Dependency.Types.GitSourceDependency();
           }
           GitSource.MergeFrom(other.GitSource);
+          break;
+        case DepOneofCase.GenericArtifact:
+          if (GenericArtifact == null) {
+            GenericArtifact = new global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency();
+          }
+          GenericArtifact.MergeFrom(other.GenericArtifact);
           break;
       }
 
@@ -10146,6 +12451,15 @@ namespace Google.Cloud.CloudBuild.V1 {
             GitSource = subBuilder;
             break;
           }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency subBuilder = new global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency();
+            if (depCase_ == DepOneofCase.GenericArtifact) {
+              subBuilder.MergeFrom(GenericArtifact);
+            }
+            input.ReadMessage(subBuilder);
+            GenericArtifact = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -10178,6 +12492,15 @@ namespace Google.Cloud.CloudBuild.V1 {
             GitSource = subBuilder;
             break;
           }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency subBuilder = new global::Google.Cloud.CloudBuild.V1.Dependency.Types.GenericArtifactDependency();
+            if (depCase_ == DepOneofCase.GenericArtifact) {
+              subBuilder.MergeFrom(GenericArtifact);
+            }
+            input.ReadMessage(subBuilder);
+            GenericArtifact = subBuilder;
+            break;
+          }
         }
       }
     }
@@ -10188,6 +12511,252 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
+      /// <summary>
+      /// Represents a generic artifact as a build dependency.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class GenericArtifactDependency : pb::IMessage<GenericArtifactDependency>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<GenericArtifactDependency> _parser = new pb::MessageParser<GenericArtifactDependency>(() => new GenericArtifactDependency());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<GenericArtifactDependency> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.CloudBuild.V1.Dependency.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifactDependency() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifactDependency(GenericArtifactDependency other) : this() {
+          resource_ = other.resource_;
+          destPath_ = other.destPath_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifactDependency Clone() {
+          return new GenericArtifactDependency(this);
+        }
+
+        /// <summary>Field number for the "resource" field.</summary>
+        public const int ResourceFieldNumber = 1;
+        private string resource_ = "";
+        /// <summary>
+        /// Required. The location to download the artifact files from. Ex:
+        /// projects/p1/locations/us/repositories/r1/packages/p1/versions/v1
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Resource {
+          get { return resource_; }
+          set {
+            resource_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "dest_path" field.</summary>
+        public const int DestPathFieldNumber = 2;
+        private string destPath_ = "";
+        /// <summary>
+        /// Optional. Where the artifact files should be placed on the worker.
+        /// Required when specified in `Build.dependencies`.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string DestPath {
+          get { return destPath_; }
+          set {
+            destPath_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as GenericArtifactDependency);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(GenericArtifactDependency other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Resource != other.Resource) return false;
+          if (DestPath != other.DestPath) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (Resource.Length != 0) hash ^= Resource.GetHashCode();
+          if (DestPath.Length != 0) hash ^= DestPath.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (Resource.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(Resource);
+          }
+          if (DestPath.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(DestPath);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (Resource.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(Resource);
+          }
+          if (DestPath.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(DestPath);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (Resource.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Resource);
+          }
+          if (DestPath.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(DestPath);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(GenericArtifactDependency other) {
+          if (other == null) {
+            return;
+          }
+          if (other.Resource.Length != 0) {
+            Resource = other.Resource;
+          }
+          if (other.DestPath.Length != 0) {
+            DestPath = other.DestPath;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                Resource = input.ReadString();
+                break;
+              }
+              case 18: {
+                DestPath = input.ReadString();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                Resource = input.ReadString();
+                break;
+              }
+              case 18: {
+                DestPath = input.ReadString();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
       /// <summary>
       /// Represents a git repository as a build dependency.
       /// </summary>
@@ -10206,7 +12775,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Google.Cloud.CloudBuild.V1.Dependency.Descriptor.NestedTypes[0]; }
+          get { return global::Google.Cloud.CloudBuild.V1.Dependency.Descriptor.NestedTypes[1]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10623,7 +13192,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Google.Cloud.CloudBuild.V1.Dependency.Descriptor.NestedTypes[1]; }
+          get { return global::Google.Cloud.CloudBuild.V1.Dependency.Descriptor.NestedTypes[2]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10934,7 +13503,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11364,7 +13933,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11390,6 +13959,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       goModules_ = other.goModules_.Clone();
       pythonPackages_ = other.pythonPackages_.Clone();
       npmPackages_ = other.npmPackages_.Clone();
+      oci_ = other.oci_.Clone();
+      genericArtifacts_ = other.genericArtifacts_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -11524,6 +14095,44 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return npmPackages_; }
     }
 
+    /// <summary>Field number for the "oci" field.</summary>
+    public const int OciFieldNumber = 8;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci> _repeated_oci_codec
+        = pb::FieldCodec.ForMessage(66, global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci> oci_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci>();
+    /// <summary>
+    /// Optional. A list of OCI images to be uploaded to Artifact Registry upon
+    /// successful completion of all build steps.
+    ///
+    /// OCI images in the specified paths will be uploaded
+    /// to the specified Artifact Registry repository using the builder service
+    /// account's credentials.
+    ///
+    /// If any images fail to be pushed, the build is marked FAILURE.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.Oci> Oci {
+      get { return oci_; }
+    }
+
+    /// <summary>Field number for the "generic_artifacts" field.</summary>
+    public const int GenericArtifactsFieldNumber = 9;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact> _repeated_genericArtifacts_codec
+        = pb::FieldCodec.ForMessage(74, global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact> genericArtifacts_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact>();
+    /// <summary>
+    /// Optional. A list of generic artifacts to be uploaded to Artifact Registry
+    /// upon successful completion of all build steps.
+    ///
+    /// If any artifacts fail to be pushed, the build is marked FAILURE.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.Artifacts.Types.GenericArtifact> GenericArtifacts {
+      get { return genericArtifacts_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -11545,6 +14154,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       if(!goModules_.Equals(other.goModules_)) return false;
       if(!pythonPackages_.Equals(other.pythonPackages_)) return false;
       if(!npmPackages_.Equals(other.npmPackages_)) return false;
+      if(!oci_.Equals(other.oci_)) return false;
+      if(!genericArtifacts_.Equals(other.genericArtifacts_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -11558,6 +14169,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       hash ^= goModules_.GetHashCode();
       hash ^= pythonPackages_.GetHashCode();
       hash ^= npmPackages_.GetHashCode();
+      hash ^= oci_.GetHashCode();
+      hash ^= genericArtifacts_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -11585,6 +14198,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       goModules_.WriteTo(output, _repeated_goModules_codec);
       pythonPackages_.WriteTo(output, _repeated_pythonPackages_codec);
       npmPackages_.WriteTo(output, _repeated_npmPackages_codec);
+      oci_.WriteTo(output, _repeated_oci_codec);
+      genericArtifacts_.WriteTo(output, _repeated_genericArtifacts_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -11604,6 +14219,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       goModules_.WriteTo(ref output, _repeated_goModules_codec);
       pythonPackages_.WriteTo(ref output, _repeated_pythonPackages_codec);
       npmPackages_.WriteTo(ref output, _repeated_npmPackages_codec);
+      oci_.WriteTo(ref output, _repeated_oci_codec);
+      genericArtifacts_.WriteTo(ref output, _repeated_genericArtifacts_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -11622,6 +14239,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       size += goModules_.CalculateSize(_repeated_goModules_codec);
       size += pythonPackages_.CalculateSize(_repeated_pythonPackages_codec);
       size += npmPackages_.CalculateSize(_repeated_npmPackages_codec);
+      size += oci_.CalculateSize(_repeated_oci_codec);
+      size += genericArtifacts_.CalculateSize(_repeated_genericArtifacts_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -11645,6 +14264,8 @@ namespace Google.Cloud.CloudBuild.V1 {
       goModules_.Add(other.goModules_);
       pythonPackages_.Add(other.pythonPackages_);
       npmPackages_.Add(other.npmPackages_);
+      oci_.Add(other.oci_);
+      genericArtifacts_.Add(other.genericArtifacts_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -11691,6 +14312,14 @@ namespace Google.Cloud.CloudBuild.V1 {
             npmPackages_.AddEntriesFrom(input, _repeated_npmPackages_codec);
             break;
           }
+          case 66: {
+            oci_.AddEntriesFrom(input, _repeated_oci_codec);
+            break;
+          }
+          case 74: {
+            genericArtifacts_.AddEntriesFrom(input, _repeated_genericArtifacts_codec);
+            break;
+          }
         }
       }
     #endif
@@ -11735,6 +14364,14 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 50: {
             npmPackages_.AddEntriesFrom(ref input, _repeated_npmPackages_codec);
+            break;
+          }
+          case 66: {
+            oci_.AddEntriesFrom(ref input, _repeated_oci_codec);
+            break;
+          }
+          case 74: {
+            genericArtifacts_.AddEntriesFrom(ref input, _repeated_genericArtifacts_codec);
             break;
           }
         }
@@ -12079,6 +14716,7 @@ namespace Google.Cloud.CloudBuild.V1 {
           artifactId_ = other.artifactId_;
           groupId_ = other.groupId_;
           version_ = other.version_;
+          deployFolder_ = other.deployFolder_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -12175,6 +14813,24 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
         }
 
+        /// <summary>Field number for the "deploy_folder" field.</summary>
+        public const int DeployFolderFieldNumber = 7;
+        private string deployFolder_ = "";
+        /// <summary>
+        /// Optional. Path to a folder containing the files to upload to Artifact
+        /// Registry. This can be either an absolute path, e.g.
+        /// `/workspace/my-app/target/`, or a relative path from /workspace, e.g.
+        /// `my-app/target/`. This field is mutually exclusive with the `path` field.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string DeployFolder {
+          get { return deployFolder_; }
+          set {
+            deployFolder_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -12195,6 +14851,7 @@ namespace Google.Cloud.CloudBuild.V1 {
           if (ArtifactId != other.ArtifactId) return false;
           if (GroupId != other.GroupId) return false;
           if (Version != other.Version) return false;
+          if (DeployFolder != other.DeployFolder) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -12207,6 +14864,7 @@ namespace Google.Cloud.CloudBuild.V1 {
           if (ArtifactId.Length != 0) hash ^= ArtifactId.GetHashCode();
           if (GroupId.Length != 0) hash ^= GroupId.GetHashCode();
           if (Version.Length != 0) hash ^= Version.GetHashCode();
+          if (DeployFolder.Length != 0) hash ^= DeployFolder.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -12245,6 +14903,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             output.WriteRawTag(42);
             output.WriteString(Version);
           }
+          if (DeployFolder.Length != 0) {
+            output.WriteRawTag(58);
+            output.WriteString(DeployFolder);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -12275,6 +14937,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             output.WriteRawTag(42);
             output.WriteString(Version);
           }
+          if (DeployFolder.Length != 0) {
+            output.WriteRawTag(58);
+            output.WriteString(DeployFolder);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -12299,6 +14965,9 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           if (Version.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(Version);
+          }
+          if (DeployFolder.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(DeployFolder);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -12326,6 +14995,9 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           if (other.Version.Length != 0) {
             Version = other.Version;
+          }
+          if (other.DeployFolder.Length != 0) {
+            DeployFolder = other.DeployFolder;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -12366,6 +15038,10 @@ namespace Google.Cloud.CloudBuild.V1 {
                 Version = input.ReadString();
                 break;
               }
+              case 58: {
+                DeployFolder = input.ReadString();
+                break;
+              }
             }
           }
         #endif
@@ -12403,6 +15079,10 @@ namespace Google.Cloud.CloudBuild.V1 {
               }
               case 42: {
                 Version = input.ReadString();
+                break;
+              }
+              case 58: {
+                DeployFolder = input.ReadString();
                 break;
               }
             }
@@ -13322,6 +16002,530 @@ namespace Google.Cloud.CloudBuild.V1 {
 
       }
 
+      /// <summary>
+      /// OCI image to upload to Artifact Registry upon successful completion of all
+      /// build steps.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class Oci : pb::IMessage<Oci>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<Oci> _parser = new pb::MessageParser<Oci>(() => new Oci());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<Oci> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.CloudBuild.V1.Artifacts.Descriptor.NestedTypes[5]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Oci() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Oci(Oci other) : this() {
+          file_ = other.file_;
+          registryPath_ = other.registryPath_;
+          tags_ = other.tags_.Clone();
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Oci Clone() {
+          return new Oci(this);
+        }
+
+        /// <summary>Field number for the "file" field.</summary>
+        public const int FileFieldNumber = 1;
+        private string file_ = "";
+        /// <summary>
+        /// Required. Path on the local file system where to find the container to
+        /// upload. e.g. /workspace/my-image.tar
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string File {
+          get { return file_; }
+          set {
+            file_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "registry_path" field.</summary>
+        public const int RegistryPathFieldNumber = 2;
+        private string registryPath_ = "";
+        /// <summary>
+        /// Required. Registry path to upload the container to.
+        /// e.g. us-east1-docker.pkg.dev/my-project/my-repo/my-image
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string RegistryPath {
+          get { return registryPath_; }
+          set {
+            registryPath_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "tags" field.</summary>
+        public const int TagsFieldNumber = 3;
+        private static readonly pb::FieldCodec<string> _repeated_tags_codec
+            = pb::FieldCodec.ForString(26);
+        private readonly pbc::RepeatedField<string> tags_ = new pbc::RepeatedField<string>();
+        /// <summary>
+        /// Optional. Tags to apply to the uploaded image.
+        /// e.g. latest, 1.0.0
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public pbc::RepeatedField<string> Tags {
+          get { return tags_; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as Oci);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(Oci other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (File != other.File) return false;
+          if (RegistryPath != other.RegistryPath) return false;
+          if(!tags_.Equals(other.tags_)) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (File.Length != 0) hash ^= File.GetHashCode();
+          if (RegistryPath.Length != 0) hash ^= RegistryPath.GetHashCode();
+          hash ^= tags_.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (File.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(File);
+          }
+          if (RegistryPath.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(RegistryPath);
+          }
+          tags_.WriteTo(output, _repeated_tags_codec);
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (File.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(File);
+          }
+          if (RegistryPath.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(RegistryPath);
+          }
+          tags_.WriteTo(ref output, _repeated_tags_codec);
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (File.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(File);
+          }
+          if (RegistryPath.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(RegistryPath);
+          }
+          size += tags_.CalculateSize(_repeated_tags_codec);
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(Oci other) {
+          if (other == null) {
+            return;
+          }
+          if (other.File.Length != 0) {
+            File = other.File;
+          }
+          if (other.RegistryPath.Length != 0) {
+            RegistryPath = other.RegistryPath;
+          }
+          tags_.Add(other.tags_);
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                File = input.ReadString();
+                break;
+              }
+              case 18: {
+                RegistryPath = input.ReadString();
+                break;
+              }
+              case 26: {
+                tags_.AddEntriesFrom(input, _repeated_tags_codec);
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                File = input.ReadString();
+                break;
+              }
+              case 18: {
+                RegistryPath = input.ReadString();
+                break;
+              }
+              case 26: {
+                tags_.AddEntriesFrom(ref input, _repeated_tags_codec);
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      /// <summary>
+      /// Generic artifact to upload to Artifact Registry upon successful completion
+      /// of all build steps.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class GenericArtifact : pb::IMessage<GenericArtifact>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<GenericArtifact> _parser = new pb::MessageParser<GenericArtifact>(() => new GenericArtifact());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<GenericArtifact> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.CloudBuild.V1.Artifacts.Descriptor.NestedTypes[6]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifact() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifact(GenericArtifact other) : this() {
+          registryPath_ = other.registryPath_;
+          folder_ = other.folder_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public GenericArtifact Clone() {
+          return new GenericArtifact(this);
+        }
+
+        /// <summary>Field number for the "registry_path" field.</summary>
+        public const int RegistryPathFieldNumber = 1;
+        private string registryPath_ = "";
+        /// <summary>
+        /// Required. Registry path to upload the generic artifact to, in the form
+        /// projects/$PROJECT/locations/$LOCATION/repositories/$REPO/packages/$PACKAGE/versions/$VERSION
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string RegistryPath {
+          get { return registryPath_; }
+          set {
+            registryPath_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "folder" field.</summary>
+        public const int FolderFieldNumber = 2;
+        private string folder_ = "";
+        /// <summary>
+        /// Required. Path to the generic artifact in the build's workspace to be
+        /// uploaded to Artifact Registry.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Folder {
+          get { return folder_; }
+          set {
+            folder_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as GenericArtifact);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(GenericArtifact other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (RegistryPath != other.RegistryPath) return false;
+          if (Folder != other.Folder) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (RegistryPath.Length != 0) hash ^= RegistryPath.GetHashCode();
+          if (Folder.Length != 0) hash ^= Folder.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (RegistryPath.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(RegistryPath);
+          }
+          if (Folder.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Folder);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (RegistryPath.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(RegistryPath);
+          }
+          if (Folder.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Folder);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (RegistryPath.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(RegistryPath);
+          }
+          if (Folder.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Folder);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(GenericArtifact other) {
+          if (other == null) {
+            return;
+          }
+          if (other.RegistryPath.Length != 0) {
+            RegistryPath = other.RegistryPath;
+          }
+          if (other.Folder.Length != 0) {
+            Folder = other.Folder;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                RegistryPath = input.ReadString();
+                break;
+              }
+              case 18: {
+                Folder = input.ReadString();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                RegistryPath = input.ReadString();
+                break;
+              }
+              case 18: {
+                Folder = input.ReadString();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
     }
     #endregion
 
@@ -13345,7 +16549,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13607,7 +16811,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13821,7 +17025,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14275,7 +17479,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14468,7 +17672,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14721,6 +17925,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         /// Use a sha512 hash.
         /// </summary>
         [pbr::OriginalName("SHA512")] Sha512 = 4,
+        /// <summary>
+        /// Use a dirsum_sha256 hash.
+        /// </summary>
+        [pbr::OriginalName("DIRSUM_SHA256")] DirsumSha256 = 5,
       }
 
     }
@@ -14746,7 +17954,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14970,7 +18178,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15209,7 +18417,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15460,7 +18668,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15698,7 +18906,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15992,7 +19200,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16277,7 +19485,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16650,7 +19858,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16884,7 +20092,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17169,7 +20377,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17424,7 +20632,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17760,7 +20968,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17967,7 +21175,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18371,7 +21579,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18403,6 +21611,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       switch (other.EnterpriseConfigCase) {
         case EnterpriseConfigOneofCase.GithubEnterpriseConfig:
           GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+          break;
+        case EnterpriseConfigOneofCase.BitbucketServerConfig:
+          BitbucketServerConfig = other.BitbucketServerConfig;
           break;
       }
 
@@ -18524,6 +21735,37 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 5;
+    /// <summary>
+    /// The full resource name of the bitbucket server config.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfig {
+      get { return HasBitbucketServerConfig ? (string) enterpriseConfig_ : ""; }
+      set {
+        enterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        enterpriseConfigCase_ = EnterpriseConfigOneofCase.BitbucketServerConfig;
+      }
+    }
+    /// <summary>Gets whether the "bitbucket_server_config" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBitbucketServerConfig {
+      get { return enterpriseConfigCase_ == EnterpriseConfigOneofCase.BitbucketServerConfig; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "bitbucket_server_config" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBitbucketServerConfig() {
+      if (HasBitbucketServerConfig) {
+        ClearEnterpriseConfig();
+      }
+    }
+
     private object source_;
     /// <summary>Enum of possible cases for the "source" oneof.</summary>
     public enum SourceOneofCase {
@@ -18549,6 +21791,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     public enum EnterpriseConfigOneofCase {
       None = 0,
       GithubEnterpriseConfig = 4,
+      BitbucketServerConfig = 5,
     }
     private EnterpriseConfigOneofCase enterpriseConfigCase_ = EnterpriseConfigOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18584,6 +21827,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Ref != other.Ref) return false;
       if (RepoType != other.RepoType) return false;
       if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (BitbucketServerConfig != other.BitbucketServerConfig) return false;
       if (SourceCase != other.SourceCase) return false;
       if (EnterpriseConfigCase != other.EnterpriseConfigCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -18598,6 +21842,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Ref.Length != 0) hash ^= Ref.GetHashCode();
       if (RepoType != global::Google.Cloud.CloudBuild.V1.GitFileSource.Types.RepoType.Unknown) hash ^= RepoType.GetHashCode();
       if (HasGithubEnterpriseConfig) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (HasBitbucketServerConfig) hash ^= BitbucketServerConfig.GetHashCode();
       hash ^= (int) sourceCase_;
       hash ^= (int) enterpriseConfigCase_;
       if (_unknownFields != null) {
@@ -18634,6 +21879,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(34);
         output.WriteString(GithubEnterpriseConfig);
       }
+      if (HasBitbucketServerConfig) {
+        output.WriteRawTag(42);
+        output.WriteString(BitbucketServerConfig);
+      }
       if (HasRepository) {
         output.WriteRawTag(50);
         output.WriteString(Repository);
@@ -18664,6 +21913,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(34);
         output.WriteString(GithubEnterpriseConfig);
       }
+      if (HasBitbucketServerConfig) {
+        output.WriteRawTag(42);
+        output.WriteString(BitbucketServerConfig);
+      }
       if (HasRepository) {
         output.WriteRawTag(50);
         output.WriteString(Repository);
@@ -18692,6 +21945,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (HasGithubEnterpriseConfig) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (HasBitbucketServerConfig) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfig);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -18723,6 +21979,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       switch (other.EnterpriseConfigCase) {
         case EnterpriseConfigOneofCase.GithubEnterpriseConfig:
           GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+          break;
+        case EnterpriseConfigOneofCase.BitbucketServerConfig:
+          BitbucketServerConfig = other.BitbucketServerConfig;
           break;
       }
 
@@ -18759,6 +22018,10 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 34: {
             GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 42: {
+            BitbucketServerConfig = input.ReadString();
             break;
           }
           case 50: {
@@ -18800,6 +22063,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             GithubEnterpriseConfig = input.ReadString();
             break;
           }
+          case 42: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
           case 50: {
             Repository = input.ReadString();
             break;
@@ -18829,7 +22096,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[42]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18862,6 +22129,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       switch (other.EnterpriseConfigCase) {
         case EnterpriseConfigOneofCase.GithubEnterpriseConfig:
           GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+          break;
+        case EnterpriseConfigOneofCase.BitbucketServerConfig:
+          BitbucketServerConfig = other.BitbucketServerConfig;
           break;
       }
 
@@ -19006,6 +22276,37 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 6;
+    /// <summary>
+    /// The full resource name of the bitbucket server config.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfig {
+      get { return HasBitbucketServerConfig ? (string) enterpriseConfig_ : ""; }
+      set {
+        enterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        enterpriseConfigCase_ = EnterpriseConfigOneofCase.BitbucketServerConfig;
+      }
+    }
+    /// <summary>Gets whether the "bitbucket_server_config" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBitbucketServerConfig {
+      get { return enterpriseConfigCase_ == EnterpriseConfigOneofCase.BitbucketServerConfig; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "bitbucket_server_config" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBitbucketServerConfig() {
+      if (HasBitbucketServerConfig) {
+        ClearEnterpriseConfig();
+      }
+    }
+
     private object source_;
     /// <summary>Enum of possible cases for the "source" oneof.</summary>
     public enum SourceOneofCase {
@@ -19031,6 +22332,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     public enum EnterpriseConfigOneofCase {
       None = 0,
       GithubEnterpriseConfig = 5,
+      BitbucketServerConfig = 6,
     }
     private EnterpriseConfigOneofCase enterpriseConfigCase_ = EnterpriseConfigOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19067,6 +22369,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (RepoType != other.RepoType) return false;
       if (Revision != other.Revision) return false;
       if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (BitbucketServerConfig != other.BitbucketServerConfig) return false;
       if (SourceCase != other.SourceCase) return false;
       if (EnterpriseConfigCase != other.EnterpriseConfigCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -19082,6 +22385,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (RepoType != global::Google.Cloud.CloudBuild.V1.GitFileSource.Types.RepoType.Unknown) hash ^= RepoType.GetHashCode();
       if (Revision.Length != 0) hash ^= Revision.GetHashCode();
       if (HasGithubEnterpriseConfig) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (HasBitbucketServerConfig) hash ^= BitbucketServerConfig.GetHashCode();
       hash ^= (int) sourceCase_;
       hash ^= (int) enterpriseConfigCase_;
       if (_unknownFields != null) {
@@ -19122,6 +22426,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(42);
         output.WriteString(GithubEnterpriseConfig);
       }
+      if (HasBitbucketServerConfig) {
+        output.WriteRawTag(50);
+        output.WriteString(BitbucketServerConfig);
+      }
       if (HasRepository) {
         output.WriteRawTag(58);
         output.WriteString(Repository);
@@ -19156,6 +22464,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(42);
         output.WriteString(GithubEnterpriseConfig);
       }
+      if (HasBitbucketServerConfig) {
+        output.WriteRawTag(50);
+        output.WriteString(BitbucketServerConfig);
+      }
       if (HasRepository) {
         output.WriteRawTag(58);
         output.WriteString(Repository);
@@ -19187,6 +22499,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (HasGithubEnterpriseConfig) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (HasBitbucketServerConfig) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfig);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -19221,6 +22536,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       switch (other.EnterpriseConfigCase) {
         case EnterpriseConfigOneofCase.GithubEnterpriseConfig:
           GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+          break;
+        case EnterpriseConfigOneofCase.BitbucketServerConfig:
+          BitbucketServerConfig = other.BitbucketServerConfig;
           break;
       }
 
@@ -19261,6 +22579,10 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 42: {
             GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 50: {
+            BitbucketServerConfig = input.ReadString();
             break;
           }
           case 58: {
@@ -19306,6 +22628,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             GithubEnterpriseConfig = input.ReadString();
             break;
           }
+          case 50: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
           case 58: {
             Repository = input.ReadString();
             break;
@@ -19347,6 +22673,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         /// A GitLab-hosted repo.
         /// </summary>
         [pbr::OriginalName("GITLAB")] Gitlab = 4,
+        /// <summary>
+        /// A Bitbucket Cloud-hosted repo.
+        /// </summary>
+        [pbr::OriginalName("BITBUCKET_CLOUD")] BitbucketCloud = 5,
       }
 
     }
@@ -19373,7 +22703,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[43]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19402,16 +22732,20 @@ namespace Google.Cloud.CloudBuild.V1 {
       github_ = other.github_ != null ? other.github_.Clone() : null;
       pubsubConfig_ = other.pubsubConfig_ != null ? other.pubsubConfig_.Clone() : null;
       webhookConfig_ = other.webhookConfig_ != null ? other.webhookConfig_.Clone() : null;
+      bitbucketServerTriggerConfig_ = other.bitbucketServerTriggerConfig_ != null ? other.bitbucketServerTriggerConfig_.Clone() : null;
       createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
       disabled_ = other.disabled_;
       substitutions_ = other.substitutions_.Clone();
       ignoredFiles_ = other.ignoredFiles_.Clone();
       includedFiles_ = other.includedFiles_.Clone();
-      filter_ = other.filter_;
       sourceToBuild_ = other.sourceToBuild_ != null ? other.sourceToBuild_.Clone() : null;
       approvalConfig_ = other.approvalConfig_ != null ? other.approvalConfig_.Clone() : null;
+      filter_ = other.filter_;
       serviceAccount_ = other.serviceAccount_;
+      eventType_ = other.eventType_;
+      includeBuildLogs_ = other.includeBuildLogs_;
       repositoryEventConfig_ = other.repositoryEventConfig_ != null ? other.repositoryEventConfig_.Clone() : null;
+      developerConnectEventConfig_ = other.developerConnectEventConfig_ != null ? other.developerConnectEventConfig_.Clone() : null;
       switch (other.BuildTemplateCase) {
         case BuildTemplateOneofCase.Autodetect:
           Autodetect = other.Autodetect;
@@ -19585,6 +22919,22 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return webhookConfig_; }
       set {
         webhookConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_trigger_config" field.</summary>
+    public const int BitbucketServerTriggerConfigFieldNumber = 32;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig bitbucketServerTriggerConfig_;
+    /// <summary>
+    /// BitbucketServerTriggerConfig describes the configuration of a trigger that
+    /// creates a build whenever a Bitbucket Server event is received.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig BitbucketServerTriggerConfig {
+      get { return bitbucketServerTriggerConfig_; }
+      set {
+        bitbucketServerTriggerConfig_ = value;
       }
     }
 
@@ -19773,21 +23123,6 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return includedFiles_; }
     }
 
-    /// <summary>Field number for the "filter" field.</summary>
-    public const int FilterFieldNumber = 30;
-    private string filter_ = "";
-    /// <summary>
-    /// Optional. A Common Expression Language string.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public string Filter {
-      get { return filter_; }
-      set {
-        filter_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-
     /// <summary>Field number for the "source_to_build" field.</summary>
     public const int SourceToBuildFieldNumber = 26;
     private global::Google.Cloud.CloudBuild.V1.GitRepoSource sourceToBuild_;
@@ -19824,6 +23159,21 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "filter" field.</summary>
+    public const int FilterFieldNumber = 30;
+    private string filter_ = "";
+    /// <summary>
+    /// A Common Expression Language string.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Filter {
+      get { return filter_; }
+      set {
+        filter_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     /// <summary>Field number for the "service_account" field.</summary>
     public const int ServiceAccountFieldNumber = 33;
     private string serviceAccount_ = "";
@@ -19831,7 +23181,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     /// The service account used for all user-controlled operations including
     /// UpdateBuildTrigger, RunBuildTrigger, CreateBuild, and CancelBuild.
     /// If no service account is set and the legacy Cloud Build service account
-    /// (`[PROJECT_NUM]@cloudbuild.gserviceaccount.com`) is the default for the
+    /// ([PROJECT_NUM]@cloudbuild.gserviceaccount.com) is the default for the
     /// project then it will be used instead.
     /// Format: `projects/{PROJECT_ID}/serviceAccounts/{ACCOUNT_ID_OR_EMAIL}`
     /// </summary>
@@ -19841,6 +23191,41 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return serviceAccount_; }
       set {
         serviceAccount_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "event_type" field.</summary>
+    public const int EventTypeFieldNumber = 37;
+    private global::Google.Cloud.CloudBuild.V1.EventType eventType_ = global::Google.Cloud.CloudBuild.V1.EventType.Unspecified;
+    /// <summary>
+    /// EventType allows the user to explicitly set the type of event
+    /// to which this BuildTrigger should respond. This field will be validated
+    /// against the rest of the configuration if it is set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.EventType EventType {
+      get { return eventType_; }
+      set {
+        eventType_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "include_build_logs" field.</summary>
+    public const int IncludeBuildLogsFieldNumber = 38;
+    private global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs includeBuildLogs_ = global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified;
+    /// <summary>
+    /// If set to INCLUDE_BUILD_LOGS_WITH_STATUS, log url will be shown on GitHub
+    /// page when build status is final. Setting this field to
+    /// INCLUDE_BUILD_LOGS_WITH_STATUS for non GitHub triggers results in
+    /// INVALID_ARGUMENT error.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs IncludeBuildLogs {
+      get { return includeBuildLogs_; }
+      set {
+        includeBuildLogs_ = value;
       }
     }
 
@@ -19857,6 +23242,22 @@ namespace Google.Cloud.CloudBuild.V1 {
       get { return repositoryEventConfig_; }
       set {
         repositoryEventConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "developer_connect_event_config" field.</summary>
+    public const int DeveloperConnectEventConfigFieldNumber = 40;
+    private global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig developerConnectEventConfig_;
+    /// <summary>
+    /// Optional. The configuration of a trigger that creates a build whenever an
+    /// event from the DeveloperConnect API is received.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig DeveloperConnectEventConfig {
+      get { return developerConnectEventConfig_; }
+      set {
+        developerConnectEventConfig_ = value;
       }
     }
 
@@ -19907,6 +23308,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (!object.Equals(Github, other.Github)) return false;
       if (!object.Equals(PubsubConfig, other.PubsubConfig)) return false;
       if (!object.Equals(WebhookConfig, other.WebhookConfig)) return false;
+      if (!object.Equals(BitbucketServerTriggerConfig, other.BitbucketServerTriggerConfig)) return false;
       if (Autodetect != other.Autodetect) return false;
       if (!object.Equals(Build, other.Build)) return false;
       if (Filename != other.Filename) return false;
@@ -19916,11 +23318,14 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (!Substitutions.Equals(other.Substitutions)) return false;
       if(!ignoredFiles_.Equals(other.ignoredFiles_)) return false;
       if(!includedFiles_.Equals(other.includedFiles_)) return false;
-      if (Filter != other.Filter) return false;
       if (!object.Equals(SourceToBuild, other.SourceToBuild)) return false;
       if (!object.Equals(ApprovalConfig, other.ApprovalConfig)) return false;
+      if (Filter != other.Filter) return false;
       if (ServiceAccount != other.ServiceAccount) return false;
+      if (EventType != other.EventType) return false;
+      if (IncludeBuildLogs != other.IncludeBuildLogs) return false;
       if (!object.Equals(RepositoryEventConfig, other.RepositoryEventConfig)) return false;
+      if (!object.Equals(DeveloperConnectEventConfig, other.DeveloperConnectEventConfig)) return false;
       if (BuildTemplateCase != other.BuildTemplateCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -19938,6 +23343,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (github_ != null) hash ^= Github.GetHashCode();
       if (pubsubConfig_ != null) hash ^= PubsubConfig.GetHashCode();
       if (webhookConfig_ != null) hash ^= WebhookConfig.GetHashCode();
+      if (bitbucketServerTriggerConfig_ != null) hash ^= BitbucketServerTriggerConfig.GetHashCode();
       if (HasAutodetect) hash ^= Autodetect.GetHashCode();
       if (buildTemplateCase_ == BuildTemplateOneofCase.Build) hash ^= Build.GetHashCode();
       if (HasFilename) hash ^= Filename.GetHashCode();
@@ -19947,11 +23353,14 @@ namespace Google.Cloud.CloudBuild.V1 {
       hash ^= Substitutions.GetHashCode();
       hash ^= ignoredFiles_.GetHashCode();
       hash ^= includedFiles_.GetHashCode();
-      if (Filter.Length != 0) hash ^= Filter.GetHashCode();
       if (sourceToBuild_ != null) hash ^= SourceToBuild.GetHashCode();
       if (approvalConfig_ != null) hash ^= ApprovalConfig.GetHashCode();
+      if (Filter.Length != 0) hash ^= Filter.GetHashCode();
       if (ServiceAccount.Length != 0) hash ^= ServiceAccount.GetHashCode();
+      if (EventType != global::Google.Cloud.CloudBuild.V1.EventType.Unspecified) hash ^= EventType.GetHashCode();
+      if (IncludeBuildLogs != global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified) hash ^= IncludeBuildLogs.GetHashCode();
       if (repositoryEventConfig_ != null) hash ^= RepositoryEventConfig.GetHashCode();
+      if (developerConnectEventConfig_ != null) hash ^= DeveloperConnectEventConfig.GetHashCode();
       hash ^= (int) buildTemplateCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -20039,6 +23448,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(250, 1);
         output.WriteMessage(WebhookConfig);
       }
+      if (bitbucketServerTriggerConfig_ != null) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(BitbucketServerTriggerConfig);
+      }
       if (ServiceAccount.Length != 0) {
         output.WriteRawTag(138, 2);
         output.WriteString(ServiceAccount);
@@ -20047,9 +23460,21 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(146, 2);
         output.WriteString(ResourceName);
       }
+      if (EventType != global::Google.Cloud.CloudBuild.V1.EventType.Unspecified) {
+        output.WriteRawTag(168, 2);
+        output.WriteEnum((int) EventType);
+      }
+      if (IncludeBuildLogs != global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified) {
+        output.WriteRawTag(176, 2);
+        output.WriteEnum((int) IncludeBuildLogs);
+      }
       if (repositoryEventConfig_ != null) {
         output.WriteRawTag(186, 2);
         output.WriteMessage(RepositoryEventConfig);
+      }
+      if (developerConnectEventConfig_ != null) {
+        output.WriteRawTag(194, 2);
+        output.WriteMessage(DeveloperConnectEventConfig);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -20129,6 +23554,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(250, 1);
         output.WriteMessage(WebhookConfig);
       }
+      if (bitbucketServerTriggerConfig_ != null) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(BitbucketServerTriggerConfig);
+      }
       if (ServiceAccount.Length != 0) {
         output.WriteRawTag(138, 2);
         output.WriteString(ServiceAccount);
@@ -20137,9 +23566,21 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(146, 2);
         output.WriteString(ResourceName);
       }
+      if (EventType != global::Google.Cloud.CloudBuild.V1.EventType.Unspecified) {
+        output.WriteRawTag(168, 2);
+        output.WriteEnum((int) EventType);
+      }
+      if (IncludeBuildLogs != global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified) {
+        output.WriteRawTag(176, 2);
+        output.WriteEnum((int) IncludeBuildLogs);
+      }
       if (repositoryEventConfig_ != null) {
         output.WriteRawTag(186, 2);
         output.WriteMessage(RepositoryEventConfig);
+      }
+      if (developerConnectEventConfig_ != null) {
+        output.WriteRawTag(194, 2);
+        output.WriteMessage(DeveloperConnectEventConfig);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -20176,6 +23617,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (webhookConfig_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(WebhookConfig);
       }
+      if (bitbucketServerTriggerConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(BitbucketServerTriggerConfig);
+      }
       if (HasAutodetect) {
         size += 2 + 1;
       }
@@ -20197,20 +23641,29 @@ namespace Google.Cloud.CloudBuild.V1 {
       size += substitutions_.CalculateSize(_map_substitutions_codec);
       size += ignoredFiles_.CalculateSize(_repeated_ignoredFiles_codec);
       size += includedFiles_.CalculateSize(_repeated_includedFiles_codec);
-      if (Filter.Length != 0) {
-        size += 2 + pb::CodedOutputStream.ComputeStringSize(Filter);
-      }
       if (sourceToBuild_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(SourceToBuild);
       }
       if (approvalConfig_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(ApprovalConfig);
       }
+      if (Filter.Length != 0) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(Filter);
+      }
       if (ServiceAccount.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(ServiceAccount);
       }
+      if (EventType != global::Google.Cloud.CloudBuild.V1.EventType.Unspecified) {
+        size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) EventType);
+      }
+      if (IncludeBuildLogs != global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified) {
+        size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) IncludeBuildLogs);
+      }
       if (repositoryEventConfig_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(RepositoryEventConfig);
+      }
+      if (developerConnectEventConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(DeveloperConnectEventConfig);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -20261,6 +23714,12 @@ namespace Google.Cloud.CloudBuild.V1 {
         }
         WebhookConfig.MergeFrom(other.WebhookConfig);
       }
+      if (other.bitbucketServerTriggerConfig_ != null) {
+        if (bitbucketServerTriggerConfig_ == null) {
+          BitbucketServerTriggerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig();
+        }
+        BitbucketServerTriggerConfig.MergeFrom(other.BitbucketServerTriggerConfig);
+      }
       if (other.createTime_ != null) {
         if (createTime_ == null) {
           CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
@@ -20273,9 +23732,6 @@ namespace Google.Cloud.CloudBuild.V1 {
       substitutions_.MergeFrom(other.substitutions_);
       ignoredFiles_.Add(other.ignoredFiles_);
       includedFiles_.Add(other.includedFiles_);
-      if (other.Filter.Length != 0) {
-        Filter = other.Filter;
-      }
       if (other.sourceToBuild_ != null) {
         if (sourceToBuild_ == null) {
           SourceToBuild = new global::Google.Cloud.CloudBuild.V1.GitRepoSource();
@@ -20288,14 +23744,29 @@ namespace Google.Cloud.CloudBuild.V1 {
         }
         ApprovalConfig.MergeFrom(other.ApprovalConfig);
       }
+      if (other.Filter.Length != 0) {
+        Filter = other.Filter;
+      }
       if (other.ServiceAccount.Length != 0) {
         ServiceAccount = other.ServiceAccount;
+      }
+      if (other.EventType != global::Google.Cloud.CloudBuild.V1.EventType.Unspecified) {
+        EventType = other.EventType;
+      }
+      if (other.IncludeBuildLogs != global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs.Unspecified) {
+        IncludeBuildLogs = other.IncludeBuildLogs;
       }
       if (other.repositoryEventConfig_ != null) {
         if (repositoryEventConfig_ == null) {
           RepositoryEventConfig = new global::Google.Cloud.CloudBuild.V1.RepositoryEventConfig();
         }
         RepositoryEventConfig.MergeFrom(other.RepositoryEventConfig);
+      }
+      if (other.developerConnectEventConfig_ != null) {
+        if (developerConnectEventConfig_ == null) {
+          DeveloperConnectEventConfig = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig();
+        }
+        DeveloperConnectEventConfig.MergeFrom(other.DeveloperConnectEventConfig);
       }
       switch (other.BuildTemplateCase) {
         case BuildTemplateOneofCase.Autodetect:
@@ -20448,6 +23919,13 @@ namespace Google.Cloud.CloudBuild.V1 {
             input.ReadMessage(WebhookConfig);
             break;
           }
+          case 258: {
+            if (bitbucketServerTriggerConfig_ == null) {
+              BitbucketServerTriggerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig();
+            }
+            input.ReadMessage(BitbucketServerTriggerConfig);
+            break;
+          }
           case 266: {
             ServiceAccount = input.ReadString();
             break;
@@ -20456,11 +23934,26 @@ namespace Google.Cloud.CloudBuild.V1 {
             ResourceName = input.ReadString();
             break;
           }
+          case 296: {
+            EventType = (global::Google.Cloud.CloudBuild.V1.EventType) input.ReadEnum();
+            break;
+          }
+          case 304: {
+            IncludeBuildLogs = (global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs) input.ReadEnum();
+            break;
+          }
           case 314: {
             if (repositoryEventConfig_ == null) {
               RepositoryEventConfig = new global::Google.Cloud.CloudBuild.V1.RepositoryEventConfig();
             }
             input.ReadMessage(RepositoryEventConfig);
+            break;
+          }
+          case 322: {
+            if (developerConnectEventConfig_ == null) {
+              DeveloperConnectEventConfig = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig();
+            }
+            input.ReadMessage(DeveloperConnectEventConfig);
             break;
           }
         }
@@ -20593,12 +24086,27 @@ namespace Google.Cloud.CloudBuild.V1 {
             input.ReadMessage(WebhookConfig);
             break;
           }
+          case 258: {
+            if (bitbucketServerTriggerConfig_ == null) {
+              BitbucketServerTriggerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerTriggerConfig();
+            }
+            input.ReadMessage(BitbucketServerTriggerConfig);
+            break;
+          }
           case 266: {
             ServiceAccount = input.ReadString();
             break;
           }
           case 274: {
             ResourceName = input.ReadString();
+            break;
+          }
+          case 296: {
+            EventType = (global::Google.Cloud.CloudBuild.V1.EventType) input.ReadEnum();
+            break;
+          }
+          case 304: {
+            IncludeBuildLogs = (global::Google.Cloud.CloudBuild.V1.BuildTrigger.Types.IncludeBuildLogs) input.ReadEnum();
             break;
           }
           case 314: {
@@ -20608,10 +24116,39 @@ namespace Google.Cloud.CloudBuild.V1 {
             input.ReadMessage(RepositoryEventConfig);
             break;
           }
+          case 322: {
+            if (developerConnectEventConfig_ == null) {
+              DeveloperConnectEventConfig = new global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig();
+            }
+            input.ReadMessage(DeveloperConnectEventConfig);
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the BuildTrigger message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The options of enabling showing build logs on GitHub.
+      /// </summary>
+      public enum IncludeBuildLogs {
+        /// <summary>
+        /// Build logs will not be shown on GitHub.
+        /// </summary>
+        [pbr::OriginalName("INCLUDE_BUILD_LOGS_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Build logs will be shown on GitHub.
+        /// </summary>
+        [pbr::OriginalName("INCLUDE_BUILD_LOGS_WITH_STATUS")] WithStatus = 1,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -20634,7 +24171,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[44]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21022,6 +24559,441 @@ namespace Google.Cloud.CloudBuild.V1 {
         /// The SCM repo is GITLAB Enterprise.
         /// </summary>
         [pbr::OriginalName("GITLAB_ENTERPRISE")] GitlabEnterprise = 3,
+        /// <summary>
+        /// The SCM repo is BITBUCKET Data Center.
+        /// </summary>
+        [pbr::OriginalName("BITBUCKET_DATA_CENTER")] BitbucketDataCenter = 4,
+        /// <summary>
+        /// The SCM repo is BITBUCKET Cloud.
+        /// </summary>
+        [pbr::OriginalName("BITBUCKET_CLOUD")] BitbucketCloud = 5,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// The configuration of a trigger that creates a build whenever an event from
+  /// the DeveloperConnect API is received.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeveloperConnectEventConfig : pb::IMessage<DeveloperConnectEventConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeveloperConnectEventConfig> _parser = new pb::MessageParser<DeveloperConnectEventConfig>(() => new DeveloperConnectEventConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeveloperConnectEventConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[50]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectEventConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectEventConfig(DeveloperConnectEventConfig other) : this() {
+      gitRepositoryLink_ = other.gitRepositoryLink_;
+      gitRepositoryLinkType_ = other.gitRepositoryLinkType_;
+      switch (other.FilterCase) {
+        case FilterOneofCase.PullRequest:
+          PullRequest = other.PullRequest.Clone();
+          break;
+        case FilterOneofCase.Push:
+          Push = other.Push.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeveloperConnectEventConfig Clone() {
+      return new DeveloperConnectEventConfig(this);
+    }
+
+    /// <summary>Field number for the "git_repository_link" field.</summary>
+    public const int GitRepositoryLinkFieldNumber = 1;
+    private string gitRepositoryLink_ = "";
+    /// <summary>
+    /// Required. The Developer Connect Git repository link, formatted as
+    /// `projects/*/locations/*/connections/*/gitRepositoryLink/*`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GitRepositoryLink {
+      get { return gitRepositoryLink_; }
+      set {
+        gitRepositoryLink_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "git_repository_link_type" field.</summary>
+    public const int GitRepositoryLinkTypeFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType gitRepositoryLinkType_ = global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified;
+    /// <summary>
+    /// Output only. The type of DeveloperConnect GitRepositoryLink.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType GitRepositoryLinkType {
+      get { return gitRepositoryLinkType_; }
+      set {
+        gitRepositoryLinkType_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "pull_request" field.</summary>
+    public const int PullRequestFieldNumber = 3;
+    /// <summary>
+    /// Filter to match changes in pull requests.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.PullRequestFilter PullRequest {
+      get { return filterCase_ == FilterOneofCase.PullRequest ? (global::Google.Cloud.CloudBuild.V1.PullRequestFilter) filter_ : null; }
+      set {
+        filter_ = value;
+        filterCase_ = value == null ? FilterOneofCase.None : FilterOneofCase.PullRequest;
+      }
+    }
+
+    /// <summary>Field number for the "push" field.</summary>
+    public const int PushFieldNumber = 4;
+    /// <summary>
+    /// Filter to match changes in refs like branches and tags.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.PushFilter Push {
+      get { return filterCase_ == FilterOneofCase.Push ? (global::Google.Cloud.CloudBuild.V1.PushFilter) filter_ : null; }
+      set {
+        filter_ = value;
+        filterCase_ = value == null ? FilterOneofCase.None : FilterOneofCase.Push;
+      }
+    }
+
+    private object filter_;
+    /// <summary>Enum of possible cases for the "filter" oneof.</summary>
+    public enum FilterOneofCase {
+      None = 0,
+      PullRequest = 3,
+      Push = 4,
+    }
+    private FilterOneofCase filterCase_ = FilterOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterOneofCase FilterCase {
+      get { return filterCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearFilter() {
+      filterCase_ = FilterOneofCase.None;
+      filter_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeveloperConnectEventConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeveloperConnectEventConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GitRepositoryLink != other.GitRepositoryLink) return false;
+      if (GitRepositoryLinkType != other.GitRepositoryLinkType) return false;
+      if (!object.Equals(PullRequest, other.PullRequest)) return false;
+      if (!object.Equals(Push, other.Push)) return false;
+      if (FilterCase != other.FilterCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GitRepositoryLink.Length != 0) hash ^= GitRepositoryLink.GetHashCode();
+      if (GitRepositoryLinkType != global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified) hash ^= GitRepositoryLinkType.GetHashCode();
+      if (filterCase_ == FilterOneofCase.PullRequest) hash ^= PullRequest.GetHashCode();
+      if (filterCase_ == FilterOneofCase.Push) hash ^= Push.GetHashCode();
+      hash ^= (int) filterCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GitRepositoryLink.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GitRepositoryLink);
+      }
+      if (GitRepositoryLinkType != global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) GitRepositoryLinkType);
+      }
+      if (filterCase_ == FilterOneofCase.PullRequest) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PullRequest);
+      }
+      if (filterCase_ == FilterOneofCase.Push) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Push);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GitRepositoryLink.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GitRepositoryLink);
+      }
+      if (GitRepositoryLinkType != global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) GitRepositoryLinkType);
+      }
+      if (filterCase_ == FilterOneofCase.PullRequest) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PullRequest);
+      }
+      if (filterCase_ == FilterOneofCase.Push) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Push);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GitRepositoryLink.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GitRepositoryLink);
+      }
+      if (GitRepositoryLinkType != global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) GitRepositoryLinkType);
+      }
+      if (filterCase_ == FilterOneofCase.PullRequest) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PullRequest);
+      }
+      if (filterCase_ == FilterOneofCase.Push) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Push);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeveloperConnectEventConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GitRepositoryLink.Length != 0) {
+        GitRepositoryLink = other.GitRepositoryLink;
+      }
+      if (other.GitRepositoryLinkType != global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType.Unspecified) {
+        GitRepositoryLinkType = other.GitRepositoryLinkType;
+      }
+      switch (other.FilterCase) {
+        case FilterOneofCase.PullRequest:
+          if (PullRequest == null) {
+            PullRequest = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+          }
+          PullRequest.MergeFrom(other.PullRequest);
+          break;
+        case FilterOneofCase.Push:
+          if (Push == null) {
+            Push = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+          }
+          Push.MergeFrom(other.Push);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GitRepositoryLink = input.ReadString();
+            break;
+          }
+          case 16: {
+            GitRepositoryLinkType = (global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.PullRequestFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+            if (filterCase_ == FilterOneofCase.PullRequest) {
+              subBuilder.MergeFrom(PullRequest);
+            }
+            input.ReadMessage(subBuilder);
+            PullRequest = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Google.Cloud.CloudBuild.V1.PushFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+            if (filterCase_ == FilterOneofCase.Push) {
+              subBuilder.MergeFrom(Push);
+            }
+            input.ReadMessage(subBuilder);
+            Push = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GitRepositoryLink = input.ReadString();
+            break;
+          }
+          case 16: {
+            GitRepositoryLinkType = (global::Google.Cloud.CloudBuild.V1.DeveloperConnectEventConfig.Types.GitRepositoryLinkType) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.PullRequestFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+            if (filterCase_ == FilterOneofCase.PullRequest) {
+              subBuilder.MergeFrom(PullRequest);
+            }
+            input.ReadMessage(subBuilder);
+            PullRequest = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Google.Cloud.CloudBuild.V1.PushFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+            if (filterCase_ == FilterOneofCase.Push) {
+              subBuilder.MergeFrom(Push);
+            }
+            input.ReadMessage(subBuilder);
+            Push = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the DeveloperConnectEventConfig message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// All possible SCM repo types from DeveloperConnect
+      /// </summary>
+      public enum GitRepositoryLinkType {
+        /// <summary>
+        /// If unspecified, GitRepositoryLinkType defaults to GITHUB.
+        /// </summary>
+        [pbr::OriginalName("GIT_REPOSITORY_LINK_TYPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The SCM repo is GITHUB.
+        /// </summary>
+        [pbr::OriginalName("GITHUB")] Github = 1,
+        /// <summary>
+        /// The SCM repo is GITHUB_ENTERPRISE.
+        /// </summary>
+        [pbr::OriginalName("GITHUB_ENTERPRISE")] GithubEnterprise = 2,
+        /// <summary>
+        /// The SCM repo is GITLAB.
+        /// </summary>
+        [pbr::OriginalName("GITLAB")] Gitlab = 3,
+        /// <summary>
+        /// The SCM repo is GITLAB_ENTERPRISE.
+        /// </summary>
+        [pbr::OriginalName("GITLAB_ENTERPRISE")] GitlabEnterprise = 4,
+        /// <summary>
+        /// The SCM repo is BITBUCKET_DATA_CENTER.
+        /// </summary>
+        [pbr::OriginalName("BITBUCKET_DATA_CENTER")] BitbucketDataCenter = 5,
+        /// <summary>
+        /// The SCM repo is BITBUCKET_CLOUD.
+        /// </summary>
+        [pbr::OriginalName("BITBUCKET_CLOUD")] BitbucketCloud = 6,
       }
 
     }
@@ -21048,7 +25020,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[45]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21071,6 +25043,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       installationId_ = other.installationId_;
       owner_ = other.owner_;
       name_ = other.name_;
+      enterpriseConfigResourceName_ = other.enterpriseConfigResourceName_;
       switch (other.EventCase) {
         case EventOneofCase.PullRequest:
           PullRequest = other.PullRequest.Clone();
@@ -21168,6 +25141,24 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "enterprise_config_resource_name" field.</summary>
+    public const int EnterpriseConfigResourceNameFieldNumber = 10;
+    private string enterpriseConfigResourceName_ = "";
+    /// <summary>
+    /// The resource name of the github enterprise config that should be
+    /// applied to this installation.
+    /// For example:
+    /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string EnterpriseConfigResourceName {
+      get { return enterpriseConfigResourceName_; }
+      set {
+        enterpriseConfigResourceName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     private object event_;
     /// <summary>Enum of possible cases for the "event" oneof.</summary>
     public enum EventOneofCase {
@@ -21209,6 +25200,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Name != other.Name) return false;
       if (!object.Equals(PullRequest, other.PullRequest)) return false;
       if (!object.Equals(Push, other.Push)) return false;
+      if (EnterpriseConfigResourceName != other.EnterpriseConfigResourceName) return false;
       if (EventCase != other.EventCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -21222,6 +25214,7 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (Name.Length != 0) hash ^= Name.GetHashCode();
       if (eventCase_ == EventOneofCase.PullRequest) hash ^= PullRequest.GetHashCode();
       if (eventCase_ == EventOneofCase.Push) hash ^= Push.GetHashCode();
+      if (EnterpriseConfigResourceName.Length != 0) hash ^= EnterpriseConfigResourceName.GetHashCode();
       hash ^= (int) eventCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -21261,6 +25254,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(58);
         output.WriteString(Name);
       }
+      if (EnterpriseConfigResourceName.Length != 0) {
+        output.WriteRawTag(82);
+        output.WriteString(EnterpriseConfigResourceName);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -21291,6 +25288,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(58);
         output.WriteString(Name);
       }
+      if (EnterpriseConfigResourceName.Length != 0) {
+        output.WriteRawTag(82);
+        output.WriteString(EnterpriseConfigResourceName);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -21316,6 +25317,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (eventCase_ == EventOneofCase.Push) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Push);
       }
+      if (EnterpriseConfigResourceName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(EnterpriseConfigResourceName);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -21336,6 +25340,9 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
+      }
+      if (other.EnterpriseConfigResourceName.Length != 0) {
+        EnterpriseConfigResourceName = other.EnterpriseConfigResourceName;
       }
       switch (other.EventCase) {
         case EventOneofCase.PullRequest:
@@ -21401,6 +25408,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             Name = input.ReadString();
             break;
           }
+          case 82: {
+            EnterpriseConfigResourceName = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -21450,6 +25461,10 @@ namespace Google.Cloud.CloudBuild.V1 {
             Name = input.ReadString();
             break;
           }
+          case 82: {
+            EnterpriseConfigResourceName = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -21476,7 +25491,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[46]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21839,7 +25854,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[47]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[53]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22138,6 +26153,486 @@ namespace Google.Cloud.CloudBuild.V1 {
   }
 
   /// <summary>
+  /// BitbucketServerTriggerConfig describes the configuration of a trigger that
+  /// creates a build whenever a Bitbucket Server event is received.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerTriggerConfig : pb::IMessage<BitbucketServerTriggerConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerTriggerConfig> _parser = new pb::MessageParser<BitbucketServerTriggerConfig>(() => new BitbucketServerTriggerConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerTriggerConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[54]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerTriggerConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerTriggerConfig(BitbucketServerTriggerConfig other) : this() {
+      repoSlug_ = other.repoSlug_;
+      projectKey_ = other.projectKey_;
+      bitbucketServerConfigResource_ = other.bitbucketServerConfigResource_;
+      bitbucketServerConfig_ = other.bitbucketServerConfig_ != null ? other.bitbucketServerConfig_.Clone() : null;
+      switch (other.EventCase) {
+        case EventOneofCase.PullRequest:
+          PullRequest = other.PullRequest.Clone();
+          break;
+        case EventOneofCase.Push:
+          Push = other.Push.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerTriggerConfig Clone() {
+      return new BitbucketServerTriggerConfig(this);
+    }
+
+    /// <summary>Field number for the "repo_slug" field.</summary>
+    public const int RepoSlugFieldNumber = 1;
+    private string repoSlug_ = "";
+    /// <summary>
+    /// Required. Slug of the repository.
+    /// A repository slug is a URL-friendly version of a repository name,
+    /// automatically generated by Bitbucket for use in the URL. For example, if
+    /// the repository name is 'test repo', in the URL it would become 'test-repo'
+    /// as in https://mybitbucket.server/projects/TEST/repos/test-repo.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RepoSlug {
+      get { return repoSlug_; }
+      set {
+        repoSlug_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "project_key" field.</summary>
+    public const int ProjectKeyFieldNumber = 2;
+    private string projectKey_ = "";
+    /// <summary>
+    /// Required. Key of the project that the repo is in. For example: The key for
+    /// https://mybitbucket.server/projects/TEST/repos/test-repo is "TEST".
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectKey {
+      get { return projectKey_; }
+      set {
+        projectKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "pull_request" field.</summary>
+    public const int PullRequestFieldNumber = 3;
+    /// <summary>
+    /// Filter to match changes in pull requests.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.PullRequestFilter PullRequest {
+      get { return eventCase_ == EventOneofCase.PullRequest ? (global::Google.Cloud.CloudBuild.V1.PullRequestFilter) event_ : null; }
+      set {
+        event_ = value;
+        eventCase_ = value == null ? EventOneofCase.None : EventOneofCase.PullRequest;
+      }
+    }
+
+    /// <summary>Field number for the "push" field.</summary>
+    public const int PushFieldNumber = 4;
+    /// <summary>
+    /// Filter to match changes in refs like branches, tags.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.PushFilter Push {
+      get { return eventCase_ == EventOneofCase.Push ? (global::Google.Cloud.CloudBuild.V1.PushFilter) event_ : null; }
+      set {
+        event_ = value;
+        eventCase_ = value == null ? EventOneofCase.None : EventOneofCase.Push;
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config_resource" field.</summary>
+    public const int BitbucketServerConfigResourceFieldNumber = 5;
+    private string bitbucketServerConfigResource_ = "";
+    /// <summary>
+    /// Required. The Bitbucket server config resource that this trigger config
+    /// maps to.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfigResource {
+      get { return bitbucketServerConfigResource_; }
+      set {
+        bitbucketServerConfigResource_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 6;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig bitbucketServerConfig_;
+    /// <summary>
+    /// Output only. The BitbucketServerConfig specified in the
+    /// bitbucket_server_config_resource field.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = value;
+      }
+    }
+
+    private object event_;
+    /// <summary>Enum of possible cases for the "event" oneof.</summary>
+    public enum EventOneofCase {
+      None = 0,
+      PullRequest = 3,
+      Push = 4,
+    }
+    private EventOneofCase eventCase_ = EventOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public EventOneofCase EventCase {
+      get { return eventCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEvent() {
+      eventCase_ = EventOneofCase.None;
+      event_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerTriggerConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerTriggerConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RepoSlug != other.RepoSlug) return false;
+      if (ProjectKey != other.ProjectKey) return false;
+      if (!object.Equals(PullRequest, other.PullRequest)) return false;
+      if (!object.Equals(Push, other.Push)) return false;
+      if (BitbucketServerConfigResource != other.BitbucketServerConfigResource) return false;
+      if (!object.Equals(BitbucketServerConfig, other.BitbucketServerConfig)) return false;
+      if (EventCase != other.EventCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RepoSlug.Length != 0) hash ^= RepoSlug.GetHashCode();
+      if (ProjectKey.Length != 0) hash ^= ProjectKey.GetHashCode();
+      if (eventCase_ == EventOneofCase.PullRequest) hash ^= PullRequest.GetHashCode();
+      if (eventCase_ == EventOneofCase.Push) hash ^= Push.GetHashCode();
+      if (BitbucketServerConfigResource.Length != 0) hash ^= BitbucketServerConfigResource.GetHashCode();
+      if (bitbucketServerConfig_ != null) hash ^= BitbucketServerConfig.GetHashCode();
+      hash ^= (int) eventCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RepoSlug.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RepoSlug);
+      }
+      if (ProjectKey.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ProjectKey);
+      }
+      if (eventCase_ == EventOneofCase.PullRequest) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PullRequest);
+      }
+      if (eventCase_ == EventOneofCase.Push) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Push);
+      }
+      if (BitbucketServerConfigResource.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(BitbucketServerConfigResource);
+      }
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RepoSlug.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RepoSlug);
+      }
+      if (ProjectKey.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ProjectKey);
+      }
+      if (eventCase_ == EventOneofCase.PullRequest) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PullRequest);
+      }
+      if (eventCase_ == EventOneofCase.Push) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Push);
+      }
+      if (BitbucketServerConfigResource.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(BitbucketServerConfigResource);
+      }
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RepoSlug.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RepoSlug);
+      }
+      if (ProjectKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectKey);
+      }
+      if (eventCase_ == EventOneofCase.PullRequest) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PullRequest);
+      }
+      if (eventCase_ == EventOneofCase.Push) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Push);
+      }
+      if (BitbucketServerConfigResource.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfigResource);
+      }
+      if (bitbucketServerConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BitbucketServerConfig);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerTriggerConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RepoSlug.Length != 0) {
+        RepoSlug = other.RepoSlug;
+      }
+      if (other.ProjectKey.Length != 0) {
+        ProjectKey = other.ProjectKey;
+      }
+      if (other.BitbucketServerConfigResource.Length != 0) {
+        BitbucketServerConfigResource = other.BitbucketServerConfigResource;
+      }
+      if (other.bitbucketServerConfig_ != null) {
+        if (bitbucketServerConfig_ == null) {
+          BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+        }
+        BitbucketServerConfig.MergeFrom(other.BitbucketServerConfig);
+      }
+      switch (other.EventCase) {
+        case EventOneofCase.PullRequest:
+          if (PullRequest == null) {
+            PullRequest = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+          }
+          PullRequest.MergeFrom(other.PullRequest);
+          break;
+        case EventOneofCase.Push:
+          if (Push == null) {
+            Push = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+          }
+          Push.MergeFrom(other.Push);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            RepoSlug = input.ReadString();
+            break;
+          }
+          case 18: {
+            ProjectKey = input.ReadString();
+            break;
+          }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.PullRequestFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+            if (eventCase_ == EventOneofCase.PullRequest) {
+              subBuilder.MergeFrom(PullRequest);
+            }
+            input.ReadMessage(subBuilder);
+            PullRequest = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Google.Cloud.CloudBuild.V1.PushFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+            if (eventCase_ == EventOneofCase.Push) {
+              subBuilder.MergeFrom(Push);
+            }
+            input.ReadMessage(subBuilder);
+            Push = subBuilder;
+            break;
+          }
+          case 42: {
+            BitbucketServerConfigResource = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            RepoSlug = input.ReadString();
+            break;
+          }
+          case 18: {
+            ProjectKey = input.ReadString();
+            break;
+          }
+          case 26: {
+            global::Google.Cloud.CloudBuild.V1.PullRequestFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PullRequestFilter();
+            if (eventCase_ == EventOneofCase.PullRequest) {
+              subBuilder.MergeFrom(PullRequest);
+            }
+            input.ReadMessage(subBuilder);
+            PullRequest = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Google.Cloud.CloudBuild.V1.PushFilter subBuilder = new global::Google.Cloud.CloudBuild.V1.PushFilter();
+            if (eventCase_ == EventOneofCase.Push) {
+              subBuilder.MergeFrom(Push);
+            }
+            input.ReadMessage(subBuilder);
+            Push = subBuilder;
+            break;
+          }
+          case 42: {
+            BitbucketServerConfigResource = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// PullRequestFilter contains filter properties for matching GitHub Pull
   /// Requests.
   /// </summary>
@@ -22156,7 +26651,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[48]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[55]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22538,7 +27033,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[49]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[56]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22890,7 +27385,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[50]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[57]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23184,7 +27679,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[51]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[58]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23469,7 +27964,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[52]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[59]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23794,7 +28289,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[53]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[60]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24027,7 +28522,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[54]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[61]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24312,7 +28807,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[55]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[62]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24656,7 +29151,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[56]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[63]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24692,8 +29187,10 @@ namespace Google.Cloud.CloudBuild.V1 {
       volumes_ = other.volumes_.Clone();
       defaultLogsBucketBehavior_ = other.defaultLogsBucketBehavior_;
       enableStructuredLogging_ = other.enableStructuredLogging_;
+      pubsubTopic_ = other.pubsubTopic_;
       workerRelease_ = other.workerRelease_;
       resolvedWorkerRelease_ = other.resolvedWorkerRelease_;
+      rankedMachineSeries_ = other.rankedMachineSeries_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -24978,6 +29475,22 @@ namespace Google.Cloud.CloudBuild.V1 {
       }
     }
 
+    /// <summary>Field number for the "pubsub_topic" field.</summary>
+    public const int PubsubTopicFieldNumber = 24;
+    private string pubsubTopic_ = "";
+    /// <summary>
+    /// Optional. Option to specify the Pub/Sub topic to receive build status
+    /// updates.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PubsubTopic {
+      get { return pubsubTopic_; }
+      set {
+        pubsubTopic_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     /// <summary>Field number for the "worker_release" field.</summary>
     public const int WorkerReleaseFieldNumber = 25;
     private string workerRelease_ = "";
@@ -25007,6 +29520,23 @@ namespace Google.Cloud.CloudBuild.V1 {
       set {
         resolvedWorkerRelease_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    /// <summary>Field number for the "ranked_machine_series" field.</summary>
+    public const int RankedMachineSeriesFieldNumber = 30;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.MachineSeries> _repeated_rankedMachineSeries_codec
+        = pb::FieldCodec.ForEnum(242, x => (int) x, x => (global::Google.Cloud.CloudBuild.V1.MachineSeries) x);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries> rankedMachineSeries_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries>();
+    /// <summary>
+    /// Optional. Deprecated: Use
+    /// [PrivatePoolV1Config.WorkerConfig.ranked_machine_series][google.devtools.cloudbuild.v1.PrivatePoolV1Config.WorkerConfig.ranked_machine_series]
+    /// instead. This field has no effect.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries> RankedMachineSeries {
+      get { return rankedMachineSeries_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -25040,8 +29570,10 @@ namespace Google.Cloud.CloudBuild.V1 {
       if(!volumes_.Equals(other.volumes_)) return false;
       if (DefaultLogsBucketBehavior != other.DefaultLogsBucketBehavior) return false;
       if (EnableStructuredLogging != other.EnableStructuredLogging) return false;
+      if (PubsubTopic != other.PubsubTopic) return false;
       if (WorkerRelease != other.WorkerRelease) return false;
       if (ResolvedWorkerRelease != other.ResolvedWorkerRelease) return false;
+      if(!rankedMachineSeries_.Equals(other.rankedMachineSeries_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -25065,8 +29597,10 @@ namespace Google.Cloud.CloudBuild.V1 {
       hash ^= volumes_.GetHashCode();
       if (DefaultLogsBucketBehavior != global::Google.Cloud.CloudBuild.V1.BuildOptions.Types.DefaultLogsBucketBehavior.Unspecified) hash ^= DefaultLogsBucketBehavior.GetHashCode();
       if (EnableStructuredLogging != false) hash ^= EnableStructuredLogging.GetHashCode();
+      if (PubsubTopic.Length != 0) hash ^= PubsubTopic.GetHashCode();
       if (WorkerRelease.Length != 0) hash ^= WorkerRelease.GetHashCode();
       if (ResolvedWorkerRelease.Length != 0) hash ^= ResolvedWorkerRelease.GetHashCode();
+      hash ^= rankedMachineSeries_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -25137,6 +29671,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(184, 1);
         output.WriteBool(EnableStructuredLogging);
       }
+      if (PubsubTopic.Length != 0) {
+        output.WriteRawTag(194, 1);
+        output.WriteString(PubsubTopic);
+      }
       if (WorkerRelease.Length != 0) {
         output.WriteRawTag(202, 1);
         output.WriteString(WorkerRelease);
@@ -25145,6 +29683,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(210, 1);
         output.WriteString(ResolvedWorkerRelease);
       }
+      rankedMachineSeries_.WriteTo(output, _repeated_rankedMachineSeries_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -25207,6 +29746,10 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(184, 1);
         output.WriteBool(EnableStructuredLogging);
       }
+      if (PubsubTopic.Length != 0) {
+        output.WriteRawTag(194, 1);
+        output.WriteString(PubsubTopic);
+      }
       if (WorkerRelease.Length != 0) {
         output.WriteRawTag(202, 1);
         output.WriteString(WorkerRelease);
@@ -25215,6 +29758,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         output.WriteRawTag(210, 1);
         output.WriteString(ResolvedWorkerRelease);
       }
+      rankedMachineSeries_.WriteTo(ref output, _repeated_rankedMachineSeries_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -25265,12 +29809,16 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (EnableStructuredLogging != false) {
         size += 2 + 1;
       }
+      if (PubsubTopic.Length != 0) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(PubsubTopic);
+      }
       if (WorkerRelease.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(WorkerRelease);
       }
       if (ResolvedWorkerRelease.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(ResolvedWorkerRelease);
       }
+      size += rankedMachineSeries_.CalculateSize(_repeated_rankedMachineSeries_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -25326,12 +29874,16 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (other.EnableStructuredLogging != false) {
         EnableStructuredLogging = other.EnableStructuredLogging;
       }
+      if (other.PubsubTopic.Length != 0) {
+        PubsubTopic = other.PubsubTopic;
+      }
       if (other.WorkerRelease.Length != 0) {
         WorkerRelease = other.WorkerRelease;
       }
       if (other.ResolvedWorkerRelease.Length != 0) {
         ResolvedWorkerRelease = other.ResolvedWorkerRelease;
       }
+      rankedMachineSeries_.Add(other.rankedMachineSeries_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -25419,12 +29971,21 @@ namespace Google.Cloud.CloudBuild.V1 {
             EnableStructuredLogging = input.ReadBool();
             break;
           }
+          case 194: {
+            PubsubTopic = input.ReadString();
+            break;
+          }
           case 202: {
             WorkerRelease = input.ReadString();
             break;
           }
           case 210: {
             ResolvedWorkerRelease = input.ReadString();
+            break;
+          }
+          case 242:
+          case 240: {
+            rankedMachineSeries_.AddEntriesFrom(input, _repeated_rankedMachineSeries_codec);
             break;
           }
         }
@@ -25514,12 +30075,21 @@ namespace Google.Cloud.CloudBuild.V1 {
             EnableStructuredLogging = input.ReadBool();
             break;
           }
+          case 194: {
+            PubsubTopic = input.ReadString();
+            break;
+          }
           case 202: {
             WorkerRelease = input.ReadString();
             break;
           }
           case 210: {
             ResolvedWorkerRelease = input.ReadString();
+            break;
+          }
+          case 242:
+          case 240: {
+            rankedMachineSeries_.AddEntriesFrom(ref input, _repeated_rankedMachineSeries_codec);
             break;
           }
         }
@@ -25990,6 +30560,554 @@ namespace Google.Cloud.CloudBuild.V1 {
   }
 
   /// <summary>
+  /// RPC request object accepted by the ReceiveWebhook RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class WebhookRequest : pb::IMessage<WebhookRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<WebhookRequest> _parser = new pb::MessageParser<WebhookRequest>(() => new WebhookRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<WebhookRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[64]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WebhookRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WebhookRequest(WebhookRequest other) : this() {
+      body_ = other.body_ != null ? other.body_.Clone() : null;
+      webhookKey_ = other.webhookKey_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WebhookRequest Clone() {
+      return new WebhookRequest(this);
+    }
+
+    /// <summary>Field number for the "body" field.</summary>
+    public const int BodyFieldNumber = 2;
+    private global::Google.Api.HttpBody body_;
+    /// <summary>
+    /// HTTP request body.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Api.HttpBody Body {
+      get { return body_; }
+      set {
+        body_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "webhook_key" field.</summary>
+    public const int WebhookKeyFieldNumber = 3;
+    private string webhookKey_ = "";
+    /// <summary>
+    /// For GitHub Enterprise webhooks, this key is used to associate the webhook
+    /// request with the GitHubEnterpriseConfig to use for validation.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string WebhookKey {
+      get { return webhookKey_; }
+      set {
+        webhookKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as WebhookRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(WebhookRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Body, other.Body)) return false;
+      if (WebhookKey != other.WebhookKey) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (body_ != null) hash ^= Body.GetHashCode();
+      if (WebhookKey.Length != 0) hash ^= WebhookKey.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (body_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (body_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (body_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(WebhookRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.body_ != null) {
+        if (body_ == null) {
+          Body = new global::Google.Api.HttpBody();
+        }
+        Body.MergeFrom(other.Body);
+      }
+      if (other.WebhookKey.Length != 0) {
+        WebhookKey = other.WebhookKey;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 18: {
+            if (body_ == null) {
+              Body = new global::Google.Api.HttpBody();
+            }
+            input.ReadMessage(Body);
+            break;
+          }
+          case 26: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 18: {
+            if (body_ == null) {
+              Body = new global::Google.Api.HttpBody();
+            }
+            input.ReadMessage(Body);
+            break;
+          }
+          case 26: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by the ReceiveRegionalWebhook RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class RegionalWebhookRequest : pb::IMessage<RegionalWebhookRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<RegionalWebhookRequest> _parser = new pb::MessageParser<RegionalWebhookRequest>(() => new RegionalWebhookRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<RegionalWebhookRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[65]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RegionalWebhookRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RegionalWebhookRequest(RegionalWebhookRequest other) : this() {
+      location_ = other.location_;
+      body_ = other.body_ != null ? other.body_.Clone() : null;
+      webhookKey_ = other.webhookKey_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RegionalWebhookRequest Clone() {
+      return new RegionalWebhookRequest(this);
+    }
+
+    /// <summary>Field number for the "location" field.</summary>
+    public const int LocationFieldNumber = 1;
+    private string location_ = "";
+    /// <summary>
+    /// Required. The location where the webhook should be sent.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Location {
+      get { return location_; }
+      set {
+        location_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "body" field.</summary>
+    public const int BodyFieldNumber = 2;
+    private global::Google.Api.HttpBody body_;
+    /// <summary>
+    /// HTTP request body.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Api.HttpBody Body {
+      get { return body_; }
+      set {
+        body_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "webhook_key" field.</summary>
+    public const int WebhookKeyFieldNumber = 3;
+    private string webhookKey_ = "";
+    /// <summary>
+    /// For GitHub Enterprise webhooks, this key is used to associate the webhook
+    /// request with the GitHubEnterpriseConfig to use for validation.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string WebhookKey {
+      get { return webhookKey_; }
+      set {
+        webhookKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as RegionalWebhookRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(RegionalWebhookRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Location != other.Location) return false;
+      if (!object.Equals(Body, other.Body)) return false;
+      if (WebhookKey != other.WebhookKey) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Location.Length != 0) hash ^= Location.GetHashCode();
+      if (body_ != null) hash ^= Body.GetHashCode();
+      if (WebhookKey.Length != 0) hash ^= WebhookKey.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Location.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Location);
+      }
+      if (body_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Location.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Location);
+      }
+      if (body_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Location.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Location);
+      }
+      if (body_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Body);
+      }
+      if (WebhookKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(WebhookKey);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(RegionalWebhookRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Location.Length != 0) {
+        Location = other.Location;
+      }
+      if (other.body_ != null) {
+        if (body_ == null) {
+          Body = new global::Google.Api.HttpBody();
+        }
+        Body.MergeFrom(other.Body);
+      }
+      if (other.WebhookKey.Length != 0) {
+        WebhookKey = other.WebhookKey;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Location = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (body_ == null) {
+              Body = new global::Google.Api.HttpBody();
+            }
+            input.ReadMessage(Body);
+            break;
+          }
+          case 26: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Location = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (body_ == null) {
+              Body = new global::Google.Api.HttpBody();
+            }
+            input.ReadMessage(Body);
+            break;
+          }
+          case 26: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// ReceiveTriggerWebhookRequest [Experimental] is the request object accepted by
   /// the ReceiveTriggerWebhook method.
   /// </summary>
@@ -26008,7 +31126,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[57]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[66]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26383,7 +31501,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[58]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[67]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26530,6 +31648,5161 @@ namespace Google.Cloud.CloudBuild.V1 {
   }
 
   /// <summary>
+  /// BitbucketServerConfig represents the configuration for a Bitbucket Server.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerConfig : pb::IMessage<BitbucketServerConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerConfig> _parser = new pb::MessageParser<BitbucketServerConfig>(() => new BitbucketServerConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[68]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConfig(BitbucketServerConfig other) : this() {
+      name_ = other.name_;
+      hostUri_ = other.hostUri_;
+      secrets_ = other.secrets_ != null ? other.secrets_.Clone() : null;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      username_ = other.username_;
+      webhookKey_ = other.webhookKey_;
+      apiKey_ = other.apiKey_;
+      connectedRepositories_ = other.connectedRepositories_.Clone();
+      peeredNetwork_ = other.peeredNetwork_;
+      sslCa_ = other.sslCa_;
+      peeredNetworkIpRange_ = other.peeredNetworkIpRange_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConfig Clone() {
+      return new BitbucketServerConfig(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Identifier. The resource name for the config.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "host_uri" field.</summary>
+    public const int HostUriFieldNumber = 2;
+    private string hostUri_ = "";
+    /// <summary>
+    /// Required. Immutable. The URI of the Bitbucket Server host.
+    /// Once this field has been set, it cannot be changed.
+    /// If you need to change it, please create another BitbucketServerConfig.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string HostUri {
+      get { return hostUri_; }
+      set {
+        hostUri_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "secrets" field.</summary>
+    public const int SecretsFieldNumber = 3;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets secrets_;
+    /// <summary>
+    /// Required. Secret Manager secrets needed by the config.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets Secrets {
+      get { return secrets_; }
+      set {
+        secrets_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 4;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time when the config was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "username" field.</summary>
+    public const int UsernameFieldNumber = 5;
+    private string username_ = "";
+    /// <summary>
+    /// Username of the account Cloud Build will use on Bitbucket Server.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Username {
+      get { return username_; }
+      set {
+        username_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "webhook_key" field.</summary>
+    public const int WebhookKeyFieldNumber = 6;
+    private string webhookKey_ = "";
+    /// <summary>
+    /// Output only. UUID included in webhook requests. The UUID is used to look up
+    /// the corresponding config.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string WebhookKey {
+      get { return webhookKey_; }
+      set {
+        webhookKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "api_key" field.</summary>
+    public const int ApiKeyFieldNumber = 7;
+    private string apiKey_ = "";
+    /// <summary>
+    /// Required. Immutable. API Key that will be attached to webhook.
+    /// Once this field has been set, it cannot be changed.
+    /// If you need to change it, please create another BitbucketServerConfig.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ApiKey {
+      get { return apiKey_; }
+      set {
+        apiKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "connected_repositories" field.</summary>
+    public const int ConnectedRepositoriesFieldNumber = 8;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId> _repeated_connectedRepositories_codec
+        = pb::FieldCodec.ForMessage(66, global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId> connectedRepositories_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId>();
+    /// <summary>
+    /// Output only. Connected Bitbucket Server repositories for this config.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId> ConnectedRepositories {
+      get { return connectedRepositories_; }
+    }
+
+    /// <summary>Field number for the "peered_network" field.</summary>
+    public const int PeeredNetworkFieldNumber = 9;
+    private string peeredNetwork_ = "";
+    /// <summary>
+    /// Optional. The network to be used when reaching out to the Bitbucket Server
+    /// instance. The VPC network must be enabled for private service connection.
+    /// This should be set if the Bitbucket Server instance is hosted on-premises
+    /// and not reachable by public internet.
+    /// If this field is left empty, no network peering will occur and calls to
+    /// the Bitbucket Server instance will be made over the public internet.
+    /// Must be in the format
+    /// `projects/{project}/global/networks/{network}`, where {project}
+    /// is a project number or id and {network} is the name of a
+    /// VPC network in the project.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PeeredNetwork {
+      get { return peeredNetwork_; }
+      set {
+        peeredNetwork_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "ssl_ca" field.</summary>
+    public const int SslCaFieldNumber = 12;
+    private string sslCa_ = "";
+    /// <summary>
+    /// Optional. SSL certificate to use for requests to Bitbucket Server.
+    /// The format should be PEM format but the extension can be one of .pem, .cer,
+    /// or .crt.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string SslCa {
+      get { return sslCa_; }
+      set {
+        sslCa_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "peered_network_ip_range" field.</summary>
+    public const int PeeredNetworkIpRangeFieldNumber = 13;
+    private string peeredNetworkIpRange_ = "";
+    /// <summary>
+    /// Immutable. IP range within the peered network. This is specified in CIDR
+    /// notation with a slash and the subnet prefix size. You can optionally
+    /// specify an IP address before the subnet prefix value. e.g. `192.168.0.0/29`
+    /// would specify an IP range starting at 192.168.0.0 with a 29 bit prefix
+    /// size. `/16` would specify a prefix size of 16 bits, with an automatically
+    /// determined IP within the peered VPC. If unspecified, a value of `/24` will
+    /// be used. The field only has an effect if peered_network is set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PeeredNetworkIpRange {
+      get { return peeredNetworkIpRange_; }
+      set {
+        peeredNetworkIpRange_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (HostUri != other.HostUri) return false;
+      if (!object.Equals(Secrets, other.Secrets)) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (Username != other.Username) return false;
+      if (WebhookKey != other.WebhookKey) return false;
+      if (ApiKey != other.ApiKey) return false;
+      if(!connectedRepositories_.Equals(other.connectedRepositories_)) return false;
+      if (PeeredNetwork != other.PeeredNetwork) return false;
+      if (SslCa != other.SslCa) return false;
+      if (PeeredNetworkIpRange != other.PeeredNetworkIpRange) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (HostUri.Length != 0) hash ^= HostUri.GetHashCode();
+      if (secrets_ != null) hash ^= Secrets.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (Username.Length != 0) hash ^= Username.GetHashCode();
+      if (WebhookKey.Length != 0) hash ^= WebhookKey.GetHashCode();
+      if (ApiKey.Length != 0) hash ^= ApiKey.GetHashCode();
+      hash ^= connectedRepositories_.GetHashCode();
+      if (PeeredNetwork.Length != 0) hash ^= PeeredNetwork.GetHashCode();
+      if (SslCa.Length != 0) hash ^= SslCa.GetHashCode();
+      if (PeeredNetworkIpRange.Length != 0) hash ^= PeeredNetworkIpRange.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (HostUri.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(HostUri);
+      }
+      if (secrets_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Secrets);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(CreateTime);
+      }
+      if (Username.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(Username);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(WebhookKey);
+      }
+      if (ApiKey.Length != 0) {
+        output.WriteRawTag(58);
+        output.WriteString(ApiKey);
+      }
+      connectedRepositories_.WriteTo(output, _repeated_connectedRepositories_codec);
+      if (PeeredNetwork.Length != 0) {
+        output.WriteRawTag(74);
+        output.WriteString(PeeredNetwork);
+      }
+      if (SslCa.Length != 0) {
+        output.WriteRawTag(98);
+        output.WriteString(SslCa);
+      }
+      if (PeeredNetworkIpRange.Length != 0) {
+        output.WriteRawTag(106);
+        output.WriteString(PeeredNetworkIpRange);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (HostUri.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(HostUri);
+      }
+      if (secrets_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Secrets);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(CreateTime);
+      }
+      if (Username.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(Username);
+      }
+      if (WebhookKey.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(WebhookKey);
+      }
+      if (ApiKey.Length != 0) {
+        output.WriteRawTag(58);
+        output.WriteString(ApiKey);
+      }
+      connectedRepositories_.WriteTo(ref output, _repeated_connectedRepositories_codec);
+      if (PeeredNetwork.Length != 0) {
+        output.WriteRawTag(74);
+        output.WriteString(PeeredNetwork);
+      }
+      if (SslCa.Length != 0) {
+        output.WriteRawTag(98);
+        output.WriteString(SslCa);
+      }
+      if (PeeredNetworkIpRange.Length != 0) {
+        output.WriteRawTag(106);
+        output.WriteString(PeeredNetworkIpRange);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (HostUri.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(HostUri);
+      }
+      if (secrets_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Secrets);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (Username.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Username);
+      }
+      if (WebhookKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(WebhookKey);
+      }
+      if (ApiKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ApiKey);
+      }
+      size += connectedRepositories_.CalculateSize(_repeated_connectedRepositories_codec);
+      if (PeeredNetwork.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PeeredNetwork);
+      }
+      if (SslCa.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(SslCa);
+      }
+      if (PeeredNetworkIpRange.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PeeredNetworkIpRange);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.HostUri.Length != 0) {
+        HostUri = other.HostUri;
+      }
+      if (other.secrets_ != null) {
+        if (secrets_ == null) {
+          Secrets = new global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets();
+        }
+        Secrets.MergeFrom(other.Secrets);
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.Username.Length != 0) {
+        Username = other.Username;
+      }
+      if (other.WebhookKey.Length != 0) {
+        WebhookKey = other.WebhookKey;
+      }
+      if (other.ApiKey.Length != 0) {
+        ApiKey = other.ApiKey;
+      }
+      connectedRepositories_.Add(other.connectedRepositories_);
+      if (other.PeeredNetwork.Length != 0) {
+        PeeredNetwork = other.PeeredNetwork;
+      }
+      if (other.SslCa.Length != 0) {
+        SslCa = other.SslCa;
+      }
+      if (other.PeeredNetworkIpRange.Length != 0) {
+        PeeredNetworkIpRange = other.PeeredNetworkIpRange;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            HostUri = input.ReadString();
+            break;
+          }
+          case 26: {
+            if (secrets_ == null) {
+              Secrets = new global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets();
+            }
+            input.ReadMessage(Secrets);
+            break;
+          }
+          case 34: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 42: {
+            Username = input.ReadString();
+            break;
+          }
+          case 50: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+          case 58: {
+            ApiKey = input.ReadString();
+            break;
+          }
+          case 66: {
+            connectedRepositories_.AddEntriesFrom(input, _repeated_connectedRepositories_codec);
+            break;
+          }
+          case 74: {
+            PeeredNetwork = input.ReadString();
+            break;
+          }
+          case 98: {
+            SslCa = input.ReadString();
+            break;
+          }
+          case 106: {
+            PeeredNetworkIpRange = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            HostUri = input.ReadString();
+            break;
+          }
+          case 26: {
+            if (secrets_ == null) {
+              Secrets = new global::Google.Cloud.CloudBuild.V1.BitbucketServerSecrets();
+            }
+            input.ReadMessage(Secrets);
+            break;
+          }
+          case 34: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 42: {
+            Username = input.ReadString();
+            break;
+          }
+          case 50: {
+            WebhookKey = input.ReadString();
+            break;
+          }
+          case 58: {
+            ApiKey = input.ReadString();
+            break;
+          }
+          case 66: {
+            connectedRepositories_.AddEntriesFrom(ref input, _repeated_connectedRepositories_codec);
+            break;
+          }
+          case 74: {
+            PeeredNetwork = input.ReadString();
+            break;
+          }
+          case 98: {
+            SslCa = input.ReadString();
+            break;
+          }
+          case 106: {
+            PeeredNetworkIpRange = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// BitbucketServerSecrets represents the secrets in Secret Manager for a
+  /// Bitbucket Server.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerSecrets : pb::IMessage<BitbucketServerSecrets>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerSecrets> _parser = new pb::MessageParser<BitbucketServerSecrets>(() => new BitbucketServerSecrets());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerSecrets> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[69]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerSecrets() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerSecrets(BitbucketServerSecrets other) : this() {
+      adminAccessTokenVersionName_ = other.adminAccessTokenVersionName_;
+      readAccessTokenVersionName_ = other.readAccessTokenVersionName_;
+      webhookSecretVersionName_ = other.webhookSecretVersionName_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerSecrets Clone() {
+      return new BitbucketServerSecrets(this);
+    }
+
+    /// <summary>Field number for the "admin_access_token_version_name" field.</summary>
+    public const int AdminAccessTokenVersionNameFieldNumber = 1;
+    private string adminAccessTokenVersionName_ = "";
+    /// <summary>
+    /// Required. The resource name for the admin access token's secret version.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AdminAccessTokenVersionName {
+      get { return adminAccessTokenVersionName_; }
+      set {
+        adminAccessTokenVersionName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "read_access_token_version_name" field.</summary>
+    public const int ReadAccessTokenVersionNameFieldNumber = 2;
+    private string readAccessTokenVersionName_ = "";
+    /// <summary>
+    /// Required. The resource name for the read access token's secret version.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ReadAccessTokenVersionName {
+      get { return readAccessTokenVersionName_; }
+      set {
+        readAccessTokenVersionName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "webhook_secret_version_name" field.</summary>
+    public const int WebhookSecretVersionNameFieldNumber = 3;
+    private string webhookSecretVersionName_ = "";
+    /// <summary>
+    /// Required. Immutable. The resource name for the webhook secret's secret
+    /// version. Once this field has been set, it cannot be changed. If you need to
+    /// change it, please create another BitbucketServerConfig.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string WebhookSecretVersionName {
+      get { return webhookSecretVersionName_; }
+      set {
+        webhookSecretVersionName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerSecrets);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerSecrets other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (AdminAccessTokenVersionName != other.AdminAccessTokenVersionName) return false;
+      if (ReadAccessTokenVersionName != other.ReadAccessTokenVersionName) return false;
+      if (WebhookSecretVersionName != other.WebhookSecretVersionName) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (AdminAccessTokenVersionName.Length != 0) hash ^= AdminAccessTokenVersionName.GetHashCode();
+      if (ReadAccessTokenVersionName.Length != 0) hash ^= ReadAccessTokenVersionName.GetHashCode();
+      if (WebhookSecretVersionName.Length != 0) hash ^= WebhookSecretVersionName.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (AdminAccessTokenVersionName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AdminAccessTokenVersionName);
+      }
+      if (ReadAccessTokenVersionName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ReadAccessTokenVersionName);
+      }
+      if (WebhookSecretVersionName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookSecretVersionName);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (AdminAccessTokenVersionName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AdminAccessTokenVersionName);
+      }
+      if (ReadAccessTokenVersionName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ReadAccessTokenVersionName);
+      }
+      if (WebhookSecretVersionName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(WebhookSecretVersionName);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (AdminAccessTokenVersionName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AdminAccessTokenVersionName);
+      }
+      if (ReadAccessTokenVersionName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ReadAccessTokenVersionName);
+      }
+      if (WebhookSecretVersionName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(WebhookSecretVersionName);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerSecrets other) {
+      if (other == null) {
+        return;
+      }
+      if (other.AdminAccessTokenVersionName.Length != 0) {
+        AdminAccessTokenVersionName = other.AdminAccessTokenVersionName;
+      }
+      if (other.ReadAccessTokenVersionName.Length != 0) {
+        ReadAccessTokenVersionName = other.ReadAccessTokenVersionName;
+      }
+      if (other.WebhookSecretVersionName.Length != 0) {
+        WebhookSecretVersionName = other.WebhookSecretVersionName;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            AdminAccessTokenVersionName = input.ReadString();
+            break;
+          }
+          case 18: {
+            ReadAccessTokenVersionName = input.ReadString();
+            break;
+          }
+          case 26: {
+            WebhookSecretVersionName = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            AdminAccessTokenVersionName = input.ReadString();
+            break;
+          }
+          case 18: {
+            ReadAccessTokenVersionName = input.ReadString();
+            break;
+          }
+          case 26: {
+            WebhookSecretVersionName = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by the CreateBitbucketServerConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateBitbucketServerConfigRequest : pb::IMessage<CreateBitbucketServerConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateBitbucketServerConfigRequest> _parser = new pb::MessageParser<CreateBitbucketServerConfigRequest>(() => new CreateBitbucketServerConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateBitbucketServerConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[70]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigRequest(CreateBitbucketServerConfigRequest other) : this() {
+      parent_ = other.parent_;
+      bitbucketServerConfig_ = other.bitbucketServerConfig_ != null ? other.bitbucketServerConfig_.Clone() : null;
+      bitbucketServerConfigId_ = other.bitbucketServerConfigId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigRequest Clone() {
+      return new CreateBitbucketServerConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Name of the parent resource.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig bitbucketServerConfig_;
+    /// <summary>
+    /// Required. The Bitbucket Server configuration. Name should not be set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config_id" field.</summary>
+    public const int BitbucketServerConfigIdFieldNumber = 3;
+    private string bitbucketServerConfigId_ = "";
+    /// <summary>
+    /// Optional. The ID to use for the BitbucketServerConfig, which will become
+    /// the final component of the BitbucketServerConfig's resource name.
+    ///
+    /// bitbucket_server_config_id must meet the following requirements:
+    /// + They must contain only alphanumeric characters and dashes.
+    /// + They can be 1-64 characters long.
+    /// + They must begin and end with an alphanumeric character.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfigId {
+      get { return bitbucketServerConfigId_; }
+      set {
+        bitbucketServerConfigId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateBitbucketServerConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateBitbucketServerConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (!object.Equals(BitbucketServerConfig, other.BitbucketServerConfig)) return false;
+      if (BitbucketServerConfigId != other.BitbucketServerConfigId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (bitbucketServerConfig_ != null) hash ^= BitbucketServerConfig.GetHashCode();
+      if (BitbucketServerConfigId.Length != 0) hash ^= BitbucketServerConfigId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (BitbucketServerConfigId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(BitbucketServerConfigId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (BitbucketServerConfigId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(BitbucketServerConfigId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (bitbucketServerConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BitbucketServerConfig);
+      }
+      if (BitbucketServerConfigId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfigId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateBitbucketServerConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.bitbucketServerConfig_ != null) {
+        if (bitbucketServerConfig_ == null) {
+          BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+        }
+        BitbucketServerConfig.MergeFrom(other.BitbucketServerConfig);
+      }
+      if (other.BitbucketServerConfigId.Length != 0) {
+        BitbucketServerConfigId = other.BitbucketServerConfigId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+          case 26: {
+            BitbucketServerConfigId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+          case 26: {
+            BitbucketServerConfigId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by the UpdateBitbucketServerConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UpdateBitbucketServerConfigRequest : pb::IMessage<UpdateBitbucketServerConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UpdateBitbucketServerConfigRequest> _parser = new pb::MessageParser<UpdateBitbucketServerConfigRequest>(() => new UpdateBitbucketServerConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UpdateBitbucketServerConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[71]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigRequest(UpdateBitbucketServerConfigRequest other) : this() {
+      bitbucketServerConfig_ = other.bitbucketServerConfig_ != null ? other.bitbucketServerConfig_.Clone() : null;
+      updateMask_ = other.updateMask_ != null ? other.updateMask_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigRequest Clone() {
+      return new UpdateBitbucketServerConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 1;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig bitbucketServerConfig_;
+    /// <summary>
+    /// Required. The config to update. Name is used to identify the config to
+    /// update.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "update_mask" field.</summary>
+    public const int UpdateMaskFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask updateMask_;
+    /// <summary>
+    /// Update mask for the resource. If this is set, the server will only update
+    /// the fields specified in the field mask. Otherwise, a full update of the
+    /// mutable resource fields will be performed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask UpdateMask {
+      get { return updateMask_; }
+      set {
+        updateMask_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UpdateBitbucketServerConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UpdateBitbucketServerConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(BitbucketServerConfig, other.BitbucketServerConfig)) return false;
+      if (!object.Equals(UpdateMask, other.UpdateMask)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (bitbucketServerConfig_ != null) hash ^= BitbucketServerConfig.GetHashCode();
+      if (updateMask_ != null) hash ^= UpdateMask.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (bitbucketServerConfig_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(BitbucketServerConfig);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (bitbucketServerConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BitbucketServerConfig);
+      }
+      if (updateMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UpdateBitbucketServerConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.bitbucketServerConfig_ != null) {
+        if (bitbucketServerConfig_ == null) {
+          BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+        }
+        BitbucketServerConfig.MergeFrom(other.BitbucketServerConfig);
+      }
+      if (other.updateMask_ != null) {
+        if (updateMask_ == null) {
+          UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        UpdateMask.MergeFrom(other.UpdateMask);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (bitbucketServerConfig_ == null) {
+              BitbucketServerConfig = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig();
+            }
+            input.ReadMessage(BitbucketServerConfig);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by the GetBitbucketServerConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetBitbucketServerConfigRequest : pb::IMessage<GetBitbucketServerConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetBitbucketServerConfigRequest> _parser = new pb::MessageParser<GetBitbucketServerConfigRequest>(() => new GetBitbucketServerConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetBitbucketServerConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[72]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetBitbucketServerConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetBitbucketServerConfigRequest(GetBitbucketServerConfigRequest other) : this() {
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetBitbucketServerConfigRequest Clone() {
+      return new GetBitbucketServerConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The config resource name.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetBitbucketServerConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetBitbucketServerConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetBitbucketServerConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by ListBitbucketServerConfigs RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListBitbucketServerConfigsRequest : pb::IMessage<ListBitbucketServerConfigsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListBitbucketServerConfigsRequest> _parser = new pb::MessageParser<ListBitbucketServerConfigsRequest>(() => new ListBitbucketServerConfigsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListBitbucketServerConfigsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[73]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsRequest(ListBitbucketServerConfigsRequest other) : this() {
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsRequest Clone() {
+      return new ListBitbucketServerConfigsRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Name of the parent resource.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 2;
+    private int pageSize_;
+    /// <summary>
+    /// The maximum number of configs to return. The service may return fewer than
+    /// this value.
+    /// If unspecified, at most 50 configs will be returned.
+    /// The maximum value is 1000; values above 1000 will be coerced to 1000.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 3;
+    private string pageToken_ = "";
+    /// <summary>
+    /// A page token, received from a previous `ListBitbucketServerConfigsRequest`
+    /// call. Provide this to retrieve the subsequent page.
+    ///
+    /// When paginating, all other parameters provided to
+    /// `ListBitbucketServerConfigsRequest` must match the call that provided the
+    /// page token.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListBitbucketServerConfigsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListBitbucketServerConfigsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListBitbucketServerConfigsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC response object returned by ListBitbucketServerConfigs RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListBitbucketServerConfigsResponse : pb::IMessage<ListBitbucketServerConfigsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListBitbucketServerConfigsResponse> _parser = new pb::MessageParser<ListBitbucketServerConfigsResponse>(() => new ListBitbucketServerConfigsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListBitbucketServerConfigsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[74]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsResponse(ListBitbucketServerConfigsResponse other) : this() {
+      bitbucketServerConfigs_ = other.bitbucketServerConfigs_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerConfigsResponse Clone() {
+      return new ListBitbucketServerConfigsResponse(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_configs" field.</summary>
+    public const int BitbucketServerConfigsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> _repeated_bitbucketServerConfigs_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> bitbucketServerConfigs_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig>();
+    /// <summary>
+    /// A list of BitbucketServerConfigs
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConfig> BitbucketServerConfigs {
+      get { return bitbucketServerConfigs_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// A token that can be sent as `page_token` to retrieve the next page.
+    /// If this field is omitted, there are no subsequent pages.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListBitbucketServerConfigsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListBitbucketServerConfigsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!bitbucketServerConfigs_.Equals(other.bitbucketServerConfigs_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= bitbucketServerConfigs_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      bitbucketServerConfigs_.WriteTo(output, _repeated_bitbucketServerConfigs_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      bitbucketServerConfigs_.WriteTo(ref output, _repeated_bitbucketServerConfigs_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += bitbucketServerConfigs_.CalculateSize(_repeated_bitbucketServerConfigs_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListBitbucketServerConfigsResponse other) {
+      if (other == null) {
+        return;
+      }
+      bitbucketServerConfigs_.Add(other.bitbucketServerConfigs_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            bitbucketServerConfigs_.AddEntriesFrom(input, _repeated_bitbucketServerConfigs_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            bitbucketServerConfigs_.AddEntriesFrom(ref input, _repeated_bitbucketServerConfigs_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by RemoveBitbucketServerConnectedRepository RPC
+  /// method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class RemoveBitbucketServerConnectedRepositoryRequest : pb::IMessage<RemoveBitbucketServerConnectedRepositoryRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<RemoveBitbucketServerConnectedRepositoryRequest> _parser = new pb::MessageParser<RemoveBitbucketServerConnectedRepositoryRequest>(() => new RemoveBitbucketServerConnectedRepositoryRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<RemoveBitbucketServerConnectedRepositoryRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[75]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RemoveBitbucketServerConnectedRepositoryRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RemoveBitbucketServerConnectedRepositoryRequest(RemoveBitbucketServerConnectedRepositoryRequest other) : this() {
+      config_ = other.config_;
+      connectedRepository_ = other.connectedRepository_ != null ? other.connectedRepository_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public RemoveBitbucketServerConnectedRepositoryRequest Clone() {
+      return new RemoveBitbucketServerConnectedRepositoryRequest(this);
+    }
+
+    /// <summary>Field number for the "config" field.</summary>
+    public const int ConfigFieldNumber = 1;
+    private string config_ = "";
+    /// <summary>
+    /// Required. The name of the `BitbucketServerConfig` to remove a connected
+    /// repository. Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Config {
+      get { return config_; }
+      set {
+        config_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "connected_repository" field.</summary>
+    public const int ConnectedRepositoryFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId connectedRepository_;
+    /// <summary>
+    /// The connected repository to remove.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId ConnectedRepository {
+      get { return connectedRepository_; }
+      set {
+        connectedRepository_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as RemoveBitbucketServerConnectedRepositoryRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(RemoveBitbucketServerConnectedRepositoryRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Config != other.Config) return false;
+      if (!object.Equals(ConnectedRepository, other.ConnectedRepository)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Config.Length != 0) hash ^= Config.GetHashCode();
+      if (connectedRepository_ != null) hash ^= ConnectedRepository.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Config.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Config);
+      }
+      if (connectedRepository_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Config.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Config);
+      }
+      if (connectedRepository_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(ConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Config.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Config);
+      }
+      if (connectedRepository_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(RemoveBitbucketServerConnectedRepositoryRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Config.Length != 0) {
+        Config = other.Config;
+      }
+      if (other.connectedRepository_ != null) {
+        if (connectedRepository_ == null) {
+          ConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+        }
+        ConnectedRepository.MergeFrom(other.ConnectedRepository);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Config = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (connectedRepository_ == null) {
+              ConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(ConnectedRepository);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Config = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (connectedRepository_ == null) {
+              ConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(ConnectedRepository);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by DeleteGitHubEnterpriseConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeleteBitbucketServerConfigRequest : pb::IMessage<DeleteBitbucketServerConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeleteBitbucketServerConfigRequest> _parser = new pb::MessageParser<DeleteBitbucketServerConfigRequest>(() => new DeleteBitbucketServerConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeleteBitbucketServerConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[76]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigRequest(DeleteBitbucketServerConfigRequest other) : this() {
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigRequest Clone() {
+      return new DeleteBitbucketServerConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. The config resource name.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeleteBitbucketServerConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeleteBitbucketServerConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeleteBitbucketServerConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by
+  /// BatchCreateBitbucketServerConnectedRepositories RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BatchCreateBitbucketServerConnectedRepositoriesRequest : pb::IMessage<BatchCreateBitbucketServerConnectedRepositoriesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesRequest> _parser = new pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesRequest>(() => new BatchCreateBitbucketServerConnectedRepositoriesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[77]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesRequest(BatchCreateBitbucketServerConnectedRepositoriesRequest other) : this() {
+      parent_ = other.parent_;
+      requests_ = other.requests_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesRequest Clone() {
+      return new BatchCreateBitbucketServerConnectedRepositoriesRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// The name of the `BitbucketServerConfig` that added connected repository.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "requests" field.</summary>
+    public const int RequestsFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest> _repeated_requests_codec
+        = pb::FieldCodec.ForMessage(18, global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest> requests_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest>();
+    /// <summary>
+    /// Required. Requests to connect Bitbucket Server repositories.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.CreateBitbucketServerConnectedRepositoryRequest> Requests {
+      get { return requests_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BatchCreateBitbucketServerConnectedRepositoriesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BatchCreateBitbucketServerConnectedRepositoriesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if(!requests_.Equals(other.requests_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      hash ^= requests_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      requests_.WriteTo(output, _repeated_requests_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      requests_.WriteTo(ref output, _repeated_requests_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      size += requests_.CalculateSize(_repeated_requests_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BatchCreateBitbucketServerConnectedRepositoriesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      requests_.Add(other.requests_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            requests_.AddEntriesFrom(input, _repeated_requests_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            requests_.AddEntriesFrom(ref input, _repeated_requests_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request to connect a repository from a connected Bitbucket Server host.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateBitbucketServerConnectedRepositoryRequest : pb::IMessage<CreateBitbucketServerConnectedRepositoryRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateBitbucketServerConnectedRepositoryRequest> _parser = new pb::MessageParser<CreateBitbucketServerConnectedRepositoryRequest>(() => new CreateBitbucketServerConnectedRepositoryRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateBitbucketServerConnectedRepositoryRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[78]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConnectedRepositoryRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConnectedRepositoryRequest(CreateBitbucketServerConnectedRepositoryRequest other) : this() {
+      parent_ = other.parent_;
+      bitbucketServerConnectedRepository_ = other.bitbucketServerConnectedRepository_ != null ? other.bitbucketServerConnectedRepository_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConnectedRepositoryRequest Clone() {
+      return new CreateBitbucketServerConnectedRepositoryRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. The name of the `BitbucketServerConfig` that added connected
+    /// repository. Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "bitbucket_server_connected_repository" field.</summary>
+    public const int BitbucketServerConnectedRepositoryFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository bitbucketServerConnectedRepository_;
+    /// <summary>
+    /// Required. The Bitbucket Server repository to connect.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository BitbucketServerConnectedRepository {
+      get { return bitbucketServerConnectedRepository_; }
+      set {
+        bitbucketServerConnectedRepository_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateBitbucketServerConnectedRepositoryRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateBitbucketServerConnectedRepositoryRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (!object.Equals(BitbucketServerConnectedRepository, other.BitbucketServerConnectedRepository)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (bitbucketServerConnectedRepository_ != null) hash ^= BitbucketServerConnectedRepository.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (bitbucketServerConnectedRepository_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BitbucketServerConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (bitbucketServerConnectedRepository_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BitbucketServerConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (bitbucketServerConnectedRepository_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BitbucketServerConnectedRepository);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateBitbucketServerConnectedRepositoryRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.bitbucketServerConnectedRepository_ != null) {
+        if (bitbucketServerConnectedRepository_ == null) {
+          BitbucketServerConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository();
+        }
+        BitbucketServerConnectedRepository.MergeFrom(other.BitbucketServerConnectedRepository);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (bitbucketServerConnectedRepository_ == null) {
+              BitbucketServerConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository();
+            }
+            input.ReadMessage(BitbucketServerConnectedRepository);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (bitbucketServerConnectedRepository_ == null) {
+              BitbucketServerConnectedRepository = new global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository();
+            }
+            input.ReadMessage(BitbucketServerConnectedRepository);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Response of BatchCreateBitbucketServerConnectedRepositories RPC method
+  /// including all successfully connected Bitbucket Server repositories.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BatchCreateBitbucketServerConnectedRepositoriesResponse : pb::IMessage<BatchCreateBitbucketServerConnectedRepositoriesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponse> _parser = new pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponse>(() => new BatchCreateBitbucketServerConnectedRepositoriesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[79]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponse(BatchCreateBitbucketServerConnectedRepositoriesResponse other) : this() {
+      bitbucketServerConnectedRepositories_ = other.bitbucketServerConnectedRepositories_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponse Clone() {
+      return new BatchCreateBitbucketServerConnectedRepositoriesResponse(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_connected_repositories" field.</summary>
+    public const int BitbucketServerConnectedRepositoriesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository> _repeated_bitbucketServerConnectedRepositories_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository> bitbucketServerConnectedRepositories_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository>();
+    /// <summary>
+    /// The connected Bitbucket Server repositories.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerConnectedRepository> BitbucketServerConnectedRepositories {
+      get { return bitbucketServerConnectedRepositories_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BatchCreateBitbucketServerConnectedRepositoriesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BatchCreateBitbucketServerConnectedRepositoriesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!bitbucketServerConnectedRepositories_.Equals(other.bitbucketServerConnectedRepositories_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= bitbucketServerConnectedRepositories_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      bitbucketServerConnectedRepositories_.WriteTo(output, _repeated_bitbucketServerConnectedRepositories_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      bitbucketServerConnectedRepositories_.WriteTo(ref output, _repeated_bitbucketServerConnectedRepositories_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += bitbucketServerConnectedRepositories_.CalculateSize(_repeated_bitbucketServerConnectedRepositories_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BatchCreateBitbucketServerConnectedRepositoriesResponse other) {
+      if (other == null) {
+        return;
+      }
+      bitbucketServerConnectedRepositories_.Add(other.bitbucketServerConnectedRepositories_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            bitbucketServerConnectedRepositories_.AddEntriesFrom(input, _repeated_bitbucketServerConnectedRepositories_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            bitbucketServerConnectedRepositories_.AddEntriesFrom(ref input, _repeated_bitbucketServerConnectedRepositories_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// / BitbucketServerConnectedRepository represents a connected Bitbucket Server
+  /// / repository.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerConnectedRepository : pb::IMessage<BitbucketServerConnectedRepository>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerConnectedRepository> _parser = new pb::MessageParser<BitbucketServerConnectedRepository>(() => new BitbucketServerConnectedRepository());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerConnectedRepository> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[80]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConnectedRepository() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConnectedRepository(BitbucketServerConnectedRepository other) : this() {
+      parent_ = other.parent_;
+      repo_ = other.repo_ != null ? other.repo_.Clone() : null;
+      status_ = other.status_ != null ? other.status_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerConnectedRepository Clone() {
+      return new BitbucketServerConnectedRepository(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// The name of the `BitbucketServerConfig` that added connected repository.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "repo" field.</summary>
+    public const int RepoFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId repo_;
+    /// <summary>
+    /// The Bitbucket Server repositories to connect.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId Repo {
+      get { return repo_; }
+      set {
+        repo_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "status" field.</summary>
+    public const int StatusFieldNumber = 3;
+    private global::Google.Rpc.Status status_;
+    /// <summary>
+    /// Output only. The status of the repo connection request.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Rpc.Status Status {
+      get { return status_; }
+      set {
+        status_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerConnectedRepository);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerConnectedRepository other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (!object.Equals(Repo, other.Repo)) return false;
+      if (!object.Equals(Status, other.Status)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (repo_ != null) hash ^= Repo.GetHashCode();
+      if (status_ != null) hash ^= Status.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (repo_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Repo);
+      }
+      if (status_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Status);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (repo_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Repo);
+      }
+      if (status_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Status);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (repo_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Repo);
+      }
+      if (status_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Status);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerConnectedRepository other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.repo_ != null) {
+        if (repo_ == null) {
+          Repo = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+        }
+        Repo.MergeFrom(other.Repo);
+      }
+      if (other.status_ != null) {
+        if (status_ == null) {
+          Status = new global::Google.Rpc.Status();
+        }
+        Status.MergeFrom(other.Status);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (repo_ == null) {
+              Repo = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(Repo);
+            break;
+          }
+          case 26: {
+            if (status_ == null) {
+              Status = new global::Google.Rpc.Status();
+            }
+            input.ReadMessage(Status);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (repo_ == null) {
+              Repo = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(Repo);
+            break;
+          }
+          case 26: {
+            if (status_ == null) {
+              Status = new global::Google.Rpc.Status();
+            }
+            input.ReadMessage(Status);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `BatchCreateBitbucketServerConnectedRepositories` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata : pb::IMessage<BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> _parser = new pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>(() => new BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[81]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata(BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata other) : this() {
+      config_ = other.config_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata Clone() {
+      return new BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata(this);
+    }
+
+    /// <summary>Field number for the "config" field.</summary>
+    public const int ConfigFieldNumber = 1;
+    private string config_ = "";
+    /// <summary>
+    /// The name of the `BitbucketServerConfig` that added connected repositories.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Config {
+      get { return config_; }
+      set {
+        config_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Config != other.Config) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Config.Length != 0) hash ^= Config.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Config.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Config);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Config.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Config);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Config.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Config);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Config.Length != 0) {
+        Config = other.Config;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Config = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Config = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// BitbucketServerRepositoryId identifies a specific repository hosted on a
+  /// Bitbucket Server.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerRepositoryId : pb::IMessage<BitbucketServerRepositoryId>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerRepositoryId> _parser = new pb::MessageParser<BitbucketServerRepositoryId>(() => new BitbucketServerRepositoryId());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerRepositoryId> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[82]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepositoryId() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepositoryId(BitbucketServerRepositoryId other) : this() {
+      projectKey_ = other.projectKey_;
+      repoSlug_ = other.repoSlug_;
+      webhookId_ = other.webhookId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepositoryId Clone() {
+      return new BitbucketServerRepositoryId(this);
+    }
+
+    /// <summary>Field number for the "project_key" field.</summary>
+    public const int ProjectKeyFieldNumber = 1;
+    private string projectKey_ = "";
+    /// <summary>
+    /// Required. Identifier for the project storing the repository.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectKey {
+      get { return projectKey_; }
+      set {
+        projectKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "repo_slug" field.</summary>
+    public const int RepoSlugFieldNumber = 2;
+    private string repoSlug_ = "";
+    /// <summary>
+    /// Required. Identifier for the repository.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RepoSlug {
+      get { return repoSlug_; }
+      set {
+        repoSlug_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "webhook_id" field.</summary>
+    public const int WebhookIdFieldNumber = 3;
+    private int webhookId_;
+    /// <summary>
+    /// Output only. The ID of the webhook that was created for receiving events
+    /// from this repo. We only create and manage a single webhook for each repo.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int WebhookId {
+      get { return webhookId_; }
+      set {
+        webhookId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerRepositoryId);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerRepositoryId other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ProjectKey != other.ProjectKey) return false;
+      if (RepoSlug != other.RepoSlug) return false;
+      if (WebhookId != other.WebhookId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ProjectKey.Length != 0) hash ^= ProjectKey.GetHashCode();
+      if (RepoSlug.Length != 0) hash ^= RepoSlug.GetHashCode();
+      if (WebhookId != 0) hash ^= WebhookId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ProjectKey.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectKey);
+      }
+      if (RepoSlug.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RepoSlug);
+      }
+      if (WebhookId != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(WebhookId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ProjectKey.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectKey);
+      }
+      if (RepoSlug.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RepoSlug);
+      }
+      if (WebhookId != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(WebhookId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ProjectKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectKey);
+      }
+      if (RepoSlug.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RepoSlug);
+      }
+      if (WebhookId != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(WebhookId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerRepositoryId other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ProjectKey.Length != 0) {
+        ProjectKey = other.ProjectKey;
+      }
+      if (other.RepoSlug.Length != 0) {
+        RepoSlug = other.RepoSlug;
+      }
+      if (other.WebhookId != 0) {
+        WebhookId = other.WebhookId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ProjectKey = input.ReadString();
+            break;
+          }
+          case 18: {
+            RepoSlug = input.ReadString();
+            break;
+          }
+          case 24: {
+            WebhookId = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ProjectKey = input.ReadString();
+            break;
+          }
+          case 18: {
+            RepoSlug = input.ReadString();
+            break;
+          }
+          case 24: {
+            WebhookId = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// BitbucketServerRepository represents a repository hosted on a Bitbucket
+  /// Server.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BitbucketServerRepository : pb::IMessage<BitbucketServerRepository>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BitbucketServerRepository> _parser = new pb::MessageParser<BitbucketServerRepository>(() => new BitbucketServerRepository());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BitbucketServerRepository> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[83]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepository() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepository(BitbucketServerRepository other) : this() {
+      name_ = other.name_;
+      displayName_ = other.displayName_;
+      description_ = other.description_;
+      browseUri_ = other.browseUri_;
+      repoId_ = other.repoId_ != null ? other.repoId_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BitbucketServerRepository Clone() {
+      return new BitbucketServerRepository(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// The resource name of the repository.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "display_name" field.</summary>
+    public const int DisplayNameFieldNumber = 2;
+    private string displayName_ = "";
+    /// <summary>
+    /// Display name of the repository.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DisplayName {
+      get { return displayName_; }
+      set {
+        displayName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "description" field.</summary>
+    public const int DescriptionFieldNumber = 3;
+    private string description_ = "";
+    /// <summary>
+    /// Description of the repository.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Description {
+      get { return description_; }
+      set {
+        description_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "browse_uri" field.</summary>
+    public const int BrowseUriFieldNumber = 4;
+    private string browseUri_ = "";
+    /// <summary>
+    /// Link to the browse repo page on the Bitbucket Server instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BrowseUri {
+      get { return browseUri_; }
+      set {
+        browseUri_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "repo_id" field.</summary>
+    public const int RepoIdFieldNumber = 7;
+    private global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId repoId_;
+    /// <summary>
+    /// Identifier for a repository hosted on a Bitbucket Server.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId RepoId {
+      get { return repoId_; }
+      set {
+        repoId_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BitbucketServerRepository);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BitbucketServerRepository other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (DisplayName != other.DisplayName) return false;
+      if (Description != other.Description) return false;
+      if (BrowseUri != other.BrowseUri) return false;
+      if (!object.Equals(RepoId, other.RepoId)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (DisplayName.Length != 0) hash ^= DisplayName.GetHashCode();
+      if (Description.Length != 0) hash ^= Description.GetHashCode();
+      if (BrowseUri.Length != 0) hash ^= BrowseUri.GetHashCode();
+      if (repoId_ != null) hash ^= RepoId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(DisplayName);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Description);
+      }
+      if (BrowseUri.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(BrowseUri);
+      }
+      if (repoId_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(RepoId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (DisplayName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(DisplayName);
+      }
+      if (Description.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Description);
+      }
+      if (BrowseUri.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(BrowseUri);
+      }
+      if (repoId_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(RepoId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (DisplayName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
+      }
+      if (Description.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
+      }
+      if (BrowseUri.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BrowseUri);
+      }
+      if (repoId_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RepoId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BitbucketServerRepository other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.DisplayName.Length != 0) {
+        DisplayName = other.DisplayName;
+      }
+      if (other.Description.Length != 0) {
+        Description = other.Description;
+      }
+      if (other.BrowseUri.Length != 0) {
+        BrowseUri = other.BrowseUri;
+      }
+      if (other.repoId_ != null) {
+        if (repoId_ == null) {
+          RepoId = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+        }
+        RepoId.MergeFrom(other.RepoId);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 26: {
+            Description = input.ReadString();
+            break;
+          }
+          case 34: {
+            BrowseUri = input.ReadString();
+            break;
+          }
+          case 58: {
+            if (repoId_ == null) {
+              RepoId = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(RepoId);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 26: {
+            Description = input.ReadString();
+            break;
+          }
+          case 34: {
+            BrowseUri = input.ReadString();
+            break;
+          }
+          case 58: {
+            if (repoId_ == null) {
+              RepoId = new global::Google.Cloud.CloudBuild.V1.BitbucketServerRepositoryId();
+            }
+            input.ReadMessage(RepoId);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by ListBitbucketServerRepositories RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListBitbucketServerRepositoriesRequest : pb::IMessage<ListBitbucketServerRepositoriesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListBitbucketServerRepositoriesRequest> _parser = new pb::MessageParser<ListBitbucketServerRepositoriesRequest>(() => new ListBitbucketServerRepositoriesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListBitbucketServerRepositoriesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[84]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesRequest(ListBitbucketServerRepositoriesRequest other) : this() {
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesRequest Clone() {
+      return new ListBitbucketServerRepositoriesRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. Name of the parent resource.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 2;
+    private int pageSize_;
+    /// <summary>
+    /// The maximum number of configs to return. The service may return fewer than
+    /// this value.
+    /// The maximum value is 1000; values above 1000 will be coerced to 1000.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 3;
+    private string pageToken_ = "";
+    /// <summary>
+    /// A page token, received from a previous
+    /// `ListBitbucketServerRepositoriesRequest` call. Provide this to retrieve
+    /// the subsequent page.
+    ///
+    /// When paginating, all other parameters provided to
+    /// `ListBitbucketServerConfigsRequest` must match the call that provided the
+    /// page token.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListBitbucketServerRepositoriesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListBitbucketServerRepositoriesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListBitbucketServerRepositoriesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC response object returned by the ListBitbucketServerRepositories RPC
+  /// method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListBitbucketServerRepositoriesResponse : pb::IMessage<ListBitbucketServerRepositoriesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListBitbucketServerRepositoriesResponse> _parser = new pb::MessageParser<ListBitbucketServerRepositoriesResponse>(() => new ListBitbucketServerRepositoriesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListBitbucketServerRepositoriesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[85]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesResponse(ListBitbucketServerRepositoriesResponse other) : this() {
+      bitbucketServerRepositories_ = other.bitbucketServerRepositories_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListBitbucketServerRepositoriesResponse Clone() {
+      return new ListBitbucketServerRepositoriesResponse(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_repositories" field.</summary>
+    public const int BitbucketServerRepositoriesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository> _repeated_bitbucketServerRepositories_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository> bitbucketServerRepositories_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository>();
+    /// <summary>
+    /// List of Bitbucket Server repositories.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.BitbucketServerRepository> BitbucketServerRepositories {
+      get { return bitbucketServerRepositories_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// A token that can be sent as `page_token` to retrieve the next page.
+    /// If this field is omitted, there are no subsequent pages.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListBitbucketServerRepositoriesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListBitbucketServerRepositoriesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!bitbucketServerRepositories_.Equals(other.bitbucketServerRepositories_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= bitbucketServerRepositories_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      bitbucketServerRepositories_.WriteTo(output, _repeated_bitbucketServerRepositories_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      bitbucketServerRepositories_.WriteTo(ref output, _repeated_bitbucketServerRepositories_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += bitbucketServerRepositories_.CalculateSize(_repeated_bitbucketServerRepositories_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListBitbucketServerRepositoriesResponse other) {
+      if (other == null) {
+        return;
+      }
+      bitbucketServerRepositories_.Add(other.bitbucketServerRepositories_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            bitbucketServerRepositories_.AddEntriesFrom(input, _repeated_bitbucketServerRepositories_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            bitbucketServerRepositories_.AddEntriesFrom(ref input, _repeated_bitbucketServerRepositories_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// GitHubEnterpriseConfig represents a configuration for a GitHub Enterprise
   /// server.
   /// </summary>
@@ -26548,7 +36821,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[59]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[86]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26590,7 +36863,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     public const int NameFieldNumber = 7;
     private string name_ = "";
     /// <summary>
-    /// The full resource name for the GitHubEnterpriseConfig
+    /// Identifier. The full resource name for the GitHubEnterpriseConfig
     /// For example:
     /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
     /// </summary>
@@ -27105,7 +37378,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[60]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[87]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27125,6 +37398,10 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public GitHubEnterpriseSecrets(GitHubEnterpriseSecrets other) : this() {
+      privateKeyName_ = other.privateKeyName_;
+      webhookSecretName_ = other.webhookSecretName_;
+      oauthSecretName_ = other.oauthSecretName_;
+      oauthClientIdName_ = other.oauthClientIdName_;
       privateKeyVersionName_ = other.privateKeyVersionName_;
       webhookSecretVersionName_ = other.webhookSecretVersionName_;
       oauthSecretVersionName_ = other.oauthSecretVersionName_;
@@ -27136,6 +37413,70 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public GitHubEnterpriseSecrets Clone() {
       return new GitHubEnterpriseSecrets(this);
+    }
+
+    /// <summary>Field number for the "private_key_name" field.</summary>
+    public const int PrivateKeyNameFieldNumber = 1;
+    private string privateKeyName_ = "";
+    /// <summary>
+    /// The resource name for the private key secret.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PrivateKeyName {
+      get { return privateKeyName_; }
+      set {
+        privateKeyName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "webhook_secret_name" field.</summary>
+    public const int WebhookSecretNameFieldNumber = 2;
+    private string webhookSecretName_ = "";
+    /// <summary>
+    /// The resource name for the webhook secret in Secret Manager.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string WebhookSecretName {
+      get { return webhookSecretName_; }
+      set {
+        webhookSecretName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "oauth_secret_name" field.</summary>
+    public const int OauthSecretNameFieldNumber = 3;
+    private string oauthSecretName_ = "";
+    /// <summary>
+    /// The resource name for the OAuth secret in Secret Manager.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string OauthSecretName {
+      get { return oauthSecretName_; }
+      set {
+        oauthSecretName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "oauth_client_id_name" field.</summary>
+    public const int OauthClientIdNameFieldNumber = 4;
+    private string oauthClientIdName_ = "";
+    /// <summary>
+    /// The resource name for the OAuth client ID secret in Secret Manager.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string OauthClientIdName {
+      get { return oauthClientIdName_; }
+      set {
+        oauthClientIdName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
     }
 
     /// <summary>Field number for the "private_key_version_name" field.</summary>
@@ -27213,6 +37554,10 @@ namespace Google.Cloud.CloudBuild.V1 {
       if (ReferenceEquals(other, this)) {
         return true;
       }
+      if (PrivateKeyName != other.PrivateKeyName) return false;
+      if (WebhookSecretName != other.WebhookSecretName) return false;
+      if (OauthSecretName != other.OauthSecretName) return false;
+      if (OauthClientIdName != other.OauthClientIdName) return false;
       if (PrivateKeyVersionName != other.PrivateKeyVersionName) return false;
       if (WebhookSecretVersionName != other.WebhookSecretVersionName) return false;
       if (OauthSecretVersionName != other.OauthSecretVersionName) return false;
@@ -27224,6 +37569,10 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
+      if (PrivateKeyName.Length != 0) hash ^= PrivateKeyName.GetHashCode();
+      if (WebhookSecretName.Length != 0) hash ^= WebhookSecretName.GetHashCode();
+      if (OauthSecretName.Length != 0) hash ^= OauthSecretName.GetHashCode();
+      if (OauthClientIdName.Length != 0) hash ^= OauthClientIdName.GetHashCode();
       if (PrivateKeyVersionName.Length != 0) hash ^= PrivateKeyVersionName.GetHashCode();
       if (WebhookSecretVersionName.Length != 0) hash ^= WebhookSecretVersionName.GetHashCode();
       if (OauthSecretVersionName.Length != 0) hash ^= OauthSecretVersionName.GetHashCode();
@@ -27246,6 +37595,22 @@ namespace Google.Cloud.CloudBuild.V1 {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
+      if (PrivateKeyName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(PrivateKeyName);
+      }
+      if (WebhookSecretName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(WebhookSecretName);
+      }
+      if (OauthSecretName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(OauthSecretName);
+      }
+      if (OauthClientIdName.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(OauthClientIdName);
+      }
       if (PrivateKeyVersionName.Length != 0) {
         output.WriteRawTag(42);
         output.WriteString(PrivateKeyVersionName);
@@ -27272,6 +37637,22 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (PrivateKeyName.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(PrivateKeyName);
+      }
+      if (WebhookSecretName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(WebhookSecretName);
+      }
+      if (OauthSecretName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(OauthSecretName);
+      }
+      if (OauthClientIdName.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(OauthClientIdName);
+      }
       if (PrivateKeyVersionName.Length != 0) {
         output.WriteRawTag(42);
         output.WriteString(PrivateKeyVersionName);
@@ -27298,6 +37679,18 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
+      if (PrivateKeyName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PrivateKeyName);
+      }
+      if (WebhookSecretName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(WebhookSecretName);
+      }
+      if (OauthSecretName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(OauthSecretName);
+      }
+      if (OauthClientIdName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(OauthClientIdName);
+      }
       if (PrivateKeyVersionName.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(PrivateKeyVersionName);
       }
@@ -27321,6 +37714,18 @@ namespace Google.Cloud.CloudBuild.V1 {
     public void MergeFrom(GitHubEnterpriseSecrets other) {
       if (other == null) {
         return;
+      }
+      if (other.PrivateKeyName.Length != 0) {
+        PrivateKeyName = other.PrivateKeyName;
+      }
+      if (other.WebhookSecretName.Length != 0) {
+        WebhookSecretName = other.WebhookSecretName;
+      }
+      if (other.OauthSecretName.Length != 0) {
+        OauthSecretName = other.OauthSecretName;
+      }
+      if (other.OauthClientIdName.Length != 0) {
+        OauthClientIdName = other.OauthClientIdName;
       }
       if (other.PrivateKeyVersionName.Length != 0) {
         PrivateKeyVersionName = other.PrivateKeyVersionName;
@@ -27353,6 +37758,22 @@ namespace Google.Cloud.CloudBuild.V1 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
+          case 10: {
+            PrivateKeyName = input.ReadString();
+            break;
+          }
+          case 18: {
+            WebhookSecretName = input.ReadString();
+            break;
+          }
+          case 26: {
+            OauthSecretName = input.ReadString();
+            break;
+          }
+          case 34: {
+            OauthClientIdName = input.ReadString();
+            break;
+          }
           case 42: {
             PrivateKeyVersionName = input.ReadString();
             break;
@@ -27388,6 +37809,22 @@ namespace Google.Cloud.CloudBuild.V1 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
+          case 10: {
+            PrivateKeyName = input.ReadString();
+            break;
+          }
+          case 18: {
+            WebhookSecretName = input.ReadString();
+            break;
+          }
+          case 26: {
+            OauthSecretName = input.ReadString();
+            break;
+          }
+          case 34: {
+            OauthClientIdName = input.ReadString();
+            break;
+          }
           case 42: {
             PrivateKeyVersionName = input.ReadString();
             break;
@@ -27402,6 +37839,1630 @@ namespace Google.Cloud.CloudBuild.V1 {
           }
           case 66: {
             OauthClientIdVersionName = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by CreateGitHubEnterpriseConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateGitHubEnterpriseConfigRequest : pb::IMessage<CreateGitHubEnterpriseConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateGitHubEnterpriseConfigRequest> _parser = new pb::MessageParser<CreateGitHubEnterpriseConfigRequest>(() => new CreateGitHubEnterpriseConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateGitHubEnterpriseConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[88]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigRequest(CreateGitHubEnterpriseConfigRequest other) : this() {
+      projectId_ = other.projectId_;
+      parent_ = other.parent_;
+      config_ = other.config_ != null ? other.config_.Clone() : null;
+      gheConfigId_ = other.gheConfigId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigRequest Clone() {
+      return new CreateGitHubEnterpriseConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "project_id" field.</summary>
+    public const int ProjectIdFieldNumber = 1;
+    private string projectId_ = "";
+    /// <summary>
+    /// ID of the project.
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectId {
+      get { return projectId_; }
+      set {
+        projectId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 3;
+    private string parent_ = "";
+    /// <summary>
+    /// Name of the parent project.
+    /// For example: projects/{$project_number} or projects/{$project_id}
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "config" field.</summary>
+    public const int ConfigFieldNumber = 2;
+    private global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig config_;
+    /// <summary>
+    /// Required. The GitHubEnterprise configuration. Name should not be set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig Config {
+      get { return config_; }
+      set {
+        config_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ghe_config_id" field.</summary>
+    public const int GheConfigIdFieldNumber = 4;
+    private string gheConfigId_ = "";
+    /// <summary>
+    /// Optional. The ID to use for the GithubEnterpriseConfig, which will become
+    /// the final component of the GithubEnterpriseConfig's resource name.
+    ///
+    /// ghe_config_id must meet the following requirements:
+    /// + They must contain only alphanumeric characters and dashes.
+    /// + They can be 1-64 characters long.
+    /// + They must begin and end with an alphanumeric character
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GheConfigId {
+      get { return gheConfigId_; }
+      set {
+        gheConfigId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateGitHubEnterpriseConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateGitHubEnterpriseConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ProjectId != other.ProjectId) return false;
+      if (Parent != other.Parent) return false;
+      if (!object.Equals(Config, other.Config)) return false;
+      if (GheConfigId != other.GheConfigId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ProjectId.Length != 0) hash ^= ProjectId.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (config_ != null) hash ^= Config.GetHashCode();
+      if (GheConfigId.Length != 0) hash ^= GheConfigId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (config_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Config);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Parent);
+      }
+      if (GheConfigId.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(GheConfigId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (config_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Config);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Parent);
+      }
+      if (GheConfigId.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(GheConfigId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ProjectId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectId);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (config_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Config);
+      }
+      if (GheConfigId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GheConfigId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateGitHubEnterpriseConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ProjectId.Length != 0) {
+        ProjectId = other.ProjectId;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.config_ != null) {
+        if (config_ == null) {
+          Config = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+        }
+        Config.MergeFrom(other.Config);
+      }
+      if (other.GheConfigId.Length != 0) {
+        GheConfigId = other.GheConfigId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (config_ == null) {
+              Config = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+            }
+            input.ReadMessage(Config);
+            break;
+          }
+          case 26: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 34: {
+            GheConfigId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (config_ == null) {
+              Config = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+            }
+            input.ReadMessage(Config);
+            break;
+          }
+          case 26: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 34: {
+            GheConfigId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by UpdateGitHubEnterpriseConfigRequest RPC
+  /// method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UpdateGitHubEnterpriseConfigRequest : pb::IMessage<UpdateGitHubEnterpriseConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UpdateGitHubEnterpriseConfigRequest> _parser = new pb::MessageParser<UpdateGitHubEnterpriseConfigRequest>(() => new UpdateGitHubEnterpriseConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UpdateGitHubEnterpriseConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[89]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigRequest(UpdateGitHubEnterpriseConfigRequest other) : this() {
+      githubEnterpriseConfig_ = other.githubEnterpriseConfig_ != null ? other.githubEnterpriseConfig_.Clone() : null;
+      updateMask_ = other.updateMask_ != null ? other.updateMask_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigRequest Clone() {
+      return new UpdateGitHubEnterpriseConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "github_enterprise_config" field.</summary>
+    public const int GithubEnterpriseConfigFieldNumber = 1;
+    private global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig githubEnterpriseConfig_;
+    /// <summary>
+    /// Required. The `GitHubEnterpriseConfig` to update.
+    /// The `name` field is used to identify the `GitHubEnterpriseConfig`
+    /// to be updated.
+    /// Format: "projects/project-1/githubEnterpriseConfigs/id"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig GithubEnterpriseConfig {
+      get { return githubEnterpriseConfig_; }
+      set {
+        githubEnterpriseConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "update_mask" field.</summary>
+    public const int UpdateMaskFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask updateMask_;
+    /// <summary>
+    /// Update mask for the resource. If this is set,
+    /// the server will only update the fields specified in the field mask.
+    /// Otherwise, a full update of the mutable resource fields will be performed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask UpdateMask {
+      get { return updateMask_; }
+      set {
+        updateMask_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UpdateGitHubEnterpriseConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UpdateGitHubEnterpriseConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(GithubEnterpriseConfig, other.GithubEnterpriseConfig)) return false;
+      if (!object.Equals(UpdateMask, other.UpdateMask)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (githubEnterpriseConfig_ != null) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (updateMask_ != null) hash ^= UpdateMask.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (githubEnterpriseConfig_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(GithubEnterpriseConfig);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (githubEnterpriseConfig_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(GithubEnterpriseConfig);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (githubEnterpriseConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(GithubEnterpriseConfig);
+      }
+      if (updateMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(UpdateMask);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UpdateGitHubEnterpriseConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.githubEnterpriseConfig_ != null) {
+        if (githubEnterpriseConfig_ == null) {
+          GithubEnterpriseConfig = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+        }
+        GithubEnterpriseConfig.MergeFrom(other.GithubEnterpriseConfig);
+      }
+      if (other.updateMask_ != null) {
+        if (updateMask_ == null) {
+          UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        UpdateMask.MergeFrom(other.UpdateMask);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (githubEnterpriseConfig_ == null) {
+              GithubEnterpriseConfig = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+            }
+            input.ReadMessage(GithubEnterpriseConfig);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (githubEnterpriseConfig_ == null) {
+              GithubEnterpriseConfig = new global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig();
+            }
+            input.ReadMessage(GithubEnterpriseConfig);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by GetGitHubEnterpriseConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetGitHubEnterpriseConfigRequest : pb::IMessage<GetGitHubEnterpriseConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetGitHubEnterpriseConfigRequest> _parser = new pb::MessageParser<GetGitHubEnterpriseConfigRequest>(() => new GetGitHubEnterpriseConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetGitHubEnterpriseConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[90]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetGitHubEnterpriseConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetGitHubEnterpriseConfigRequest(GetGitHubEnterpriseConfigRequest other) : this() {
+      projectId_ = other.projectId_;
+      configId_ = other.configId_;
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetGitHubEnterpriseConfigRequest Clone() {
+      return new GetGitHubEnterpriseConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "project_id" field.</summary>
+    public const int ProjectIdFieldNumber = 1;
+    private string projectId_ = "";
+    /// <summary>
+    /// ID of the project
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectId {
+      get { return projectId_; }
+      set {
+        projectId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "config_id" field.</summary>
+    public const int ConfigIdFieldNumber = 2;
+    private string configId_ = "";
+    /// <summary>
+    /// Unique identifier of the `GitHubEnterpriseConfig`
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ConfigId {
+      get { return configId_; }
+      set {
+        configId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 3;
+    private string name_ = "";
+    /// <summary>
+    /// This field should contain the name of the enterprise config resource.
+    /// For example:
+    /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetGitHubEnterpriseConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetGitHubEnterpriseConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ProjectId != other.ProjectId) return false;
+      if (ConfigId != other.ConfigId) return false;
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ProjectId.Length != 0) hash ^= ProjectId.GetHashCode();
+      if (ConfigId.Length != 0) hash ^= ConfigId.GetHashCode();
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ConfigId);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ConfigId);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ProjectId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ConfigId);
+      }
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetGitHubEnterpriseConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ProjectId.Length != 0) {
+        ProjectId = other.ProjectId;
+      }
+      if (other.ConfigId.Length != 0) {
+        ConfigId = other.ConfigId;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ConfigId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ConfigId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by ListGithubEnterpriseConfigs RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListGithubEnterpriseConfigsRequest : pb::IMessage<ListGithubEnterpriseConfigsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListGithubEnterpriseConfigsRequest> _parser = new pb::MessageParser<ListGithubEnterpriseConfigsRequest>(() => new ListGithubEnterpriseConfigsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListGithubEnterpriseConfigsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[91]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsRequest(ListGithubEnterpriseConfigsRequest other) : this() {
+      projectId_ = other.projectId_;
+      parent_ = other.parent_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsRequest Clone() {
+      return new ListGithubEnterpriseConfigsRequest(this);
+    }
+
+    /// <summary>Field number for the "project_id" field.</summary>
+    public const int ProjectIdFieldNumber = 1;
+    private string projectId_ = "";
+    /// <summary>
+    /// ID of the project
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectId {
+      get { return projectId_; }
+      set {
+        projectId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 3;
+    private string parent_ = "";
+    /// <summary>
+    /// Name of the parent project.
+    /// For example: projects/{$project_number} or projects/{$project_id}
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListGithubEnterpriseConfigsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListGithubEnterpriseConfigsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ProjectId != other.ProjectId) return false;
+      if (Parent != other.Parent) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ProjectId.Length != 0) hash ^= ProjectId.GetHashCode();
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (Parent.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Parent);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ProjectId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectId);
+      }
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListGithubEnterpriseConfigsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ProjectId.Length != 0) {
+        ProjectId = other.ProjectId;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Parent = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC response object returned by ListGithubEnterpriseConfigs RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListGithubEnterpriseConfigsResponse : pb::IMessage<ListGithubEnterpriseConfigsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListGithubEnterpriseConfigsResponse> _parser = new pb::MessageParser<ListGithubEnterpriseConfigsResponse>(() => new ListGithubEnterpriseConfigsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListGithubEnterpriseConfigsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[92]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsResponse(ListGithubEnterpriseConfigsResponse other) : this() {
+      configs_ = other.configs_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListGithubEnterpriseConfigsResponse Clone() {
+      return new ListGithubEnterpriseConfigsResponse(this);
+    }
+
+    /// <summary>Field number for the "configs" field.</summary>
+    public const int ConfigsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> _repeated_configs_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> configs_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig>();
+    /// <summary>
+    /// A list of GitHubEnterpriseConfigs
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig> Configs {
+      get { return configs_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListGithubEnterpriseConfigsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListGithubEnterpriseConfigsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!configs_.Equals(other.configs_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= configs_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      configs_.WriteTo(output, _repeated_configs_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      configs_.WriteTo(ref output, _repeated_configs_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += configs_.CalculateSize(_repeated_configs_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListGithubEnterpriseConfigsResponse other) {
+      if (other == null) {
+        return;
+      }
+      configs_.Add(other.configs_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            configs_.AddEntriesFrom(input, _repeated_configs_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            configs_.AddEntriesFrom(ref input, _repeated_configs_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// RPC request object accepted by DeleteGitHubEnterpriseConfig RPC method.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeleteGitHubEnterpriseConfigRequest : pb::IMessage<DeleteGitHubEnterpriseConfigRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeleteGitHubEnterpriseConfigRequest> _parser = new pb::MessageParser<DeleteGitHubEnterpriseConfigRequest>(() => new DeleteGitHubEnterpriseConfigRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeleteGitHubEnterpriseConfigRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[93]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigRequest(DeleteGitHubEnterpriseConfigRequest other) : this() {
+      projectId_ = other.projectId_;
+      configId_ = other.configId_;
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigRequest Clone() {
+      return new DeleteGitHubEnterpriseConfigRequest(this);
+    }
+
+    /// <summary>Field number for the "project_id" field.</summary>
+    public const int ProjectIdFieldNumber = 1;
+    private string projectId_ = "";
+    /// <summary>
+    /// ID of the project
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProjectId {
+      get { return projectId_; }
+      set {
+        projectId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "config_id" field.</summary>
+    public const int ConfigIdFieldNumber = 2;
+    private string configId_ = "";
+    /// <summary>
+    /// Unique identifier of the `GitHubEnterpriseConfig`
+    /// </summary>
+    [global::System.ObsoleteAttribute]
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ConfigId {
+      get { return configId_; }
+      set {
+        configId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 3;
+    private string name_ = "";
+    /// <summary>
+    /// This field should contain the name of the enterprise config resource.
+    /// For example:
+    /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeleteGitHubEnterpriseConfigRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeleteGitHubEnterpriseConfigRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ProjectId != other.ProjectId) return false;
+      if (ConfigId != other.ConfigId) return false;
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ProjectId.Length != 0) hash ^= ProjectId.GetHashCode();
+      if (ConfigId.Length != 0) hash ^= ConfigId.GetHashCode();
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ConfigId);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ProjectId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(ConfigId);
+      }
+      if (Name.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ProjectId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProjectId);
+      }
+      if (ConfigId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ConfigId);
+      }
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeleteGitHubEnterpriseConfigRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ProjectId.Length != 0) {
+        ProjectId = other.ProjectId;
+      }
+      if (other.ConfigId.Length != 0) {
+        ConfigId = other.ConfigId;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ConfigId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ProjectId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ConfigId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Name = input.ReadString();
             break;
           }
         }
@@ -27441,7 +39502,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[61]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[94]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28113,7 +40174,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[62]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[95]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28453,6 +40514,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         public WorkerConfig(WorkerConfig other) : this() {
           _hasBits0 = other._hasBits0;
           machineType_ = other.machineType_;
+          rankedMachineSeries_ = other.rankedMachineSeries_.Clone();
           diskSizeGb_ = other.diskSizeGb_;
           enableNestedVirtualization_ = other.enableNestedVirtualization_;
           workerRelease_ = other.workerRelease_;
@@ -28481,6 +40543,25 @@ namespace Google.Cloud.CloudBuild.V1 {
           set {
             machineType_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
           }
+        }
+
+        /// <summary>Field number for the "ranked_machine_series" field.</summary>
+        public const int RankedMachineSeriesFieldNumber = 6;
+        private static readonly pb::FieldCodec<global::Google.Cloud.CloudBuild.V1.MachineSeries> _repeated_rankedMachineSeries_codec
+            = pb::FieldCodec.ForEnum(50, x => (int) x, x => (global::Google.Cloud.CloudBuild.V1.MachineSeries) x);
+        private readonly pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries> rankedMachineSeries_ = new pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries>();
+        /// <summary>
+        /// Optional. Ranked list (earlier items have higher priority) of Machine
+        /// Series to consider when provisioning worker VMs. The pool's requirements
+        /// will be matched to a [pre-sized machine
+        /// type](/compute/docs/general-purpose-machines)
+        /// which is available in the pool's region. If left blank, Cloud Build will
+        /// use a sensible default.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public pbc::RepeatedField<global::Google.Cloud.CloudBuild.V1.MachineSeries> RankedMachineSeries {
+          get { return rankedMachineSeries_; }
         }
 
         /// <summary>Field number for the "disk_size_gb" field.</summary>
@@ -28565,6 +40646,7 @@ namespace Google.Cloud.CloudBuild.V1 {
             return true;
           }
           if (MachineType != other.MachineType) return false;
+          if(!rankedMachineSeries_.Equals(other.rankedMachineSeries_)) return false;
           if (DiskSizeGb != other.DiskSizeGb) return false;
           if (EnableNestedVirtualization != other.EnableNestedVirtualization) return false;
           if (WorkerRelease != other.WorkerRelease) return false;
@@ -28576,6 +40658,7 @@ namespace Google.Cloud.CloudBuild.V1 {
         public override int GetHashCode() {
           int hash = 1;
           if (MachineType.Length != 0) hash ^= MachineType.GetHashCode();
+          hash ^= rankedMachineSeries_.GetHashCode();
           if (DiskSizeGb != 0L) hash ^= DiskSizeGb.GetHashCode();
           if (HasEnableNestedVirtualization) hash ^= EnableNestedVirtualization.GetHashCode();
           if (WorkerRelease.Length != 0) hash ^= WorkerRelease.GetHashCode();
@@ -28613,6 +40696,7 @@ namespace Google.Cloud.CloudBuild.V1 {
             output.WriteRawTag(34);
             output.WriteString(WorkerRelease);
           }
+          rankedMachineSeries_.WriteTo(output, _repeated_rankedMachineSeries_codec);
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -28639,6 +40723,7 @@ namespace Google.Cloud.CloudBuild.V1 {
             output.WriteRawTag(34);
             output.WriteString(WorkerRelease);
           }
+          rankedMachineSeries_.WriteTo(ref output, _repeated_rankedMachineSeries_codec);
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -28652,6 +40737,7 @@ namespace Google.Cloud.CloudBuild.V1 {
           if (MachineType.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(MachineType);
           }
+          size += rankedMachineSeries_.CalculateSize(_repeated_rankedMachineSeries_codec);
           if (DiskSizeGb != 0L) {
             size += 1 + pb::CodedOutputStream.ComputeInt64Size(DiskSizeGb);
           }
@@ -28676,6 +40762,7 @@ namespace Google.Cloud.CloudBuild.V1 {
           if (other.MachineType.Length != 0) {
             MachineType = other.MachineType;
           }
+          rankedMachineSeries_.Add(other.rankedMachineSeries_);
           if (other.DiskSizeGb != 0L) {
             DiskSizeGb = other.DiskSizeGb;
           }
@@ -28720,6 +40807,11 @@ namespace Google.Cloud.CloudBuild.V1 {
                 WorkerRelease = input.ReadString();
                 break;
               }
+              case 50:
+              case 48: {
+                rankedMachineSeries_.AddEntriesFrom(input, _repeated_rankedMachineSeries_codec);
+                break;
+              }
             }
           }
         #endif
@@ -28753,6 +40845,11 @@ namespace Google.Cloud.CloudBuild.V1 {
               }
               case 34: {
                 WorkerRelease = input.ReadString();
+                break;
+              }
+              case 50:
+              case 48: {
+                rankedMachineSeries_.AddEntriesFrom(ref input, _repeated_rankedMachineSeries_codec);
                 break;
               }
             }
@@ -29415,7 +41512,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[63]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[96]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -29754,7 +41851,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[64]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[97]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -29959,7 +42056,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[65]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[98]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -30288,7 +42385,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[66]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[99]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -30594,7 +42691,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[67]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[100]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -30881,7 +42978,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[68]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[101]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -31116,7 +43213,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[69]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[102]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -31420,7 +43517,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[70]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[103]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -31724,7 +43821,7 @@ namespace Google.Cloud.CloudBuild.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[71]; }
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[104]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -31987,6 +44084,2134 @@ namespace Google.Cloud.CloudBuild.V1 {
             break;
           case 10: {
             WorkerPool = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `CreateGithubEnterpriseConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateGitHubEnterpriseConfigOperationMetadata : pb::IMessage<CreateGitHubEnterpriseConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateGitHubEnterpriseConfigOperationMetadata> _parser = new pb::MessageParser<CreateGitHubEnterpriseConfigOperationMetadata>(() => new CreateGitHubEnterpriseConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateGitHubEnterpriseConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[105]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigOperationMetadata(CreateGitHubEnterpriseConfigOperationMetadata other) : this() {
+      githubEnterpriseConfig_ = other.githubEnterpriseConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateGitHubEnterpriseConfigOperationMetadata Clone() {
+      return new CreateGitHubEnterpriseConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "github_enterprise_config" field.</summary>
+    public const int GithubEnterpriseConfigFieldNumber = 1;
+    private string githubEnterpriseConfig_ = "";
+    /// <summary>
+    /// The resource name of the GitHubEnterprise to be created.
+    /// Format:
+    /// `projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GithubEnterpriseConfig {
+      get { return githubEnterpriseConfig_; }
+      set {
+        githubEnterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateGitHubEnterpriseConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateGitHubEnterpriseConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GithubEnterpriseConfig.Length != 0) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GithubEnterpriseConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateGitHubEnterpriseConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GithubEnterpriseConfig.Length != 0) {
+        GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `UpdateGitHubEnterpriseConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UpdateGitHubEnterpriseConfigOperationMetadata : pb::IMessage<UpdateGitHubEnterpriseConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UpdateGitHubEnterpriseConfigOperationMetadata> _parser = new pb::MessageParser<UpdateGitHubEnterpriseConfigOperationMetadata>(() => new UpdateGitHubEnterpriseConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UpdateGitHubEnterpriseConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[106]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigOperationMetadata(UpdateGitHubEnterpriseConfigOperationMetadata other) : this() {
+      githubEnterpriseConfig_ = other.githubEnterpriseConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateGitHubEnterpriseConfigOperationMetadata Clone() {
+      return new UpdateGitHubEnterpriseConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "github_enterprise_config" field.</summary>
+    public const int GithubEnterpriseConfigFieldNumber = 1;
+    private string githubEnterpriseConfig_ = "";
+    /// <summary>
+    /// The resource name of the GitHubEnterprise to be updated.
+    /// Format:
+    /// `projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GithubEnterpriseConfig {
+      get { return githubEnterpriseConfig_; }
+      set {
+        githubEnterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UpdateGitHubEnterpriseConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UpdateGitHubEnterpriseConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GithubEnterpriseConfig.Length != 0) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GithubEnterpriseConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UpdateGitHubEnterpriseConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GithubEnterpriseConfig.Length != 0) {
+        GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `DeleteGitHubEnterpriseConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeleteGitHubEnterpriseConfigOperationMetadata : pb::IMessage<DeleteGitHubEnterpriseConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeleteGitHubEnterpriseConfigOperationMetadata> _parser = new pb::MessageParser<DeleteGitHubEnterpriseConfigOperationMetadata>(() => new DeleteGitHubEnterpriseConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeleteGitHubEnterpriseConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[107]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigOperationMetadata(DeleteGitHubEnterpriseConfigOperationMetadata other) : this() {
+      githubEnterpriseConfig_ = other.githubEnterpriseConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteGitHubEnterpriseConfigOperationMetadata Clone() {
+      return new DeleteGitHubEnterpriseConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "github_enterprise_config" field.</summary>
+    public const int GithubEnterpriseConfigFieldNumber = 1;
+    private string githubEnterpriseConfig_ = "";
+    /// <summary>
+    /// The resource name of the GitHubEnterprise to be deleted.
+    /// Format:
+    /// `projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GithubEnterpriseConfig {
+      get { return githubEnterpriseConfig_; }
+      set {
+        githubEnterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeleteGitHubEnterpriseConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeleteGitHubEnterpriseConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GithubEnterpriseConfig.Length != 0) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GithubEnterpriseConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeleteGitHubEnterpriseConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GithubEnterpriseConfig.Length != 0) {
+        GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `ProcessAppManifestCallback` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ProcessAppManifestCallbackOperationMetadata : pb::IMessage<ProcessAppManifestCallbackOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ProcessAppManifestCallbackOperationMetadata> _parser = new pb::MessageParser<ProcessAppManifestCallbackOperationMetadata>(() => new ProcessAppManifestCallbackOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ProcessAppManifestCallbackOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[108]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProcessAppManifestCallbackOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProcessAppManifestCallbackOperationMetadata(ProcessAppManifestCallbackOperationMetadata other) : this() {
+      githubEnterpriseConfig_ = other.githubEnterpriseConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProcessAppManifestCallbackOperationMetadata Clone() {
+      return new ProcessAppManifestCallbackOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "github_enterprise_config" field.</summary>
+    public const int GithubEnterpriseConfigFieldNumber = 1;
+    private string githubEnterpriseConfig_ = "";
+    /// <summary>
+    /// The resource name of the GitHubEnterprise to be created.
+    /// Format:
+    /// `projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string GithubEnterpriseConfig {
+      get { return githubEnterpriseConfig_; }
+      set {
+        githubEnterpriseConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ProcessAppManifestCallbackOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ProcessAppManifestCallbackOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (GithubEnterpriseConfig != other.GithubEnterpriseConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (GithubEnterpriseConfig.Length != 0) hash ^= GithubEnterpriseConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (GithubEnterpriseConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (GithubEnterpriseConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GithubEnterpriseConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ProcessAppManifestCallbackOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.GithubEnterpriseConfig.Length != 0) {
+        GithubEnterpriseConfig = other.GithubEnterpriseConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            GithubEnterpriseConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `CreateBitbucketServerConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateBitbucketServerConfigOperationMetadata : pb::IMessage<CreateBitbucketServerConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateBitbucketServerConfigOperationMetadata> _parser = new pb::MessageParser<CreateBitbucketServerConfigOperationMetadata>(() => new CreateBitbucketServerConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateBitbucketServerConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[109]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigOperationMetadata(CreateBitbucketServerConfigOperationMetadata other) : this() {
+      bitbucketServerConfig_ = other.bitbucketServerConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateBitbucketServerConfigOperationMetadata Clone() {
+      return new CreateBitbucketServerConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 1;
+    private string bitbucketServerConfig_ = "";
+    /// <summary>
+    /// The resource name of the BitbucketServerConfig to be created.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateBitbucketServerConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateBitbucketServerConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BitbucketServerConfig != other.BitbucketServerConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BitbucketServerConfig.Length != 0) hash ^= BitbucketServerConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BitbucketServerConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateBitbucketServerConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BitbucketServerConfig.Length != 0) {
+        BitbucketServerConfig = other.BitbucketServerConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `UpdateBitbucketServerConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UpdateBitbucketServerConfigOperationMetadata : pb::IMessage<UpdateBitbucketServerConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UpdateBitbucketServerConfigOperationMetadata> _parser = new pb::MessageParser<UpdateBitbucketServerConfigOperationMetadata>(() => new UpdateBitbucketServerConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UpdateBitbucketServerConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[110]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigOperationMetadata(UpdateBitbucketServerConfigOperationMetadata other) : this() {
+      bitbucketServerConfig_ = other.bitbucketServerConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateBitbucketServerConfigOperationMetadata Clone() {
+      return new UpdateBitbucketServerConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 1;
+    private string bitbucketServerConfig_ = "";
+    /// <summary>
+    /// The resource name of the BitbucketServerConfig to be updated.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UpdateBitbucketServerConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UpdateBitbucketServerConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BitbucketServerConfig != other.BitbucketServerConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BitbucketServerConfig.Length != 0) hash ^= BitbucketServerConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BitbucketServerConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UpdateBitbucketServerConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BitbucketServerConfig.Length != 0) {
+        BitbucketServerConfig = other.BitbucketServerConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Metadata for `DeleteBitbucketServerConfig` operation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeleteBitbucketServerConfigOperationMetadata : pb::IMessage<DeleteBitbucketServerConfigOperationMetadata>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeleteBitbucketServerConfigOperationMetadata> _parser = new pb::MessageParser<DeleteBitbucketServerConfigOperationMetadata>(() => new DeleteBitbucketServerConfigOperationMetadata());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeleteBitbucketServerConfigOperationMetadata> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.CloudBuild.V1.CloudbuildReflection.Descriptor.MessageTypes[111]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigOperationMetadata() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigOperationMetadata(DeleteBitbucketServerConfigOperationMetadata other) : this() {
+      bitbucketServerConfig_ = other.bitbucketServerConfig_;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      completeTime_ = other.completeTime_ != null ? other.completeTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteBitbucketServerConfigOperationMetadata Clone() {
+      return new DeleteBitbucketServerConfigOperationMetadata(this);
+    }
+
+    /// <summary>Field number for the "bitbucket_server_config" field.</summary>
+    public const int BitbucketServerConfigFieldNumber = 1;
+    private string bitbucketServerConfig_ = "";
+    /// <summary>
+    /// The resource name of the BitbucketServerConfig to be deleted.
+    /// Format:
+    /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{id}`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BitbucketServerConfig {
+      get { return bitbucketServerConfig_; }
+      set {
+        bitbucketServerConfig_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Time the operation was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "complete_time" field.</summary>
+    public const int CompleteTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completeTime_;
+    /// <summary>
+    /// Time the operation was completed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompleteTime {
+      get { return completeTime_; }
+      set {
+        completeTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeleteBitbucketServerConfigOperationMetadata);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeleteBitbucketServerConfigOperationMetadata other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BitbucketServerConfig != other.BitbucketServerConfig) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(CompleteTime, other.CompleteTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BitbucketServerConfig.Length != 0) hash ^= BitbucketServerConfig.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (completeTime_ != null) hash ^= CompleteTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BitbucketServerConfig.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(CreateTime);
+      }
+      if (completeTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BitbucketServerConfig.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BitbucketServerConfig);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (completeTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompleteTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeleteBitbucketServerConfigOperationMetadata other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BitbucketServerConfig.Length != 0) {
+        BitbucketServerConfig = other.BitbucketServerConfig;
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.completeTime_ != null) {
+        if (completeTime_ == null) {
+          CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompleteTime.MergeFrom(other.CompleteTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
+            break;
+          }
+          case 18: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 26: {
+            if (completeTime_ == null) {
+              CompleteTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompleteTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BitbucketServerConfig = input.ReadString();
             break;
           }
           case 18: {

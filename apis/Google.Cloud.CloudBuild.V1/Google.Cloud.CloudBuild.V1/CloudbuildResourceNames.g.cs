@@ -821,6 +821,553 @@ namespace Google.Cloud.CloudBuild.V1
         public static bool operator !=(BuildTriggerName a, BuildTriggerName b) => !(a == b);
     }
 
+    /// <summary>Resource name for the <c>BitbucketServerConfig</c> resource.</summary>
+    public sealed partial class BitbucketServerConfigName : gax::IResourceName, sys::IEquatable<BitbucketServerConfigName>
+    {
+        /// <summary>The possible contents of <see cref="BitbucketServerConfigName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>
+            /// .
+            /// </summary>
+            ProjectLocationConfig = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationConfig = new gax::PathTemplate("projects/{project}/locations/{location}/bitbucketServerConfigs/{config}");
+
+        /// <summary>Creates a <see cref="BitbucketServerConfigName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="BitbucketServerConfigName"/> containing the provided
+        /// <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static BitbucketServerConfigName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new BitbucketServerConfigName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="BitbucketServerConfigName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// A new instance of <see cref="BitbucketServerConfigName"/> constructed from the provided ids.
+        /// </returns>
+        public static BitbucketServerConfigName FromProjectLocationConfig(string projectId, string locationId, string configId) =>
+            new BitbucketServerConfigName(ResourceNameType.ProjectLocationConfig, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), configId: gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BitbucketServerConfigName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BitbucketServerConfigName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string configId) =>
+            FormatProjectLocationConfig(projectId, locationId, configId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BitbucketServerConfigName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BitbucketServerConfigName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>.
+        /// </returns>
+        public static string FormatProjectLocationConfig(string projectId, string locationId, string configId) =>
+            s_projectLocationConfig.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)));
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="BitbucketServerConfigName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="bitbucketServerConfigName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="BitbucketServerConfigName"/> if successful.</returns>
+        public static BitbucketServerConfigName Parse(string bitbucketServerConfigName) =>
+            Parse(bitbucketServerConfigName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="BitbucketServerConfigName"/> instance;
+        /// optionally allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="bitbucketServerConfigName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="BitbucketServerConfigName"/> if successful.</returns>
+        public static BitbucketServerConfigName Parse(string bitbucketServerConfigName, bool allowUnparsed) =>
+            TryParse(bitbucketServerConfigName, allowUnparsed, out BitbucketServerConfigName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BitbucketServerConfigName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="bitbucketServerConfigName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BitbucketServerConfigName"/>, or <c>null</c> if parsing
+        /// failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string bitbucketServerConfigName, out BitbucketServerConfigName result) =>
+            TryParse(bitbucketServerConfigName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BitbucketServerConfigName"/> instance;
+        /// optionally allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="bitbucketServerConfigName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BitbucketServerConfigName"/>, or <c>null</c> if parsing
+        /// failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string bitbucketServerConfigName, bool allowUnparsed, out BitbucketServerConfigName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(bitbucketServerConfigName, nameof(bitbucketServerConfigName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationConfig.TryParseName(bitbucketServerConfigName, out resourceName))
+            {
+                result = FromProjectLocationConfig(resourceName[0], resourceName[1], resourceName[2]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(bitbucketServerConfigName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private BitbucketServerConfigName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string configId = null, string locationId = null, string projectId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            ConfigId = configId;
+            LocationId = locationId;
+            ProjectId = projectId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="BitbucketServerConfigName"/> class from the component parts of
+        /// pattern <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        public BitbucketServerConfigName(string projectId, string locationId, string configId) : this(ResourceNameType.ProjectLocationConfig, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), configId: gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Config</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ConfigId { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationConfig: return s_projectLocationConfig.Expand(ProjectId, LocationId, ConfigId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as BitbucketServerConfigName);
+
+        /// <inheritdoc/>
+        public bool Equals(BitbucketServerConfigName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(BitbucketServerConfigName a, BitbucketServerConfigName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(BitbucketServerConfigName a, BitbucketServerConfigName b) => !(a == b);
+    }
+
+    /// <summary>Resource name for the <c>BitbucketServerRepository</c> resource.</summary>
+    public sealed partial class BitbucketServerRepositoryName : gax::IResourceName, sys::IEquatable<BitbucketServerRepositoryName>
+    {
+        /// <summary>The possible contents of <see cref="BitbucketServerRepositoryName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern
+            /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+            /// </summary>
+            ProjectLocationConfigRepo = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationConfigRepo = new gax::PathTemplate("projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}");
+
+        /// <summary>
+        /// Creates a <see cref="BitbucketServerRepositoryName"/> containing an unparsed resource name.
+        /// </summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="BitbucketServerRepositoryName"/> containing the provided
+        /// <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static BitbucketServerRepositoryName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new BitbucketServerRepositoryName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="BitbucketServerRepositoryName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// A new instance of <see cref="BitbucketServerRepositoryName"/> constructed from the provided ids.
+        /// </returns>
+        public static BitbucketServerRepositoryName FromProjectLocationConfigRepo(string projectId, string locationId, string configId, string repoId) =>
+            new BitbucketServerRepositoryName(ResourceNameType.ProjectLocationConfigRepo, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), configId: gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BitbucketServerRepositoryName"/> with
+        /// pattern <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BitbucketServerRepositoryName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string configId, string repoId) =>
+            FormatProjectLocationConfigRepo(projectId, locationId, configId, repoId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BitbucketServerRepositoryName"/> with
+        /// pattern <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BitbucketServerRepositoryName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>.
+        /// </returns>
+        public static string FormatProjectLocationConfigRepo(string projectId, string locationId, string configId, string repoId) =>
+            s_projectLocationConfigRepo.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)), gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)));
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="BitbucketServerRepositoryName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="bitbucketServerRepositoryName">
+        /// The resource name in string form. Must not be <c>null</c>.
+        /// </param>
+        /// <returns>The parsed <see cref="BitbucketServerRepositoryName"/> if successful.</returns>
+        public static BitbucketServerRepositoryName Parse(string bitbucketServerRepositoryName) =>
+            Parse(bitbucketServerRepositoryName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="BitbucketServerRepositoryName"/> instance;
+        /// optionally allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="bitbucketServerRepositoryName">
+        /// The resource name in string form. Must not be <c>null</c>.
+        /// </param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="BitbucketServerRepositoryName"/> if successful.</returns>
+        public static BitbucketServerRepositoryName Parse(string bitbucketServerRepositoryName, bool allowUnparsed) =>
+            TryParse(bitbucketServerRepositoryName, allowUnparsed, out BitbucketServerRepositoryName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BitbucketServerRepositoryName"/>
+        /// instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="bitbucketServerRepositoryName">
+        /// The resource name in string form. Must not be <c>null</c>.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BitbucketServerRepositoryName"/>, or <c>null</c> if parsing
+        /// failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string bitbucketServerRepositoryName, out BitbucketServerRepositoryName result) =>
+            TryParse(bitbucketServerRepositoryName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BitbucketServerRepositoryName"/>
+        /// instance; optionally allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="bitbucketServerRepositoryName">
+        /// The resource name in string form. Must not be <c>null</c>.
+        /// </param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BitbucketServerRepositoryName"/>, or <c>null</c> if parsing
+        /// failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string bitbucketServerRepositoryName, bool allowUnparsed, out BitbucketServerRepositoryName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(bitbucketServerRepositoryName, nameof(bitbucketServerRepositoryName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationConfigRepo.TryParseName(bitbucketServerRepositoryName, out resourceName))
+            {
+                result = FromProjectLocationConfigRepo(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(bitbucketServerRepositoryName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private BitbucketServerRepositoryName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string configId = null, string locationId = null, string projectId = null, string repoId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            ConfigId = configId;
+            LocationId = locationId;
+            ProjectId = projectId;
+            RepoId = repoId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="BitbucketServerRepositoryName"/> class from the component parts of
+        /// pattern <c>projects/{project}/locations/{location}/bitbucketServerConfigs/{config}/repos/{repo}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="configId">The <c>Config</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        public BitbucketServerRepositoryName(string projectId, string locationId, string configId, string repoId) : this(ResourceNameType.ProjectLocationConfigRepo, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), configId: gax::GaxPreconditions.CheckNotNullOrEmpty(configId, nameof(configId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Config</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ConfigId { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Repo</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string RepoId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationConfigRepo: return s_projectLocationConfigRepo.Expand(ProjectId, LocationId, ConfigId, RepoId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as BitbucketServerRepositoryName);
+
+        /// <inheritdoc/>
+        public bool Equals(BitbucketServerRepositoryName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(BitbucketServerRepositoryName a, BitbucketServerRepositoryName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(BitbucketServerRepositoryName a, BitbucketServerRepositoryName b) => !(a == b);
+    }
+
     /// <summary>Resource name for the <c>GithubEnterpriseConfig</c> resource.</summary>
     public sealed partial class GithubEnterpriseConfigName : gax::IResourceName, sys::IEquatable<GithubEnterpriseConfigName>
     {
@@ -1595,6 +2142,762 @@ namespace Google.Cloud.CloudBuild.V1
         /// false.
         /// </returns>
         public static bool operator !=(NetworkName a, NetworkName b) => !(a == b);
+    }
+
+    /// <summary>Resource name for the <c>Repo</c> resource.</summary>
+    public sealed partial class RepoName : gax::IResourceName, sys::IEquatable<RepoName>
+    {
+        /// <summary>The possible contents of <see cref="RepoName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern <c>projects/{project}/locations/{location}/repos/{repo}</c>.
+            /// </summary>
+            ProjectLocationRepo = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationRepo = new gax::PathTemplate("projects/{project}/locations/{location}/repos/{repo}");
+
+        /// <summary>Creates a <see cref="RepoName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="RepoName"/> containing the provided <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static RepoName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new RepoName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="RepoName"/> with the pattern <c>projects/{project}/locations/{location}/repos/{repo}</c>
+        /// .
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="RepoName"/> constructed from the provided ids.</returns>
+        public static RepoName FromProjectLocationRepo(string projectId, string locationId, string repoId) =>
+            new RepoName(ResourceNameType.ProjectLocationRepo, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="RepoName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="RepoName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string repoId) =>
+            FormatProjectLocationRepo(projectId, locationId, repoId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="RepoName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="RepoName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}</c>.
+        /// </returns>
+        public static string FormatProjectLocationRepo(string projectId, string locationId, string repoId) =>
+            s_projectLocationRepo.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)));
+
+        /// <summary>Parses the given resource name string into a new <see cref="RepoName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item><description><c>projects/{project}/locations/{location}/repos/{repo}</c></description></item>
+        /// </list>
+        /// </remarks>
+        /// <param name="repoName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="RepoName"/> if successful.</returns>
+        public static RepoName Parse(string repoName) => Parse(repoName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="RepoName"/> instance; optionally allowing an
+        /// unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item><description><c>projects/{project}/locations/{location}/repos/{repo}</c></description></item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="repoName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="RepoName"/> if successful.</returns>
+        public static RepoName Parse(string repoName, bool allowUnparsed) =>
+            TryParse(repoName, allowUnparsed, out RepoName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>Tries to parse the given resource name string into a new <see cref="RepoName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item><description><c>projects/{project}/locations/{location}/repos/{repo}</c></description></item>
+        /// </list>
+        /// </remarks>
+        /// <param name="repoName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="RepoName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string repoName, out RepoName result) => TryParse(repoName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="RepoName"/> instance; optionally
+        /// allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item><description><c>projects/{project}/locations/{location}/repos/{repo}</c></description></item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="repoName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="RepoName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string repoName, bool allowUnparsed, out RepoName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(repoName, nameof(repoName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationRepo.TryParseName(repoName, out resourceName))
+            {
+                result = FromProjectLocationRepo(resourceName[0], resourceName[1], resourceName[2]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(repoName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private RepoName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string locationId = null, string projectId = null, string repoId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            LocationId = locationId;
+            ProjectId = projectId;
+            RepoId = repoId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="RepoName"/> class from the component parts of pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        public RepoName(string projectId, string locationId, string repoId) : this(ResourceNameType.ProjectLocationRepo, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Repo</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string RepoId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationRepo: return s_projectLocationRepo.Expand(ProjectId, LocationId, RepoId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as RepoName);
+
+        /// <inheritdoc/>
+        public bool Equals(RepoName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(RepoName a, RepoName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(RepoName a, RepoName b) => !(a == b);
+    }
+
+    /// <summary>Resource name for the <c>Branch</c> resource.</summary>
+    public sealed partial class BranchName : gax::IResourceName, sys::IEquatable<BranchName>
+    {
+        /// <summary>The possible contents of <see cref="BranchName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>
+            /// .
+            /// </summary>
+            ProjectLocationRepoBranch = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationRepoBranch = new gax::PathTemplate("projects/{project}/locations/{location}/repos/{repo}/branches/{branch}");
+
+        /// <summary>Creates a <see cref="BranchName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="BranchName"/> containing the provided <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static BranchName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new BranchName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="BranchName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="branchId">The <c>Branch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="BranchName"/> constructed from the provided ids.</returns>
+        public static BranchName FromProjectLocationRepoBranch(string projectId, string locationId, string repoId, string branchId) =>
+            new BranchName(ResourceNameType.ProjectLocationRepoBranch, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), branchId: gax::GaxPreconditions.CheckNotNullOrEmpty(branchId, nameof(branchId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BranchName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="branchId">The <c>Branch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BranchName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string repoId, string branchId) =>
+            FormatProjectLocationRepoBranch(projectId, locationId, repoId, branchId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="BranchName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="branchId">The <c>Branch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="BranchName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>.
+        /// </returns>
+        public static string FormatProjectLocationRepoBranch(string projectId, string locationId, string repoId, string branchId) =>
+            s_projectLocationRepoBranch.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), gax::GaxPreconditions.CheckNotNullOrEmpty(branchId, nameof(branchId)));
+
+        /// <summary>Parses the given resource name string into a new <see cref="BranchName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="branchName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="BranchName"/> if successful.</returns>
+        public static BranchName Parse(string branchName) => Parse(branchName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="BranchName"/> instance; optionally allowing an
+        /// unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="branchName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="BranchName"/> if successful.</returns>
+        public static BranchName Parse(string branchName, bool allowUnparsed) =>
+            TryParse(branchName, allowUnparsed, out BranchName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BranchName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="branchName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BranchName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string branchName, out BranchName result) => TryParse(branchName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="BranchName"/> instance; optionally
+        /// allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="branchName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="BranchName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string branchName, bool allowUnparsed, out BranchName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(branchName, nameof(branchName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationRepoBranch.TryParseName(branchName, out resourceName))
+            {
+                result = FromProjectLocationRepoBranch(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(branchName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private BranchName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string branchId = null, string locationId = null, string projectId = null, string repoId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            BranchId = branchId;
+            LocationId = locationId;
+            ProjectId = projectId;
+            RepoId = repoId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="BranchName"/> class from the component parts of pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/branches/{branch}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="branchId">The <c>Branch</c> ID. Must not be <c>null</c> or empty.</param>
+        public BranchName(string projectId, string locationId, string repoId, string branchId) : this(ResourceNameType.ProjectLocationRepoBranch, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), branchId: gax::GaxPreconditions.CheckNotNullOrEmpty(branchId, nameof(branchId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Branch</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string BranchId { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Repo</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string RepoId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationRepoBranch: return s_projectLocationRepoBranch.Expand(ProjectId, LocationId, RepoId, BranchId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as BranchName);
+
+        /// <inheritdoc/>
+        public bool Equals(BranchName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(BranchName a, BranchName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(BranchName a, BranchName b) => !(a == b);
+    }
+
+    /// <summary>Resource name for the <c>Tag</c> resource.</summary>
+    public sealed partial class TagName : gax::IResourceName, sys::IEquatable<TagName>
+    {
+        /// <summary>The possible contents of <see cref="TagName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+            /// </summary>
+            ProjectLocationRepoTag = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationRepoTag = new gax::PathTemplate("projects/{project}/locations/{location}/repos/{repo}/tags/{tag}");
+
+        /// <summary>Creates a <see cref="TagName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="TagName"/> containing the provided <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static TagName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new TagName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="TagName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="tagId">The <c>Tag</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="TagName"/> constructed from the provided ids.</returns>
+        public static TagName FromProjectLocationRepoTag(string projectId, string locationId, string repoId, string tagId) =>
+            new TagName(ResourceNameType.ProjectLocationRepoTag, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), tagId: gax::GaxPreconditions.CheckNotNullOrEmpty(tagId, nameof(tagId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="TagName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="tagId">The <c>Tag</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="TagName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string repoId, string tagId) =>
+            FormatProjectLocationRepoTag(projectId, locationId, repoId, tagId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="TagName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="tagId">The <c>Tag</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="TagName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>.
+        /// </returns>
+        public static string FormatProjectLocationRepoTag(string projectId, string locationId, string repoId, string tagId) =>
+            s_projectLocationRepoTag.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), gax::GaxPreconditions.CheckNotNullOrEmpty(tagId, nameof(tagId)));
+
+        /// <summary>Parses the given resource name string into a new <see cref="TagName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="tagName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="TagName"/> if successful.</returns>
+        public static TagName Parse(string tagName) => Parse(tagName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="TagName"/> instance; optionally allowing an
+        /// unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="tagName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="TagName"/> if successful.</returns>
+        public static TagName Parse(string tagName, bool allowUnparsed) =>
+            TryParse(tagName, allowUnparsed, out TagName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>Tries to parse the given resource name string into a new <see cref="TagName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c></description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="tagName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="TagName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string tagName, out TagName result) => TryParse(tagName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="TagName"/> instance; optionally allowing
+        /// an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description><c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c></description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="tagName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="TagName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string tagName, bool allowUnparsed, out TagName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(tagName, nameof(tagName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationRepoTag.TryParseName(tagName, out resourceName))
+            {
+                result = FromProjectLocationRepoTag(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(tagName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private TagName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string locationId = null, string projectId = null, string repoId = null, string tagId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            LocationId = locationId;
+            ProjectId = projectId;
+            RepoId = repoId;
+            TagId = tagId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="TagName"/> class from the component parts of pattern
+        /// <c>projects/{project}/locations/{location}/repos/{repo}/tags/{tag}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="repoId">The <c>Repo</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="tagId">The <c>Tag</c> ID. Must not be <c>null</c> or empty.</param>
+        public TagName(string projectId, string locationId, string repoId, string tagId) : this(ResourceNameType.ProjectLocationRepoTag, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), repoId: gax::GaxPreconditions.CheckNotNullOrEmpty(repoId, nameof(repoId)), tagId: gax::GaxPreconditions.CheckNotNullOrEmpty(tagId, nameof(tagId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Repo</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string RepoId { get; }
+
+        /// <summary>
+        /// The <c>Tag</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string TagId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationRepoTag: return s_projectLocationRepoTag.Expand(ProjectId, LocationId, RepoId, TagId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as TagName);
+
+        /// <inheritdoc/>
+        public bool Equals(TagName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(TagName a, TagName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(TagName a, TagName b) => !(a == b);
     }
 
     /// <summary>Resource name for the <c>ServiceAccount</c> resource.</summary>
@@ -3819,6 +5122,274 @@ namespace Google.Cloud.CloudBuild.V1
         public static bool operator !=(GitRepositoryLinkName a, GitRepositoryLinkName b) => !(a == b);
     }
 
+    /// <summary>Resource name for the <c>Service</c> resource.</summary>
+    public sealed partial class ServiceName : gax::IResourceName, sys::IEquatable<ServiceName>
+    {
+        /// <summary>The possible contents of <see cref="ServiceName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern
+            /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+            /// </summary>
+            ProjectLocationNamespaceService = 1,
+        }
+
+        private static gax::PathTemplate s_projectLocationNamespaceService = new gax::PathTemplate("projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}");
+
+        /// <summary>Creates a <see cref="ServiceName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="ServiceName"/> containing the provided <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static ServiceName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new ServiceName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="ServiceName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="namespaceId">The <c>Namespace</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="serviceId">The <c>Service</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="ServiceName"/> constructed from the provided ids.</returns>
+        public static ServiceName FromProjectLocationNamespaceService(string projectId, string locationId, string namespaceId, string serviceId) =>
+            new ServiceName(ResourceNameType.ProjectLocationNamespaceService, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), namespaceId: gax::GaxPreconditions.CheckNotNullOrEmpty(namespaceId, nameof(namespaceId)), serviceId: gax::GaxPreconditions.CheckNotNullOrEmpty(serviceId, nameof(serviceId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="ServiceName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="namespaceId">The <c>Namespace</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="serviceId">The <c>Service</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="ServiceName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string namespaceId, string serviceId) =>
+            FormatProjectLocationNamespaceService(projectId, locationId, namespaceId, serviceId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="ServiceName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="namespaceId">The <c>Namespace</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="serviceId">The <c>Service</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="ServiceName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>.
+        /// </returns>
+        public static string FormatProjectLocationNamespaceService(string projectId, string locationId, string namespaceId, string serviceId) =>
+            s_projectLocationNamespaceService.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(namespaceId, nameof(namespaceId)), gax::GaxPreconditions.CheckNotNullOrEmpty(serviceId, nameof(serviceId)));
+
+        /// <summary>Parses the given resource name string into a new <see cref="ServiceName"/> instance.</summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="serviceName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="ServiceName"/> if successful.</returns>
+        public static ServiceName Parse(string serviceName) => Parse(serviceName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="ServiceName"/> instance; optionally allowing an
+        /// unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="serviceName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="ServiceName"/> if successful.</returns>
+        public static ServiceName Parse(string serviceName, bool allowUnparsed) =>
+            TryParse(serviceName, allowUnparsed, out ServiceName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="ServiceName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="serviceName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="ServiceName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string serviceName, out ServiceName result) => TryParse(serviceName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="ServiceName"/> instance; optionally
+        /// allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="serviceName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="ServiceName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string serviceName, bool allowUnparsed, out ServiceName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(serviceName, nameof(serviceName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationNamespaceService.TryParseName(serviceName, out resourceName))
+            {
+                result = FromProjectLocationNamespaceService(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(serviceName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private ServiceName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string locationId = null, string namespaceId = null, string projectId = null, string serviceId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            LocationId = locationId;
+            NamespaceId = namespaceId;
+            ProjectId = projectId;
+            ServiceId = serviceId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="ServiceName"/> class from the component parts of pattern
+        /// <c>projects/{project}/locations/{location}/namespaces/{namespace}/services/{service}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="namespaceId">The <c>Namespace</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="serviceId">The <c>Service</c> ID. Must not be <c>null</c> or empty.</param>
+        public ServiceName(string projectId, string locationId, string namespaceId, string serviceId) : this(ResourceNameType.ProjectLocationNamespaceService, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), namespaceId: gax::GaxPreconditions.CheckNotNullOrEmpty(namespaceId, nameof(namespaceId)), serviceId: gax::GaxPreconditions.CheckNotNullOrEmpty(serviceId, nameof(serviceId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Namespace</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string NamespaceId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Service</c> ID. Will not be <c>null</c>, unless this instance contains an unparsed resource name.
+        /// </summary>
+        public string ServiceId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationNamespaceService: return s_projectLocationNamespaceService.Expand(ProjectId, LocationId, NamespaceId, ServiceId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as ServiceName);
+
+        /// <inheritdoc/>
+        public bool Equals(ServiceName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(ServiceName a, ServiceName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(ServiceName a, ServiceName b) => !(a == b);
+    }
+
     /// <summary>Resource name for the <c>Repository</c> resource.</summary>
     public sealed partial class RepositoryName : gax::IResourceName, sys::IEquatable<RepositoryName>
     {
@@ -4159,6 +5730,19 @@ namespace Google.Cloud.CloudBuild.V1
         }
     }
 
+    public partial class DeveloperConnectConfig
+    {
+        /// <summary>
+        /// <see cref="GitRepositoryLinkName"/>-typed view over the <see cref="GitRepositoryLink"/> resource name
+        /// property.
+        /// </summary>
+        public GitRepositoryLinkName GitRepositoryLinkAsGitRepositoryLinkName
+        {
+            get => string.IsNullOrEmpty(GitRepositoryLink) ? null : GitRepositoryLinkName.Parse(GitRepositoryLink, allowUnparsed: true);
+            set => GitRepositoryLink = value?.ToString() ?? "";
+        }
+    }
+
     public partial class Build
     {
         /// <summary>
@@ -4369,6 +5953,16 @@ namespace Google.Cloud.CloudBuild.V1
         }
 
         /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfig"/> resource
+        /// name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfig) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfig, allowUnparsed: true);
+            set => BitbucketServerConfig = value?.ToString() ?? "";
+        }
+
+        /// <summary>
         /// <see cref="RepositoryName"/>-typed view over the <see cref="Repository"/> resource name property.
         /// </summary>
         public RepositoryName RepositoryAsRepositoryName
@@ -4388,6 +5982,16 @@ namespace Google.Cloud.CloudBuild.V1
         {
             get => string.IsNullOrEmpty(GithubEnterpriseConfig) ? null : GithubEnterpriseConfigName.Parse(GithubEnterpriseConfig, allowUnparsed: true);
             set => GithubEnterpriseConfig = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfig"/> resource
+        /// name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfig) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfig, allowUnparsed: true);
+            set => BitbucketServerConfig = value?.ToString() ?? "";
         }
 
         /// <summary>
@@ -4433,6 +6037,19 @@ namespace Google.Cloud.CloudBuild.V1
         }
     }
 
+    public partial class DeveloperConnectEventConfig
+    {
+        /// <summary>
+        /// <see cref="GitRepositoryLinkName"/>-typed view over the <see cref="GitRepositoryLink"/> resource name
+        /// property.
+        /// </summary>
+        public GitRepositoryLinkName GitRepositoryLinkAsGitRepositoryLinkName
+        {
+            get => string.IsNullOrEmpty(GitRepositoryLink) ? null : GitRepositoryLinkName.Parse(GitRepositoryLink, allowUnparsed: true);
+            set => GitRepositoryLink = value?.ToString() ?? "";
+        }
+    }
+
     public partial class PubsubConfig
     {
         /// <summary>
@@ -4471,6 +6088,19 @@ namespace Google.Cloud.CloudBuild.V1
         {
             get => string.IsNullOrEmpty(Secret) ? null : SecretVersionName.Parse(Secret, allowUnparsed: true);
             set => Secret = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BitbucketServerTriggerConfig
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfigResource"/>
+        /// resource name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigResourceAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfigResource) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfigResource, allowUnparsed: true);
+            set => BitbucketServerConfigResource = value?.ToString() ?? "";
         }
     }
 
@@ -4590,6 +6220,15 @@ namespace Google.Cloud.CloudBuild.V1
 
     public partial class BuildOptions
     {
+        /// <summary>
+        /// <see cref="TopicName"/>-typed view over the <see cref="PubsubTopic"/> resource name property.
+        /// </summary>
+        public TopicName PubsubTopicAsTopicName
+        {
+            get => string.IsNullOrEmpty(PubsubTopic) ? null : TopicName.Parse(PubsubTopic, allowUnparsed: true);
+            set => PubsubTopic = value?.ToString() ?? "";
+        }
+
         public partial class Types
         {
             public partial class PoolOption
@@ -4603,6 +6242,193 @@ namespace Google.Cloud.CloudBuild.V1
                     set => Name = value?.ToString() ?? "";
                 }
             }
+        }
+    }
+
+    public partial class BitbucketServerConfig
+    {
+        /// <summary>
+        /// <see cref="gccv::BitbucketServerConfigName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gccv::BitbucketServerConfigName BitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gccv::BitbucketServerConfigName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="NetworkName"/>-typed view over the <see cref="PeeredNetwork"/> resource name property.
+        /// </summary>
+        public NetworkName PeeredNetworkAsNetworkName
+        {
+            get => string.IsNullOrEmpty(PeeredNetwork) ? null : NetworkName.Parse(PeeredNetwork, allowUnparsed: true);
+            set => PeeredNetwork = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BitbucketServerSecrets
+    {
+        /// <summary>
+        /// <see cref="SecretVersionName"/>-typed view over the <see cref="AdminAccessTokenVersionName"/> resource name
+        /// property.
+        /// </summary>
+        public SecretVersionName AdminAccessTokenVersionNameAsSecretVersionName
+        {
+            get => string.IsNullOrEmpty(AdminAccessTokenVersionName) ? null : SecretVersionName.Parse(AdminAccessTokenVersionName, allowUnparsed: true);
+            set => AdminAccessTokenVersionName = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SecretVersionName"/>-typed view over the <see cref="ReadAccessTokenVersionName"/> resource name
+        /// property.
+        /// </summary>
+        public SecretVersionName ReadAccessTokenVersionNameAsSecretVersionName
+        {
+            get => string.IsNullOrEmpty(ReadAccessTokenVersionName) ? null : SecretVersionName.Parse(ReadAccessTokenVersionName, allowUnparsed: true);
+            set => ReadAccessTokenVersionName = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SecretVersionName"/>-typed view over the <see cref="WebhookSecretVersionName"/> resource name
+        /// property.
+        /// </summary>
+        public SecretVersionName WebhookSecretVersionNameAsSecretVersionName
+        {
+            get => string.IsNullOrEmpty(WebhookSecretVersionName) ? null : SecretVersionName.Parse(WebhookSecretVersionName, allowUnparsed: true);
+            set => WebhookSecretVersionName = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class CreateBitbucketServerConfigRequest
+    {
+        /// <summary>
+        /// <see cref="gagr::LocationName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public gagr::LocationName ParentAsLocationName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : gagr::LocationName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class GetBitbucketServerConfigRequest
+    {
+        /// <summary>
+        /// <see cref="gccv::BitbucketServerConfigName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gccv::BitbucketServerConfigName BitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gccv::BitbucketServerConfigName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class ListBitbucketServerConfigsRequest
+    {
+        /// <summary>
+        /// <see cref="gagr::LocationName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public gagr::LocationName ParentAsLocationName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : gagr::LocationName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class RemoveBitbucketServerConnectedRepositoryRequest
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Config"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Config) ? null : BitbucketServerConfigName.Parse(Config, allowUnparsed: true);
+            set => Config = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class DeleteBitbucketServerConfigRequest
+    {
+        /// <summary>
+        /// <see cref="gccv::BitbucketServerConfigName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gccv::BitbucketServerConfigName BitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gccv::BitbucketServerConfigName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BatchCreateBitbucketServerConnectedRepositoriesRequest
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ParentAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BitbucketServerConfigName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class CreateBitbucketServerConnectedRepositoryRequest
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ParentAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BitbucketServerConfigName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BitbucketServerConnectedRepository
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ParentAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BitbucketServerConfigName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Config"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Config) ? null : BitbucketServerConfigName.Parse(Config, allowUnparsed: true);
+            set => Config = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class BitbucketServerRepository
+    {
+        /// <summary>
+        /// <see cref="gccv::BitbucketServerRepositoryName"/>-typed view over the <see cref="Name"/> resource name
+        /// property.
+        /// </summary>
+        public gccv::BitbucketServerRepositoryName BitbucketServerRepositoryName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gccv::BitbucketServerRepositoryName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class ListBitbucketServerRepositoriesRequest
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public BitbucketServerConfigName ParentAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : BitbucketServerConfigName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
         }
     }
 
@@ -4630,6 +6456,46 @@ namespace Google.Cloud.CloudBuild.V1
 
     public partial class GitHubEnterpriseSecrets
     {
+        /// <summary>
+        /// <see cref="SecretName"/>-typed view over the <see cref="PrivateKeyName"/> resource name property.
+        /// </summary>
+        [sys::ObsoleteAttribute]
+        public SecretName PrivateKeyNameAsSecretName
+        {
+            get => string.IsNullOrEmpty(PrivateKeyName) ? null : SecretName.Parse(PrivateKeyName, allowUnparsed: true);
+            set => PrivateKeyName = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SecretName"/>-typed view over the <see cref="WebhookSecretName"/> resource name property.
+        /// </summary>
+        [sys::ObsoleteAttribute]
+        public SecretName WebhookSecretNameAsSecretName
+        {
+            get => string.IsNullOrEmpty(WebhookSecretName) ? null : SecretName.Parse(WebhookSecretName, allowUnparsed: true);
+            set => WebhookSecretName = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SecretName"/>-typed view over the <see cref="OauthSecretName"/> resource name property.
+        /// </summary>
+        [sys::ObsoleteAttribute]
+        public SecretName OauthSecretNameAsSecretName
+        {
+            get => string.IsNullOrEmpty(OauthSecretName) ? null : SecretName.Parse(OauthSecretName, allowUnparsed: true);
+            set => OauthSecretName = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="SecretName"/>-typed view over the <see cref="OauthClientIdName"/> resource name property.
+        /// </summary>
+        [sys::ObsoleteAttribute]
+        public SecretName OauthClientIdNameAsSecretName
+        {
+            get => string.IsNullOrEmpty(OauthClientIdName) ? null : SecretName.Parse(OauthClientIdName, allowUnparsed: true);
+            set => OauthClientIdName = value?.ToString() ?? "";
+        }
+
         /// <summary>
         /// <see cref="SecretVersionName"/>-typed view over the <see cref="PrivateKeyVersionName"/> resource name
         /// property.
@@ -4796,6 +6662,97 @@ namespace Google.Cloud.CloudBuild.V1
         {
             get => string.IsNullOrEmpty(WorkerPool) ? null : WorkerPoolName.Parse(WorkerPool, allowUnparsed: true);
             set => WorkerPool = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class CreateGitHubEnterpriseConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="GithubEnterpriseConfigName"/>-typed view over the <see cref="GithubEnterpriseConfig"/> resource
+        /// name property.
+        /// </summary>
+        public GithubEnterpriseConfigName GithubEnterpriseConfigAsGithubEnterpriseConfigName
+        {
+            get => string.IsNullOrEmpty(GithubEnterpriseConfig) ? null : GithubEnterpriseConfigName.Parse(GithubEnterpriseConfig, allowUnparsed: true);
+            set => GithubEnterpriseConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class UpdateGitHubEnterpriseConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="GithubEnterpriseConfigName"/>-typed view over the <see cref="GithubEnterpriseConfig"/> resource
+        /// name property.
+        /// </summary>
+        public GithubEnterpriseConfigName GithubEnterpriseConfigAsGithubEnterpriseConfigName
+        {
+            get => string.IsNullOrEmpty(GithubEnterpriseConfig) ? null : GithubEnterpriseConfigName.Parse(GithubEnterpriseConfig, allowUnparsed: true);
+            set => GithubEnterpriseConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class DeleteGitHubEnterpriseConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="GithubEnterpriseConfigName"/>-typed view over the <see cref="GithubEnterpriseConfig"/> resource
+        /// name property.
+        /// </summary>
+        public GithubEnterpriseConfigName GithubEnterpriseConfigAsGithubEnterpriseConfigName
+        {
+            get => string.IsNullOrEmpty(GithubEnterpriseConfig) ? null : GithubEnterpriseConfigName.Parse(GithubEnterpriseConfig, allowUnparsed: true);
+            set => GithubEnterpriseConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class ProcessAppManifestCallbackOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="GithubEnterpriseConfigName"/>-typed view over the <see cref="GithubEnterpriseConfig"/> resource
+        /// name property.
+        /// </summary>
+        public GithubEnterpriseConfigName GithubEnterpriseConfigAsGithubEnterpriseConfigName
+        {
+            get => string.IsNullOrEmpty(GithubEnterpriseConfig) ? null : GithubEnterpriseConfigName.Parse(GithubEnterpriseConfig, allowUnparsed: true);
+            set => GithubEnterpriseConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class CreateBitbucketServerConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfig"/> resource
+        /// name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfig) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfig, allowUnparsed: true);
+            set => BitbucketServerConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class UpdateBitbucketServerConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfig"/> resource
+        /// name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfig) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfig, allowUnparsed: true);
+            set => BitbucketServerConfig = value?.ToString() ?? "";
+        }
+    }
+
+    public partial class DeleteBitbucketServerConfigOperationMetadata
+    {
+        /// <summary>
+        /// <see cref="BitbucketServerConfigName"/>-typed view over the <see cref="BitbucketServerConfig"/> resource
+        /// name property.
+        /// </summary>
+        public BitbucketServerConfigName BitbucketServerConfigAsBitbucketServerConfigName
+        {
+            get => string.IsNullOrEmpty(BitbucketServerConfig) ? null : BitbucketServerConfigName.Parse(BitbucketServerConfig, allowUnparsed: true);
+            set => BitbucketServerConfig = value?.ToString() ?? "";
         }
     }
 }
