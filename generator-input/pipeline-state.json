@@ -5094,6 +5094,7 @@
             "nextVersion": "1.0.0-beta01",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "lastGeneratedCommit": "2ff54ed364f9ff4f83c6f8ff518d936514b349e2",
             "apiPaths": [
                 "google/cloud/universalledger/v1"
             ],
