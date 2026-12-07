@@ -1,5 +1,11 @@
 # Version history
 
+## Version 5.31.0, released 2026-12-07
+
+### New features
+
+- Expose Serverless Spark UI read APIs in Dataproc v1
+
 ## Version 5.30.0, released 2026-12-03
 
 ### New features
