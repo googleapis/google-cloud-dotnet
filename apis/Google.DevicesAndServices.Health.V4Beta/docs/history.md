@@ -1,5 +1,16 @@
 # Version history
 
+## Version 1.0.0-beta04, released 2026-12-07
+
+### New features
+
+- Add `mindfulness-session`, `speed`, `step-cadence`, `stride-length`, `running-vertical-oscillation`, and `heart-rate-notification` data types to the beta channel
+
+### Documentation improvements
+
+- Clarify that `{data_point}` IDs are system-generated
+- Document that `*_UNSPECIFIED` enum values are not supported in `UpdateSettings`
+
 ## Version 1.0.0-beta03, released 2026-12-03
 
 ### New features

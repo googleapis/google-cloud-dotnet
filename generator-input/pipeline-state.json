@@ -4977,12 +4977,12 @@
         },
         {
             "id": "Google.DevicesAndServices.Health.V4Beta",
-            "currentVersion": "1.0.0-beta03",
+            "currentVersion": "1.0.0-beta04",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-03T04:15:51.342515145Z",
+            "releaseTimestamp": "2026-12-07T19:56:16.978327554Z",
             "lastGeneratedCommit": "d0d0f784a4c1bf014f2f674729aa00296017c1e4",
-            "lastReleasedCommit": "984d83793d5b3461ffdefe4fc81e0112cb6c94fb",
+            "lastReleasedCommit": "d0d0f784a4c1bf014f2f674729aa00296017c1e4",
             "apiPaths": [
                 "google/devicesandservices/health/v4beta"
             ],
