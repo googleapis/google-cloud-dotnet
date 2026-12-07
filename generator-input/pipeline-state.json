@@ -748,12 +748,12 @@
         },
         {
             "id": "Google.Cloud.Bigtable.Admin.V2",
-            "currentVersion": "4.0.0",
+            "currentVersion": "4.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-03T03:13:58.957812075Z",
+            "releaseTimestamp": "2026-12-07T19:18:15.837434557Z",
             "lastGeneratedCommit": "65ecaeeac5d2431ba9e7996cb39ee80b7a0848b8",
-            "lastReleasedCommit": "b1a3f56e81c62120be7ba7fada2ad3d5c80394da",
+            "lastReleasedCommit": "65ecaeeac5d2431ba9e7996cb39ee80b7a0848b8",
             "apiPaths": [
                 "google/bigtable/admin/v2"
             ],
