@@ -897,7 +897,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-09T19:16:04.132912362Z",
-            "lastGeneratedCommit": "856bc831c52e81258768bba07eea278b78681924",
+            "lastGeneratedCommit": "8f60d7781bea4ed71eac768811dc11e19f9bc6dd",
             "lastReleasedCommit": "856bc831c52e81258768bba07eea278b78681924",
             "apiPaths": [
                 "google/devtools/cloudbuild/v1"

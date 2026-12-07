@@ -1922,6 +1922,113 @@ namespace GoogleCSharpSnippets
             // End snippet
         }
 
+        /// <summary>Snippet for ReceiveGitHubDotComWebhook</summary>
+        public void ReceiveGitHubDotComWebhookRequestObject()
+        {
+            // Snippet: ReceiveGitHubDotComWebhook(WebhookRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            WebhookRequest request = new WebhookRequest
+            {
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            cloudBuildClient.ReceiveGitHubDotComWebhook(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ReceiveGitHubDotComWebhookAsync</summary>
+        public async Task ReceiveGitHubDotComWebhookRequestObjectAsync()
+        {
+            // Snippet: ReceiveGitHubDotComWebhookAsync(WebhookRequest, CallSettings)
+            // Additional: ReceiveGitHubDotComWebhookAsync(WebhookRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            WebhookRequest request = new WebhookRequest
+            {
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            await cloudBuildClient.ReceiveGitHubDotComWebhookAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ReceiveRegionalWebhook</summary>
+        public void ReceiveRegionalWebhookRequestObject()
+        {
+            // Snippet: ReceiveRegionalWebhook(RegionalWebhookRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            RegionalWebhookRequest request = new RegionalWebhookRequest
+            {
+                Location = "",
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            cloudBuildClient.ReceiveRegionalWebhook(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ReceiveRegionalWebhookAsync</summary>
+        public async Task ReceiveRegionalWebhookRequestObjectAsync()
+        {
+            // Snippet: ReceiveRegionalWebhookAsync(RegionalWebhookRequest, CallSettings)
+            // Additional: ReceiveRegionalWebhookAsync(RegionalWebhookRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            RegionalWebhookRequest request = new RegionalWebhookRequest
+            {
+                Location = "",
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            await cloudBuildClient.ReceiveRegionalWebhookAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ReceiveWebhook</summary>
+        public void ReceiveWebhookRequestObject()
+        {
+            // Snippet: ReceiveWebhook(WebhookRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            WebhookRequest request = new WebhookRequest
+            {
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            cloudBuildClient.ReceiveWebhook(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ReceiveWebhookAsync</summary>
+        public async Task ReceiveWebhookRequestObjectAsync()
+        {
+            // Snippet: ReceiveWebhookAsync(WebhookRequest, CallSettings)
+            // Additional: ReceiveWebhookAsync(WebhookRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            WebhookRequest request = new WebhookRequest
+            {
+                Body = new HttpBody(),
+                WebhookKey = "",
+            };
+            // Make the request
+            await cloudBuildClient.ReceiveWebhookAsync(request);
+            // End snippet
+        }
+
         /// <summary>Snippet for ReceiveTriggerWebhook</summary>
         public void ReceiveTriggerWebhookRequestObject()
         {
@@ -1960,6 +2067,1924 @@ namespace GoogleCSharpSnippets
             };
             // Make the request
             ReceiveTriggerWebhookResponse response = await cloudBuildClient.ReceiveTriggerWebhookAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfig</summary>
+        public void CreateBitbucketServerConfigRequestObject()
+        {
+            // Snippet: CreateBitbucketServerConfig(CreateBitbucketServerConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            CreateBitbucketServerConfigRequest request = new CreateBitbucketServerConfigRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                BitbucketServerConfig = new BitbucketServerConfig(),
+                BitbucketServerConfigId = "",
+            };
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = cloudBuildClient.CreateBitbucketServerConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfigAsync</summary>
+        public async Task CreateBitbucketServerConfigRequestObjectAsync()
+        {
+            // Snippet: CreateBitbucketServerConfigAsync(CreateBitbucketServerConfigRequest, CallSettings)
+            // Additional: CreateBitbucketServerConfigAsync(CreateBitbucketServerConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateBitbucketServerConfigRequest request = new CreateBitbucketServerConfigRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                BitbucketServerConfig = new BitbucketServerConfig(),
+                BitbucketServerConfigId = "",
+            };
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.CreateBitbucketServerConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfig</summary>
+        public void CreateBitbucketServerConfig()
+        {
+            // Snippet: CreateBitbucketServerConfig(string, BitbucketServerConfig, string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            string bitbucketServerConfigId = "";
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = cloudBuildClient.CreateBitbucketServerConfig(parent, bitbucketServerConfig, bitbucketServerConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfigAsync</summary>
+        public async Task CreateBitbucketServerConfigAsync()
+        {
+            // Snippet: CreateBitbucketServerConfigAsync(string, BitbucketServerConfig, string, CallSettings)
+            // Additional: CreateBitbucketServerConfigAsync(string, BitbucketServerConfig, string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            string bitbucketServerConfigId = "";
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.CreateBitbucketServerConfigAsync(parent, bitbucketServerConfig, bitbucketServerConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfig</summary>
+        public void CreateBitbucketServerConfigResourceNames()
+        {
+            // Snippet: CreateBitbucketServerConfig(LocationName, BitbucketServerConfig, string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            string bitbucketServerConfigId = "";
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = cloudBuildClient.CreateBitbucketServerConfig(parent, bitbucketServerConfig, bitbucketServerConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateBitbucketServerConfigAsync</summary>
+        public async Task CreateBitbucketServerConfigResourceNamesAsync()
+        {
+            // Snippet: CreateBitbucketServerConfigAsync(LocationName, BitbucketServerConfig, string, CallSettings)
+            // Additional: CreateBitbucketServerConfigAsync(LocationName, BitbucketServerConfig, string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            string bitbucketServerConfigId = "";
+            // Make the request
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.CreateBitbucketServerConfigAsync(parent, bitbucketServerConfig, bitbucketServerConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateBitbucketServerConfig</summary>
+        public void UpdateBitbucketServerConfigRequestObject()
+        {
+            // Snippet: UpdateBitbucketServerConfig(UpdateBitbucketServerConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            UpdateBitbucketServerConfigRequest request = new UpdateBitbucketServerConfigRequest
+            {
+                BitbucketServerConfig = new BitbucketServerConfig(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> response = cloudBuildClient.UpdateBitbucketServerConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceUpdateBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateBitbucketServerConfigAsync</summary>
+        public async Task UpdateBitbucketServerConfigRequestObjectAsync()
+        {
+            // Snippet: UpdateBitbucketServerConfigAsync(UpdateBitbucketServerConfigRequest, CallSettings)
+            // Additional: UpdateBitbucketServerConfigAsync(UpdateBitbucketServerConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            UpdateBitbucketServerConfigRequest request = new UpdateBitbucketServerConfigRequest
+            {
+                BitbucketServerConfig = new BitbucketServerConfig(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.UpdateBitbucketServerConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceUpdateBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateBitbucketServerConfig</summary>
+        public void UpdateBitbucketServerConfig()
+        {
+            // Snippet: UpdateBitbucketServerConfig(BitbucketServerConfig, FieldMask, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> response = cloudBuildClient.UpdateBitbucketServerConfig(bitbucketServerConfig, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceUpdateBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateBitbucketServerConfigAsync</summary>
+        public async Task UpdateBitbucketServerConfigAsync()
+        {
+            // Snippet: UpdateBitbucketServerConfigAsync(BitbucketServerConfig, FieldMask, CallSettings)
+            // Additional: UpdateBitbucketServerConfigAsync(BitbucketServerConfig, FieldMask, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BitbucketServerConfig bitbucketServerConfig = new BitbucketServerConfig();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.UpdateBitbucketServerConfigAsync(bitbucketServerConfig, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BitbucketServerConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceUpdateBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BitbucketServerConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfig</summary>
+        public void GetBitbucketServerConfigRequestObject()
+        {
+            // Snippet: GetBitbucketServerConfig(GetBitbucketServerConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            GetBitbucketServerConfigRequest request = new GetBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            BitbucketServerConfig response = cloudBuildClient.GetBitbucketServerConfig(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfigAsync</summary>
+        public async Task GetBitbucketServerConfigRequestObjectAsync()
+        {
+            // Snippet: GetBitbucketServerConfigAsync(GetBitbucketServerConfigRequest, CallSettings)
+            // Additional: GetBitbucketServerConfigAsync(GetBitbucketServerConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            GetBitbucketServerConfigRequest request = new GetBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            BitbucketServerConfig response = await cloudBuildClient.GetBitbucketServerConfigAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfig</summary>
+        public void GetBitbucketServerConfig()
+        {
+            // Snippet: GetBitbucketServerConfig(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            BitbucketServerConfig response = cloudBuildClient.GetBitbucketServerConfig(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfigAsync</summary>
+        public async Task GetBitbucketServerConfigAsync()
+        {
+            // Snippet: GetBitbucketServerConfigAsync(string, CallSettings)
+            // Additional: GetBitbucketServerConfigAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            BitbucketServerConfig response = await cloudBuildClient.GetBitbucketServerConfigAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfig</summary>
+        public void GetBitbucketServerConfigResourceNames()
+        {
+            // Snippet: GetBitbucketServerConfig(BitbucketServerConfigName, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BitbucketServerConfigName name = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            BitbucketServerConfig response = cloudBuildClient.GetBitbucketServerConfig(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetBitbucketServerConfigAsync</summary>
+        public async Task GetBitbucketServerConfigResourceNamesAsync()
+        {
+            // Snippet: GetBitbucketServerConfigAsync(BitbucketServerConfigName, CallSettings)
+            // Additional: GetBitbucketServerConfigAsync(BitbucketServerConfigName, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BitbucketServerConfigName name = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            BitbucketServerConfig response = await cloudBuildClient.GetBitbucketServerConfigAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigs</summary>
+        public void ListBitbucketServerConfigsRequestObject()
+        {
+            // Snippet: ListBitbucketServerConfigs(ListBitbucketServerConfigsRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+            };
+            // Make the request
+            PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigs(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigsAsync</summary>
+        public async Task ListBitbucketServerConfigsRequestObjectAsync()
+        {
+            // Snippet: ListBitbucketServerConfigsAsync(ListBitbucketServerConfigsRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigs</summary>
+        public void ListBitbucketServerConfigs()
+        {
+            // Snippet: ListBitbucketServerConfigs(string, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigs(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigsAsync</summary>
+        public async Task ListBitbucketServerConfigsAsync()
+        {
+            // Snippet: ListBitbucketServerConfigsAsync(string, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigs</summary>
+        public void ListBitbucketServerConfigsResourceNames()
+        {
+            // Snippet: ListBitbucketServerConfigs(LocationName, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigs(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerConfigsAsync</summary>
+        public async Task ListBitbucketServerConfigsResourceNamesAsync()
+        {
+            // Snippet: ListBitbucketServerConfigsAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> response = cloudBuildClient.ListBitbucketServerConfigsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerConfig item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerConfigsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerConfig item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerConfig> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerConfig item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfig</summary>
+        public void DeleteBitbucketServerConfigRequestObject()
+        {
+            // Snippet: DeleteBitbucketServerConfig(DeleteBitbucketServerConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            DeleteBitbucketServerConfigRequest request = new DeleteBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = cloudBuildClient.DeleteBitbucketServerConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceDeleteBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfigAsync</summary>
+        public async Task DeleteBitbucketServerConfigRequestObjectAsync()
+        {
+            // Snippet: DeleteBitbucketServerConfigAsync(DeleteBitbucketServerConfigRequest, CallSettings)
+            // Additional: DeleteBitbucketServerConfigAsync(DeleteBitbucketServerConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteBitbucketServerConfigRequest request = new DeleteBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.DeleteBitbucketServerConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceDeleteBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfig</summary>
+        public void DeleteBitbucketServerConfig()
+        {
+            // Snippet: DeleteBitbucketServerConfig(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = cloudBuildClient.DeleteBitbucketServerConfig(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceDeleteBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfigAsync</summary>
+        public async Task DeleteBitbucketServerConfigAsync()
+        {
+            // Snippet: DeleteBitbucketServerConfigAsync(string, CallSettings)
+            // Additional: DeleteBitbucketServerConfigAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.DeleteBitbucketServerConfigAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceDeleteBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfig</summary>
+        public void DeleteBitbucketServerConfigResourceNames()
+        {
+            // Snippet: DeleteBitbucketServerConfig(BitbucketServerConfigName, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BitbucketServerConfigName name = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = cloudBuildClient.DeleteBitbucketServerConfig(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceDeleteBitbucketServerConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteBitbucketServerConfigAsync</summary>
+        public async Task DeleteBitbucketServerConfigResourceNamesAsync()
+        {
+            // Snippet: DeleteBitbucketServerConfigAsync(BitbucketServerConfigName, CallSettings)
+            // Additional: DeleteBitbucketServerConfigAsync(BitbucketServerConfigName, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BitbucketServerConfigName name = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> response = await cloudBuildClient.DeleteBitbucketServerConfigAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteBitbucketServerConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceDeleteBitbucketServerConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositories</summary>
+        public void ListBitbucketServerRepositoriesRequestObject()
+        {
+            // Snippet: ListBitbucketServerRepositories(ListBitbucketServerRepositoriesRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositories(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositoriesAsync</summary>
+        public async Task ListBitbucketServerRepositoriesRequestObjectAsync()
+        {
+            // Snippet: ListBitbucketServerRepositoriesAsync(ListBitbucketServerRepositoriesRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositoriesAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositories</summary>
+        public void ListBitbucketServerRepositories()
+        {
+            // Snippet: ListBitbucketServerRepositories(string, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositories(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositoriesAsync</summary>
+        public async Task ListBitbucketServerRepositoriesAsync()
+        {
+            // Snippet: ListBitbucketServerRepositoriesAsync(string, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositoriesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositories</summary>
+        public void ListBitbucketServerRepositoriesResourceNames()
+        {
+            // Snippet: ListBitbucketServerRepositories(BitbucketServerConfigName, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BitbucketServerConfigName parent = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositories(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBitbucketServerRepositoriesAsync</summary>
+        public async Task ListBitbucketServerRepositoriesResourceNamesAsync()
+        {
+            // Snippet: ListBitbucketServerRepositoriesAsync(BitbucketServerConfigName, string, int?, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BitbucketServerConfigName parent = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> response = cloudBuildClient.ListBitbucketServerRepositoriesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BitbucketServerRepository item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBitbucketServerRepositoriesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BitbucketServerRepository item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BitbucketServerRepository> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BitbucketServerRepository item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for RemoveBitbucketServerConnectedRepository</summary>
+        public void RemoveBitbucketServerConnectedRepositoryRequestObject()
+        {
+            // Snippet: RemoveBitbucketServerConnectedRepository(RemoveBitbucketServerConnectedRepositoryRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            RemoveBitbucketServerConnectedRepositoryRequest request = new RemoveBitbucketServerConnectedRepositoryRequest
+            {
+                ConfigAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+                ConnectedRepository = new BitbucketServerRepositoryId(),
+            };
+            // Make the request
+            cloudBuildClient.RemoveBitbucketServerConnectedRepository(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for RemoveBitbucketServerConnectedRepositoryAsync</summary>
+        public async Task RemoveBitbucketServerConnectedRepositoryRequestObjectAsync()
+        {
+            // Snippet: RemoveBitbucketServerConnectedRepositoryAsync(RemoveBitbucketServerConnectedRepositoryRequest, CallSettings)
+            // Additional: RemoveBitbucketServerConnectedRepositoryAsync(RemoveBitbucketServerConnectedRepositoryRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            RemoveBitbucketServerConnectedRepositoryRequest request = new RemoveBitbucketServerConnectedRepositoryRequest
+            {
+                ConfigAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+                ConnectedRepository = new BitbucketServerRepositoryId(),
+            };
+            // Make the request
+            await cloudBuildClient.RemoveBitbucketServerConnectedRepositoryAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositories</summary>
+        public void BatchCreateBitbucketServerConnectedRepositoriesRequestObject()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositories(BatchCreateBitbucketServerConnectedRepositoriesRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BatchCreateBitbucketServerConnectedRepositoriesRequest request = new BatchCreateBitbucketServerConnectedRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+                Requests =
+                {
+                    new CreateBitbucketServerConnectedRepositoryRequest(),
+                },
+            };
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = cloudBuildClient.BatchCreateBitbucketServerConnectedRepositories(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositories(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync</summary>
+        public async Task BatchCreateBitbucketServerConnectedRepositoriesRequestObjectAsync()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositoriesAsync(BatchCreateBitbucketServerConnectedRepositoriesRequest, CallSettings)
+            // Additional: BatchCreateBitbucketServerConnectedRepositoriesAsync(BatchCreateBitbucketServerConnectedRepositoriesRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BatchCreateBitbucketServerConnectedRepositoriesRequest request = new BatchCreateBitbucketServerConnectedRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]"),
+                Requests =
+                {
+                    new CreateBitbucketServerConnectedRepositoryRequest(),
+                },
+            };
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = await cloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = await cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositoriesAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositories</summary>
+        public void BatchCreateBitbucketServerConnectedRepositories()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositories(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = cloudBuildClient.BatchCreateBitbucketServerConnectedRepositories(parent);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositories(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync</summary>
+        public async Task BatchCreateBitbucketServerConnectedRepositoriesAsync()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositoriesAsync(string, CallSettings)
+            // Additional: BatchCreateBitbucketServerConnectedRepositoriesAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/bitbucketServerConfigs/[CONFIG]";
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = await cloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync(parent);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = await cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositoriesAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositories</summary>
+        public void BatchCreateBitbucketServerConnectedRepositoriesResourceNames()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositories(BitbucketServerConfigName, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            BitbucketServerConfigName parent = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = cloudBuildClient.BatchCreateBitbucketServerConnectedRepositories(parent);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositories(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync</summary>
+        public async Task BatchCreateBitbucketServerConnectedRepositoriesResourceNamesAsync()
+        {
+            // Snippet: BatchCreateBitbucketServerConnectedRepositoriesAsync(BitbucketServerConfigName, CallSettings)
+            // Additional: BatchCreateBitbucketServerConnectedRepositoriesAsync(BitbucketServerConfigName, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            BitbucketServerConfigName parent = BitbucketServerConfigName.FromProjectLocationConfig("[PROJECT]", "[LOCATION]", "[CONFIG]");
+            // Make the request
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> response = await cloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync(parent);
+
+            // Poll until the returned long-running operation is complete
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            BatchCreateBitbucketServerConnectedRepositoriesResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> retrievedResponse = await cloudBuildClient.PollOnceBatchCreateBitbucketServerConnectedRepositoriesAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                BatchCreateBitbucketServerConnectedRepositoriesResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfig</summary>
+        public void CreateGitHubEnterpriseConfigRequestObject()
+        {
+            // Snippet: CreateGitHubEnterpriseConfig(CreateGitHubEnterpriseConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            CreateGitHubEnterpriseConfigRequest request = new CreateGitHubEnterpriseConfigRequest
+            {
+                Config = new GitHubEnterpriseConfig(),
+                Parent = "",
+                GheConfigId = "",
+            };
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.CreateGitHubEnterpriseConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfigAsync</summary>
+        public async Task CreateGitHubEnterpriseConfigRequestObjectAsync()
+        {
+            // Snippet: CreateGitHubEnterpriseConfigAsync(CreateGitHubEnterpriseConfigRequest, CallSettings)
+            // Additional: CreateGitHubEnterpriseConfigAsync(CreateGitHubEnterpriseConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateGitHubEnterpriseConfigRequest request = new CreateGitHubEnterpriseConfigRequest
+            {
+                Config = new GitHubEnterpriseConfig(),
+                Parent = "",
+                GheConfigId = "",
+            };
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.CreateGitHubEnterpriseConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfig</summary>
+        public void CreateGitHubEnterpriseConfig1()
+        {
+            // Snippet: CreateGitHubEnterpriseConfig(string, GitHubEnterpriseConfig, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "";
+            GitHubEnterpriseConfig config = new GitHubEnterpriseConfig();
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.CreateGitHubEnterpriseConfig(parent, config);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfigAsync</summary>
+        public async Task CreateGitHubEnterpriseConfig1Async()
+        {
+            // Snippet: CreateGitHubEnterpriseConfigAsync(string, GitHubEnterpriseConfig, CallSettings)
+            // Additional: CreateGitHubEnterpriseConfigAsync(string, GitHubEnterpriseConfig, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "";
+            GitHubEnterpriseConfig config = new GitHubEnterpriseConfig();
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.CreateGitHubEnterpriseConfigAsync(parent, config);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfig</summary>
+        public void CreateGitHubEnterpriseConfig2()
+        {
+            // Snippet: CreateGitHubEnterpriseConfig(string, GitHubEnterpriseConfig, string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "";
+            GitHubEnterpriseConfig config = new GitHubEnterpriseConfig();
+            string gheConfigId = "";
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.CreateGitHubEnterpriseConfig(parent, config, gheConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceCreateGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateGitHubEnterpriseConfigAsync</summary>
+        public async Task CreateGitHubEnterpriseConfig2Async()
+        {
+            // Snippet: CreateGitHubEnterpriseConfigAsync(string, GitHubEnterpriseConfig, string, CallSettings)
+            // Additional: CreateGitHubEnterpriseConfigAsync(string, GitHubEnterpriseConfig, string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "";
+            GitHubEnterpriseConfig config = new GitHubEnterpriseConfig();
+            string gheConfigId = "";
+            // Make the request
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.CreateGitHubEnterpriseConfigAsync(parent, config, gheConfigId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceCreateGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateGitHubEnterpriseConfig</summary>
+        public void UpdateGitHubEnterpriseConfigRequestObject()
+        {
+            // Snippet: UpdateGitHubEnterpriseConfig(UpdateGitHubEnterpriseConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            UpdateGitHubEnterpriseConfigRequest request = new UpdateGitHubEnterpriseConfigRequest
+            {
+                GithubEnterpriseConfig = new GitHubEnterpriseConfig(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.UpdateGitHubEnterpriseConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceUpdateGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateGitHubEnterpriseConfigAsync</summary>
+        public async Task UpdateGitHubEnterpriseConfigRequestObjectAsync()
+        {
+            // Snippet: UpdateGitHubEnterpriseConfigAsync(UpdateGitHubEnterpriseConfigRequest, CallSettings)
+            // Additional: UpdateGitHubEnterpriseConfigAsync(UpdateGitHubEnterpriseConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            UpdateGitHubEnterpriseConfigRequest request = new UpdateGitHubEnterpriseConfigRequest
+            {
+                GithubEnterpriseConfig = new GitHubEnterpriseConfig(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.UpdateGitHubEnterpriseConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceUpdateGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateGitHubEnterpriseConfig</summary>
+        public void UpdateGitHubEnterpriseConfig()
+        {
+            // Snippet: UpdateGitHubEnterpriseConfig(GitHubEnterpriseConfig, FieldMask, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            GitHubEnterpriseConfig githubEnterpriseConfig = new GitHubEnterpriseConfig();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.UpdateGitHubEnterpriseConfig(githubEnterpriseConfig, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceUpdateGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateGitHubEnterpriseConfigAsync</summary>
+        public async Task UpdateGitHubEnterpriseConfigAsync()
+        {
+            // Snippet: UpdateGitHubEnterpriseConfigAsync(GitHubEnterpriseConfig, FieldMask, CallSettings)
+            // Additional: UpdateGitHubEnterpriseConfigAsync(GitHubEnterpriseConfig, FieldMask, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            GitHubEnterpriseConfig githubEnterpriseConfig = new GitHubEnterpriseConfig();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.UpdateGitHubEnterpriseConfigAsync(githubEnterpriseConfig, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            GitHubEnterpriseConfig result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceUpdateGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                GitHubEnterpriseConfig retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetGitHubEnterpriseConfig</summary>
+        public void GetGitHubEnterpriseConfigRequestObject()
+        {
+            // Snippet: GetGitHubEnterpriseConfig(GetGitHubEnterpriseConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            GetGitHubEnterpriseConfigRequest request = new GetGitHubEnterpriseConfigRequest { Name = "", };
+            // Make the request
+            GitHubEnterpriseConfig response = cloudBuildClient.GetGitHubEnterpriseConfig(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetGitHubEnterpriseConfigAsync</summary>
+        public async Task GetGitHubEnterpriseConfigRequestObjectAsync()
+        {
+            // Snippet: GetGitHubEnterpriseConfigAsync(GetGitHubEnterpriseConfigRequest, CallSettings)
+            // Additional: GetGitHubEnterpriseConfigAsync(GetGitHubEnterpriseConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            GetGitHubEnterpriseConfigRequest request = new GetGitHubEnterpriseConfigRequest { Name = "", };
+            // Make the request
+            GitHubEnterpriseConfig response = await cloudBuildClient.GetGitHubEnterpriseConfigAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetGitHubEnterpriseConfig</summary>
+        public void GetGitHubEnterpriseConfig()
+        {
+            // Snippet: GetGitHubEnterpriseConfig(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string name = "";
+            // Make the request
+            GitHubEnterpriseConfig response = cloudBuildClient.GetGitHubEnterpriseConfig(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetGitHubEnterpriseConfigAsync</summary>
+        public async Task GetGitHubEnterpriseConfigAsync()
+        {
+            // Snippet: GetGitHubEnterpriseConfigAsync(string, CallSettings)
+            // Additional: GetGitHubEnterpriseConfigAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "";
+            // Make the request
+            GitHubEnterpriseConfig response = await cloudBuildClient.GetGitHubEnterpriseConfigAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListGitHubEnterpriseConfigs</summary>
+        public void ListGitHubEnterpriseConfigsRequestObject()
+        {
+            // Snippet: ListGitHubEnterpriseConfigs(ListGithubEnterpriseConfigsRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            ListGithubEnterpriseConfigsRequest request = new ListGithubEnterpriseConfigsRequest { Parent = "", };
+            // Make the request
+            ListGithubEnterpriseConfigsResponse response = cloudBuildClient.ListGitHubEnterpriseConfigs(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListGitHubEnterpriseConfigsAsync</summary>
+        public async Task ListGitHubEnterpriseConfigsRequestObjectAsync()
+        {
+            // Snippet: ListGitHubEnterpriseConfigsAsync(ListGithubEnterpriseConfigsRequest, CallSettings)
+            // Additional: ListGitHubEnterpriseConfigsAsync(ListGithubEnterpriseConfigsRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            ListGithubEnterpriseConfigsRequest request = new ListGithubEnterpriseConfigsRequest { Parent = "", };
+            // Make the request
+            ListGithubEnterpriseConfigsResponse response = await cloudBuildClient.ListGitHubEnterpriseConfigsAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListGitHubEnterpriseConfigs</summary>
+        public void ListGitHubEnterpriseConfigs()
+        {
+            // Snippet: ListGitHubEnterpriseConfigs(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string parent = "";
+            // Make the request
+            ListGithubEnterpriseConfigsResponse response = cloudBuildClient.ListGitHubEnterpriseConfigs(parent);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListGitHubEnterpriseConfigsAsync</summary>
+        public async Task ListGitHubEnterpriseConfigsAsync()
+        {
+            // Snippet: ListGitHubEnterpriseConfigsAsync(string, CallSettings)
+            // Additional: ListGitHubEnterpriseConfigsAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "";
+            // Make the request
+            ListGithubEnterpriseConfigsResponse response = await cloudBuildClient.ListGitHubEnterpriseConfigsAsync(parent);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteGitHubEnterpriseConfig</summary>
+        public void DeleteGitHubEnterpriseConfigRequestObject()
+        {
+            // Snippet: DeleteGitHubEnterpriseConfig(DeleteGitHubEnterpriseConfigRequest, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            DeleteGitHubEnterpriseConfigRequest request = new DeleteGitHubEnterpriseConfigRequest { Name = "", };
+            // Make the request
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.DeleteGitHubEnterpriseConfig(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceDeleteGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteGitHubEnterpriseConfigAsync</summary>
+        public async Task DeleteGitHubEnterpriseConfigRequestObjectAsync()
+        {
+            // Snippet: DeleteGitHubEnterpriseConfigAsync(DeleteGitHubEnterpriseConfigRequest, CallSettings)
+            // Additional: DeleteGitHubEnterpriseConfigAsync(DeleteGitHubEnterpriseConfigRequest, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteGitHubEnterpriseConfigRequest request = new DeleteGitHubEnterpriseConfigRequest { Name = "", };
+            // Make the request
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.DeleteGitHubEnterpriseConfigAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceDeleteGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteGitHubEnterpriseConfig</summary>
+        public void DeleteGitHubEnterpriseConfig()
+        {
+            // Snippet: DeleteGitHubEnterpriseConfig(string, CallSettings)
+            // Create client
+            CloudBuildClient cloudBuildClient = CloudBuildClient.Create();
+            // Initialize request argument(s)
+            string name = "";
+            // Make the request
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> response = cloudBuildClient.DeleteGitHubEnterpriseConfig(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> retrievedResponse = cloudBuildClient.PollOnceDeleteGitHubEnterpriseConfig(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteGitHubEnterpriseConfigAsync</summary>
+        public async Task DeleteGitHubEnterpriseConfigAsync()
+        {
+            // Snippet: DeleteGitHubEnterpriseConfigAsync(string, CallSettings)
+            // Additional: DeleteGitHubEnterpriseConfigAsync(string, CancellationToken)
+            // Create client
+            CloudBuildClient cloudBuildClient = await CloudBuildClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "";
+            // Make the request
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> response = await cloudBuildClient.DeleteGitHubEnterpriseConfigAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, DeleteGitHubEnterpriseConfigOperationMetadata> retrievedResponse = await cloudBuildClient.PollOnceDeleteGitHubEnterpriseConfigAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
             // End snippet
         }
 

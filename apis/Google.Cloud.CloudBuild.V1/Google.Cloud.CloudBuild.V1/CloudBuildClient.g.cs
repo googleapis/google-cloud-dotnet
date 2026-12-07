@@ -18,6 +18,8 @@
 using gagr = Google.Api.Gax.ResourceNames;
 using gax = Google.Api.Gax;
 using gaxgrpc = Google.Api.Gax.Grpc;
+using gciv = Google.Cloud.Iam.V1;
+using gcl = Google.Cloud.Location;
 using grpccore = Grpc.Core;
 using grpcinter = Grpc.Core.Interceptors;
 using lro = Google.LongRunning;
@@ -64,7 +66,30 @@ namespace Google.Cloud.CloudBuild.V1
             UpdateBuildTriggerSettings = existing.UpdateBuildTriggerSettings;
             RunBuildTriggerSettings = existing.RunBuildTriggerSettings;
             RunBuildTriggerOperationsSettings = existing.RunBuildTriggerOperationsSettings.Clone();
+            ReceiveGitHubDotComWebhookSettings = existing.ReceiveGitHubDotComWebhookSettings;
+            ReceiveRegionalWebhookSettings = existing.ReceiveRegionalWebhookSettings;
+            ReceiveWebhookSettings = existing.ReceiveWebhookSettings;
             ReceiveTriggerWebhookSettings = existing.ReceiveTriggerWebhookSettings;
+            CreateBitbucketServerConfigSettings = existing.CreateBitbucketServerConfigSettings;
+            CreateBitbucketServerConfigOperationsSettings = existing.CreateBitbucketServerConfigOperationsSettings.Clone();
+            UpdateBitbucketServerConfigSettings = existing.UpdateBitbucketServerConfigSettings;
+            UpdateBitbucketServerConfigOperationsSettings = existing.UpdateBitbucketServerConfigOperationsSettings.Clone();
+            GetBitbucketServerConfigSettings = existing.GetBitbucketServerConfigSettings;
+            ListBitbucketServerConfigsSettings = existing.ListBitbucketServerConfigsSettings;
+            DeleteBitbucketServerConfigSettings = existing.DeleteBitbucketServerConfigSettings;
+            DeleteBitbucketServerConfigOperationsSettings = existing.DeleteBitbucketServerConfigOperationsSettings.Clone();
+            ListBitbucketServerRepositoriesSettings = existing.ListBitbucketServerRepositoriesSettings;
+            RemoveBitbucketServerConnectedRepositorySettings = existing.RemoveBitbucketServerConnectedRepositorySettings;
+            BatchCreateBitbucketServerConnectedRepositoriesSettings = existing.BatchCreateBitbucketServerConnectedRepositoriesSettings;
+            BatchCreateBitbucketServerConnectedRepositoriesOperationsSettings = existing.BatchCreateBitbucketServerConnectedRepositoriesOperationsSettings.Clone();
+            CreateGitHubEnterpriseConfigSettings = existing.CreateGitHubEnterpriseConfigSettings;
+            CreateGitHubEnterpriseConfigOperationsSettings = existing.CreateGitHubEnterpriseConfigOperationsSettings.Clone();
+            UpdateGitHubEnterpriseConfigSettings = existing.UpdateGitHubEnterpriseConfigSettings;
+            UpdateGitHubEnterpriseConfigOperationsSettings = existing.UpdateGitHubEnterpriseConfigOperationsSettings.Clone();
+            GetGitHubEnterpriseConfigSettings = existing.GetGitHubEnterpriseConfigSettings;
+            ListGitHubEnterpriseConfigsSettings = existing.ListGitHubEnterpriseConfigsSettings;
+            DeleteGitHubEnterpriseConfigSettings = existing.DeleteGitHubEnterpriseConfigSettings;
+            DeleteGitHubEnterpriseConfigOperationsSettings = existing.DeleteGitHubEnterpriseConfigOperationsSettings.Clone();
             CreateWorkerPoolSettings = existing.CreateWorkerPoolSettings;
             CreateWorkerPoolOperationsSettings = existing.CreateWorkerPoolOperationsSettings.Clone();
             GetWorkerPoolSettings = existing.GetWorkerPoolSettings;
@@ -74,6 +99,8 @@ namespace Google.Cloud.CloudBuild.V1
             UpdateWorkerPoolOperationsSettings = existing.UpdateWorkerPoolOperationsSettings.Clone();
             ListWorkerPoolsSettings = existing.ListWorkerPoolsSettings;
             GetDefaultServiceAccountSettings = existing.GetDefaultServiceAccountSettings;
+            LocationsSettings = existing.LocationsSettings;
+            IAMPolicySettings = existing.IAMPolicySettings;
             OnCopy(existing);
         }
 
@@ -342,6 +369,43 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ReceiveGitHubDotComWebhook</c> and <c>CloudBuildClient.ReceiveGitHubDotComWebhookAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ReceiveGitHubDotComWebhookSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ReceiveRegionalWebhook</c> and <c>CloudBuildClient.ReceiveRegionalWebhookAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ReceiveRegionalWebhookSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ReceiveWebhook</c> and <c>CloudBuildClient.ReceiveWebhookAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ReceiveWebhookSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
         /// <c>CloudBuildClient.ReceiveTriggerWebhook</c> and <c>CloudBuildClient.ReceiveTriggerWebhookAsync</c>.
         /// </summary>
         /// <remarks>
@@ -351,6 +415,301 @@ namespace Google.Cloud.CloudBuild.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings ReceiveTriggerWebhookSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.CreateBitbucketServerConfig</c> and <c>CloudBuildClient.CreateBitbucketServerConfigAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings CreateBitbucketServerConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.CreateBitbucketServerConfig</c> and
+        /// <c>CloudBuildClient.CreateBitbucketServerConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings CreateBitbucketServerConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.UpdateBitbucketServerConfig</c> and <c>CloudBuildClient.UpdateBitbucketServerConfigAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings UpdateBitbucketServerConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.UpdateBitbucketServerConfig</c> and
+        /// <c>CloudBuildClient.UpdateBitbucketServerConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings UpdateBitbucketServerConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.GetBitbucketServerConfig</c> and <c>CloudBuildClient.GetBitbucketServerConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings GetBitbucketServerConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ListBitbucketServerConfigs</c> and <c>CloudBuildClient.ListBitbucketServerConfigsAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ListBitbucketServerConfigsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.DeleteBitbucketServerConfig</c> and <c>CloudBuildClient.DeleteBitbucketServerConfigAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings DeleteBitbucketServerConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.DeleteBitbucketServerConfig</c> and
+        /// <c>CloudBuildClient.DeleteBitbucketServerConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings DeleteBitbucketServerConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ListBitbucketServerRepositories</c> and
+        /// <c>CloudBuildClient.ListBitbucketServerRepositoriesAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ListBitbucketServerRepositoriesSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.RemoveBitbucketServerConnectedRepository</c> and
+        /// <c>CloudBuildClient.RemoveBitbucketServerConnectedRepositoryAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings RemoveBitbucketServerConnectedRepositorySettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.BatchCreateBitbucketServerConnectedRepositories</c> and
+        /// <c>CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings BatchCreateBitbucketServerConnectedRepositoriesSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to
+        /// <c>CloudBuildClient.BatchCreateBitbucketServerConnectedRepositories</c> and
+        /// <c>CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings BatchCreateBitbucketServerConnectedRepositoriesOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.CreateGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.CreateGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings CreateGitHubEnterpriseConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.CreateGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.CreateGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings CreateGitHubEnterpriseConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.UpdateGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.UpdateGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings UpdateGitHubEnterpriseConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.UpdateGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.UpdateGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings UpdateGitHubEnterpriseConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.GetGitHubEnterpriseConfig</c> and <c>CloudBuildClient.GetGitHubEnterpriseConfigAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings GetGitHubEnterpriseConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.ListGitHubEnterpriseConfigs</c> and <c>CloudBuildClient.ListGitHubEnterpriseConfigsAsync</c>
+        /// .
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ListGitHubEnterpriseConfigsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>CloudBuildClient.DeleteGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.DeleteGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings DeleteGitHubEnterpriseConfigSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>CloudBuildClient.DeleteGitHubEnterpriseConfig</c> and
+        /// <c>CloudBuildClient.DeleteGitHubEnterpriseConfigAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings DeleteGitHubEnterpriseConfigOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -495,6 +854,16 @@ namespace Google.Cloud.CloudBuild.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings GetDefaultServiceAccountSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// The settings to use for the <see cref="gcl::LocationsClient"/> associated with the client.
+        /// </summary>
+        public gcl::LocationsSettings LocationsSettings { get; set; } = gcl::LocationsSettings.GetDefault();
+
+        /// <summary>
+        /// The settings to use for the <see cref="gciv::IAMPolicyClient"/> associated with the client.
+        /// </summary>
+        public gciv::IAMPolicySettings IAMPolicySettings { get; set; } = gciv::IAMPolicySettings.GetDefault();
 
         /// <summary>Creates a deep clone of this object, with all the same property values.</summary>
         /// <returns>A deep clone of this <see cref="CloudBuildSettings"/> object.</returns>
@@ -643,12 +1012,23 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>The underlying gRPC CloudBuild client</summary>
         public virtual CloudBuild.CloudBuildClient GrpcClient => throw new sys::NotImplementedException();
 
+        /// <summary>The <see cref="gcl::LocationsClient"/> associated with this client.</summary>
+        public virtual gcl::LocationsClient LocationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>The <see cref="gciv::IAMPolicyClient"/> associated with this client.</summary>
+        public virtual gciv::IAMPolicyClient IAMPolicyClient => throw new sys::NotImplementedException();
+
         /// <summary>
         /// Starts a build with the specified configuration.
         /// 
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -662,6 +1042,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -675,6 +1060,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -714,6 +1104,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -736,6 +1131,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -758,6 +1158,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -776,6 +1181,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -792,6 +1202,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -808,6 +1223,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -824,6 +1244,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -843,6 +1268,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -862,6 +1292,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -878,6 +1313,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -897,6 +1337,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -916,6 +1361,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this build will be created.
@@ -931,6 +1381,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -943,6 +1399,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -955,6 +1417,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -967,6 +1435,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -988,6 +1462,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1009,6 +1489,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1026,6 +1512,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1041,6 +1533,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1056,6 +1554,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1071,6 +1575,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1086,6 +1596,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1101,6 +1617,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to retrieve.
@@ -1116,6 +1638,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1128,6 +1655,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1140,6 +1672,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1180,6 +1717,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1217,6 +1759,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1226,6 +1773,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1235,6 +1787,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -1244,6 +1801,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1262,6 +1824,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1280,6 +1847,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project.
@@ -1294,6 +1866,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1306,6 +1883,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1318,6 +1900,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1330,6 +1917,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1342,6 +1934,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1354,6 +1951,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Build` to cancel.
@@ -1366,6 +1968,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1402,6 +2009,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1436,6 +2048,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1498,6 +2115,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1541,6 +2163,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1586,6 +2213,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1626,6 +2258,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1663,6 +2300,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1702,6 +2344,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1739,6 +2386,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1778,6 +2430,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// <summary>
         /// Creates a new build based on the specified build.
         /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
+        /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
         /// 
@@ -1815,6 +2472,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -1858,6 +2520,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1872,6 +2540,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1886,6 +2560,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -1926,6 +2606,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the target build.
@@ -1950,6 +2636,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the target build.
@@ -1974,6 +2666,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the target build.
@@ -1989,6 +2687,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1998,6 +2701,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2007,6 +2715,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -2016,6 +2729,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project for which to configure automatic builds.
@@ -2034,6 +2752,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project for which to configure automatic builds.
@@ -2052,6 +2775,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project for which to configure automatic builds.
@@ -2066,6 +2794,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2078,6 +2811,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2090,6 +2828,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2102,6 +2845,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2117,6 +2865,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2132,6 +2885,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2144,6 +2902,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2159,6 +2922,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2174,6 +2942,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="parent">
         /// The parent resource where this trigger will be created.
@@ -2186,6 +2959,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2195,6 +2973,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2204,6 +2987,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -2213,6 +3001,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2231,6 +3024,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2249,6 +3047,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2263,6 +3066,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2275,6 +3083,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2287,6 +3100,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2299,6 +3117,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2314,6 +3137,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2329,6 +3157,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to retrieve.
@@ -2341,6 +3174,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2350,6 +3188,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2359,6 +3202,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project for which to list BuildTriggers.
@@ -2392,6 +3240,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project for which to list BuildTriggers.
@@ -2425,6 +3278,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2434,6 +3292,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2443,6 +3306,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -2452,6 +3320,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2470,6 +3343,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2488,6 +3366,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2502,6 +3385,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2514,6 +3402,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2526,6 +3419,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2538,6 +3436,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2553,6 +3456,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2568,6 +3476,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="name">
         /// The name of the `Trigger` to delete.
@@ -2580,6 +3493,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2589,6 +3507,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2598,6 +3521,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -2607,6 +3535,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2629,6 +3562,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2651,6 +3589,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="projectId">
         /// Required. ID of the project that owns the trigger.
@@ -2820,6 +3763,93 @@ namespace Google.Cloud.CloudBuild.V1
             RunBuildTriggerAsync(projectId, triggerId, source, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
+        /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void ReceiveGitHubDotComWebhook(WebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveGitHubDotComWebhookAsync(WebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveGitHubDotComWebhookAsync(WebhookRequest request, st::CancellationToken cancellationToken) =>
+            ReceiveGitHubDotComWebhookAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void ReceiveRegionalWebhook(RegionalWebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveRegionalWebhookAsync(RegionalWebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveRegionalWebhookAsync(RegionalWebhookRequest request, st::CancellationToken cancellationToken) =>
+            ReceiveRegionalWebhookAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// ReceiveWebhook is called when the API receives a GitHub webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void ReceiveWebhook(WebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveWebhook is called when the API receives a GitHub webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveWebhookAsync(WebhookRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// ReceiveWebhook is called when the API receives a GitHub webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task ReceiveWebhookAsync(WebhookRequest request, st::CancellationToken cancellationToken) =>
+            ReceiveWebhookAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
         /// ReceiveTriggerWebhook [Experimental] is called when the API receives a
         /// webhook request targeted at a specific trigger.
         /// </summary>
@@ -2848,6 +3878,1664 @@ namespace Google.Cloud.CloudBuild.V1
         /// <returns>A Task containing the RPC response.</returns>
         public virtual stt::Task<ReceiveTriggerWebhookResponse> ReceiveTriggerWebhookAsync(ReceiveTriggerWebhookRequest request, st::CancellationToken cancellationToken) =>
             ReceiveTriggerWebhookAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> CreateBitbucketServerConfig(CreateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(CreateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(CreateBitbucketServerConfigRequest request, st::CancellationToken cancellationToken) =>
+            CreateBitbucketServerConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>CreateBitbucketServerConfig</c>.</summary>
+        public virtual lro::OperationsClient CreateBitbucketServerConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> PollOnceCreateBitbucketServerConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> PollOnceCreateBitbucketServerConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> CreateBitbucketServerConfig(string parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateBitbucketServerConfig(new CreateBitbucketServerConfigRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                BitbucketServerConfigId = bitbucketServerConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(string parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateBitbucketServerConfigAsync(new CreateBitbucketServerConfigRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                BitbucketServerConfigId = bitbucketServerConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(string parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, st::CancellationToken cancellationToken) =>
+            CreateBitbucketServerConfigAsync(parent, bitbucketServerConfig, bitbucketServerConfigId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> CreateBitbucketServerConfig(gagr::LocationName parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateBitbucketServerConfig(new CreateBitbucketServerConfigRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                BitbucketServerConfigId = bitbucketServerConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(gagr::LocationName parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateBitbucketServerConfigAsync(new CreateBitbucketServerConfigRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                BitbucketServerConfigId = bitbucketServerConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The Bitbucket Server configuration. Name should not be set.
+        /// </param>
+        /// <param name="bitbucketServerConfigId">
+        /// Optional. The ID to use for the BitbucketServerConfig, which will become
+        /// the final component of the BitbucketServerConfig's resource name.
+        /// 
+        /// bitbucket_server_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(gagr::LocationName parent, BitbucketServerConfig bitbucketServerConfig, string bitbucketServerConfigId, st::CancellationToken cancellationToken) =>
+            CreateBitbucketServerConfigAsync(parent, bitbucketServerConfig, bitbucketServerConfigId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> UpdateBitbucketServerConfig(UpdateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> UpdateBitbucketServerConfigAsync(UpdateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> UpdateBitbucketServerConfigAsync(UpdateBitbucketServerConfigRequest request, st::CancellationToken cancellationToken) =>
+            UpdateBitbucketServerConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>UpdateBitbucketServerConfig</c>.</summary>
+        public virtual lro::OperationsClient UpdateBitbucketServerConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>UpdateBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> PollOnceUpdateBitbucketServerConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), UpdateBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>UpdateBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> PollOnceUpdateBitbucketServerConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), UpdateBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The config to update. Name is used to identify the config to
+        /// update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set, the server will only update
+        /// the fields specified in the field mask. Otherwise, a full update of the
+        /// mutable resource fields will be performed.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> UpdateBitbucketServerConfig(BitbucketServerConfig bitbucketServerConfig, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateBitbucketServerConfig(new UpdateBitbucketServerConfigRequest
+            {
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The config to update. Name is used to identify the config to
+        /// update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set, the server will only update
+        /// the fields specified in the field mask. Otherwise, a full update of the
+        /// mutable resource fields will be performed.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> UpdateBitbucketServerConfigAsync(BitbucketServerConfig bitbucketServerConfig, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateBitbucketServerConfigAsync(new UpdateBitbucketServerConfigRequest
+            {
+                BitbucketServerConfig = gax::GaxPreconditions.CheckNotNull(bitbucketServerConfig, nameof(bitbucketServerConfig)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="bitbucketServerConfig">
+        /// Required. The config to update. Name is used to identify the config to
+        /// update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set, the server will only update
+        /// the fields specified in the field mask. Otherwise, a full update of the
+        /// mutable resource fields will be performed.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> UpdateBitbucketServerConfigAsync(BitbucketServerConfig bitbucketServerConfig, wkt::FieldMask updateMask, st::CancellationToken cancellationToken) =>
+            UpdateBitbucketServerConfigAsync(bitbucketServerConfig, updateMask, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual BitbucketServerConfig GetBitbucketServerConfig(GetBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(GetBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(GetBitbucketServerConfigRequest request, st::CancellationToken cancellationToken) =>
+            GetBitbucketServerConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual BitbucketServerConfig GetBitbucketServerConfig(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetBitbucketServerConfig(new GetBitbucketServerConfigRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetBitbucketServerConfigAsync(new GetBitbucketServerConfigRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(string name, st::CancellationToken cancellationToken) =>
+            GetBitbucketServerConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual BitbucketServerConfig GetBitbucketServerConfig(BitbucketServerConfigName name, gaxgrpc::CallSettings callSettings = null) =>
+            GetBitbucketServerConfig(new GetBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(BitbucketServerConfigName name, gaxgrpc::CallSettings callSettings = null) =>
+            GetBitbucketServerConfigAsync(new GetBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(BitbucketServerConfigName name, st::CancellationToken cancellationToken) =>
+            GetBitbucketServerConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigs(ListBitbucketServerConfigsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigsAsync(ListBitbucketServerConfigsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigs(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerConfigs(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigsAsync(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerConfigsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigs(gagr::LocationName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerConfigs(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigsAsync(gagr::LocationName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerConfigsRequest request = new ListBitbucketServerConfigsRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerConfigsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata> DeleteBitbucketServerConfig(DeleteBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(DeleteBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(DeleteBitbucketServerConfigRequest request, st::CancellationToken cancellationToken) =>
+            DeleteBitbucketServerConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>DeleteBitbucketServerConfig</c>.</summary>
+        public virtual lro::OperationsClient DeleteBitbucketServerConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>DeleteBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata> PollOnceDeleteBitbucketServerConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), DeleteBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>DeleteBitbucketServerConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> PollOnceDeleteBitbucketServerConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), DeleteBitbucketServerConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata> DeleteBitbucketServerConfig(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteBitbucketServerConfig(new DeleteBitbucketServerConfigRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteBitbucketServerConfigAsync(new DeleteBitbucketServerConfigRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(string name, st::CancellationToken cancellationToken) =>
+            DeleteBitbucketServerConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata> DeleteBitbucketServerConfig(BitbucketServerConfigName name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteBitbucketServerConfig(new DeleteBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(BitbucketServerConfigName name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteBitbucketServerConfigAsync(new DeleteBitbucketServerConfigRequest
+            {
+                BitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The config resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(BitbucketServerConfigName name, st::CancellationToken cancellationToken) =>
+            DeleteBitbucketServerConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositories(ListBitbucketServerRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositoriesAsync(ListBitbucketServerRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositories(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerRepositories(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositoriesAsync(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerRepositoriesAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositories(BitbucketServerConfigName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerRepositories(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. Name of the parent resource.
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositoriesAsync(BitbucketServerConfigName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListBitbucketServerRepositoriesRequest request = new ListBitbucketServerRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListBitbucketServerRepositoriesAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Remove a Bitbucket Server repository from a given
+        /// BitbucketServerConfig's connected repositories.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void RemoveBitbucketServerConnectedRepository(RemoveBitbucketServerConnectedRepositoryRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Remove a Bitbucket Server repository from a given
+        /// BitbucketServerConfig's connected repositories.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task RemoveBitbucketServerConnectedRepositoryAsync(RemoveBitbucketServerConnectedRepositoryRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Remove a Bitbucket Server repository from a given
+        /// BitbucketServerConfig's connected repositories.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task RemoveBitbucketServerConnectedRepositoryAsync(RemoveBitbucketServerConnectedRepositoryRequest request, st::CancellationToken cancellationToken) =>
+            RemoveBitbucketServerConnectedRepositoryAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> BatchCreateBitbucketServerConnectedRepositories(BatchCreateBitbucketServerConnectedRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(BatchCreateBitbucketServerConnectedRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(BatchCreateBitbucketServerConnectedRepositoriesRequest request, st::CancellationToken cancellationToken) =>
+            BatchCreateBitbucketServerConnectedRepositoriesAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// The long-running operations client for <c>BatchCreateBitbucketServerConnectedRepositories</c>.
+        /// </summary>
+        public virtual lro::OperationsClient BatchCreateBitbucketServerConnectedRepositoriesOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>BatchCreateBitbucketServerConnectedRepositories</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> PollOnceBatchCreateBitbucketServerConnectedRepositories(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), BatchCreateBitbucketServerConnectedRepositoriesOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>BatchCreateBitbucketServerConnectedRepositories</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> PollOnceBatchCreateBitbucketServerConnectedRepositoriesAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), BatchCreateBitbucketServerConnectedRepositoriesOperationsClient, callSettings);
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> BatchCreateBitbucketServerConnectedRepositories(string parent, gaxgrpc::CallSettings callSettings = null) =>
+            BatchCreateBitbucketServerConnectedRepositories(new BatchCreateBitbucketServerConnectedRepositoriesRequest { Parent = parent ?? "", }, callSettings);
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(string parent, gaxgrpc::CallSettings callSettings = null) =>
+            BatchCreateBitbucketServerConnectedRepositoriesAsync(new BatchCreateBitbucketServerConnectedRepositoriesRequest { Parent = parent ?? "", }, callSettings);
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(string parent, st::CancellationToken cancellationToken) =>
+            BatchCreateBitbucketServerConnectedRepositoriesAsync(parent, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> BatchCreateBitbucketServerConnectedRepositories(BitbucketServerConfigName parent, gaxgrpc::CallSettings callSettings = null) =>
+            BatchCreateBitbucketServerConnectedRepositories(new BatchCreateBitbucketServerConnectedRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = parent,
+            }, callSettings);
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(BitbucketServerConfigName parent, gaxgrpc::CallSettings callSettings = null) =>
+            BatchCreateBitbucketServerConnectedRepositoriesAsync(new BatchCreateBitbucketServerConnectedRepositoriesRequest
+            {
+                ParentAsBitbucketServerConfigName = parent,
+            }, callSettings);
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="parent">
+        /// The name of the `BitbucketServerConfig` that added connected repository.
+        /// Format:
+        /// `projects/{project}/locations/{location}/bitbucketServerConfigs/{config}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(BitbucketServerConfigName parent, st::CancellationToken cancellationToken) =>
+            BatchCreateBitbucketServerConnectedRepositoriesAsync(parent, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> CreateGitHubEnterpriseConfig(CreateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(CreateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(CreateGitHubEnterpriseConfigRequest request, st::CancellationToken cancellationToken) =>
+            CreateGitHubEnterpriseConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>CreateGitHubEnterpriseConfig</c>.</summary>
+        public virtual lro::OperationsClient CreateGitHubEnterpriseConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> PollOnceCreateGitHubEnterpriseConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> PollOnceCreateGitHubEnterpriseConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> CreateGitHubEnterpriseConfig(string parent, GitHubEnterpriseConfig config, gaxgrpc::CallSettings callSettings = null) =>
+            CreateGitHubEnterpriseConfig(new CreateGitHubEnterpriseConfigRequest
+            {
+                Parent = parent ?? "",
+                Config = gax::GaxPreconditions.CheckNotNull(config, nameof(config)),
+            }, callSettings);
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(string parent, GitHubEnterpriseConfig config, gaxgrpc::CallSettings callSettings = null) =>
+            CreateGitHubEnterpriseConfigAsync(new CreateGitHubEnterpriseConfigRequest
+            {
+                Parent = parent ?? "",
+                Config = gax::GaxPreconditions.CheckNotNull(config, nameof(config)),
+            }, callSettings);
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(string parent, GitHubEnterpriseConfig config, st::CancellationToken cancellationToken) =>
+            CreateGitHubEnterpriseConfigAsync(parent, config, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="gheConfigId">
+        /// Optional. The ID to use for the GithubEnterpriseConfig, which will become
+        /// the final component of the GithubEnterpriseConfig's resource name.
+        /// 
+        /// ghe_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> CreateGitHubEnterpriseConfig(string parent, GitHubEnterpriseConfig config, string gheConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateGitHubEnterpriseConfig(new CreateGitHubEnterpriseConfigRequest
+            {
+                Parent = parent ?? "",
+                Config = gax::GaxPreconditions.CheckNotNull(config, nameof(config)),
+                GheConfigId = gheConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="gheConfigId">
+        /// Optional. The ID to use for the GithubEnterpriseConfig, which will become
+        /// the final component of the GithubEnterpriseConfig's resource name.
+        /// 
+        /// ghe_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(string parent, GitHubEnterpriseConfig config, string gheConfigId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateGitHubEnterpriseConfigAsync(new CreateGitHubEnterpriseConfigRequest
+            {
+                Parent = parent ?? "",
+                Config = gax::GaxPreconditions.CheckNotNull(config, nameof(config)),
+                GheConfigId = gheConfigId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="config">
+        /// Required. The GitHubEnterprise configuration. Name should not be set.
+        /// </param>
+        /// <param name="gheConfigId">
+        /// Optional. The ID to use for the GithubEnterpriseConfig, which will become
+        /// the final component of the GithubEnterpriseConfig's resource name.
+        /// 
+        /// ghe_config_id must meet the following requirements:
+        /// + They must contain only alphanumeric characters and dashes.
+        /// + They can be 1-64 characters long.
+        /// + They must begin and end with an alphanumeric character
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(string parent, GitHubEnterpriseConfig config, string gheConfigId, st::CancellationToken cancellationToken) =>
+            CreateGitHubEnterpriseConfigAsync(parent, config, gheConfigId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> UpdateGitHubEnterpriseConfig(UpdateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> UpdateGitHubEnterpriseConfigAsync(UpdateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> UpdateGitHubEnterpriseConfigAsync(UpdateGitHubEnterpriseConfigRequest request, st::CancellationToken cancellationToken) =>
+            UpdateGitHubEnterpriseConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>UpdateGitHubEnterpriseConfig</c>.</summary>
+        public virtual lro::OperationsClient UpdateGitHubEnterpriseConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>UpdateGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> PollOnceUpdateGitHubEnterpriseConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), UpdateGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>UpdateGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> PollOnceUpdateGitHubEnterpriseConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), UpdateGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="githubEnterpriseConfig">
+        /// Required. The `GitHubEnterpriseConfig` to update.
+        /// The `name` field is used to identify the `GitHubEnterpriseConfig`
+        /// to be updated.
+        /// Format: "projects/project-1/githubEnterpriseConfigs/id"
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set,
+        /// the server will only update the fields specified in the field mask.
+        /// Otherwise, a full update of the mutable resource fields will be performed.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> UpdateGitHubEnterpriseConfig(GitHubEnterpriseConfig githubEnterpriseConfig, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateGitHubEnterpriseConfig(new UpdateGitHubEnterpriseConfigRequest
+            {
+                GithubEnterpriseConfig = gax::GaxPreconditions.CheckNotNull(githubEnterpriseConfig, nameof(githubEnterpriseConfig)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="githubEnterpriseConfig">
+        /// Required. The `GitHubEnterpriseConfig` to update.
+        /// The `name` field is used to identify the `GitHubEnterpriseConfig`
+        /// to be updated.
+        /// Format: "projects/project-1/githubEnterpriseConfigs/id"
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set,
+        /// the server will only update the fields specified in the field mask.
+        /// Otherwise, a full update of the mutable resource fields will be performed.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> UpdateGitHubEnterpriseConfigAsync(GitHubEnterpriseConfig githubEnterpriseConfig, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateGitHubEnterpriseConfigAsync(new UpdateGitHubEnterpriseConfigRequest
+            {
+                GithubEnterpriseConfig = gax::GaxPreconditions.CheckNotNull(githubEnterpriseConfig, nameof(githubEnterpriseConfig)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="githubEnterpriseConfig">
+        /// Required. The `GitHubEnterpriseConfig` to update.
+        /// The `name` field is used to identify the `GitHubEnterpriseConfig`
+        /// to be updated.
+        /// Format: "projects/project-1/githubEnterpriseConfigs/id"
+        /// </param>
+        /// <param name="updateMask">
+        /// Update mask for the resource. If this is set,
+        /// the server will only update the fields specified in the field mask.
+        /// Otherwise, a full update of the mutable resource fields will be performed.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> UpdateGitHubEnterpriseConfigAsync(GitHubEnterpriseConfig githubEnterpriseConfig, wkt::FieldMask updateMask, st::CancellationToken cancellationToken) =>
+            UpdateGitHubEnterpriseConfigAsync(githubEnterpriseConfig, updateMask, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual GitHubEnterpriseConfig GetGitHubEnterpriseConfig(GetGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(GetGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(GetGitHubEnterpriseConfigRequest request, st::CancellationToken cancellationToken) =>
+            GetGitHubEnterpriseConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual GitHubEnterpriseConfig GetGitHubEnterpriseConfig(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetGitHubEnterpriseConfig(new GetGitHubEnterpriseConfigRequest { Name = name ?? "", }, callSettings);
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetGitHubEnterpriseConfigAsync(new GetGitHubEnterpriseConfigRequest { Name = name ?? "", }, callSettings);
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(string name, st::CancellationToken cancellationToken) =>
+            GetGitHubEnterpriseConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual ListGithubEnterpriseConfigsResponse ListGitHubEnterpriseConfigs(ListGithubEnterpriseConfigsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(ListGithubEnterpriseConfigsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(ListGithubEnterpriseConfigsRequest request, st::CancellationToken cancellationToken) =>
+            ListGitHubEnterpriseConfigsAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual ListGithubEnterpriseConfigsResponse ListGitHubEnterpriseConfigs(string parent, gaxgrpc::CallSettings callSettings = null) =>
+            ListGitHubEnterpriseConfigs(new ListGithubEnterpriseConfigsRequest { Parent = parent ?? "", }, callSettings);
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(string parent, gaxgrpc::CallSettings callSettings = null) =>
+            ListGitHubEnterpriseConfigsAsync(new ListGithubEnterpriseConfigsRequest { Parent = parent ?? "", }, callSettings);
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="parent">
+        /// Name of the parent project.
+        /// For example: projects/{$project_number} or projects/{$project_id}
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(string parent, st::CancellationToken cancellationToken) =>
+            ListGitHubEnterpriseConfigsAsync(parent, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata> DeleteGitHubEnterpriseConfig(DeleteGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> DeleteGitHubEnterpriseConfigAsync(DeleteGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> DeleteGitHubEnterpriseConfigAsync(DeleteGitHubEnterpriseConfigRequest request, st::CancellationToken cancellationToken) =>
+            DeleteGitHubEnterpriseConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>DeleteGitHubEnterpriseConfig</c>.</summary>
+        public virtual lro::OperationsClient DeleteGitHubEnterpriseConfigOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>DeleteGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata> PollOnceDeleteGitHubEnterpriseConfig(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), DeleteGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>DeleteGitHubEnterpriseConfig</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> PollOnceDeleteGitHubEnterpriseConfigAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), DeleteGitHubEnterpriseConfigOperationsClient, callSettings);
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata> DeleteGitHubEnterpriseConfig(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteGitHubEnterpriseConfig(new DeleteGitHubEnterpriseConfigRequest { Name = name ?? "", }, callSettings);
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> DeleteGitHubEnterpriseConfigAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteGitHubEnterpriseConfigAsync(new DeleteGitHubEnterpriseConfigRequest { Name = name ?? "", }, callSettings);
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="name">
+        /// This field should contain the name of the enterprise config resource.
+        /// For example:
+        /// "projects/{$project_id}/locations/{$location_id}/githubEnterpriseConfigs/{$config_id}"
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> DeleteGitHubEnterpriseConfigAsync(string name, st::CancellationToken cancellationToken) =>
+            DeleteGitHubEnterpriseConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Creates a `WorkerPool`.
@@ -3729,7 +6417,39 @@ namespace Google.Cloud.CloudBuild.V1
 
         private readonly gaxgrpc::ApiCall<RunBuildTriggerRequest, lro::Operation> _callRunBuildTrigger;
 
+        private readonly gaxgrpc::ApiCall<WebhookRequest, wkt::Empty> _callReceiveGitHubDotComWebhook;
+
+        private readonly gaxgrpc::ApiCall<RegionalWebhookRequest, wkt::Empty> _callReceiveRegionalWebhook;
+
+        private readonly gaxgrpc::ApiCall<WebhookRequest, wkt::Empty> _callReceiveWebhook;
+
         private readonly gaxgrpc::ApiCall<ReceiveTriggerWebhookRequest, ReceiveTriggerWebhookResponse> _callReceiveTriggerWebhook;
+
+        private readonly gaxgrpc::ApiCall<CreateBitbucketServerConfigRequest, lro::Operation> _callCreateBitbucketServerConfig;
+
+        private readonly gaxgrpc::ApiCall<UpdateBitbucketServerConfigRequest, lro::Operation> _callUpdateBitbucketServerConfig;
+
+        private readonly gaxgrpc::ApiCall<GetBitbucketServerConfigRequest, BitbucketServerConfig> _callGetBitbucketServerConfig;
+
+        private readonly gaxgrpc::ApiCall<ListBitbucketServerConfigsRequest, ListBitbucketServerConfigsResponse> _callListBitbucketServerConfigs;
+
+        private readonly gaxgrpc::ApiCall<DeleteBitbucketServerConfigRequest, lro::Operation> _callDeleteBitbucketServerConfig;
+
+        private readonly gaxgrpc::ApiCall<ListBitbucketServerRepositoriesRequest, ListBitbucketServerRepositoriesResponse> _callListBitbucketServerRepositories;
+
+        private readonly gaxgrpc::ApiCall<RemoveBitbucketServerConnectedRepositoryRequest, wkt::Empty> _callRemoveBitbucketServerConnectedRepository;
+
+        private readonly gaxgrpc::ApiCall<BatchCreateBitbucketServerConnectedRepositoriesRequest, lro::Operation> _callBatchCreateBitbucketServerConnectedRepositories;
+
+        private readonly gaxgrpc::ApiCall<CreateGitHubEnterpriseConfigRequest, lro::Operation> _callCreateGitHubEnterpriseConfig;
+
+        private readonly gaxgrpc::ApiCall<UpdateGitHubEnterpriseConfigRequest, lro::Operation> _callUpdateGitHubEnterpriseConfig;
+
+        private readonly gaxgrpc::ApiCall<GetGitHubEnterpriseConfigRequest, GitHubEnterpriseConfig> _callGetGitHubEnterpriseConfig;
+
+        private readonly gaxgrpc::ApiCall<ListGithubEnterpriseConfigsRequest, ListGithubEnterpriseConfigsResponse> _callListGitHubEnterpriseConfigs;
+
+        private readonly gaxgrpc::ApiCall<DeleteGitHubEnterpriseConfigRequest, lro::Operation> _callDeleteGitHubEnterpriseConfig;
 
         private readonly gaxgrpc::ApiCall<CreateWorkerPoolRequest, lro::Operation> _callCreateWorkerPool;
 
@@ -3762,9 +6482,18 @@ namespace Google.Cloud.CloudBuild.V1
             RetryBuildOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.RetryBuildOperationsSettings, logger);
             ApproveBuildOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.ApproveBuildOperationsSettings, logger);
             RunBuildTriggerOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.RunBuildTriggerOperationsSettings, logger);
+            CreateBitbucketServerConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.CreateBitbucketServerConfigOperationsSettings, logger);
+            UpdateBitbucketServerConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.UpdateBitbucketServerConfigOperationsSettings, logger);
+            DeleteBitbucketServerConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.DeleteBitbucketServerConfigOperationsSettings, logger);
+            BatchCreateBitbucketServerConnectedRepositoriesOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.BatchCreateBitbucketServerConnectedRepositoriesOperationsSettings, logger);
+            CreateGitHubEnterpriseConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.CreateGitHubEnterpriseConfigOperationsSettings, logger);
+            UpdateGitHubEnterpriseConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.UpdateGitHubEnterpriseConfigOperationsSettings, logger);
+            DeleteGitHubEnterpriseConfigOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.DeleteGitHubEnterpriseConfigOperationsSettings, logger);
             CreateWorkerPoolOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.CreateWorkerPoolOperationsSettings, logger);
             DeleteWorkerPoolOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.DeleteWorkerPoolOperationsSettings, logger);
             UpdateWorkerPoolOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.UpdateWorkerPoolOperationsSettings, logger);
+            LocationsClient = new gcl::LocationsClientImpl(grpcClient.CreateLocationsClient(), effectiveSettings.LocationsSettings, logger);
+            IAMPolicyClient = new gciv::IAMPolicyClientImpl(grpcClient.CreateIAMPolicyClient(), effectiveSettings.IAMPolicySettings, logger);
             _callCreateBuild = clientHelper.BuildApiCall<CreateBuildRequest, lro::Operation>("CreateBuild", grpcClient.CreateBuildAsync, grpcClient.CreateBuild, effectiveSettings.CreateBuildSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<CreateBuildRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
             Modify_ApiCall(ref _callCreateBuild);
             Modify_CreateBuildApiCall(ref _callCreateBuild);
@@ -3801,9 +6530,57 @@ namespace Google.Cloud.CloudBuild.V1
             _callRunBuildTrigger = clientHelper.BuildApiCall<RunBuildTriggerRequest, lro::Operation>("RunBuildTrigger", grpcClient.RunBuildTriggerAsync, grpcClient.RunBuildTrigger, effectiveSettings.RunBuildTriggerSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<RunBuildTriggerRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/triggers/[^/]+/?$", request => request.Name));
             Modify_ApiCall(ref _callRunBuildTrigger);
             Modify_RunBuildTriggerApiCall(ref _callRunBuildTrigger);
+            _callReceiveGitHubDotComWebhook = clientHelper.BuildApiCall<WebhookRequest, wkt::Empty>("ReceiveGitHubDotComWebhook", grpcClient.ReceiveGitHubDotComWebhookAsync, grpcClient.ReceiveGitHubDotComWebhook, effectiveSettings.ReceiveGitHubDotComWebhookSettings);
+            Modify_ApiCall(ref _callReceiveGitHubDotComWebhook);
+            Modify_ReceiveGitHubDotComWebhookApiCall(ref _callReceiveGitHubDotComWebhook);
+            _callReceiveRegionalWebhook = clientHelper.BuildApiCall<RegionalWebhookRequest, wkt::Empty>("ReceiveRegionalWebhook", grpcClient.ReceiveRegionalWebhookAsync, grpcClient.ReceiveRegionalWebhook, effectiveSettings.ReceiveRegionalWebhookSettings).WithGoogleRequestParam("location", request => request.Location);
+            Modify_ApiCall(ref _callReceiveRegionalWebhook);
+            Modify_ReceiveRegionalWebhookApiCall(ref _callReceiveRegionalWebhook);
+            _callReceiveWebhook = clientHelper.BuildApiCall<WebhookRequest, wkt::Empty>("ReceiveWebhook", grpcClient.ReceiveWebhookAsync, grpcClient.ReceiveWebhook, effectiveSettings.ReceiveWebhookSettings);
+            Modify_ApiCall(ref _callReceiveWebhook);
+            Modify_ReceiveWebhookApiCall(ref _callReceiveWebhook);
             _callReceiveTriggerWebhook = clientHelper.BuildApiCall<ReceiveTriggerWebhookRequest, ReceiveTriggerWebhookResponse>("ReceiveTriggerWebhook", grpcClient.ReceiveTriggerWebhookAsync, grpcClient.ReceiveTriggerWebhook, effectiveSettings.ReceiveTriggerWebhookSettings).WithGoogleRequestParam("project_id", request => request.ProjectId).WithGoogleRequestParam("trigger", request => request.Trigger);
             Modify_ApiCall(ref _callReceiveTriggerWebhook);
             Modify_ReceiveTriggerWebhookApiCall(ref _callReceiveTriggerWebhook);
+            _callCreateBitbucketServerConfig = clientHelper.BuildApiCall<CreateBitbucketServerConfigRequest, lro::Operation>("CreateBitbucketServerConfig", grpcClient.CreateBitbucketServerConfigAsync, grpcClient.CreateBitbucketServerConfig, effectiveSettings.CreateBitbucketServerConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<CreateBitbucketServerConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
+            Modify_ApiCall(ref _callCreateBitbucketServerConfig);
+            Modify_CreateBitbucketServerConfigApiCall(ref _callCreateBitbucketServerConfig);
+            _callUpdateBitbucketServerConfig = clientHelper.BuildApiCall<UpdateBitbucketServerConfigRequest, lro::Operation>("UpdateBitbucketServerConfig", grpcClient.UpdateBitbucketServerConfigAsync, grpcClient.UpdateBitbucketServerConfig, effectiveSettings.UpdateBitbucketServerConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<UpdateBitbucketServerConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.BitbucketServerConfig?.Name));
+            Modify_ApiCall(ref _callUpdateBitbucketServerConfig);
+            Modify_UpdateBitbucketServerConfigApiCall(ref _callUpdateBitbucketServerConfig);
+            _callGetBitbucketServerConfig = clientHelper.BuildApiCall<GetBitbucketServerConfigRequest, BitbucketServerConfig>("GetBitbucketServerConfig", grpcClient.GetBitbucketServerConfigAsync, grpcClient.GetBitbucketServerConfig, effectiveSettings.GetBitbucketServerConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<GetBitbucketServerConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.Name));
+            Modify_ApiCall(ref _callGetBitbucketServerConfig);
+            Modify_GetBitbucketServerConfigApiCall(ref _callGetBitbucketServerConfig);
+            _callListBitbucketServerConfigs = clientHelper.BuildApiCall<ListBitbucketServerConfigsRequest, ListBitbucketServerConfigsResponse>("ListBitbucketServerConfigs", grpcClient.ListBitbucketServerConfigsAsync, grpcClient.ListBitbucketServerConfigs, effectiveSettings.ListBitbucketServerConfigsSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<ListBitbucketServerConfigsRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
+            Modify_ApiCall(ref _callListBitbucketServerConfigs);
+            Modify_ListBitbucketServerConfigsApiCall(ref _callListBitbucketServerConfigs);
+            _callDeleteBitbucketServerConfig = clientHelper.BuildApiCall<DeleteBitbucketServerConfigRequest, lro::Operation>("DeleteBitbucketServerConfig", grpcClient.DeleteBitbucketServerConfigAsync, grpcClient.DeleteBitbucketServerConfig, effectiveSettings.DeleteBitbucketServerConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<DeleteBitbucketServerConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.Name));
+            Modify_ApiCall(ref _callDeleteBitbucketServerConfig);
+            Modify_DeleteBitbucketServerConfigApiCall(ref _callDeleteBitbucketServerConfig);
+            _callListBitbucketServerRepositories = clientHelper.BuildApiCall<ListBitbucketServerRepositoriesRequest, ListBitbucketServerRepositoriesResponse>("ListBitbucketServerRepositories", grpcClient.ListBitbucketServerRepositoriesAsync, grpcClient.ListBitbucketServerRepositories, effectiveSettings.ListBitbucketServerRepositoriesSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<ListBitbucketServerRepositoriesRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.Parent));
+            Modify_ApiCall(ref _callListBitbucketServerRepositories);
+            Modify_ListBitbucketServerRepositoriesApiCall(ref _callListBitbucketServerRepositories);
+            _callRemoveBitbucketServerConnectedRepository = clientHelper.BuildApiCall<RemoveBitbucketServerConnectedRepositoryRequest, wkt::Empty>("RemoveBitbucketServerConnectedRepository", grpcClient.RemoveBitbucketServerConnectedRepositoryAsync, grpcClient.RemoveBitbucketServerConnectedRepository, effectiveSettings.RemoveBitbucketServerConnectedRepositorySettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<RemoveBitbucketServerConnectedRepositoryRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.Config));
+            Modify_ApiCall(ref _callRemoveBitbucketServerConnectedRepository);
+            Modify_RemoveBitbucketServerConnectedRepositoryApiCall(ref _callRemoveBitbucketServerConnectedRepository);
+            _callBatchCreateBitbucketServerConnectedRepositories = clientHelper.BuildApiCall<BatchCreateBitbucketServerConnectedRepositoriesRequest, lro::Operation>("BatchCreateBitbucketServerConnectedRepositories", grpcClient.BatchCreateBitbucketServerConnectedRepositoriesAsync, grpcClient.BatchCreateBitbucketServerConnectedRepositories, effectiveSettings.BatchCreateBitbucketServerConnectedRepositoriesSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<BatchCreateBitbucketServerConnectedRepositoriesRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/bitbucketServerConfigs/[^/]+/?$", request => request.Parent));
+            Modify_ApiCall(ref _callBatchCreateBitbucketServerConnectedRepositories);
+            Modify_BatchCreateBitbucketServerConnectedRepositoriesApiCall(ref _callBatchCreateBitbucketServerConnectedRepositories);
+            _callCreateGitHubEnterpriseConfig = clientHelper.BuildApiCall<CreateGitHubEnterpriseConfigRequest, lro::Operation>("CreateGitHubEnterpriseConfig", grpcClient.CreateGitHubEnterpriseConfigAsync, grpcClient.CreateGitHubEnterpriseConfig, effectiveSettings.CreateGitHubEnterpriseConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<CreateGitHubEnterpriseConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
+            Modify_ApiCall(ref _callCreateGitHubEnterpriseConfig);
+            Modify_CreateGitHubEnterpriseConfigApiCall(ref _callCreateGitHubEnterpriseConfig);
+            _callUpdateGitHubEnterpriseConfig = clientHelper.BuildApiCall<UpdateGitHubEnterpriseConfigRequest, lro::Operation>("UpdateGitHubEnterpriseConfig", grpcClient.UpdateGitHubEnterpriseConfigAsync, grpcClient.UpdateGitHubEnterpriseConfig, effectiveSettings.UpdateGitHubEnterpriseConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<UpdateGitHubEnterpriseConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/githubEnterpriseConfigs/[^/]+/?$", request => request.GithubEnterpriseConfig?.Name));
+            Modify_ApiCall(ref _callUpdateGitHubEnterpriseConfig);
+            Modify_UpdateGitHubEnterpriseConfigApiCall(ref _callUpdateGitHubEnterpriseConfig);
+            _callGetGitHubEnterpriseConfig = clientHelper.BuildApiCall<GetGitHubEnterpriseConfigRequest, GitHubEnterpriseConfig>("GetGitHubEnterpriseConfig", grpcClient.GetGitHubEnterpriseConfigAsync, grpcClient.GetGitHubEnterpriseConfig, effectiveSettings.GetGitHubEnterpriseConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<GetGitHubEnterpriseConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/githubEnterpriseConfigs/[^/]+/?$", request => request.Name));
+            Modify_ApiCall(ref _callGetGitHubEnterpriseConfig);
+            Modify_GetGitHubEnterpriseConfigApiCall(ref _callGetGitHubEnterpriseConfig);
+            _callListGitHubEnterpriseConfigs = clientHelper.BuildApiCall<ListGithubEnterpriseConfigsRequest, ListGithubEnterpriseConfigsResponse>("ListGitHubEnterpriseConfigs", grpcClient.ListGitHubEnterpriseConfigsAsync, grpcClient.ListGitHubEnterpriseConfigs, effectiveSettings.ListGitHubEnterpriseConfigsSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<ListGithubEnterpriseConfigsRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
+            Modify_ApiCall(ref _callListGitHubEnterpriseConfigs);
+            Modify_ListGitHubEnterpriseConfigsApiCall(ref _callListGitHubEnterpriseConfigs);
+            _callDeleteGitHubEnterpriseConfig = clientHelper.BuildApiCall<DeleteGitHubEnterpriseConfigRequest, lro::Operation>("DeleteGitHubEnterpriseConfig", grpcClient.DeleteGitHubEnterpriseConfigAsync, grpcClient.DeleteGitHubEnterpriseConfig, effectiveSettings.DeleteGitHubEnterpriseConfigSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<DeleteGitHubEnterpriseConfigRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/githubEnterpriseConfigs/[^/]+/?$", request => request.Name));
+            Modify_ApiCall(ref _callDeleteGitHubEnterpriseConfig);
+            Modify_DeleteGitHubEnterpriseConfigApiCall(ref _callDeleteGitHubEnterpriseConfig);
             _callCreateWorkerPool = clientHelper.BuildApiCall<CreateWorkerPoolRequest, lro::Operation>("CreateWorkerPool", grpcClient.CreateWorkerPoolAsync, grpcClient.CreateWorkerPool, effectiveSettings.CreateWorkerPoolSettings).WithExtractedGoogleRequestParam(new gaxgrpc::RoutingHeaderExtractor<CreateWorkerPoolRequest>().WithExtractedParameter("location", "^projects/[^/]+/locations/([^/]+)/?$", request => request.Parent));
             Modify_ApiCall(ref _callCreateWorkerPool);
             Modify_CreateWorkerPoolApiCall(ref _callCreateWorkerPool);
@@ -3851,7 +6628,39 @@ namespace Google.Cloud.CloudBuild.V1
 
         partial void Modify_RunBuildTriggerApiCall(ref gaxgrpc::ApiCall<RunBuildTriggerRequest, lro::Operation> call);
 
+        partial void Modify_ReceiveGitHubDotComWebhookApiCall(ref gaxgrpc::ApiCall<WebhookRequest, wkt::Empty> call);
+
+        partial void Modify_ReceiveRegionalWebhookApiCall(ref gaxgrpc::ApiCall<RegionalWebhookRequest, wkt::Empty> call);
+
+        partial void Modify_ReceiveWebhookApiCall(ref gaxgrpc::ApiCall<WebhookRequest, wkt::Empty> call);
+
         partial void Modify_ReceiveTriggerWebhookApiCall(ref gaxgrpc::ApiCall<ReceiveTriggerWebhookRequest, ReceiveTriggerWebhookResponse> call);
+
+        partial void Modify_CreateBitbucketServerConfigApiCall(ref gaxgrpc::ApiCall<CreateBitbucketServerConfigRequest, lro::Operation> call);
+
+        partial void Modify_UpdateBitbucketServerConfigApiCall(ref gaxgrpc::ApiCall<UpdateBitbucketServerConfigRequest, lro::Operation> call);
+
+        partial void Modify_GetBitbucketServerConfigApiCall(ref gaxgrpc::ApiCall<GetBitbucketServerConfigRequest, BitbucketServerConfig> call);
+
+        partial void Modify_ListBitbucketServerConfigsApiCall(ref gaxgrpc::ApiCall<ListBitbucketServerConfigsRequest, ListBitbucketServerConfigsResponse> call);
+
+        partial void Modify_DeleteBitbucketServerConfigApiCall(ref gaxgrpc::ApiCall<DeleteBitbucketServerConfigRequest, lro::Operation> call);
+
+        partial void Modify_ListBitbucketServerRepositoriesApiCall(ref gaxgrpc::ApiCall<ListBitbucketServerRepositoriesRequest, ListBitbucketServerRepositoriesResponse> call);
+
+        partial void Modify_RemoveBitbucketServerConnectedRepositoryApiCall(ref gaxgrpc::ApiCall<RemoveBitbucketServerConnectedRepositoryRequest, wkt::Empty> call);
+
+        partial void Modify_BatchCreateBitbucketServerConnectedRepositoriesApiCall(ref gaxgrpc::ApiCall<BatchCreateBitbucketServerConnectedRepositoriesRequest, lro::Operation> call);
+
+        partial void Modify_CreateGitHubEnterpriseConfigApiCall(ref gaxgrpc::ApiCall<CreateGitHubEnterpriseConfigRequest, lro::Operation> call);
+
+        partial void Modify_UpdateGitHubEnterpriseConfigApiCall(ref gaxgrpc::ApiCall<UpdateGitHubEnterpriseConfigRequest, lro::Operation> call);
+
+        partial void Modify_GetGitHubEnterpriseConfigApiCall(ref gaxgrpc::ApiCall<GetGitHubEnterpriseConfigRequest, GitHubEnterpriseConfig> call);
+
+        partial void Modify_ListGitHubEnterpriseConfigsApiCall(ref gaxgrpc::ApiCall<ListGithubEnterpriseConfigsRequest, ListGithubEnterpriseConfigsResponse> call);
+
+        partial void Modify_DeleteGitHubEnterpriseConfigApiCall(ref gaxgrpc::ApiCall<DeleteGitHubEnterpriseConfigRequest, lro::Operation> call);
 
         partial void Modify_CreateWorkerPoolApiCall(ref gaxgrpc::ApiCall<CreateWorkerPoolRequest, lro::Operation> call);
 
@@ -3869,6 +6678,12 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>The underlying gRPC CloudBuild client</summary>
         public override CloudBuild.CloudBuildClient GrpcClient { get; }
+
+        /// <summary>The <see cref="gcl::LocationsClient"/> associated with this client.</summary>
+        public override gcl::LocationsClient LocationsClient { get; }
+
+        /// <summary>The <see cref="gciv::IAMPolicyClient"/> associated with this client.</summary>
+        public override gciv::IAMPolicyClient IAMPolicyClient { get; }
 
         partial void Modify_CreateBuildRequest(ref CreateBuildRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -3894,7 +6709,37 @@ namespace Google.Cloud.CloudBuild.V1
 
         partial void Modify_RunBuildTriggerRequest(ref RunBuildTriggerRequest request, ref gaxgrpc::CallSettings settings);
 
+        partial void Modify_WebhookRequest(ref WebhookRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_RegionalWebhookRequest(ref RegionalWebhookRequest request, ref gaxgrpc::CallSettings settings);
+
         partial void Modify_ReceiveTriggerWebhookRequest(ref ReceiveTriggerWebhookRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_CreateBitbucketServerConfigRequest(ref CreateBitbucketServerConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_UpdateBitbucketServerConfigRequest(ref UpdateBitbucketServerConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_GetBitbucketServerConfigRequest(ref GetBitbucketServerConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_ListBitbucketServerConfigsRequest(ref ListBitbucketServerConfigsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_DeleteBitbucketServerConfigRequest(ref DeleteBitbucketServerConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_ListBitbucketServerRepositoriesRequest(ref ListBitbucketServerRepositoriesRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_RemoveBitbucketServerConnectedRepositoryRequest(ref RemoveBitbucketServerConnectedRepositoryRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_BatchCreateBitbucketServerConnectedRepositoriesRequest(ref BatchCreateBitbucketServerConnectedRepositoriesRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_CreateGitHubEnterpriseConfigRequest(ref CreateGitHubEnterpriseConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_UpdateGitHubEnterpriseConfigRequest(ref UpdateGitHubEnterpriseConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_GetGitHubEnterpriseConfigRequest(ref GetGitHubEnterpriseConfigRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_ListGithubEnterpriseConfigsRequest(ref ListGithubEnterpriseConfigsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_DeleteGitHubEnterpriseConfigRequest(ref DeleteGitHubEnterpriseConfigRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_CreateWorkerPoolRequest(ref CreateWorkerPoolRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -3917,6 +6762,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -3933,6 +6783,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// This method returns a long-running `Operation`, which includes the build
         /// ID. Pass the build ID to `GetBuild` to determine the build status (such as
         /// `SUCCESS` or `FAILURE`).
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -3948,6 +6803,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -3963,6 +6824,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// The `Build` that is returned includes its status (such as `SUCCESS`,
         /// `FAILURE`, or `WORKING`), and timing information.
+        /// 
+        /// Note: This method only gets builds in the "global" region when using
+        /// the legacy resource path projects/{project_id}/builds/{id}. For all
+        /// regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -3978,6 +6845,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -3993,6 +6865,11 @@ namespace Google.Cloud.CloudBuild.V1
         /// 
         /// Previously requested builds may still be in-progress, or may have finished
         /// successfully or unsuccessfully.
+        /// 
+        /// Note: This method only lists builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4005,6 +6882,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4017,6 +6899,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Cancels a build in progress.
+        /// 
+        /// Note: This method only cancels builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:cancel. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:cancel`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4032,6 +6919,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -4070,6 +6962,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new build based on the specified build.
+        /// 
+        /// Note: This method only creates builds in the "global" region when using the
+        /// legacy resource path projects/{project_id}/builds/{id}:retry. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:retry`.
         /// 
         /// This method creates a new build using the original build request, which may
         /// or may not result in an identical build.
@@ -4116,6 +7013,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4133,6 +7036,12 @@ namespace Google.Cloud.CloudBuild.V1
         /// the LRO returned from a CreateBuild call.
         /// 
         /// If rejected, the returned LRO will be immediately done.
+        /// 
+        /// Note: This method only approves or rejects builds in the "global" region
+        /// when using the legacy resource path
+        /// projects/{project_id}/builds/{id}:approve. For all regions, use the
+        /// regional resource path:
+        /// `projects/{project_id}/locations/{location}/builds/{id}:approve`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4145,6 +7054,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4157,6 +7071,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Creates a new `BuildTrigger`.
+        /// 
+        /// Note: This method only creates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4169,6 +7088,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4181,6 +7105,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Returns information about a `BuildTrigger`.
+        /// 
+        /// Note: This method only gets triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers/{trigger_id}. For all
+        /// regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4193,6 +7122,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4205,6 +7139,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Lists existing `BuildTrigger`s.
+        /// 
+        /// Note: This method only lists triggers in the "global" region when using the
+        /// legacy resource path projects/{project_id}/triggers. For all regions,
+        /// use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4217,6 +7156,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4229,6 +7173,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Deletes a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only deletes triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4241,6 +7190,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4253,6 +7207,11 @@ namespace Google.Cloud.CloudBuild.V1
 
         /// <summary>
         /// Updates a `BuildTrigger` by its project ID and trigger ID.
+        /// 
+        /// Note: This method only updates triggers in the "global" region when using
+        /// the legacy resource path projects/{project_id}/triggers/{trigger_id}. For
+        /// all regions, use the regional resource path:
+        /// `projects/{project_id}/locations/{location}/triggers/{trigger_id}`.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -4303,6 +7262,82 @@ namespace Google.Cloud.CloudBuild.V1
         }
 
         /// <summary>
+        /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override void ReceiveGitHubDotComWebhook(WebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_WebhookRequest(ref request, ref callSettings);
+            _callReceiveGitHubDotComWebhook.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// ReceiveGitHubDotComWebhook is called when the API receives a github.com
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task ReceiveGitHubDotComWebhookAsync(WebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_WebhookRequest(ref request, ref callSettings);
+            return _callReceiveGitHubDotComWebhook.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override void ReceiveRegionalWebhook(RegionalWebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_RegionalWebhookRequest(ref request, ref callSettings);
+            _callReceiveRegionalWebhook.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// ReceiveRegionalWebhook is called when the API receives a regional GitHub
+        /// webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task ReceiveRegionalWebhookAsync(RegionalWebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_RegionalWebhookRequest(ref request, ref callSettings);
+            return _callReceiveRegionalWebhook.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// ReceiveWebhook is called when the API receives a GitHub webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override void ReceiveWebhook(WebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_WebhookRequest(ref request, ref callSettings);
+            _callReceiveWebhook.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// ReceiveWebhook is called when the API receives a GitHub webhook.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task ReceiveWebhookAsync(WebhookRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_WebhookRequest(ref request, ref callSettings);
+            return _callReceiveWebhook.Async(request, callSettings);
+        }
+
+        /// <summary>
         /// ReceiveTriggerWebhook [Experimental] is called when the API receives a
         /// webhook request targeted at a specific trigger.
         /// </summary>
@@ -4326,6 +7361,371 @@ namespace Google.Cloud.CloudBuild.V1
         {
             Modify_ReceiveTriggerWebhookRequest(ref request, ref callSettings);
             return _callReceiveTriggerWebhook.Async(request, callSettings);
+        }
+
+        /// <summary>The long-running operations client for <c>CreateBitbucketServerConfig</c>.</summary>
+        public override lro::OperationsClient CreateBitbucketServerConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata> CreateBitbucketServerConfig(CreateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>(_callCreateBitbucketServerConfig.Sync(request, callSettings), CreateBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Creates a new `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>> CreateBitbucketServerConfigAsync(CreateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<BitbucketServerConfig, CreateBitbucketServerConfigOperationMetadata>(await _callCreateBitbucketServerConfig.Async(request, callSettings).ConfigureAwait(false), CreateBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>The long-running operations client for <c>UpdateBitbucketServerConfig</c>.</summary>
+        public override lro::OperationsClient UpdateBitbucketServerConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata> UpdateBitbucketServerConfig(UpdateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>(_callUpdateBitbucketServerConfig.Sync(request, callSettings), UpdateBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Updates an existing `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>> UpdateBitbucketServerConfigAsync(UpdateBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<BitbucketServerConfig, UpdateBitbucketServerConfigOperationMetadata>(await _callUpdateBitbucketServerConfig.Async(request, callSettings).ConfigureAwait(false), UpdateBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override BitbucketServerConfig GetBitbucketServerConfig(GetBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetBitbucketServerConfigRequest(ref request, ref callSettings);
+            return _callGetBitbucketServerConfig.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Retrieve a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<BitbucketServerConfig> GetBitbucketServerConfigAsync(GetBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetBitbucketServerConfigRequest(ref request, ref callSettings);
+            return _callGetBitbucketServerConfig.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public override gax::PagedEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigs(ListBitbucketServerConfigsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListBitbucketServerConfigsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedEnumerable<ListBitbucketServerConfigsRequest, ListBitbucketServerConfigsResponse, BitbucketServerConfig>(_callListBitbucketServerConfigs, request, callSettings);
+        }
+
+        /// <summary>
+        /// List all `BitbucketServerConfigs` for a given project.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerConfig"/> resources.</returns>
+        public override gax::PagedAsyncEnumerable<ListBitbucketServerConfigsResponse, BitbucketServerConfig> ListBitbucketServerConfigsAsync(ListBitbucketServerConfigsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListBitbucketServerConfigsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedAsyncEnumerable<ListBitbucketServerConfigsRequest, ListBitbucketServerConfigsResponse, BitbucketServerConfig>(_callListBitbucketServerConfigs, request, callSettings);
+        }
+
+        /// <summary>The long-running operations client for <c>DeleteBitbucketServerConfig</c>.</summary>
+        public override lro::OperationsClient DeleteBitbucketServerConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata> DeleteBitbucketServerConfig(DeleteBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>(_callDeleteBitbucketServerConfig.Sync(request, callSettings), DeleteBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Delete a `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>> DeleteBitbucketServerConfigAsync(DeleteBitbucketServerConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteBitbucketServerConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<wkt::Empty, DeleteBitbucketServerConfigOperationMetadata>(await _callDeleteBitbucketServerConfig.Async(request, callSettings).ConfigureAwait(false), DeleteBitbucketServerConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public override gax::PagedEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositories(ListBitbucketServerRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListBitbucketServerRepositoriesRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedEnumerable<ListBitbucketServerRepositoriesRequest, ListBitbucketServerRepositoriesResponse, BitbucketServerRepository>(_callListBitbucketServerRepositories, request, callSettings);
+        }
+
+        /// <summary>
+        /// List all repositories for a given `BitbucketServerConfig`.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="BitbucketServerRepository"/> resources.</returns>
+        public override gax::PagedAsyncEnumerable<ListBitbucketServerRepositoriesResponse, BitbucketServerRepository> ListBitbucketServerRepositoriesAsync(ListBitbucketServerRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListBitbucketServerRepositoriesRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedAsyncEnumerable<ListBitbucketServerRepositoriesRequest, ListBitbucketServerRepositoriesResponse, BitbucketServerRepository>(_callListBitbucketServerRepositories, request, callSettings);
+        }
+
+        /// <summary>
+        /// Remove a Bitbucket Server repository from a given
+        /// BitbucketServerConfig's connected repositories.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override void RemoveBitbucketServerConnectedRepository(RemoveBitbucketServerConnectedRepositoryRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_RemoveBitbucketServerConnectedRepositoryRequest(ref request, ref callSettings);
+            _callRemoveBitbucketServerConnectedRepository.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Remove a Bitbucket Server repository from a given
+        /// BitbucketServerConfig's connected repositories.
+        /// 
+        /// This API is experimental.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task RemoveBitbucketServerConnectedRepositoryAsync(RemoveBitbucketServerConnectedRepositoryRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_RemoveBitbucketServerConnectedRepositoryRequest(ref request, ref callSettings);
+            return _callRemoveBitbucketServerConnectedRepository.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// The long-running operations client for <c>BatchCreateBitbucketServerConnectedRepositories</c>.
+        /// </summary>
+        public override lro::OperationsClient BatchCreateBitbucketServerConnectedRepositoriesOperationsClient { get; }
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata> BatchCreateBitbucketServerConnectedRepositories(BatchCreateBitbucketServerConnectedRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_BatchCreateBitbucketServerConnectedRepositoriesRequest(ref request, ref callSettings);
+            return new lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>(_callBatchCreateBitbucketServerConnectedRepositories.Sync(request, callSettings), BatchCreateBitbucketServerConnectedRepositoriesOperationsClient);
+        }
+
+        /// <summary>
+        /// Batch connecting Bitbucket Server repositories to Cloud Build.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>> BatchCreateBitbucketServerConnectedRepositoriesAsync(BatchCreateBitbucketServerConnectedRepositoriesRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_BatchCreateBitbucketServerConnectedRepositoriesRequest(ref request, ref callSettings);
+            return new lro::Operation<BatchCreateBitbucketServerConnectedRepositoriesResponse, BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>(await _callBatchCreateBitbucketServerConnectedRepositories.Async(request, callSettings).ConfigureAwait(false), BatchCreateBitbucketServerConnectedRepositoriesOperationsClient);
+        }
+
+        /// <summary>The long-running operations client for <c>CreateGitHubEnterpriseConfig</c>.</summary>
+        public override lro::OperationsClient CreateGitHubEnterpriseConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata> CreateGitHubEnterpriseConfig(CreateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>(_callCreateGitHubEnterpriseConfig.Sync(request, callSettings), CreateGitHubEnterpriseConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Create an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>> CreateGitHubEnterpriseConfigAsync(CreateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<GitHubEnterpriseConfig, CreateGitHubEnterpriseConfigOperationMetadata>(await _callCreateGitHubEnterpriseConfig.Async(request, callSettings).ConfigureAwait(false), CreateGitHubEnterpriseConfigOperationsClient);
+        }
+
+        /// <summary>The long-running operations client for <c>UpdateGitHubEnterpriseConfig</c>.</summary>
+        public override lro::OperationsClient UpdateGitHubEnterpriseConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata> UpdateGitHubEnterpriseConfig(UpdateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>(_callUpdateGitHubEnterpriseConfig.Sync(request, callSettings), UpdateGitHubEnterpriseConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Update an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>> UpdateGitHubEnterpriseConfigAsync(UpdateGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<GitHubEnterpriseConfig, UpdateGitHubEnterpriseConfigOperationMetadata>(await _callUpdateGitHubEnterpriseConfig.Async(request, callSettings).ConfigureAwait(false), UpdateGitHubEnterpriseConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override GitHubEnterpriseConfig GetGitHubEnterpriseConfig(GetGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return _callGetGitHubEnterpriseConfig.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Retrieve a GitHubEnterpriseConfig.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<GitHubEnterpriseConfig> GetGitHubEnterpriseConfigAsync(GetGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return _callGetGitHubEnterpriseConfig.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override ListGithubEnterpriseConfigsResponse ListGitHubEnterpriseConfigs(ListGithubEnterpriseConfigsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListGithubEnterpriseConfigsRequest(ref request, ref callSettings);
+            return _callListGitHubEnterpriseConfigs.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// List all GitHubEnterpriseConfigs for a given project.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<ListGithubEnterpriseConfigsResponse> ListGitHubEnterpriseConfigsAsync(ListGithubEnterpriseConfigsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListGithubEnterpriseConfigsRequest(ref request, ref callSettings);
+            return _callListGitHubEnterpriseConfigs.Async(request, callSettings);
+        }
+
+        /// <summary>The long-running operations client for <c>DeleteGitHubEnterpriseConfig</c>.</summary>
+        public override lro::OperationsClient DeleteGitHubEnterpriseConfigOperationsClient { get; }
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata> DeleteGitHubEnterpriseConfig(DeleteGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>(_callDeleteGitHubEnterpriseConfig.Sync(request, callSettings), DeleteGitHubEnterpriseConfigOperationsClient);
+        }
+
+        /// <summary>
+        /// Delete an association between a GCP project and a GitHub Enterprise server.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>> DeleteGitHubEnterpriseConfigAsync(DeleteGitHubEnterpriseConfigRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteGitHubEnterpriseConfigRequest(ref request, ref callSettings);
+            return new lro::Operation<wkt::Empty, DeleteGitHubEnterpriseConfigOperationMetadata>(await _callDeleteGitHubEnterpriseConfig.Async(request, callSettings).ConfigureAwait(false), DeleteGitHubEnterpriseConfigOperationsClient);
         }
 
         /// <summary>The long-running operations client for <c>CreateWorkerPool</c>.</summary>
@@ -4490,6 +7890,14 @@ namespace Google.Cloud.CloudBuild.V1
     {
     }
 
+    public partial class ListBitbucketServerConfigsRequest : gaxgrpc::IPageRequest
+    {
+    }
+
+    public partial class ListBitbucketServerRepositoriesRequest : gaxgrpc::IPageRequest
+    {
+    }
+
     public partial class ListWorkerPoolsRequest : gaxgrpc::IPageRequest
     {
     }
@@ -4506,6 +7914,22 @@ namespace Google.Cloud.CloudBuild.V1
     {
         /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
         public scg::IEnumerator<BuildTrigger> GetEnumerator() => Triggers.GetEnumerator();
+
+        sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
+    }
+
+    public partial class ListBitbucketServerConfigsResponse : gaxgrpc::IPageResponse<BitbucketServerConfig>
+    {
+        /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
+        public scg::IEnumerator<BitbucketServerConfig> GetEnumerator() => BitbucketServerConfigs.GetEnumerator();
+
+        sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
+    }
+
+    public partial class ListBitbucketServerRepositoriesResponse : gaxgrpc::IPageResponse<BitbucketServerRepository>
+    {
+        /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
+        public scg::IEnumerator<BitbucketServerRepository> GetEnumerator() => BitbucketServerRepositories.GetEnumerator();
 
         sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
     }
@@ -4529,6 +7953,32 @@ namespace Google.Cloud.CloudBuild.V1
             /// <returns>A new Operations client for the same target as this client.</returns>
             public virtual lro::Operations.OperationsClient CreateOperationsClient() =>
                 new lro::Operations.OperationsClient(CallInvoker);
+        }
+    }
+
+    public static partial class CloudBuild
+    {
+        public partial class CloudBuildClient
+        {
+            /// <summary>
+            /// Creates a new instance of <see cref="gcl::Locations.LocationsClient"/> using the same call invoker as
+            /// this client.
+            /// </summary>
+            /// <returns>
+            /// A new <see cref="gcl::Locations.LocationsClient"/> for the same target as this client.
+            /// </returns>
+            public virtual gcl::Locations.LocationsClient CreateLocationsClient() =>
+                new gcl::Locations.LocationsClient(CallInvoker);
+
+            /// <summary>
+            /// Creates a new instance of <see cref="gciv::IAMPolicy.IAMPolicyClient"/> using the same call invoker as
+            /// this client.
+            /// </summary>
+            /// <returns>
+            /// A new <see cref="gciv::IAMPolicy.IAMPolicyClient"/> for the same target as this client.
+            /// </returns>
+            public virtual gciv::IAMPolicy.IAMPolicyClient CreateIAMPolicyClient() =>
+                new gciv::IAMPolicy.IAMPolicyClient(CallInvoker);
         }
     }
 }

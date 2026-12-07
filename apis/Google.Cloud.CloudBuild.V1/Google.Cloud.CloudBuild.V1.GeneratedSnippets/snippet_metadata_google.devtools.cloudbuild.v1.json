@@ -3967,6 +3967,294 @@
       ]
     },
     {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveGitHubDotComWebhook_sync",
+      "title": "ReceiveGitHubDotComWebhookRequestObject",
+      "description": "Snippet for ReceiveGitHubDotComWebhook",
+      "file": "CloudBuildClient.ReceiveGitHubDotComWebhookRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveGitHubDotComWebhook",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveGitHubDotComWebhook",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.WebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveGitHubDotComWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveGitHubDotComWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveGitHubDotComWebhook_async",
+      "title": "ReceiveGitHubDotComWebhookRequestObjectAsync",
+      "description": "Snippet for ReceiveGitHubDotComWebhookAsync",
+      "file": "CloudBuildClient.ReceiveGitHubDotComWebhookRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveGitHubDotComWebhookAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveGitHubDotComWebhookAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.WebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveGitHubDotComWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveGitHubDotComWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveRegionalWebhook_sync",
+      "title": "ReceiveRegionalWebhookRequestObject",
+      "description": "Snippet for ReceiveRegionalWebhook",
+      "file": "CloudBuildClient.ReceiveRegionalWebhookRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveRegionalWebhook",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveRegionalWebhook",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.RegionalWebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveRegionalWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveRegionalWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveRegionalWebhook_async",
+      "title": "ReceiveRegionalWebhookRequestObjectAsync",
+      "description": "Snippet for ReceiveRegionalWebhookAsync",
+      "file": "CloudBuildClient.ReceiveRegionalWebhookRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveRegionalWebhookAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveRegionalWebhookAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.RegionalWebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveRegionalWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveRegionalWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveWebhook_sync",
+      "title": "ReceiveWebhookRequestObject",
+      "description": "Snippet for ReceiveWebhook",
+      "file": "CloudBuildClient.ReceiveWebhookRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveWebhook",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveWebhook",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.WebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveWebhook_async",
+      "title": "ReceiveWebhookRequestObjectAsync",
+      "description": "Snippet for ReceiveWebhookAsync",
+      "file": "CloudBuildClient.ReceiveWebhookRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ReceiveWebhookAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ReceiveWebhookAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.WebhookRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ReceiveWebhook",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ReceiveWebhook",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
       "regionTag": "cloudbuild_v1_generated_CloudBuild_ReceiveTriggerWebhook_sync",
       "title": "ReceiveTriggerWebhookRequestObject",
       "description": "Snippet for ReceiveTriggerWebhook",
@@ -4059,6 +4347,3207 @@
         {
           "start": 36,
           "end": 48,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_sync",
+      "title": "CreateBitbucketServerConfigRequestObject",
+      "description": "Snippet for CreateBitbucketServerConfig",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 64,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 62,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_async",
+      "title": "CreateBitbucketServerConfigRequestObjectAsync",
+      "description": "Snippet for CreateBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 65,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 63,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_sync_flattened",
+      "title": "CreateBitbucketServerConfig",
+      "description": "Snippet for CreateBitbucketServerConfig",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "System.String",
+            "name": "bitbucketServerConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_async_flattened",
+      "title": "CreateBitbucketServerConfigAsync",
+      "description": "Snippet for CreateBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "System.String",
+            "name": "bitbucketServerConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 61,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 59,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_sync_flattened_resourceNames",
+      "title": "CreateBitbucketServerConfigResourceNames",
+      "description": "Snippet for CreateBitbucketServerConfig",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "System.String",
+            "name": "bitbucketServerConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 61,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 59,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateBitbucketServerConfig_async_flattened_resourceNames",
+      "title": "CreateBitbucketServerConfigResourceNamesAsync",
+      "description": "Snippet for CreateBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.CreateBitbucketServerConfigResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "System.String",
+            "name": "bitbucketServerConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.CreateBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 62,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 60,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateBitbucketServerConfig_sync",
+      "title": "UpdateBitbucketServerConfigRequestObject",
+      "description": "Snippet for UpdateBitbucketServerConfig",
+      "file": "CloudBuildClient.UpdateBitbucketServerConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 63,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 61,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateBitbucketServerConfig_async",
+      "title": "UpdateBitbucketServerConfigRequestObjectAsync",
+      "description": "Snippet for UpdateBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.UpdateBitbucketServerConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 64,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 62,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateBitbucketServerConfig_sync_flattened",
+      "title": "UpdateBitbucketServerConfig",
+      "description": "Snippet for UpdateBitbucketServerConfig",
+      "file": "CloudBuildClient.UpdateBitbucketServerConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateBitbucketServerConfig_async_flattened",
+      "title": "UpdateBitbucketServerConfigAsync",
+      "description": "Snippet for UpdateBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.UpdateBitbucketServerConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+            "name": "bitbucketServerConfig"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BitbucketServerConfig, Google.Cloud.CloudBuild.V1.UpdateBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 61,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 59,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_sync",
+      "title": "GetBitbucketServerConfigRequestObject",
+      "description": "Snippet for GetBitbucketServerConfig",
+      "file": "CloudBuildClient.GetBitbucketServerConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_async",
+      "title": "GetBitbucketServerConfigRequestObjectAsync",
+      "description": "Snippet for GetBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.GetBitbucketServerConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GetBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_sync_flattened",
+      "title": "GetBitbucketServerConfig",
+      "description": "Snippet for GetBitbucketServerConfig",
+      "file": "CloudBuildClient.GetBitbucketServerConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_async_flattened",
+      "title": "GetBitbucketServerConfigAsync",
+      "description": "Snippet for GetBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.GetBitbucketServerConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_sync_flattened_resourceNames",
+      "title": "GetBitbucketServerConfigResourceNames",
+      "description": "Snippet for GetBitbucketServerConfig",
+      "file": "CloudBuildClient.GetBitbucketServerConfigResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.BitbucketServerConfig",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetBitbucketServerConfig_async_flattened_resourceNames",
+      "title": "GetBitbucketServerConfigResourceNamesAsync",
+      "description": "Snippet for GetBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.GetBitbucketServerConfigResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_sync",
+      "title": "ListBitbucketServerConfigsRequestObject",
+      "description": "Snippet for ListBitbucketServerConfigs",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigs",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigs",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 79,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 77,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_async",
+      "title": "ListBitbucketServerConfigsRequestObjectAsync",
+      "description": "Snippet for ListBitbucketServerConfigsAsync",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigsAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 80,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 78,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_sync_flattened",
+      "title": "ListBitbucketServerConfigs",
+      "description": "Snippet for ListBitbucketServerConfigs",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigs",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigs",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_async_flattened",
+      "title": "ListBitbucketServerConfigsAsync",
+      "description": "Snippet for ListBitbucketServerConfigsAsync",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigsAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_sync_flattened_resourceNames",
+      "title": "ListBitbucketServerConfigsResourceNames",
+      "description": "Snippet for ListBitbucketServerConfigs",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigs",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigs",
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerConfigs_async_flattened_resourceNames",
+      "title": "ListBitbucketServerConfigsResourceNamesAsync",
+      "description": "Snippet for ListBitbucketServerConfigsAsync",
+      "file": "CloudBuildClient.ListBitbucketServerConfigsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerConfigsAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerConfigsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerConfigsResponse, Google.Cloud.CloudBuild.V1.BitbucketServerConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_sync",
+      "title": "DeleteBitbucketServerConfigRequestObject",
+      "description": "Snippet for DeleteBitbucketServerConfig",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 62,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 60,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_async",
+      "title": "DeleteBitbucketServerConfigRequestObjectAsync",
+      "description": "Snippet for DeleteBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 63,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 61,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_sync_flattened",
+      "title": "DeleteBitbucketServerConfig",
+      "description": "Snippet for DeleteBitbucketServerConfig",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_async_flattened",
+      "title": "DeleteBitbucketServerConfigAsync",
+      "description": "Snippet for DeleteBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_sync_flattened_resourceNames",
+      "title": "DeleteBitbucketServerConfigResourceNames",
+      "description": "Snippet for DeleteBitbucketServerConfig",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteBitbucketServerConfig_async_flattened_resourceNames",
+      "title": "DeleteBitbucketServerConfigResourceNamesAsync",
+      "description": "Snippet for DeleteBitbucketServerConfigAsync",
+      "file": "CloudBuildClient.DeleteBitbucketServerConfigResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteBitbucketServerConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteBitbucketServerConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteBitbucketServerConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteBitbucketServerConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteBitbucketServerConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_sync",
+      "title": "ListBitbucketServerRepositoriesRequestObject",
+      "description": "Snippet for ListBitbucketServerRepositories",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositories",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 78,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 76,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_async",
+      "title": "ListBitbucketServerRepositoriesRequestObjectAsync",
+      "description": "Snippet for ListBitbucketServerRepositoriesAsync",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 79,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 77,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_sync_flattened",
+      "title": "ListBitbucketServerRepositories",
+      "description": "Snippet for ListBitbucketServerRepositories",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositories",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_async_flattened",
+      "title": "ListBitbucketServerRepositoriesAsync",
+      "description": "Snippet for ListBitbucketServerRepositoriesAsync",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_sync_flattened_resourceNames",
+      "title": "ListBitbucketServerRepositoriesResourceNames",
+      "description": "Snippet for ListBitbucketServerRepositories",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositories",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListBitbucketServerRepositories_async_flattened_resourceNames",
+      "title": "ListBitbucketServerRepositoriesResourceNamesAsync",
+      "description": "Snippet for ListBitbucketServerRepositoriesAsync",
+      "file": "CloudBuildClient.ListBitbucketServerRepositoriesResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListBitbucketServerRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListBitbucketServerRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.CloudBuild.V1.ListBitbucketServerRepositoriesResponse, Google.Cloud.CloudBuild.V1.BitbucketServerRepository>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListBitbucketServerRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListBitbucketServerRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_RemoveBitbucketServerConnectedRepository_sync",
+      "title": "RemoveBitbucketServerConnectedRepositoryRequestObject",
+      "description": "Snippet for RemoveBitbucketServerConnectedRepository",
+      "file": "CloudBuildClient.RemoveBitbucketServerConnectedRepositoryRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "RemoveBitbucketServerConnectedRepository",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.RemoveBitbucketServerConnectedRepository",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "RemoveBitbucketServerConnectedRepository",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.RemoveBitbucketServerConnectedRepository",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_RemoveBitbucketServerConnectedRepository_async",
+      "title": "RemoveBitbucketServerConnectedRepositoryRequestObjectAsync",
+      "description": "Snippet for RemoveBitbucketServerConnectedRepositoryAsync",
+      "file": "CloudBuildClient.RemoveBitbucketServerConnectedRepositoryRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "RemoveBitbucketServerConnectedRepositoryAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.RemoveBitbucketServerConnectedRepositoryAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.RemoveBitbucketServerConnectedRepositoryRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "RemoveBitbucketServerConnectedRepository",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.RemoveBitbucketServerConnectedRepository",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_sync",
+      "title": "BatchCreateBitbucketServerConnectedRepositoriesRequestObject",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositories",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositories",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 65,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 63,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_async",
+      "title": "BatchCreateBitbucketServerConnectedRepositoriesRequestObjectAsync",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 66,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 64,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_sync_flattened",
+      "title": "BatchCreateBitbucketServerConnectedRepositories",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositories",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositories",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 58,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 56,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_async_flattened",
+      "title": "BatchCreateBitbucketServerConnectedRepositoriesAsync",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_sync_flattened_resourceNames",
+      "title": "BatchCreateBitbucketServerConnectedRepositoriesResourceNames",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositories",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositories",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 58,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 56,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_BatchCreateBitbucketServerConnectedRepositories_async_flattened_resourceNames",
+      "title": "BatchCreateBitbucketServerConnectedRepositoriesResourceNamesAsync",
+      "description": "Snippet for BatchCreateBitbucketServerConnectedRepositoriesAsync",
+      "file": "CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.BatchCreateBitbucketServerConnectedRepositoriesAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.BitbucketServerConfigName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponse, Google.Cloud.CloudBuild.V1.BatchCreateBitbucketServerConnectedRepositoriesResponseMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "BatchCreateBitbucketServerConnectedRepositories",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.BatchCreateBitbucketServerConnectedRepositories",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_sync",
+      "title": "CreateGitHubEnterpriseConfigRequestObject",
+      "description": "Snippet for CreateGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 63,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 61,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_async",
+      "title": "CreateGitHubEnterpriseConfigRequestObjectAsync",
+      "description": "Snippet for CreateGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 64,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 62,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_sync_flattened1",
+      "title": "CreateGitHubEnterpriseConfig1",
+      "description": "Snippet for CreateGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfig1Snippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "config"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_async_flattened1",
+      "title": "CreateGitHubEnterpriseConfig1Async",
+      "description": "Snippet for CreateGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfig1AsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "config"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_sync_flattened2",
+      "title": "CreateGitHubEnterpriseConfig2",
+      "description": "Snippet for CreateGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfig2Snippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "config"
+          },
+          {
+            "type": "System.String",
+            "name": "gheConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_CreateGitHubEnterpriseConfig_async_flattened2",
+      "title": "CreateGitHubEnterpriseConfig2Async",
+      "description": "Snippet for CreateGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.CreateGitHubEnterpriseConfig2AsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.CreateGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "config"
+          },
+          {
+            "type": "System.String",
+            "name": "gheConfigId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.CreateGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "CreateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.CreateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 61,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 59,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateGitHubEnterpriseConfig_sync",
+      "title": "UpdateGitHubEnterpriseConfigRequestObject",
+      "description": "Snippet for UpdateGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.UpdateGitHubEnterpriseConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 63,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 61,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateGitHubEnterpriseConfig_async",
+      "title": "UpdateGitHubEnterpriseConfigRequestObjectAsync",
+      "description": "Snippet for UpdateGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.UpdateGitHubEnterpriseConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 64,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 62,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateGitHubEnterpriseConfig_sync_flattened",
+      "title": "UpdateGitHubEnterpriseConfig",
+      "description": "Snippet for UpdateGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.UpdateGitHubEnterpriseConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "githubEnterpriseConfig"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_UpdateGitHubEnterpriseConfig_async_flattened",
+      "title": "UpdateGitHubEnterpriseConfigAsync",
+      "description": "Snippet for UpdateGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.UpdateGitHubEnterpriseConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.UpdateGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+            "name": "githubEnterpriseConfig"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig, Google.Cloud.CloudBuild.V1.UpdateGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "UpdateGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.UpdateGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 61,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 59,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetGitHubEnterpriseConfig_sync",
+      "title": "GetGitHubEnterpriseConfigRequestObject",
+      "description": "Snippet for GetGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.GetGitHubEnterpriseConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetGitHubEnterpriseConfig_async",
+      "title": "GetGitHubEnterpriseConfigRequestObjectAsync",
+      "description": "Snippet for GetGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.GetGitHubEnterpriseConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.GetGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetGitHubEnterpriseConfig_sync_flattened",
+      "title": "GetGitHubEnterpriseConfig",
+      "description": "Snippet for GetGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.GetGitHubEnterpriseConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_GetGitHubEnterpriseConfig_async_flattened",
+      "title": "GetGitHubEnterpriseConfigAsync",
+      "description": "Snippet for GetGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.GetGitHubEnterpriseConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.GetGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.GitHubEnterpriseConfig>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "GetGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.GetGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListGitHubEnterpriseConfigs_sync",
+      "title": "ListGitHubEnterpriseConfigsRequestObject",
+      "description": "Snippet for ListGitHubEnterpriseConfigs",
+      "file": "CloudBuildClient.ListGitHubEnterpriseConfigsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListGitHubEnterpriseConfigs",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListGitHubEnterpriseConfigs",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListGitHubEnterpriseConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListGitHubEnterpriseConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListGitHubEnterpriseConfigs_async",
+      "title": "ListGitHubEnterpriseConfigsRequestObjectAsync",
+      "description": "Snippet for ListGitHubEnterpriseConfigsAsync",
+      "file": "CloudBuildClient.ListGitHubEnterpriseConfigsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListGitHubEnterpriseConfigsAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListGitHubEnterpriseConfigsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListGitHubEnterpriseConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListGitHubEnterpriseConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListGitHubEnterpriseConfigs_sync_flattened",
+      "title": "ListGitHubEnterpriseConfigs",
+      "description": "Snippet for ListGitHubEnterpriseConfigs",
+      "file": "CloudBuildClient.ListGitHubEnterpriseConfigsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListGitHubEnterpriseConfigs",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListGitHubEnterpriseConfigs",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListGitHubEnterpriseConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListGitHubEnterpriseConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_ListGitHubEnterpriseConfigs_async_flattened",
+      "title": "ListGitHubEnterpriseConfigsAsync",
+      "description": "Snippet for ListGitHubEnterpriseConfigsAsync",
+      "file": "CloudBuildClient.ListGitHubEnterpriseConfigsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListGitHubEnterpriseConfigsAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.ListGitHubEnterpriseConfigsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.CloudBuild.V1.ListGithubEnterpriseConfigsResponse>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "ListGitHubEnterpriseConfigs",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.ListGitHubEnterpriseConfigs",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteGitHubEnterpriseConfig_sync",
+      "title": "DeleteGitHubEnterpriseConfigRequestObject",
+      "description": "Snippet for DeleteGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.DeleteGitHubEnterpriseConfigRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteGitHubEnterpriseConfig_async",
+      "title": "DeleteGitHubEnterpriseConfigRequestObjectAsync",
+      "description": "Snippet for DeleteGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.DeleteGitHubEnterpriseConfigRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 58,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteGitHubEnterpriseConfig_sync_flattened",
+      "title": "DeleteGitHubEnterpriseConfig",
+      "description": "Snippet for DeleteGitHubEnterpriseConfig",
+      "file": "CloudBuildClient.DeleteGitHubEnterpriseConfigSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteGitHubEnterpriseConfig",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteGitHubEnterpriseConfig",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 59,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 57,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "cloudbuild_v1_generated_CloudBuild_DeleteGitHubEnterpriseConfig_async_flattened",
+      "title": "DeleteGitHubEnterpriseConfigAsync",
+      "description": "Snippet for DeleteGitHubEnterpriseConfigAsync",
+      "file": "CloudBuildClient.DeleteGitHubEnterpriseConfigAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteGitHubEnterpriseConfigAsync",
+        "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient.DeleteGitHubEnterpriseConfigAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.LongRunning.Operation<Google.Protobuf.WellKnownTypes.Empty, Google.Cloud.CloudBuild.V1.DeleteGitHubEnterpriseConfigOperationMetadata>>",
+        "client": {
+          "shortName": "CloudBuildClient",
+          "fullName": "Google.Cloud.CloudBuild.V1.CloudBuildClient"
+        },
+        "method": {
+          "shortName": "DeleteGitHubEnterpriseConfig",
+          "fullName": "google.devtools.cloudbuild.v1.CloudBuild.DeleteGitHubEnterpriseConfig",
+          "service": {
+            "shortName": "CloudBuild",
+            "fullName": "google.devtools.cloudbuild.v1.CloudBuild"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 60,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 58,
           "type": "SHORT"
         }
       ]
