@@ -1,5 +1,11 @@
 # Version history
 
+## Version 4.1.0, released 2026-12-07
+
+### New features
+
+- Add `table` and `update_mask` fields to `RestoreTableRequest`
+
 ## Version 4.0.0, released 2026-12-03
 
 ### Bug fixes
