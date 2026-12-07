@@ -558,12 +558,12 @@
         },
         {
             "id": "Google.Cloud.BeyondCorp.AppGateways.V1",
-            "currentVersion": "1.4.0",
+            "currentVersion": "1.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:05:58.762838663Z",
+            "releaseTimestamp": "2026-12-07T19:17:17.792507310Z",
             "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
+            "lastReleasedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
             "apiPaths": [
                 "google/cloud/beyondcorp/appgateways/v1"
             ],
