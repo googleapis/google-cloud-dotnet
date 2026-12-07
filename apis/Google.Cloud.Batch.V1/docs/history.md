@@ -1,5 +1,11 @@
 # Version history
 
+## Version 2.18.0, released 2026-12-07
+
+### New features
+
+- Support flex-mig disk overrides in v1
+
 ## Version 2.17.0, released 2026-12-03
 
 ### New features

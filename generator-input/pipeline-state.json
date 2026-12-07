@@ -498,12 +498,12 @@
         },
         {
             "id": "Google.Cloud.Batch.V1",
-            "currentVersion": "2.17.0",
+            "currentVersion": "2.18.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-03T03:11:24.727128824Z",
+            "releaseTimestamp": "2026-12-07T19:14:04.281626246Z",
             "lastGeneratedCommit": "7c52d7541980387692191a550850bc2fd9654b90",
-            "lastReleasedCommit": "adba060b67142dd63b4370f9716055379fb82f53",
+            "lastReleasedCommit": "7c52d7541980387692191a550850bc2fd9654b90",
             "apiPaths": [
                 "google/cloud/batch/v1"
             ],
