@@ -330,7 +330,7 @@
     },
     {
       "id": "Google.Cloud.AgentRegistryEndpoint.V1",
-      "version": "1.0.0-beta00",
+      "version": "1.0.0-beta01",
       "type": "grpc",
       "productName": "Agent Registry Endpoint",
       "productUrl": "https://docs.cloud.google.com/agent-registry/reference/agentregistryendpoint/rest",

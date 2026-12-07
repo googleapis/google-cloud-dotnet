@@ -5078,10 +5078,12 @@
         },
         {
             "id": "Google.Cloud.AgentRegistryEndpoint.V1",
-            "nextVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta01",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-12-07T19:56:52.688501982Z",
             "lastGeneratedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
+            "lastReleasedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
             "apiPaths": [
                 "google/cloud/agentregistryendpoint/v1"
             ],
