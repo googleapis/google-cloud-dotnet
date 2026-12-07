@@ -16,10 +16,351 @@
 
 #pragma warning disable CS8981
 using gax = Google.Api.Gax;
+using gcdv = Google.Cloud.Dataproc.V1;
 using sys = System;
 
 namespace Google.Cloud.Dataproc.V1
 {
+    /// <summary>Resource name for the <c>SparkApplication</c> resource.</summary>
+    public sealed partial class SparkApplicationName : gax::IResourceName, sys::IEquatable<SparkApplicationName>
+    {
+        /// <summary>The possible contents of <see cref="SparkApplicationName"/>.</summary>
+        public enum ResourceNameType
+        {
+            /// <summary>An unparsed resource name.</summary>
+            Unparsed = 0,
+
+            /// <summary>
+            /// A resource name with pattern
+            /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+            /// </summary>
+            ProjectLocationBatchApplication = 1,
+
+            /// <summary>
+            /// A resource name with pattern
+            /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>.
+            /// </summary>
+            ProjectLocationSessionApplication = 2,
+        }
+
+        private static gax::PathTemplate s_projectLocationBatchApplication = new gax::PathTemplate("projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}");
+
+        private static gax::PathTemplate s_projectLocationSessionApplication = new gax::PathTemplate("projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}");
+
+        /// <summary>Creates a <see cref="SparkApplicationName"/> containing an unparsed resource name.</summary>
+        /// <param name="unparsedResourceName">The unparsed resource name. Must not be <c>null</c>.</param>
+        /// <returns>
+        /// A new instance of <see cref="SparkApplicationName"/> containing the provided
+        /// <paramref name="unparsedResourceName"/>.
+        /// </returns>
+        public static SparkApplicationName FromUnparsed(gax::UnparsedResourceName unparsedResourceName) =>
+            new SparkApplicationName(ResourceNameType.Unparsed, gax::GaxPreconditions.CheckNotNull(unparsedResourceName, nameof(unparsedResourceName)));
+
+        /// <summary>
+        /// Creates a <see cref="SparkApplicationName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="batchId">The <c>Batch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="SparkApplicationName"/> constructed from the provided ids.</returns>
+        public static SparkApplicationName FromProjectLocationBatchApplication(string projectId, string locationId, string batchId, string applicationId) =>
+            new SparkApplicationName(ResourceNameType.ProjectLocationBatchApplication, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), batchId: gax::GaxPreconditions.CheckNotNullOrEmpty(batchId, nameof(batchId)), applicationId: gax::GaxPreconditions.CheckNotNullOrEmpty(applicationId, nameof(applicationId)));
+
+        /// <summary>
+        /// Creates a <see cref="SparkApplicationName"/> with the pattern
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="sessionId">The <c>Session</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>A new instance of <see cref="SparkApplicationName"/> constructed from the provided ids.</returns>
+        public static SparkApplicationName FromProjectLocationSessionApplication(string projectId, string locationId, string sessionId, string applicationId) =>
+            new SparkApplicationName(ResourceNameType.ProjectLocationSessionApplication, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), sessionId: gax::GaxPreconditions.CheckNotNullOrEmpty(sessionId, nameof(sessionId)), applicationId: gax::GaxPreconditions.CheckNotNullOrEmpty(applicationId, nameof(applicationId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="batchId">The <c>Batch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+        /// </returns>
+        public static string Format(string projectId, string locationId, string batchId, string applicationId) =>
+            FormatProjectLocationBatchApplication(projectId, locationId, batchId, applicationId);
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="batchId">The <c>Batch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>.
+        /// </returns>
+        public static string FormatProjectLocationBatchApplication(string projectId, string locationId, string batchId, string applicationId) =>
+            s_projectLocationBatchApplication.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(batchId, nameof(batchId)), gax::GaxPreconditions.CheckNotNullOrEmpty(applicationId, nameof(applicationId)));
+
+        /// <summary>
+        /// Formats the IDs into the string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>.
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="sessionId">The <c>Session</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <returns>
+        /// The string representation of this <see cref="SparkApplicationName"/> with pattern
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>.
+        /// </returns>
+        public static string FormatProjectLocationSessionApplication(string projectId, string locationId, string sessionId, string applicationId) =>
+            s_projectLocationSessionApplication.Expand(gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), gax::GaxPreconditions.CheckNotNullOrEmpty(sessionId, nameof(sessionId)), gax::GaxPreconditions.CheckNotNullOrEmpty(applicationId, nameof(applicationId)));
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="SparkApplicationName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="sparkApplicationName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <returns>The parsed <see cref="SparkApplicationName"/> if successful.</returns>
+        public static SparkApplicationName Parse(string sparkApplicationName) => Parse(sparkApplicationName, false);
+
+        /// <summary>
+        /// Parses the given resource name string into a new <see cref="SparkApplicationName"/> instance; optionally
+        /// allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="sparkApplicationName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <returns>The parsed <see cref="SparkApplicationName"/> if successful.</returns>
+        public static SparkApplicationName Parse(string sparkApplicationName, bool allowUnparsed) =>
+            TryParse(sparkApplicationName, allowUnparsed, out SparkApplicationName result) ? result : throw new sys::ArgumentException("The given resource-name matches no pattern.");
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="SparkApplicationName"/> instance.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// </remarks>
+        /// <param name="sparkApplicationName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="SparkApplicationName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string sparkApplicationName, out SparkApplicationName result) =>
+            TryParse(sparkApplicationName, false, out result);
+
+        /// <summary>
+        /// Tries to parse the given resource name string into a new <see cref="SparkApplicationName"/> instance;
+        /// optionally allowing an unparseable resource name.
+        /// </summary>
+        /// <remarks>
+        /// To parse successfully, the resource name must be formatted as one of the following:
+        /// <list type="bullet">
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// <item>
+        /// <description>
+        /// <c>projects/{project}/locations/{location}/sessions/{session}/sparkApplications/{application}</c>
+        /// </description>
+        /// </item>
+        /// </list>
+        /// Or may be in any format if <paramref name="allowUnparsed"/> is <c>true</c>.
+        /// </remarks>
+        /// <param name="sparkApplicationName">The resource name in string form. Must not be <c>null</c>.</param>
+        /// <param name="allowUnparsed">
+        /// If <c>true</c> will successfully store an unparseable resource name into the <see cref="UnparsedResource"/>
+        /// property; otherwise will throw an <see cref="sys::ArgumentException"/> if an unparseable resource name is
+        /// specified.
+        /// </param>
+        /// <param name="result">
+        /// When this method returns, the parsed <see cref="SparkApplicationName"/>, or <c>null</c> if parsing failed.
+        /// </param>
+        /// <returns><c>true</c> if the name was parsed successfully; <c>false</c> otherwise.</returns>
+        public static bool TryParse(string sparkApplicationName, bool allowUnparsed, out SparkApplicationName result)
+        {
+            gax::GaxPreconditions.CheckNotNull(sparkApplicationName, nameof(sparkApplicationName));
+            gax::TemplatedResourceName resourceName;
+            if (s_projectLocationBatchApplication.TryParseName(sparkApplicationName, out resourceName))
+            {
+                result = FromProjectLocationBatchApplication(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (s_projectLocationSessionApplication.TryParseName(sparkApplicationName, out resourceName))
+            {
+                result = FromProjectLocationSessionApplication(resourceName[0], resourceName[1], resourceName[2], resourceName[3]);
+                return true;
+            }
+            if (allowUnparsed)
+            {
+                if (gax::UnparsedResourceName.TryParse(sparkApplicationName, out gax::UnparsedResourceName unparsedResourceName))
+                {
+                    result = FromUnparsed(unparsedResourceName);
+                    return true;
+                }
+            }
+            result = null;
+            return false;
+        }
+
+        private SparkApplicationName(ResourceNameType type, gax::UnparsedResourceName unparsedResourceName = null, string applicationId = null, string batchId = null, string locationId = null, string projectId = null, string sessionId = null)
+        {
+            Type = type;
+            UnparsedResource = unparsedResourceName;
+            ApplicationId = applicationId;
+            BatchId = batchId;
+            LocationId = locationId;
+            ProjectId = projectId;
+            SessionId = sessionId;
+        }
+
+        /// <summary>
+        /// Constructs a new instance of a <see cref="SparkApplicationName"/> class from the component parts of pattern
+        /// <c>projects/{project}/locations/{location}/batches/{batch}/sparkApplications/{application}</c>
+        /// </summary>
+        /// <param name="projectId">The <c>Project</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="locationId">The <c>Location</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="batchId">The <c>Batch</c> ID. Must not be <c>null</c> or empty.</param>
+        /// <param name="applicationId">The <c>Application</c> ID. Must not be <c>null</c> or empty.</param>
+        public SparkApplicationName(string projectId, string locationId, string batchId, string applicationId) : this(ResourceNameType.ProjectLocationBatchApplication, projectId: gax::GaxPreconditions.CheckNotNullOrEmpty(projectId, nameof(projectId)), locationId: gax::GaxPreconditions.CheckNotNullOrEmpty(locationId, nameof(locationId)), batchId: gax::GaxPreconditions.CheckNotNullOrEmpty(batchId, nameof(batchId)), applicationId: gax::GaxPreconditions.CheckNotNullOrEmpty(applicationId, nameof(applicationId)))
+        {
+        }
+
+        /// <summary>The <see cref="ResourceNameType"/> of the contained resource name.</summary>
+        public ResourceNameType Type { get; }
+
+        /// <summary>
+        /// The contained <see cref="gax::UnparsedResourceName"/>. Only non-<c>null</c> if this instance contains an
+        /// unparsed resource name.
+        /// </summary>
+        public gax::UnparsedResourceName UnparsedResource { get; }
+
+        /// <summary>
+        /// The <c>Application</c> ID. May be <c>null</c>, depending on which resource name is contained by this
+        /// instance.
+        /// </summary>
+        public string ApplicationId { get; }
+
+        /// <summary>
+        /// The <c>Batch</c> ID. May be <c>null</c>, depending on which resource name is contained by this instance.
+        /// </summary>
+        public string BatchId { get; }
+
+        /// <summary>
+        /// The <c>Location</c> ID. May be <c>null</c>, depending on which resource name is contained by this instance.
+        /// </summary>
+        public string LocationId { get; }
+
+        /// <summary>
+        /// The <c>Project</c> ID. May be <c>null</c>, depending on which resource name is contained by this instance.
+        /// </summary>
+        public string ProjectId { get; }
+
+        /// <summary>
+        /// The <c>Session</c> ID. May be <c>null</c>, depending on which resource name is contained by this instance.
+        /// </summary>
+        public string SessionId { get; }
+
+        /// <summary>Whether this instance contains a resource name with a known pattern.</summary>
+        public bool IsKnownPattern => Type != ResourceNameType.Unparsed;
+
+        /// <summary>The string representation of the resource name.</summary>
+        /// <returns>The string representation of the resource name.</returns>
+        public override string ToString()
+        {
+            switch (Type)
+            {
+                case ResourceNameType.Unparsed: return UnparsedResource.ToString();
+                case ResourceNameType.ProjectLocationBatchApplication: return s_projectLocationBatchApplication.Expand(ProjectId, LocationId, BatchId, ApplicationId);
+                case ResourceNameType.ProjectLocationSessionApplication: return s_projectLocationSessionApplication.Expand(ProjectId, LocationId, SessionId, ApplicationId);
+                default: throw new sys::InvalidOperationException("Unrecognized resource-type.");
+            }
+        }
+
+        /// <summary>Returns a hash code for this resource name.</summary>
+        public override int GetHashCode() => ToString().GetHashCode();
+
+        /// <inheritdoc/>
+        public override bool Equals(object obj) => Equals(obj as SparkApplicationName);
+
+        /// <inheritdoc/>
+        public bool Equals(SparkApplicationName other) => ToString() == other?.ToString();
+
+        /// <summary>Determines whether two specified resource names have the same value.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is the same as the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator ==(SparkApplicationName a, SparkApplicationName b) => ReferenceEquals(a, b) || (a?.Equals(b) ?? false);
+
+        /// <summary>Determines whether two specified resource names have different values.</summary>
+        /// <param name="a">The first resource name to compare, or null.</param>
+        /// <param name="b">The second resource name to compare, or null.</param>
+        /// <returns>
+        /// true if the value of <paramref name="a"/> is different from the value of <paramref name="b"/>; otherwise,
+        /// false.
+        /// </returns>
+        public static bool operator !=(SparkApplicationName a, SparkApplicationName b) => !(a == b);
+    }
+
     /// <summary>Resource name for the <c>Cluster</c> resource.</summary>
     public sealed partial class ClusterName : gax::IResourceName, sys::IEquatable<ClusterName>
     {
@@ -822,6 +1163,18 @@ namespace Google.Cloud.Dataproc.V1
                     set => BootDiskKmsKey = value?.ToString() ?? "";
                 }
             }
+        }
+    }
+
+    public partial class SparkApplication
+    {
+        /// <summary>
+        /// <see cref="gcdv::SparkApplicationName"/>-typed view over the <see cref="Name"/> resource name property.
+        /// </summary>
+        public gcdv::SparkApplicationName SparkApplicationName
+        {
+            get => string.IsNullOrEmpty(Name) ? null : gcdv::SparkApplicationName.Parse(Name, allowUnparsed: true);
+            set => Name = value?.ToString() ?? "";
         }
     }
 }
