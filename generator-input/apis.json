@@ -1003,7 +1003,7 @@
     },
     {
       "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "type": "grpc",
       "productName": "BeyondCorp AppConnectors",
       "productUrl": "https://cloud.google.com/beyondcorp-enterprise",
