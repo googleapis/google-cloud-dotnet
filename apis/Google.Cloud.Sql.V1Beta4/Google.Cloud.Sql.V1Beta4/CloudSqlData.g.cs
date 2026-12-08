@@ -37,40 +37,45 @@ namespace Google.Cloud.Sql.V1Beta4 {
             "b3VkLnNxbC52MWJldGE0LkRhdGFQYWNrZXRIABJHChF0ZXJtaW5hdGVfc2Vz",
             "c2lvbhgIIAEoCzIqLmdvb2dsZS5jbG91ZC5zcWwudjFiZXRhNC5UZXJtaW5h",
             "dGVTZXNzaW9uSAASPgoLaW5zdGFuY2VfaWQYCSABKAlCKeJBAQH6QSIKIGNs",
-            "b3Vkc3FsLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlQgkKB21lc3NhZ2UigwEK",
+            "b3Vkc3FsLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlQgkKB21lc3NhZ2Ui4AIK",
             "DFN0YXJ0U2Vzc2lvbhIZCgtsb2NhdGlvbl9pZBgBIAEoCUIE4kEBAhI+Cgtp",
             "bnN0YW5jZV9pZBgCIAEoCUIp4kEBAvpBIgogY2xvdWRzcWwuZ29vZ2xlYXBp",
-            "cy5jb20vSW5zdGFuY2USGAoKc2Vzc2lvbl9pZBgDIAEoCUIE4kEBASKGAQoP",
-            "Q29udGludWVTZXNzaW9uEhkKC2xvY2F0aW9uX2lkGAEgASgJQgTiQQECEj4K",
-            "C2luc3RhbmNlX2lkGAIgASgJQiniQQEC+kEiCiBjbG91ZHNxbC5nb29nbGVh",
-            "cGlzLmNvbS9JbnN0YW5jZRIYCgpzZXNzaW9uX2lkGAMgASgJQgTiQQECIpQC",
-            "ChVTdHJlYW1TcWxEYXRhUmVzcG9uc2USKgoDYWNrGAIgASgLMh0uZ29vZ2xl",
-            "LmNsb3VkLnNxbC52MWJldGE0LkFjaxJFChBzZXNzaW9uX21ldGFkYXRhGAMg",
-            "ASgLMikuZ29vZ2xlLmNsb3VkLnNxbC52MWJldGE0LlNlc3Npb25NZXRhZGF0",
-            "YUgAEjQKBGRhdGEYBCABKAsyJC5nb29nbGUuY2xvdWQuc3FsLnYxYmV0YTQu",
-            "RGF0YVBhY2tldEgAEkcKEXRlcm1pbmF0ZV9zZXNzaW9uGAUgASgLMiouZ29v",
-            "Z2xlLmNsb3VkLnNxbC52MWJldGE0LlRlcm1pbmF0ZVNlc3Npb25IAEIJCgdt",
-            "ZXNzYWdlIlcKD1Nlc3Npb25NZXRhZGF0YRJEChJzdXBwb3J0ZWRfZmVhdHVy",
-            "ZXMYASADKA4yKC5nb29nbGUuY2xvdWQuc3FsLnYxYmV0YTQuU3FsRGF0YUZl",
-            "YXR1cmUiQQoKRGF0YVBhY2tldBIfChFmaXJzdF9ieXRlX29mZnNldBgBIAEo",
-            "A0IE4kEBARISCgRkYXRhGAIgASgMQgTiQQECIiQKA0FjaxIdCg9yZWNlaXZl",
-            "ZF9vZmZzZXQYASABKANCBOJBAQIiPAoQVGVybWluYXRlU2Vzc2lvbhIoCgZz",
-            "dGF0dXMYASABKAsyEi5nb29nbGUucnBjLlN0YXR1c0IE4kEBAipSCg5TcWxE",
-            "YXRhRmVhdHVyZRIgChxTUUxfREFUQV9GRUFUVVJFX1VOU1BFQ0lGSUVEEAAS",
-            "HgoaU1FMX0RBVEFfRkVBVFVSRV9SRUNPTk5FQ1QQATKGAgoOU3FsRGF0YVNl",
-            "cnZpY2USdgoNU3RyZWFtU3FsRGF0YRIuLmdvb2dsZS5jbG91ZC5zcWwudjFi",
-            "ZXRhNC5TdHJlYW1TcWxEYXRhUmVxdWVzdBovLmdvb2dsZS5jbG91ZC5zcWwu",
-            "djFiZXRhNC5TdHJlYW1TcWxEYXRhUmVzcG9uc2UiACgBMAEafMpBF3NxbGFk",
-            "bWluLmdvb2dsZWFwaXMuY29t0kFfaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5j",
-            "b20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5nb29nbGVhcGlz",
-            "LmNvbS9hdXRoL3NxbHNlcnZpY2UuYWRtaW5CYwocY29tLmdvb2dsZS5jbG91",
-            "ZC5zcWwudjFiZXRhNEIRQ2xvdWRTcWxEYXRhUHJvdG9QAVouY2xvdWQuZ29v",
-            "Z2xlLmNvbS9nby9zcWwvYXBpdjFiZXRhNC9zcWxwYjtzcWxwYmIGcHJvdG8z"));
+            "cy5jb20vSW5zdGFuY2USGAoKc2Vzc2lvbl9pZBgDIAEoCUIE4kEBARJkChNh",
+            "dXRoZW50aWNhdGlvbl90eXBlGAQgASgOMkEuZ29vZ2xlLmNsb3VkLnNxbC52",
+            "MWJldGE0LlN0YXJ0U2Vzc2lvbi5EYXRhYmFzZUF1dGhlbnRpY2F0aW9uVHlw",
+            "ZUIE4kEBASJ1ChpEYXRhYmFzZUF1dGhlbnRpY2F0aW9uVHlwZRIsCihEQVRB",
+            "QkFTRV9BVVRIRU5USUNBVElPTl9UWVBFX1VOU1BFQ0lGSUVEEAASDAoIUEFT",
+            "U1dPUkQQARIbChdBVVRPX0lBTV9BVVRIRU5USUNBVElPThACIoYBCg9Db250",
+            "aW51ZVNlc3Npb24SGQoLbG9jYXRpb25faWQYASABKAlCBOJBAQISPgoLaW5z",
+            "dGFuY2VfaWQYAiABKAlCKeJBAQL6QSIKIGNsb3Vkc3FsLmdvb2dsZWFwaXMu",
+            "Y29tL0luc3RhbmNlEhgKCnNlc3Npb25faWQYAyABKAlCBOJBAQIilAIKFVN0",
+            "cmVhbVNxbERhdGFSZXNwb25zZRIqCgNhY2sYAiABKAsyHS5nb29nbGUuY2xv",
+            "dWQuc3FsLnYxYmV0YTQuQWNrEkUKEHNlc3Npb25fbWV0YWRhdGEYAyABKAsy",
+            "KS5nb29nbGUuY2xvdWQuc3FsLnYxYmV0YTQuU2Vzc2lvbk1ldGFkYXRhSAAS",
+            "NAoEZGF0YRgEIAEoCzIkLmdvb2dsZS5jbG91ZC5zcWwudjFiZXRhNC5EYXRh",
+            "UGFja2V0SAASRwoRdGVybWluYXRlX3Nlc3Npb24YBSABKAsyKi5nb29nbGUu",
+            "Y2xvdWQuc3FsLnYxYmV0YTQuVGVybWluYXRlU2Vzc2lvbkgAQgkKB21lc3Nh",
+            "Z2UiVwoPU2Vzc2lvbk1ldGFkYXRhEkQKEnN1cHBvcnRlZF9mZWF0dXJlcxgB",
+            "IAMoDjIoLmdvb2dsZS5jbG91ZC5zcWwudjFiZXRhNC5TcWxEYXRhRmVhdHVy",
+            "ZSJBCgpEYXRhUGFja2V0Eh8KEWZpcnN0X2J5dGVfb2Zmc2V0GAEgASgDQgTi",
+            "QQEBEhIKBGRhdGEYAiABKAxCBOJBAQIiJAoDQWNrEh0KD3JlY2VpdmVkX29m",
+            "ZnNldBgBIAEoA0IE4kEBAiI8ChBUZXJtaW5hdGVTZXNzaW9uEigKBnN0YXR1",
+            "cxgBIAEoCzISLmdvb2dsZS5ycGMuU3RhdHVzQgTiQQECKlIKDlNxbERhdGFG",
+            "ZWF0dXJlEiAKHFNRTF9EQVRBX0ZFQVRVUkVfVU5TUEVDSUZJRUQQABIeChpT",
+            "UUxfREFUQV9GRUFUVVJFX1JFQ09OTkVDVBABMoYCCg5TcWxEYXRhU2Vydmlj",
+            "ZRJ2Cg1TdHJlYW1TcWxEYXRhEi4uZ29vZ2xlLmNsb3VkLnNxbC52MWJldGE0",
+            "LlN0cmVhbVNxbERhdGFSZXF1ZXN0Gi8uZ29vZ2xlLmNsb3VkLnNxbC52MWJl",
+            "dGE0LlN0cmVhbVNxbERhdGFSZXNwb25zZSIAKAEwARp8ykEXc3FsYWRtaW4u",
+            "Z29vZ2xlYXBpcy5jb23SQV9odHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9h",
+            "dXRoL2Nsb3VkLXBsYXRmb3JtLGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29t",
+            "L2F1dGgvc3Fsc2VydmljZS5hZG1pbkJjChxjb20uZ29vZ2xlLmNsb3VkLnNx",
+            "bC52MWJldGE0QhFDbG91ZFNxbERhdGFQcm90b1ABWi5jbG91ZC5nb29nbGUu",
+            "Y29tL2dvL3NxbC9hcGl2MWJldGE0L3NxbHBiO3NxbHBiYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.Sql.V1Beta4.SqlDataFeature), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.StreamSqlDataRequest), global::Google.Cloud.Sql.V1Beta4.StreamSqlDataRequest.Parser, new[]{ "Ack", "StartSession", "ContinueSession", "Data", "TerminateSession", "InstanceId" }, new[]{ "Message" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.StartSession), global::Google.Cloud.Sql.V1Beta4.StartSession.Parser, new[]{ "LocationId", "InstanceId", "SessionId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.StartSession), global::Google.Cloud.Sql.V1Beta4.StartSession.Parser, new[]{ "LocationId", "InstanceId", "SessionId", "AuthenticationType" }, null, new[]{ typeof(global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.ContinueSession), global::Google.Cloud.Sql.V1Beta4.ContinueSession.Parser, new[]{ "LocationId", "InstanceId", "SessionId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.StreamSqlDataResponse), global::Google.Cloud.Sql.V1Beta4.StreamSqlDataResponse.Parser, new[]{ "Ack", "SessionMetadata", "Data", "TerminateSession" }, new[]{ "Message" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1Beta4.SessionMetadata), global::Google.Cloud.Sql.V1Beta4.SessionMetadata.Parser, new[]{ "SupportedFeatures" }, null, null, null, null),
@@ -654,6 +659,7 @@ namespace Google.Cloud.Sql.V1Beta4 {
       locationId_ = other.locationId_;
       instanceId_ = other.instanceId_;
       sessionId_ = other.sessionId_;
+      authenticationType_ = other.authenticationType_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -714,6 +720,22 @@ namespace Google.Cloud.Sql.V1Beta4 {
       }
     }
 
+    /// <summary>Field number for the "authentication_type" field.</summary>
+    public const int AuthenticationTypeFieldNumber = 4;
+    private global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType authenticationType_ = global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified;
+    /// <summary>
+    /// Optional. Indicates that the database authentication type user is
+    /// requesting. Default is PASSWORD if not set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType AuthenticationType {
+      get { return authenticationType_; }
+      set {
+        authenticationType_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -732,6 +754,7 @@ namespace Google.Cloud.Sql.V1Beta4 {
       if (LocationId != other.LocationId) return false;
       if (InstanceId != other.InstanceId) return false;
       if (SessionId != other.SessionId) return false;
+      if (AuthenticationType != other.AuthenticationType) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -742,6 +765,7 @@ namespace Google.Cloud.Sql.V1Beta4 {
       if (LocationId.Length != 0) hash ^= LocationId.GetHashCode();
       if (InstanceId.Length != 0) hash ^= InstanceId.GetHashCode();
       if (SessionId.Length != 0) hash ^= SessionId.GetHashCode();
+      if (AuthenticationType != global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified) hash ^= AuthenticationType.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -772,6 +796,10 @@ namespace Google.Cloud.Sql.V1Beta4 {
         output.WriteRawTag(26);
         output.WriteString(SessionId);
       }
+      if (AuthenticationType != global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) AuthenticationType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -794,6 +822,10 @@ namespace Google.Cloud.Sql.V1Beta4 {
         output.WriteRawTag(26);
         output.WriteString(SessionId);
       }
+      if (AuthenticationType != global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) AuthenticationType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -812,6 +844,9 @@ namespace Google.Cloud.Sql.V1Beta4 {
       }
       if (SessionId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(SessionId);
+      }
+      if (AuthenticationType != global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) AuthenticationType);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -833,6 +868,9 @@ namespace Google.Cloud.Sql.V1Beta4 {
       }
       if (other.SessionId.Length != 0) {
         SessionId = other.SessionId;
+      }
+      if (other.AuthenticationType != global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType.Unspecified) {
+        AuthenticationType = other.AuthenticationType;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -863,6 +901,10 @@ namespace Google.Cloud.Sql.V1Beta4 {
           }
           case 26: {
             SessionId = input.ReadString();
+            break;
+          }
+          case 32: {
+            AuthenticationType = (global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType) input.ReadEnum();
             break;
           }
         }
@@ -896,10 +938,41 @@ namespace Google.Cloud.Sql.V1Beta4 {
             SessionId = input.ReadString();
             break;
           }
+          case 32: {
+            AuthenticationType = (global::Google.Cloud.Sql.V1Beta4.StartSession.Types.DatabaseAuthenticationType) input.ReadEnum();
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the StartSession message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Indicates the type of database authentication that the user is requesting.
+      /// </summary>
+      public enum DatabaseAuthenticationType {
+        /// <summary>
+        /// The database authentication type is unspecified.
+        /// </summary>
+        [pbr::OriginalName("DATABASE_AUTHENTICATION_TYPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The database authentication type is password (built-in) or manual IAM
+        /// authentication (default option).
+        /// </summary>
+        [pbr::OriginalName("PASSWORD")] Password = 1,
+        /// <summary>
+        /// The database authentication type is auto IAM authentication.
+        /// </summary>
+        [pbr::OriginalName("AUTO_IAM_AUTHENTICATION")] AutoIamAuthentication = 2,
+      }
+
+    }
+    #endregion
 
   }
 
