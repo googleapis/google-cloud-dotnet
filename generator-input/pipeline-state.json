@@ -527,66 +527,6 @@
             ]
         },
         {
-            "id": "Google.Cloud.BeyondCorp.AppConnections.V1",
-            "currentVersion": "1.6.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-07T19:15:17.400739592Z",
-            "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "lastReleasedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appconnections/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppConnections.V1/Google.Cloud.BeyondCorp.AppConnections.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
-            "currentVersion": "1.5.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-07T19:15:55.204830997Z",
-            "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "lastReleasedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appconnectors/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppConnectors.V1/Google.Cloud.BeyondCorp.AppConnectors.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.AppGateways.V1",
-            "currentVersion": "1.5.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-07T19:17:17.792507310Z",
-            "lastGeneratedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "lastReleasedCommit": "e09e85d32ca349e1b205514a412817a7692595c6",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appgateways/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppGateways.V1/Google.Cloud.BeyondCorp.AppGateways.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.ClientGateways.V1",
-            "currentVersion": "1.5.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-07T19:17:42.956099480Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "apiPaths": [
-                "google/cloud/beyondcorp/clientgateways/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.ClientGateways.V1/Google.Cloud.BeyondCorp.ClientGateways.V1"
-            ]
-        },
-        {
             "id": "Google.Cloud.BigQuery.AnalyticsHub.V1",
             "currentVersion": "1.12.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
