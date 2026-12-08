@@ -1912,7 +1912,8 @@ namespace Google.Cloud.Sql.V1Beta4 {
     public const int ValidDurationFieldNumber = 12;
     private global::Google.Protobuf.WellKnownTypes.Duration validDuration_;
     /// <summary>
-    /// Optional. If set, it will contain the cert valid duration.
+    /// Optional. The valid duration of the certificate. The maximum duration is 25
+    /// hours.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
