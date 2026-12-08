@@ -172,10 +172,22 @@
                 "FetchApplicationAssessmentReportAsync"
               ]
             },
+            "FetchCatalogTemplateRevisionAssessmentReport": {
+              "methods": [
+                "FetchCatalogTemplateRevisionAssessmentReport",
+                "FetchCatalogTemplateRevisionAssessmentReportAsync"
+              ]
+            },
             "FetchFrameworks": {
               "methods": [
                 "FetchFrameworks",
                 "FetchFrameworksAsync"
+              ]
+            },
+            "FetchSharedTemplateRevisionAssessmentReport": {
+              "methods": [
+                "FetchSharedTemplateRevisionAssessmentReport",
+                "FetchSharedTemplateRevisionAssessmentReportAsync"
               ]
             },
             "GenerateApplicationAssessmentReport": {

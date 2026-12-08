@@ -107,10 +107,12 @@ namespace Google.Cloud.DesignCenter.V1
             ListSharedTemplatesSettings = existing.ListSharedTemplatesSettings;
             GetSharedTemplateRevisionSettings = existing.GetSharedTemplateRevisionSettings;
             ListSharedTemplateRevisionsSettings = existing.ListSharedTemplateRevisionsSettings;
+            FetchSharedTemplateRevisionAssessmentReportSettings = existing.FetchSharedTemplateRevisionAssessmentReportSettings;
             CreateCatalogTemplateRevisionSettings = existing.CreateCatalogTemplateRevisionSettings;
             CreateCatalogTemplateRevisionOperationsSettings = existing.CreateCatalogTemplateRevisionOperationsSettings.Clone();
             GetCatalogTemplateRevisionSettings = existing.GetCatalogTemplateRevisionSettings;
             ListCatalogTemplateRevisionsSettings = existing.ListCatalogTemplateRevisionsSettings;
+            FetchCatalogTemplateRevisionAssessmentReportSettings = existing.FetchCatalogTemplateRevisionAssessmentReportSettings;
             DeleteCatalogTemplateRevisionSettings = existing.DeleteCatalogTemplateRevisionSettings;
             DeleteCatalogTemplateRevisionOperationsSettings = existing.DeleteCatalogTemplateRevisionOperationsSettings.Clone();
             CreateApplicationSettings = existing.CreateApplicationSettings;
@@ -1028,6 +1030,25 @@ namespace Google.Cloud.DesignCenter.V1
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>DesignCenterClient.FetchSharedTemplateRevisionAssessmentReport</c> and
+        /// <c>DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
+        /// <item><description>Retry delay multiplier: 1.3</description></item>
+        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
+        /// <item><description>Maximum attempts: 5</description></item>
+        /// <item>
+        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
+        /// </item>
+        /// <item><description>Timeout: 60 seconds.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings FetchSharedTemplateRevisionAssessmentReportSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
         /// <c>DesignCenterClient.CreateCatalogTemplateRevision</c> and
         /// <c>DesignCenterClient.CreateCatalogTemplateRevisionAsync</c>.
         /// </summary>
@@ -1094,6 +1115,25 @@ namespace Google.Cloud.DesignCenter.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings ListCatalogTemplateRevisionsSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReport</c> and
+        /// <c>DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
+        /// <item><description>Retry delay multiplier: 1.3</description></item>
+        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
+        /// <item><description>Maximum attempts: 5</description></item>
+        /// <item>
+        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
+        /// </item>
+        /// <item><description>Timeout: 60 seconds.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings FetchCatalogTemplateRevisionAssessmentReportSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -8080,6 +8120,117 @@ namespace Google.Cloud.DesignCenter.V1
         }
 
         /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(FetchSharedTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(FetchSharedTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(FetchSharedTemplateRevisionAssessmentReportRequest request, st::CancellationToken cancellationToken) =>
+            FetchSharedTemplateRevisionAssessmentReportAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(string name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchSharedTemplateRevisionAssessmentReport(new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchSharedTemplateRevisionAssessmentReportAsync(new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(string name, st::CancellationToken cancellationToken) =>
+            FetchSharedTemplateRevisionAssessmentReportAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(SharedTemplateRevisionName name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchSharedTemplateRevisionAssessmentReport(new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                SharedTemplateRevisionName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(SharedTemplateRevisionName name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchSharedTemplateRevisionAssessmentReportAsync(new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                SharedTemplateRevisionName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The shared template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/sharedTemplates/{shared_template}/revisions/{revision}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(SharedTemplateRevisionName name, st::CancellationToken cancellationToken) =>
+            FetchSharedTemplateRevisionAssessmentReportAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
         /// Creates a template revision.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -8525,6 +8676,117 @@ namespace Google.Cloud.DesignCenter.V1
             }
             return ListCatalogTemplateRevisionsAsync(request, callSettings);
         }
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(FetchCatalogTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(FetchCatalogTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(FetchCatalogTemplateRevisionAssessmentReportRequest request, st::CancellationToken cancellationToken) =>
+            FetchCatalogTemplateRevisionAssessmentReportAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(string name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchCatalogTemplateRevisionAssessmentReport(new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchCatalogTemplateRevisionAssessmentReportAsync(new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(string name, st::CancellationToken cancellationToken) =>
+            FetchCatalogTemplateRevisionAssessmentReportAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(CatalogTemplateRevisionName name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchCatalogTemplateRevisionAssessmentReport(new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                CatalogTemplateRevisionName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(CatalogTemplateRevisionName name, gaxgrpc::CallSettings callSettings = null) =>
+            FetchCatalogTemplateRevisionAssessmentReportAsync(new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                CatalogTemplateRevisionName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The catalog template revision name in the following format:
+        /// `projects/{project}/locations/{location}/spaces/{space}/catalogs/{catalog}/templates/{template}/revisions/{revision}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(CatalogTemplateRevisionName name, st::CancellationToken cancellationToken) =>
+            FetchCatalogTemplateRevisionAssessmentReportAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Deletes a template revision.
@@ -12472,11 +12734,15 @@ namespace Google.Cloud.DesignCenter.V1
 
         private readonly gaxgrpc::ApiCall<ListSharedTemplateRevisionsRequest, ListSharedTemplateRevisionsResponse> _callListSharedTemplateRevisions;
 
+        private readonly gaxgrpc::ApiCall<FetchSharedTemplateRevisionAssessmentReportRequest, FetchSharedTemplateRevisionAssessmentReportResponse> _callFetchSharedTemplateRevisionAssessmentReport;
+
         private readonly gaxgrpc::ApiCall<CreateCatalogTemplateRevisionRequest, lro::Operation> _callCreateCatalogTemplateRevision;
 
         private readonly gaxgrpc::ApiCall<GetCatalogTemplateRevisionRequest, CatalogTemplateRevision> _callGetCatalogTemplateRevision;
 
         private readonly gaxgrpc::ApiCall<ListCatalogTemplateRevisionsRequest, ListCatalogTemplateRevisionsResponse> _callListCatalogTemplateRevisions;
+
+        private readonly gaxgrpc::ApiCall<FetchCatalogTemplateRevisionAssessmentReportRequest, FetchCatalogTemplateRevisionAssessmentReportResponse> _callFetchCatalogTemplateRevisionAssessmentReport;
 
         private readonly gaxgrpc::ApiCall<DeleteCatalogTemplateRevisionRequest, lro::Operation> _callDeleteCatalogTemplateRevision;
 
@@ -12721,6 +12987,9 @@ namespace Google.Cloud.DesignCenter.V1
             _callListSharedTemplateRevisions = clientHelper.BuildApiCall<ListSharedTemplateRevisionsRequest, ListSharedTemplateRevisionsResponse>("ListSharedTemplateRevisions", grpcClient.ListSharedTemplateRevisionsAsync, grpcClient.ListSharedTemplateRevisions, effectiveSettings.ListSharedTemplateRevisionsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callListSharedTemplateRevisions);
             Modify_ListSharedTemplateRevisionsApiCall(ref _callListSharedTemplateRevisions);
+            _callFetchSharedTemplateRevisionAssessmentReport = clientHelper.BuildApiCall<FetchSharedTemplateRevisionAssessmentReportRequest, FetchSharedTemplateRevisionAssessmentReportResponse>("FetchSharedTemplateRevisionAssessmentReport", grpcClient.FetchSharedTemplateRevisionAssessmentReportAsync, grpcClient.FetchSharedTemplateRevisionAssessmentReport, effectiveSettings.FetchSharedTemplateRevisionAssessmentReportSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callFetchSharedTemplateRevisionAssessmentReport);
+            Modify_FetchSharedTemplateRevisionAssessmentReportApiCall(ref _callFetchSharedTemplateRevisionAssessmentReport);
             _callCreateCatalogTemplateRevision = clientHelper.BuildApiCall<CreateCatalogTemplateRevisionRequest, lro::Operation>("CreateCatalogTemplateRevision", grpcClient.CreateCatalogTemplateRevisionAsync, grpcClient.CreateCatalogTemplateRevision, effectiveSettings.CreateCatalogTemplateRevisionSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callCreateCatalogTemplateRevision);
             Modify_CreateCatalogTemplateRevisionApiCall(ref _callCreateCatalogTemplateRevision);
@@ -12730,6 +12999,9 @@ namespace Google.Cloud.DesignCenter.V1
             _callListCatalogTemplateRevisions = clientHelper.BuildApiCall<ListCatalogTemplateRevisionsRequest, ListCatalogTemplateRevisionsResponse>("ListCatalogTemplateRevisions", grpcClient.ListCatalogTemplateRevisionsAsync, grpcClient.ListCatalogTemplateRevisions, effectiveSettings.ListCatalogTemplateRevisionsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callListCatalogTemplateRevisions);
             Modify_ListCatalogTemplateRevisionsApiCall(ref _callListCatalogTemplateRevisions);
+            _callFetchCatalogTemplateRevisionAssessmentReport = clientHelper.BuildApiCall<FetchCatalogTemplateRevisionAssessmentReportRequest, FetchCatalogTemplateRevisionAssessmentReportResponse>("FetchCatalogTemplateRevisionAssessmentReport", grpcClient.FetchCatalogTemplateRevisionAssessmentReportAsync, grpcClient.FetchCatalogTemplateRevisionAssessmentReport, effectiveSettings.FetchCatalogTemplateRevisionAssessmentReportSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callFetchCatalogTemplateRevisionAssessmentReport);
+            Modify_FetchCatalogTemplateRevisionAssessmentReportApiCall(ref _callFetchCatalogTemplateRevisionAssessmentReport);
             _callDeleteCatalogTemplateRevision = clientHelper.BuildApiCall<DeleteCatalogTemplateRevisionRequest, lro::Operation>("DeleteCatalogTemplateRevision", grpcClient.DeleteCatalogTemplateRevisionAsync, grpcClient.DeleteCatalogTemplateRevision, effectiveSettings.DeleteCatalogTemplateRevisionSettings).WithGoogleRequestParam("name", request => request.Name);
             Modify_ApiCall(ref _callDeleteCatalogTemplateRevision);
             Modify_DeleteCatalogTemplateRevisionApiCall(ref _callDeleteCatalogTemplateRevision);
@@ -12919,11 +13191,15 @@ namespace Google.Cloud.DesignCenter.V1
 
         partial void Modify_ListSharedTemplateRevisionsApiCall(ref gaxgrpc::ApiCall<ListSharedTemplateRevisionsRequest, ListSharedTemplateRevisionsResponse> call);
 
+        partial void Modify_FetchSharedTemplateRevisionAssessmentReportApiCall(ref gaxgrpc::ApiCall<FetchSharedTemplateRevisionAssessmentReportRequest, FetchSharedTemplateRevisionAssessmentReportResponse> call);
+
         partial void Modify_CreateCatalogTemplateRevisionApiCall(ref gaxgrpc::ApiCall<CreateCatalogTemplateRevisionRequest, lro::Operation> call);
 
         partial void Modify_GetCatalogTemplateRevisionApiCall(ref gaxgrpc::ApiCall<GetCatalogTemplateRevisionRequest, CatalogTemplateRevision> call);
 
         partial void Modify_ListCatalogTemplateRevisionsApiCall(ref gaxgrpc::ApiCall<ListCatalogTemplateRevisionsRequest, ListCatalogTemplateRevisionsResponse> call);
+
+        partial void Modify_FetchCatalogTemplateRevisionAssessmentReportApiCall(ref gaxgrpc::ApiCall<FetchCatalogTemplateRevisionAssessmentReportRequest, FetchCatalogTemplateRevisionAssessmentReportResponse> call);
 
         partial void Modify_DeleteCatalogTemplateRevisionApiCall(ref gaxgrpc::ApiCall<DeleteCatalogTemplateRevisionRequest, lro::Operation> call);
 
@@ -13092,11 +13368,15 @@ namespace Google.Cloud.DesignCenter.V1
 
         partial void Modify_ListSharedTemplateRevisionsRequest(ref ListSharedTemplateRevisionsRequest request, ref gaxgrpc::CallSettings settings);
 
+        partial void Modify_FetchSharedTemplateRevisionAssessmentReportRequest(ref FetchSharedTemplateRevisionAssessmentReportRequest request, ref gaxgrpc::CallSettings settings);
+
         partial void Modify_CreateCatalogTemplateRevisionRequest(ref CreateCatalogTemplateRevisionRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_GetCatalogTemplateRevisionRequest(ref GetCatalogTemplateRevisionRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_ListCatalogTemplateRevisionsRequest(ref ListCatalogTemplateRevisionsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_FetchCatalogTemplateRevisionAssessmentReportRequest(ref FetchCatalogTemplateRevisionAssessmentReportRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_DeleteCatalogTemplateRevisionRequest(ref DeleteCatalogTemplateRevisionRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -14378,6 +14658,30 @@ namespace Google.Cloud.DesignCenter.V1
             return new gaxgrpc::GrpcPagedAsyncEnumerable<ListSharedTemplateRevisionsRequest, ListSharedTemplateRevisionsResponse, SharedTemplateRevision>(_callListSharedTemplateRevisions, request, callSettings);
         }
 
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(FetchSharedTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_FetchSharedTemplateRevisionAssessmentReportRequest(ref request, ref callSettings);
+            return _callFetchSharedTemplateRevisionAssessmentReport.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Fetches the assessment report of a shared template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(FetchSharedTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_FetchSharedTemplateRevisionAssessmentReportRequest(ref request, ref callSettings);
+            return _callFetchSharedTemplateRevisionAssessmentReport.Async(request, callSettings);
+        }
+
         /// <summary>The long-running operations client for <c>CreateCatalogTemplateRevision</c>.</summary>
         public override lro::OperationsClient CreateCatalogTemplateRevisionOperationsClient { get; }
 
@@ -14451,6 +14755,30 @@ namespace Google.Cloud.DesignCenter.V1
         {
             Modify_ListCatalogTemplateRevisionsRequest(ref request, ref callSettings);
             return new gaxgrpc::GrpcPagedAsyncEnumerable<ListCatalogTemplateRevisionsRequest, ListCatalogTemplateRevisionsResponse, CatalogTemplateRevision>(_callListCatalogTemplateRevisions, request, callSettings);
+        }
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(FetchCatalogTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_FetchCatalogTemplateRevisionAssessmentReportRequest(ref request, ref callSettings);
+            return _callFetchCatalogTemplateRevisionAssessmentReport.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Fetches the assessment report of a catalog template revision if present.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(FetchCatalogTemplateRevisionAssessmentReportRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_FetchCatalogTemplateRevisionAssessmentReportRequest(ref request, ref callSettings);
+            return _callFetchCatalogTemplateRevisionAssessmentReport.Async(request, callSettings);
         }
 
         /// <summary>The long-running operations client for <c>DeleteCatalogTemplateRevision</c>.</summary>
