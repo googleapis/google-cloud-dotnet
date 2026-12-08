@@ -14097,6 +14097,293 @@
       ]
     },
     {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_sync",
+      "title": "FetchSharedTemplateRevisionAssessmentReportRequestObject",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_async",
+      "title": "FetchSharedTemplateRevisionAssessmentReportRequestObjectAsync",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_sync_flattened",
+      "title": "FetchSharedTemplateRevisionAssessmentReport",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_async_flattened",
+      "title": "FetchSharedTemplateRevisionAssessmentReportAsync",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_sync_flattened_resourceNames",
+      "title": "FetchSharedTemplateRevisionAssessmentReportResourceNames",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.SharedTemplateRevisionName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchSharedTemplateRevisionAssessmentReport_async_flattened_resourceNames",
+      "title": "FetchSharedTemplateRevisionAssessmentReportResourceNamesAsync",
+      "description": "Snippet for FetchSharedTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchSharedTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.SharedTemplateRevisionName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchSharedTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchSharedTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
       "regionTag": "designcenter_v1_generated_DesignCenter_CreateCatalogTemplateRevision_sync",
       "title": "CreateCatalogTemplateRevisionRequestObject",
       "description": "Snippet for CreateCatalogTemplateRevision",
@@ -15017,6 +15304,293 @@
         {
           "start": 37,
           "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_sync",
+      "title": "FetchCatalogTemplateRevisionAssessmentReportRequestObject",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_async",
+      "title": "FetchCatalogTemplateRevisionAssessmentReportRequestObjectAsync",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_sync_flattened",
+      "title": "FetchCatalogTemplateRevisionAssessmentReport",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_async_flattened",
+      "title": "FetchCatalogTemplateRevisionAssessmentReportAsync",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_sync_flattened_resourceNames",
+      "title": "FetchCatalogTemplateRevisionAssessmentReportResourceNames",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReport",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReport",
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.CatalogTemplateRevisionName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "designcenter_v1_generated_DesignCenter_FetchCatalogTemplateRevisionAssessmentReport_async_flattened_resourceNames",
+      "title": "FetchCatalogTemplateRevisionAssessmentReportResourceNamesAsync",
+      "description": "Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync",
+      "file": "DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.DesignCenter.V1.CatalogTemplateRevisionName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse>",
+        "client": {
+          "shortName": "DesignCenterClient",
+          "fullName": "Google.Cloud.DesignCenter.V1.DesignCenterClient"
+        },
+        "method": {
+          "shortName": "FetchCatalogTemplateRevisionAssessmentReport",
+          "fullName": "google.cloud.designcenter.v1.DesignCenter.FetchCatalogTemplateRevisionAssessmentReport",
+          "service": {
+            "shortName": "DesignCenter",
+            "fullName": "google.cloud.designcenter.v1.DesignCenter"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
           "type": "SHORT"
         }
       ]

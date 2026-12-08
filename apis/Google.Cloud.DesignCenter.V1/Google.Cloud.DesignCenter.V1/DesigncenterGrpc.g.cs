@@ -210,6 +210,10 @@ namespace Google.Cloud.DesignCenter.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.ListSharedTemplateRevisionsResponse> __Marshaller_google_cloud_designcenter_v1_ListSharedTemplateRevisionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.ListSharedTemplateRevisionsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest> __Marshaller_google_cloud_designcenter_v1_FetchSharedTemplateRevisionAssessmentReportRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse> __Marshaller_google_cloud_designcenter_v1_FetchSharedTemplateRevisionAssessmentReportResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.CreateCatalogTemplateRevisionRequest> __Marshaller_google_cloud_designcenter_v1_CreateCatalogTemplateRevisionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.CreateCatalogTemplateRevisionRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.GetCatalogTemplateRevisionRequest> __Marshaller_google_cloud_designcenter_v1_GetCatalogTemplateRevisionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.GetCatalogTemplateRevisionRequest.Parser));
@@ -219,6 +223,10 @@ namespace Google.Cloud.DesignCenter.V1 {
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsRequest> __Marshaller_google_cloud_designcenter_v1_ListCatalogTemplateRevisionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsResponse> __Marshaller_google_cloud_designcenter_v1_ListCatalogTemplateRevisionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest> __Marshaller_google_cloud_designcenter_v1_FetchCatalogTemplateRevisionAssessmentReportRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse> __Marshaller_google_cloud_designcenter_v1_FetchCatalogTemplateRevisionAssessmentReportResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.DesignCenter.V1.DeleteCatalogTemplateRevisionRequest> __Marshaller_google_cloud_designcenter_v1_DeleteCatalogTemplateRevisionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.DesignCenter.V1.DeleteCatalogTemplateRevisionRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -691,6 +699,14 @@ namespace Google.Cloud.DesignCenter.V1 {
         __Marshaller_google_cloud_designcenter_v1_ListSharedTemplateRevisionsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse> __Method_FetchSharedTemplateRevisionAssessmentReport = new grpc::Method<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "FetchSharedTemplateRevisionAssessmentReport",
+        __Marshaller_google_cloud_designcenter_v1_FetchSharedTemplateRevisionAssessmentReportRequest,
+        __Marshaller_google_cloud_designcenter_v1_FetchSharedTemplateRevisionAssessmentReportResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.DesignCenter.V1.CreateCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation> __Method_CreateCatalogTemplateRevision = new grpc::Method<global::Google.Cloud.DesignCenter.V1.CreateCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -713,6 +729,14 @@ namespace Google.Cloud.DesignCenter.V1 {
         "ListCatalogTemplateRevisions",
         __Marshaller_google_cloud_designcenter_v1_ListCatalogTemplateRevisionsRequest,
         __Marshaller_google_cloud_designcenter_v1_ListCatalogTemplateRevisionsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse> __Method_FetchCatalogTemplateRevisionAssessmentReport = new grpc::Method<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "FetchCatalogTemplateRevisionAssessmentReport",
+        __Marshaller_google_cloud_designcenter_v1_FetchCatalogTemplateRevisionAssessmentReportRequest,
+        __Marshaller_google_cloud_designcenter_v1_FetchCatalogTemplateRevisionAssessmentReportResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.DesignCenter.V1.DeleteCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation> __Method_DeleteCatalogTemplateRevision = new grpc::Method<global::Google.Cloud.DesignCenter.V1.DeleteCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation>(
@@ -1548,6 +1572,18 @@ namespace Google.Cloud.DesignCenter.V1 {
       }
 
       /// <summary>
+      /// Fetches the assessment report of a shared template revision if present.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// Creates a template revision.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -1579,6 +1615,18 @@ namespace Google.Cloud.DesignCenter.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsResponse> ListCatalogTemplateRevisions(global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Fetches the assessment report of a catalog template revision if present.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -4361,6 +4409,54 @@ namespace Google.Cloud.DesignCenter.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListSharedTemplateRevisions, null, options, request);
       }
       /// <summary>
+      /// Fetches the assessment report of a shared template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return FetchSharedTemplateRevisionAssessmentReport(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Fetches the assessment report of a shared template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse FetchSharedTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_FetchSharedTemplateRevisionAssessmentReport, null, options, request);
+      }
+      /// <summary>
+      /// Fetches the assessment report of a shared template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return FetchSharedTemplateRevisionAssessmentReportAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Fetches the assessment report of a shared template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse> FetchSharedTemplateRevisionAssessmentReportAsync(global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_FetchSharedTemplateRevisionAssessmentReport, null, options, request);
+      }
+      /// <summary>
       /// Creates a template revision.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -4503,6 +4599,54 @@ namespace Google.Cloud.DesignCenter.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsResponse> ListCatalogTemplateRevisionsAsync(global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_ListCatalogTemplateRevisions, null, options, request);
+      }
+      /// <summary>
+      /// Fetches the assessment report of a catalog template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return FetchCatalogTemplateRevisionAssessmentReport(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Fetches the assessment report of a catalog template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse FetchCatalogTemplateRevisionAssessmentReport(global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_FetchCatalogTemplateRevisionAssessmentReport, null, options, request);
+      }
+      /// <summary>
+      /// Fetches the assessment report of a catalog template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return FetchCatalogTemplateRevisionAssessmentReportAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Fetches the assessment report of a catalog template revision if present.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse> FetchCatalogTemplateRevisionAssessmentReportAsync(global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_FetchCatalogTemplateRevisionAssessmentReport, null, options, request);
       }
       /// <summary>
       /// Deletes a template revision.
@@ -5975,9 +6119,11 @@ namespace Google.Cloud.DesignCenter.V1 {
           .AddMethod(__Method_ListSharedTemplates, serviceImpl.ListSharedTemplates)
           .AddMethod(__Method_GetSharedTemplateRevision, serviceImpl.GetSharedTemplateRevision)
           .AddMethod(__Method_ListSharedTemplateRevisions, serviceImpl.ListSharedTemplateRevisions)
+          .AddMethod(__Method_FetchSharedTemplateRevisionAssessmentReport, serviceImpl.FetchSharedTemplateRevisionAssessmentReport)
           .AddMethod(__Method_CreateCatalogTemplateRevision, serviceImpl.CreateCatalogTemplateRevision)
           .AddMethod(__Method_GetCatalogTemplateRevision, serviceImpl.GetCatalogTemplateRevision)
           .AddMethod(__Method_ListCatalogTemplateRevisions, serviceImpl.ListCatalogTemplateRevisions)
+          .AddMethod(__Method_FetchCatalogTemplateRevisionAssessmentReport, serviceImpl.FetchCatalogTemplateRevisionAssessmentReport)
           .AddMethod(__Method_DeleteCatalogTemplateRevision, serviceImpl.DeleteCatalogTemplateRevision)
           .AddMethod(__Method_CreateApplication, serviceImpl.CreateApplication)
           .AddMethod(__Method_GetApplication, serviceImpl.GetApplication)
@@ -6064,9 +6210,11 @@ namespace Google.Cloud.DesignCenter.V1 {
       serviceBinder.AddMethod(__Method_ListSharedTemplates, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.ListSharedTemplatesRequest, global::Google.Cloud.DesignCenter.V1.ListSharedTemplatesResponse>(serviceImpl.ListSharedTemplates));
       serviceBinder.AddMethod(__Method_GetSharedTemplateRevision, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.GetSharedTemplateRevisionRequest, global::Google.Cloud.DesignCenter.V1.SharedTemplateRevision>(serviceImpl.GetSharedTemplateRevision));
       serviceBinder.AddMethod(__Method_ListSharedTemplateRevisions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.ListSharedTemplateRevisionsRequest, global::Google.Cloud.DesignCenter.V1.ListSharedTemplateRevisionsResponse>(serviceImpl.ListSharedTemplateRevisions));
+      serviceBinder.AddMethod(__Method_FetchSharedTemplateRevisionAssessmentReport, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchSharedTemplateRevisionAssessmentReportResponse>(serviceImpl.FetchSharedTemplateRevisionAssessmentReport));
       serviceBinder.AddMethod(__Method_CreateCatalogTemplateRevision, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.CreateCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateCatalogTemplateRevision));
       serviceBinder.AddMethod(__Method_GetCatalogTemplateRevision, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.GetCatalogTemplateRevisionRequest, global::Google.Cloud.DesignCenter.V1.CatalogTemplateRevision>(serviceImpl.GetCatalogTemplateRevision));
       serviceBinder.AddMethod(__Method_ListCatalogTemplateRevisions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsRequest, global::Google.Cloud.DesignCenter.V1.ListCatalogTemplateRevisionsResponse>(serviceImpl.ListCatalogTemplateRevisions));
+      serviceBinder.AddMethod(__Method_FetchCatalogTemplateRevisionAssessmentReport, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportRequest, global::Google.Cloud.DesignCenter.V1.FetchCatalogTemplateRevisionAssessmentReportResponse>(serviceImpl.FetchCatalogTemplateRevisionAssessmentReport));
       serviceBinder.AddMethod(__Method_DeleteCatalogTemplateRevision, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.DeleteCatalogTemplateRevisionRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteCatalogTemplateRevision));
       serviceBinder.AddMethod(__Method_CreateApplication, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.CreateApplicationRequest, global::Google.Cloud.DesignCenter.V1.Application>(serviceImpl.CreateApplication));
       serviceBinder.AddMethod(__Method_GetApplication, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.DesignCenter.V1.GetApplicationRequest, global::Google.Cloud.DesignCenter.V1.Application>(serviceImpl.GetApplication));

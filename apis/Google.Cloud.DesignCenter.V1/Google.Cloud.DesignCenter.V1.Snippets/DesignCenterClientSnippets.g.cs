@@ -6967,6 +6967,93 @@ namespace GoogleCSharpSnippets
             // End snippet
         }
 
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReport</summary>
+        public void FetchSharedTemplateRevisionAssessmentReportRequestObject()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReport(FetchSharedTemplateRevisionAssessmentReportRequest, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            FetchSharedTemplateRevisionAssessmentReportRequest request = new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                SharedTemplateRevisionName = SharedTemplateRevisionName.FromProjectLocationSpaceSharedTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[SHARED_TEMPLATE]", "[REVISION]"),
+            };
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchSharedTemplateRevisionAssessmentReport(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchSharedTemplateRevisionAssessmentReportRequestObjectAsync()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReportAsync(FetchSharedTemplateRevisionAssessmentReportRequest, CallSettings)
+            // Additional: FetchSharedTemplateRevisionAssessmentReportAsync(FetchSharedTemplateRevisionAssessmentReportRequest, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            FetchSharedTemplateRevisionAssessmentReportRequest request = new FetchSharedTemplateRevisionAssessmentReportRequest
+            {
+                SharedTemplateRevisionName = SharedTemplateRevisionName.FromProjectLocationSpaceSharedTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[SHARED_TEMPLATE]", "[REVISION]"),
+            };
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReport</summary>
+        public void FetchSharedTemplateRevisionAssessmentReport()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReport(string, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/spaces/[SPACE]/sharedTemplates/[SHARED_TEMPLATE]/revisions/[REVISION]";
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchSharedTemplateRevisionAssessmentReport(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchSharedTemplateRevisionAssessmentReportAsync()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReportAsync(string, CallSettings)
+            // Additional: FetchSharedTemplateRevisionAssessmentReportAsync(string, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/spaces/[SPACE]/sharedTemplates/[SHARED_TEMPLATE]/revisions/[REVISION]";
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReport</summary>
+        public void FetchSharedTemplateRevisionAssessmentReportResourceNames()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReport(SharedTemplateRevisionName, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            SharedTemplateRevisionName name = SharedTemplateRevisionName.FromProjectLocationSpaceSharedTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[SHARED_TEMPLATE]", "[REVISION]");
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchSharedTemplateRevisionAssessmentReport(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchSharedTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchSharedTemplateRevisionAssessmentReportResourceNamesAsync()
+        {
+            // Snippet: FetchSharedTemplateRevisionAssessmentReportAsync(SharedTemplateRevisionName, CallSettings)
+            // Additional: FetchSharedTemplateRevisionAssessmentReportAsync(SharedTemplateRevisionName, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            SharedTemplateRevisionName name = SharedTemplateRevisionName.FromProjectLocationSpaceSharedTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[SHARED_TEMPLATE]", "[REVISION]");
+            // Make the request
+            FetchSharedTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchSharedTemplateRevisionAssessmentReportAsync(name);
+            // End snippet
+        }
+
         /// <summary>Snippet for CreateCatalogTemplateRevision</summary>
         public void CreateCatalogTemplateRevisionRequestObject()
         {
@@ -7526,6 +7613,93 @@ namespace GoogleCSharpSnippets
             }
             // Store the pageToken, for when the next page is required.
             string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReport</summary>
+        public void FetchCatalogTemplateRevisionAssessmentReportRequestObject()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReport(FetchCatalogTemplateRevisionAssessmentReportRequest, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            FetchCatalogTemplateRevisionAssessmentReportRequest request = new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                CatalogTemplateRevisionName = CatalogTemplateRevisionName.FromProjectLocationSpaceCatalogCatalogTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[CATALOG]", "[CATALOG_TEMPLATE]", "[REVISION]"),
+            };
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchCatalogTemplateRevisionAssessmentReport(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchCatalogTemplateRevisionAssessmentReportRequestObjectAsync()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReportAsync(FetchCatalogTemplateRevisionAssessmentReportRequest, CallSettings)
+            // Additional: FetchCatalogTemplateRevisionAssessmentReportAsync(FetchCatalogTemplateRevisionAssessmentReportRequest, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            FetchCatalogTemplateRevisionAssessmentReportRequest request = new FetchCatalogTemplateRevisionAssessmentReportRequest
+            {
+                CatalogTemplateRevisionName = CatalogTemplateRevisionName.FromProjectLocationSpaceCatalogCatalogTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[CATALOG]", "[CATALOG_TEMPLATE]", "[REVISION]"),
+            };
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReport</summary>
+        public void FetchCatalogTemplateRevisionAssessmentReport()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReport(string, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/spaces/[SPACE]/catalogs/[CATALOG]/templates/[CATALOG_TEMPLATE]/revisions/[REVISION]";
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchCatalogTemplateRevisionAssessmentReport(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchCatalogTemplateRevisionAssessmentReportAsync()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReportAsync(string, CallSettings)
+            // Additional: FetchCatalogTemplateRevisionAssessmentReportAsync(string, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/spaces/[SPACE]/catalogs/[CATALOG]/templates/[CATALOG_TEMPLATE]/revisions/[REVISION]";
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReport</summary>
+        public void FetchCatalogTemplateRevisionAssessmentReportResourceNames()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReport(CatalogTemplateRevisionName, CallSettings)
+            // Create client
+            DesignCenterClient designCenterClient = DesignCenterClient.Create();
+            // Initialize request argument(s)
+            CatalogTemplateRevisionName name = CatalogTemplateRevisionName.FromProjectLocationSpaceCatalogCatalogTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[CATALOG]", "[CATALOG_TEMPLATE]", "[REVISION]");
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = designCenterClient.FetchCatalogTemplateRevisionAssessmentReport(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for FetchCatalogTemplateRevisionAssessmentReportAsync</summary>
+        public async Task FetchCatalogTemplateRevisionAssessmentReportResourceNamesAsync()
+        {
+            // Snippet: FetchCatalogTemplateRevisionAssessmentReportAsync(CatalogTemplateRevisionName, CallSettings)
+            // Additional: FetchCatalogTemplateRevisionAssessmentReportAsync(CatalogTemplateRevisionName, CancellationToken)
+            // Create client
+            DesignCenterClient designCenterClient = await DesignCenterClient.CreateAsync();
+            // Initialize request argument(s)
+            CatalogTemplateRevisionName name = CatalogTemplateRevisionName.FromProjectLocationSpaceCatalogCatalogTemplateRevision("[PROJECT]", "[LOCATION]", "[SPACE]", "[CATALOG]", "[CATALOG_TEMPLATE]", "[REVISION]");
+            // Make the request
+            FetchCatalogTemplateRevisionAssessmentReportResponse response = await designCenterClient.FetchCatalogTemplateRevisionAssessmentReportAsync(name);
             // End snippet
         }
 
