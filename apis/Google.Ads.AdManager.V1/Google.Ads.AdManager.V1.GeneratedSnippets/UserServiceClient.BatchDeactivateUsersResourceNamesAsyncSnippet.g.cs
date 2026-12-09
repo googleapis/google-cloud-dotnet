@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = await UserServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchDeactivateUsersResponse response = await userServiceClient.BatchDeactivateUsersAsync(parent, names);
         }

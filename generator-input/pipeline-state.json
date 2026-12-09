@@ -7,7 +7,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T19:44:17.701939906Z",
-            "lastGeneratedCommit": "5adfa535e19786ded0e87ab1c4cf2bece46741bc",
+            "lastGeneratedCommit": "c4145029f65a5c66e65709fd967fab6c01fea27f",
             "lastReleasedCommit": "5adfa535e19786ded0e87ab1c4cf2bece46741bc",
             "apiPaths": [
                 "google/ads/admanager/v1"

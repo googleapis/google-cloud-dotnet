@@ -28,29 +28,28 @@ namespace Google.Ads.AdManager.V1 {
             "cHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxGi1nb29nbGUvYWRzL2Fk",
             "bWFuYWdlci92MS9wbGFjZW1lbnRfZW51bXMucHJvdG8aH2dvb2dsZS9hcGkv",
             "ZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJv",
-            "dG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8iugQKCVBsYWNl",
-            "bWVudBISCgRuYW1lGAEgASgJQgTiQQEIEhwKDHBsYWNlbWVudF9pZBgCIAEo",
-            "A0IGGAHiQQEDEh8KDGRpc3BsYXlfbmFtZRgDIAEoCUIE4kEBAkgAiAEBEh4K",
-            "C2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBSAGIAQESIQoOcGxhY2VtZW50X2Nv",
-            "ZGUYBSABKAlCBOJBAQNIAogBARJXCgZzdGF0dXMYBiABKA4yPC5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5QbGFjZW1lbnRTdGF0dXNFbnVtLlBsYWNlbWVu",
-            "dFN0YXR1c0IE4kEBA0gDiAEBEkMKEXRhcmdldGVkX2FkX3VuaXRzGAcgAygJ",
-            "QijiQQEB+kEhCh9hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQWRVbml0EjoK",
-            "C3VwZGF0ZV90aW1lGAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
-            "cEIE4kEBA0gEiAEBOm7qQWsKImFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Q",
-            "bGFjZW1lbnQSLm5ldHdvcmtzL3tuZXR3b3JrX2NvZGV9L3BsYWNlbWVudHMv",
-            "e3BsYWNlbWVudH0qCnBsYWNlbWVudHMyCXBsYWNlbWVudEIPCg1fZGlzcGxh",
-            "eV9uYW1lQg4KDF9kZXNjcmlwdGlvbkIRCg9fcGxhY2VtZW50X2NvZGVCCQoH",
-            "X3N0YXR1c0IOCgxfdXBkYXRlX3RpbWVCygEKG2NvbS5nb29nbGUuYWRzLmFk",
-            "bWFuYWdlci52MUIWUGxhY2VtZW50TWVzc2FnZXNQcm90b1ABWkBnb29nbGUu",
-            "Z29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIv",
-            "djE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29n",
-            "bGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6",
-            "OlYxYgZwcm90bzM="));
+            "dG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8inAQKCVBsYWNl",
+            "bWVudBISCgRuYW1lGAEgASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgDIAEo",
+            "CUIE4kEBAkgAiAEBEh4KC2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBSAGIAQES",
+            "IQoOcGxhY2VtZW50X2NvZGUYBSABKAlCBOJBAQNIAogBARJXCgZzdGF0dXMY",
+            "BiABKA4yPC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5QbGFjZW1lbnRTdGF0",
+            "dXNFbnVtLlBsYWNlbWVudFN0YXR1c0IE4kEBA0gDiAEBEkMKEXRhcmdldGVk",
+            "X2FkX3VuaXRzGAcgAygJQijiQQEB+kEhCh9hZG1hbmFnZXIuZ29vZ2xlYXBp",
+            "cy5jb20vQWRVbml0EjoKC3VwZGF0ZV90aW1lGAkgASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLlRpbWVzdGFtcEIE4kEBA0gEiAEBOm7qQWsKImFkbWFuYWdlci5n",
+            "b29nbGVhcGlzLmNvbS9QbGFjZW1lbnQSLm5ldHdvcmtzL3tuZXR3b3JrX2Nv",
+            "ZGV9L3BsYWNlbWVudHMve3BsYWNlbWVudH0qCnBsYWNlbWVudHMyCXBsYWNl",
+            "bWVudEIPCg1fZGlzcGxheV9uYW1lQg4KDF9kZXNjcmlwdGlvbkIRCg9fcGxh",
+            "Y2VtZW50X2NvZGVCCQoHX3N0YXR1c0IOCgxfdXBkYXRlX3RpbWVCygEKG2Nv",
+            "bS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIWUGxhY2VtZW50TWVzc2FnZXNQ",
+            "cm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlz",
+            "L2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1h",
+            "bmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6",
+            "QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.PlacementEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Placement), global::Google.Ads.AdManager.V1.Placement.Parser, new[]{ "Name", "PlacementId", "DisplayName", "Description", "PlacementCode", "Status", "TargetedAdUnits", "UpdateTime" }, new[]{ "DisplayName", "Description", "PlacementCode", "Status", "UpdateTime" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Placement), global::Google.Ads.AdManager.V1.Placement.Parser, new[]{ "Name", "DisplayName", "Description", "PlacementCode", "Status", "TargetedAdUnits", "UpdateTime" }, new[]{ "DisplayName", "Description", "PlacementCode", "Status", "UpdateTime" }, null, null, null)
           }));
     }
     #endregion
@@ -98,7 +97,6 @@ namespace Google.Ads.AdManager.V1 {
     public Placement(Placement other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      placementId_ = other.placementId_;
       displayName_ = other.displayName_;
       description_ = other.description_;
       placementCode_ = other.placementCode_;
@@ -127,22 +125,6 @@ namespace Google.Ads.AdManager.V1 {
       get { return name_; }
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-
-    /// <summary>Field number for the "placement_id" field.</summary>
-    public const int PlacementIdFieldNumber = 2;
-    private long placementId_;
-    /// <summary>
-    /// Output only. Deprecated: `Placement` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long PlacementId {
-      get { return placementId_; }
-      set {
-        placementId_ = value;
       }
     }
 
@@ -312,7 +294,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (PlacementId != other.PlacementId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Description != other.Description) return false;
       if (PlacementCode != other.PlacementCode) return false;
@@ -327,7 +308,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (PlacementId != 0L) hash ^= PlacementId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasDescription) hash ^= Description.GetHashCode();
       if (HasPlacementCode) hash ^= PlacementCode.GetHashCode();
@@ -355,10 +335,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (PlacementId != 0L) {
-        output.WriteRawTag(16);
-        output.WriteInt64(PlacementId);
       }
       if (HasDisplayName) {
         output.WriteRawTag(26);
@@ -395,10 +371,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (PlacementId != 0L) {
-        output.WriteRawTag(16);
-        output.WriteInt64(PlacementId);
-      }
       if (HasDisplayName) {
         output.WriteRawTag(26);
         output.WriteString(DisplayName);
@@ -433,9 +405,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (PlacementId != 0L) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(PlacementId);
-      }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
       }
@@ -466,9 +435,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.PlacementId != 0L) {
-        PlacementId = other.PlacementId;
       }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
@@ -510,10 +476,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            PlacementId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -564,10 +526,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            PlacementId = input.ReadInt64();
             break;
           }
           case 26: {

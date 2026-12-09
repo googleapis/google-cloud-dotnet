@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = await ForecastAdjustmentServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/forecastAdjustments/[FORECAST_ADJUSTMENT]",
+            };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustmentsAsync(parent, names);
         }

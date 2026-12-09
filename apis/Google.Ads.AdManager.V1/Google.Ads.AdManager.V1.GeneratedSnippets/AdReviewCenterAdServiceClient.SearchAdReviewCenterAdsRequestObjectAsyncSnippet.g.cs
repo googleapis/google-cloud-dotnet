@@ -42,10 +42,8 @@ namespace GoogleCSharpSnippets
             {
                 ParentAsWebPropertyName = WebPropertyName.FromNetworkCodeWebProperty("[NETWORK_CODE]", "[WEB_PROPERTY]"),
                 Status = AdReviewCenterAdStatusEnum.Types.AdReviewCenterAdStatus.Unspecified,
-                AdReviewCenterAdId = { "", },
                 DateTimeRange = new Interval(),
                 SearchText = { "", },
-                BuyerAccountId = { 0L, },
                 AdResponseId = { "", },
                 AdvertiserDisplayNames = { "", },
                 LanguageCodes = { "", },
@@ -58,6 +56,14 @@ namespace GoogleCSharpSnippets
                 PublisherDomains = { "", },
                 NewInLastDays = 0,
                 LabelIds = { "", },
+                AdReviewCenterAdsAsAdReviewCenterAdNames =
+                {
+                    AdReviewCenterAdName.FromNetworkCodeWebPropertyCodeAdReviewCenterAd("[NETWORK_CODE]", "[WEB_PROPERTY_CODE]", "[AD_REVIEW_CENTER_AD]"),
+                },
+                ProgrammaticBuyersAsProgrammaticBuyerNames =
+                {
+                    ProgrammaticBuyerName.FromNetworkCodeProgrammaticBuyer("[NETWORK_CODE]", "[PROGRAMMATIC_BUYER]"),
+                },
             };
             // Make the request
             PagedAsyncEnumerable<SearchAdReviewCenterAdsResponse, AdReviewCenterAd> response = adReviewCenterAdServiceClient.SearchAdReviewCenterAdsAsync(request);

@@ -43,6 +43,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchResumeOrdersResponse response = await orderServiceClient.BatchResumeOrdersAsync(request);

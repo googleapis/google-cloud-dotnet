@@ -42,6 +42,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchSubmitOrdersForApprovalResponse response = orderServiceClient.BatchSubmitOrdersForApproval(request);

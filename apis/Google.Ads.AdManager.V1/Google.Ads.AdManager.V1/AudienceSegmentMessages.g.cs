@@ -30,7 +30,7 @@ namespace Google.Ads.AdManager.V1 {
             "bxonZ29vZ2xlL2Fkcy9hZG1hbmFnZXIvdjEvdGFyZ2V0aW5nLnByb3RvGh9n",
             "b29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jl",
             "c291cmNlLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3Rv",
-            "Ghdnb29nbGUvdHlwZS9tb25leS5wcm90byLzEQoPQXVkaWVuY2VTZWdtZW50",
+            "Ghdnb29nbGUvdHlwZS9tb25leS5wcm90byLWEgoPQXVkaWVuY2VTZWdtZW50",
             "EosBCitub25fcnVsZV9iYXNlZF9maXJzdF9wYXJ0eV9hdWRpZW5jZV9zZWdt",
             "ZW50GA0gASgLMk4uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VT",
             "ZWdtZW50Lk5vblJ1bGVCYXNlZEZpcnN0UGFydHlBdWRpZW5jZVNlZ21lbnRC",
@@ -41,56 +41,58 @@ namespace Google.Ads.AdManager.V1 {
             "MkIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VTZWdtZW50LlRo",
             "aXJkUGFydHlBdWRpZW5jZVNlZ21lbnRCBOJBAQNIABISCgRuYW1lGAEgASgJ",
             "QgTiQQEIEhcKCXNoYXJlZF9pZBgRIAEoA0IE4kEBAxIfCgxkaXNwbGF5X25h",
-            "bWUYAiABKAlCBOJBAQJIAYgBARIbCgxjYXRlZ29yeV9pZHMYAyADKANCBeJB",
-            "AgEGEh4KC2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBSAKIAQESZAoGc3RhdHVz",
-            "GAUgASgOMkguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VTZWdt",
-            "ZW50U3RhdHVzRW51bS5BdWRpZW5jZVNlZ21lbnRTdGF0dXNCBeJBAgMHSAOI",
-            "AQESFwoEc2l6ZRgGIAEoA0IE4kEBA0gEiAEBEiIKD21vYmlsZV93ZWJfc2l6",
-            "ZRgHIAEoA0IE4kEBA0gFiAEBEhwKCWlkZmFfc2l6ZRgIIAEoA0IE4kEBA0gG",
-            "iAEBEh0KCmFkX2lkX3NpemUYCSABKANCBOJBAQNIB4gBARIcCglwcGlkX3Np",
-            "emUYCiABKANCBOJBAQNICIgBARItChpkYXRhX3Byb3ZpZGVyX2Rpc3BsYXlf",
-            "bmFtZRgLIAEoCUIE4kEBA0gJiAEBEmYKDHNlZ21lbnRfdHlwZRgMIAEoDjJE",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkF1ZGllbmNlU2VnbWVudFR5cGVF",
-            "bnVtLkF1ZGllbmNlU2VnbWVudFR5cGVCBeJBAgMHSAqIAQEadQolTm9uUnVs",
-            "ZUJhc2VkRmlyc3RQYXJ0eUF1ZGllbmNlU2VnbWVudBItChptZW1iZXJzaGlw",
-            "X2V4cGlyYXRpb25fZGF5cxgBIAEoA0IE4kEBAkgAiAEBQh0KG19tZW1iZXJz",
-            "aGlwX2V4cGlyYXRpb25fZGF5cxqVAgoiUnVsZUJhc2VkRmlyc3RQYXJ0eUF1",
-            "ZGllbmNlU2VnbWVudBIdCgpwYWdlX3ZpZXdzGAEgASgDQgTiQQECSACIAQES",
-            "HwoMcmVjZW5jeV9kYXlzGAIgASgDQgTiQQEBSAGIAQESLQoabWVtYmVyc2hp",
-            "cF9leHBpcmF0aW9uX2RheXMYAyABKANCBOJBAQJIAogBARJBCgRydWxlGAQg",
-            "ASgLMi0uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VTZWdtZW50",
-            "LlJ1bGVCBOJBAQJCDQoLX3BhZ2Vfdmlld3NCDwoNX3JlY2VuY3lfZGF5c0Id",
-            "ChtfbWVtYmVyc2hpcF9leHBpcmF0aW9uX2RheXMaxQMKGVRoaXJkUGFydHlB",
-            "dWRpZW5jZVNlZ21lbnQSfAoPYXBwcm92YWxfc3RhdHVzGAEgASgOMlguZ29v",
-            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VTZWdtZW50QXBwcm92YWxT",
-            "dGF0dXNFbnVtLkF1ZGllbmNlU2VnbWVudEFwcHJvdmFsU3RhdHVzQgTiQQED",
-            "SACIAQESJgoEY29zdBgCIAEoCzISLmdvb2dsZS50eXBlLk1vbmV5QgTiQQED",
-            "EnMKDGxpY2Vuc2VfdHlwZRgDIAEoDjJSLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxLkF1ZGllbmNlU2VnbWVudExpY2Vuc2VUeXBlRW51bS5BdWRpZW5jZVNl",
-            "Z21lbnRMaWNlbnNlVHlwZUIE4kEBA0gBiAEBEjQKCnN0YXJ0X3RpbWUYBCAB",
-            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjIKCGVuZF90",
-            "aW1lGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBA0IS",
-            "ChBfYXBwcm92YWxfc3RhdHVzQg8KDV9saWNlbnNlX3R5cGUaoAEKBFJ1bGUS",
-            "TgoTaW52ZW50b3J5X3RhcmdldGluZxgBIAEoCzIrLmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLkludmVudG9yeVRhcmdldGluZ0IE4kEBAhJIChBjdXN0b21f",
-            "dGFyZ2V0aW5nGAIgASgLMiguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3Vz",
-            "dG9tVGFyZ2V0aW5nQgTiQQEBOo4B6kGKAQooYWRtYW5hZ2VyLmdvb2dsZWFw",
-            "aXMuY29tL0F1ZGllbmNlU2VnbWVudBI7bmV0d29ya3Mve25ldHdvcmtfY29k",
-            "ZX0vYXVkaWVuY2VTZWdtZW50cy97YXVkaWVuY2Vfc2VnbWVudH0qEGF1ZGll",
-            "bmNlU2VnbWVudHMyD2F1ZGllbmNlU2VnbWVudEIKCghzdWJfdHlwZUIPCg1f",
-            "ZGlzcGxheV9uYW1lQg4KDF9kZXNjcmlwdGlvbkIJCgdfc3RhdHVzQgcKBV9z",
-            "aXplQhIKEF9tb2JpbGVfd2ViX3NpemVCDAoKX2lkZmFfc2l6ZUINCgtfYWRf",
-            "aWRfc2l6ZUIMCgpfcHBpZF9zaXplQh0KG19kYXRhX3Byb3ZpZGVyX2Rpc3Bs",
-            "YXlfbmFtZUIPCg1fc2VnbWVudF90eXBlQtABChtjb20uZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjFCHEF1ZGllbmNlU2VnbWVudE1lc3NhZ2VzUHJvdG9QAVpA",
-            "Z29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRt",
-            "YW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYx",
-            "ygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRN",
-            "YW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "bWUYAiABKAlCBOJBAQJIAYgBARIdCgxjYXRlZ29yeV9pZHMYAyADKANCBxgB",
+            "4kECAQYSXwobYXVkaWVuY2Vfc2VnbWVudF9jYXRlZ29yaWVzGCEgAygJQjri",
+            "QQIBBvpBMgowYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0F1ZGllbmNlU2Vn",
+            "bWVudENhdGVnb3J5Eh4KC2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBSAKIAQES",
+            "ZAoGc3RhdHVzGAUgASgOMkguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVk",
+            "aWVuY2VTZWdtZW50U3RhdHVzRW51bS5BdWRpZW5jZVNlZ21lbnRTdGF0dXNC",
+            "BeJBAgMHSAOIAQESFwoEc2l6ZRgGIAEoA0IE4kEBA0gEiAEBEiIKD21vYmls",
+            "ZV93ZWJfc2l6ZRgHIAEoA0IE4kEBA0gFiAEBEhwKCWlkZmFfc2l6ZRgIIAEo",
+            "A0IE4kEBA0gGiAEBEh0KCmFkX2lkX3NpemUYCSABKANCBOJBAQNIB4gBARIc",
+            "CglwcGlkX3NpemUYCiABKANCBOJBAQNICIgBARItChpkYXRhX3Byb3ZpZGVy",
+            "X2Rpc3BsYXlfbmFtZRgLIAEoCUIE4kEBA0gJiAEBEmYKDHNlZ21lbnRfdHlw",
+            "ZRgMIAEoDjJELmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkF1ZGllbmNlU2Vn",
+            "bWVudFR5cGVFbnVtLkF1ZGllbmNlU2VnbWVudFR5cGVCBeJBAgMHSAqIAQEa",
+            "dQolTm9uUnVsZUJhc2VkRmlyc3RQYXJ0eUF1ZGllbmNlU2VnbWVudBItChpt",
+            "ZW1iZXJzaGlwX2V4cGlyYXRpb25fZGF5cxgBIAEoA0IE4kEBAkgAiAEBQh0K",
+            "G19tZW1iZXJzaGlwX2V4cGlyYXRpb25fZGF5cxqVAgoiUnVsZUJhc2VkRmly",
+            "c3RQYXJ0eUF1ZGllbmNlU2VnbWVudBIdCgpwYWdlX3ZpZXdzGAEgASgDQgTi",
+            "QQECSACIAQESHwoMcmVjZW5jeV9kYXlzGAIgASgDQgTiQQEBSAGIAQESLQoa",
+            "bWVtYmVyc2hpcF9leHBpcmF0aW9uX2RheXMYAyABKANCBOJBAQJIAogBARJB",
+            "CgRydWxlGAQgASgLMi0uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVu",
+            "Y2VTZWdtZW50LlJ1bGVCBOJBAQJCDQoLX3BhZ2Vfdmlld3NCDwoNX3JlY2Vu",
+            "Y3lfZGF5c0IdChtfbWVtYmVyc2hpcF9leHBpcmF0aW9uX2RheXMaxQMKGVRo",
+            "aXJkUGFydHlBdWRpZW5jZVNlZ21lbnQSfAoPYXBwcm92YWxfc3RhdHVzGAEg",
+            "ASgOMlguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXVkaWVuY2VTZWdtZW50",
+            "QXBwcm92YWxTdGF0dXNFbnVtLkF1ZGllbmNlU2VnbWVudEFwcHJvdmFsU3Rh",
+            "dHVzQgTiQQEDSACIAQESJgoEY29zdBgCIAEoCzISLmdvb2dsZS50eXBlLk1v",
+            "bmV5QgTiQQEDEnMKDGxpY2Vuc2VfdHlwZRgDIAEoDjJSLmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxLkF1ZGllbmNlU2VnbWVudExpY2Vuc2VUeXBlRW51bS5B",
+            "dWRpZW5jZVNlZ21lbnRMaWNlbnNlVHlwZUIE4kEBA0gBiAEBEjQKCnN0YXJ0",
+            "X3RpbWUYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQED",
+            "EjIKCGVuZF90aW1lGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cEIE4kEBA0ISChBfYXBwcm92YWxfc3RhdHVzQg8KDV9saWNlbnNlX3R5cGUa",
+            "oAEKBFJ1bGUSTgoTaW52ZW50b3J5X3RhcmdldGluZxgBIAEoCzIrLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLkludmVudG9yeVRhcmdldGluZ0IE4kEBAhJI",
+            "ChBjdXN0b21fdGFyZ2V0aW5nGAIgASgLMiguZ29vZ2xlLmFkcy5hZG1hbmFn",
+            "ZXIudjEuQ3VzdG9tVGFyZ2V0aW5nQgTiQQEBOo4B6kGKAQooYWRtYW5hZ2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL0F1ZGllbmNlU2VnbWVudBI7bmV0d29ya3Mve25l",
+            "dHdvcmtfY29kZX0vYXVkaWVuY2VTZWdtZW50cy97YXVkaWVuY2Vfc2VnbWVu",
+            "dH0qEGF1ZGllbmNlU2VnbWVudHMyD2F1ZGllbmNlU2VnbWVudEIKCghzdWJf",
+            "dHlwZUIPCg1fZGlzcGxheV9uYW1lQg4KDF9kZXNjcmlwdGlvbkIJCgdfc3Rh",
+            "dHVzQgcKBV9zaXplQhIKEF9tb2JpbGVfd2ViX3NpemVCDAoKX2lkZmFfc2l6",
+            "ZUINCgtfYWRfaWRfc2l6ZUIMCgpfcHBpZF9zaXplQh0KG19kYXRhX3Byb3Zp",
+            "ZGVyX2Rpc3BsYXlfbmFtZUIPCg1fc2VnbWVudF90eXBlQtABChtjb20uZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjFCHEF1ZGllbmNlU2VnbWVudE1lc3NhZ2Vz",
+            "UHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBp",
+            "cy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRN",
+            "YW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6",
+            "OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AudienceSegmentEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.TargetingReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.MoneyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Parser, new[]{ "NonRuleBasedFirstPartyAudienceSegment", "RuleBasedFirstPartyAudienceSegment", "ThirdPartyAudienceSegment", "Name", "SharedId", "DisplayName", "CategoryIds", "Description", "Status", "Size", "MobileWebSize", "IdfaSize", "AdIdSize", "PpidSize", "DataProviderDisplayName", "SegmentType" }, new[]{ "SubType", "DisplayName", "Description", "Status", "Size", "MobileWebSize", "IdfaSize", "AdIdSize", "PpidSize", "DataProviderDisplayName", "SegmentType" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment.Types.NonRuleBasedFirstPartyAudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Types.NonRuleBasedFirstPartyAudienceSegment.Parser, new[]{ "MembershipExpirationDays" }, new[]{ "MembershipExpirationDays" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Parser, new[]{ "NonRuleBasedFirstPartyAudienceSegment", "RuleBasedFirstPartyAudienceSegment", "ThirdPartyAudienceSegment", "Name", "SharedId", "DisplayName", "CategoryIds", "AudienceSegmentCategories", "Description", "Status", "Size", "MobileWebSize", "IdfaSize", "AdIdSize", "PpidSize", "DataProviderDisplayName", "SegmentType" }, new[]{ "SubType", "DisplayName", "Description", "Status", "Size", "MobileWebSize", "IdfaSize", "AdIdSize", "PpidSize", "DataProviderDisplayName", "SegmentType" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment.Types.NonRuleBasedFirstPartyAudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Types.NonRuleBasedFirstPartyAudienceSegment.Parser, new[]{ "MembershipExpirationDays" }, new[]{ "MembershipExpirationDays" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment.Types.RuleBasedFirstPartyAudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Types.RuleBasedFirstPartyAudienceSegment.Parser, new[]{ "PageViews", "RecencyDays", "MembershipExpirationDays", "Rule" }, new[]{ "PageViews", "RecencyDays", "MembershipExpirationDays" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment.Types.ThirdPartyAudienceSegment), global::Google.Ads.AdManager.V1.AudienceSegment.Types.ThirdPartyAudienceSegment.Parser, new[]{ "ApprovalStatus", "Cost", "LicenseType", "StartTime", "EndTime" }, new[]{ "ApprovalStatus", "LicenseType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudienceSegment.Types.Rule), global::Google.Ads.AdManager.V1.AudienceSegment.Types.Rule.Parser, new[]{ "InventoryTargeting", "CustomTargeting" }, null, null, null, null)})
@@ -144,6 +146,7 @@ namespace Google.Ads.AdManager.V1 {
       sharedId_ = other.sharedId_;
       displayName_ = other.displayName_;
       categoryIds_ = other.categoryIds_.Clone();
+      audienceSegmentCategories_ = other.audienceSegmentCategories_.Clone();
       description_ = other.description_;
       status_ = other.status_;
       size_ = other.size_;
@@ -295,14 +298,32 @@ namespace Google.Ads.AdManager.V1 {
         = pb::FieldCodec.ForInt64(26);
     private readonly pbc::RepeatedField<long> categoryIds_ = new pbc::RepeatedField<long>();
     /// <summary>
-    /// Optional. Unordered list. IDs of the categories that this audience segment
-    /// belongs to. See `segment_categories` for additional information about the
-    /// categories.
+    /// Optional. Unordered list. Deprecated: Use `audience_segment_categories`
+    /// instead. IDs of the categories that this audience segment belongs to. See
+    /// `segment_categories` for additional information about the categories.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<long> CategoryIds {
       get { return categoryIds_; }
+    }
+
+    /// <summary>Field number for the "audience_segment_categories" field.</summary>
+    public const int AudienceSegmentCategoriesFieldNumber = 33;
+    private static readonly pb::FieldCodec<string> _repeated_audienceSegmentCategories_codec
+        = pb::FieldCodec.ForString(266);
+    private readonly pbc::RepeatedField<string> audienceSegmentCategories_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Optional. Unordered list. The resource names of the
+    /// [AudienceSegmentCategory][google.ads.admanager.v1.AudienceSegmentCategory]
+    /// resources that this audience segment belongs to. Format:
+    /// `networks/{network_code}/audienceSegmentCategories/{audience_segment_category_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> AudienceSegmentCategories {
+      get { return audienceSegmentCategories_; }
     }
 
     /// <summary>Field number for the "description" field.</summary>
@@ -627,6 +648,7 @@ namespace Google.Ads.AdManager.V1 {
       if (SharedId != other.SharedId) return false;
       if (DisplayName != other.DisplayName) return false;
       if(!categoryIds_.Equals(other.categoryIds_)) return false;
+      if(!audienceSegmentCategories_.Equals(other.audienceSegmentCategories_)) return false;
       if (Description != other.Description) return false;
       if (Status != other.Status) return false;
       if (Size != other.Size) return false;
@@ -651,6 +673,7 @@ namespace Google.Ads.AdManager.V1 {
       if (SharedId != 0L) hash ^= SharedId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       hash ^= categoryIds_.GetHashCode();
+      hash ^= audienceSegmentCategories_.GetHashCode();
       if (HasDescription) hash ^= Description.GetHashCode();
       if (HasStatus) hash ^= Status.GetHashCode();
       if (HasSize) hash ^= Size.GetHashCode();
@@ -740,6 +763,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(136, 1);
         output.WriteInt64(SharedId);
       }
+      audienceSegmentCategories_.WriteTo(output, _repeated_audienceSegmentCategories_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -811,6 +835,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(136, 1);
         output.WriteInt64(SharedId);
       }
+      audienceSegmentCategories_.WriteTo(ref output, _repeated_audienceSegmentCategories_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -840,6 +865,7 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
       }
       size += categoryIds_.CalculateSize(_repeated_categoryIds_codec);
+      size += audienceSegmentCategories_.CalculateSize(_repeated_audienceSegmentCategories_codec);
       if (HasDescription) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
       }
@@ -889,6 +915,7 @@ namespace Google.Ads.AdManager.V1 {
         DisplayName = other.DisplayName;
       }
       categoryIds_.Add(other.categoryIds_);
+      audienceSegmentCategories_.Add(other.audienceSegmentCategories_);
       if (other.HasDescription) {
         Description = other.Description;
       }
@@ -1036,6 +1063,10 @@ namespace Google.Ads.AdManager.V1 {
             SharedId = input.ReadInt64();
             break;
           }
+          case 266: {
+            audienceSegmentCategories_.AddEntriesFrom(input, _repeated_audienceSegmentCategories_codec);
+            break;
+          }
         }
       }
     #endif
@@ -1133,6 +1164,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 136: {
             SharedId = input.ReadInt64();
+            break;
+          }
+          case 266: {
+            audienceSegmentCategories_.AddEntriesFrom(ref input, _repeated_audienceSegmentCategories_codec);
             break;
           }
         }

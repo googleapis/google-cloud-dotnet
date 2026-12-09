@@ -631,6 +631,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchApproveOrdersResponse response = orderServiceClient.BatchApproveOrders(request);
@@ -653,6 +654,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchApproveOrdersResponse response = await orderServiceClient.BatchApproveOrdersAsync(request);
@@ -729,119 +731,6 @@ namespace GoogleCSharpSnippets
             // End snippet
         }
 
-        /// <summary>Snippet for BatchApproveAndOverbookOrders</summary>
-        public void BatchApproveAndOverbookOrdersRequestObject()
-        {
-            // Snippet: BatchApproveAndOverbookOrders(BatchApproveAndOverbookOrdersRequest, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            BatchApproveAndOverbookOrdersRequest request = new BatchApproveAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-                SkipInventoryCheck = false,
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = orderServiceClient.BatchApproveAndOverbookOrders(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchApproveAndOverbookOrdersAsync</summary>
-        public async Task BatchApproveAndOverbookOrdersRequestObjectAsync()
-        {
-            // Snippet: BatchApproveAndOverbookOrdersAsync(BatchApproveAndOverbookOrdersRequest, CallSettings)
-            // Additional: BatchApproveAndOverbookOrdersAsync(BatchApproveAndOverbookOrdersRequest, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            BatchApproveAndOverbookOrdersRequest request = new BatchApproveAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-                SkipInventoryCheck = false,
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = await orderServiceClient.BatchApproveAndOverbookOrdersAsync(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchApproveAndOverbookOrders</summary>
-        public void BatchApproveAndOverbookOrders()
-        {
-            // Snippet: BatchApproveAndOverbookOrders(string, IEnumerable<string>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = orderServiceClient.BatchApproveAndOverbookOrders(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchApproveAndOverbookOrdersAsync</summary>
-        public async Task BatchApproveAndOverbookOrdersAsync()
-        {
-            // Snippet: BatchApproveAndOverbookOrdersAsync(string, IEnumerable<string>, CallSettings)
-            // Additional: BatchApproveAndOverbookOrdersAsync(string, IEnumerable<string>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = await orderServiceClient.BatchApproveAndOverbookOrdersAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchApproveAndOverbookOrders</summary>
-        public void BatchApproveAndOverbookOrdersResourceNames()
-        {
-            // Snippet: BatchApproveAndOverbookOrders(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = orderServiceClient.BatchApproveAndOverbookOrders(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchApproveAndOverbookOrdersAsync</summary>
-        public async Task BatchApproveAndOverbookOrdersResourceNamesAsync()
-        {
-            // Snippet: BatchApproveAndOverbookOrdersAsync(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Additional: BatchApproveAndOverbookOrdersAsync(NetworkName, IEnumerable<OrderName>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchApproveAndOverbookOrdersResponse response = await orderServiceClient.BatchApproveAndOverbookOrdersAsync(parent, names);
-            // End snippet
-        }
-
         /// <summary>Snippet for BatchSubmitOrdersForApproval</summary>
         public void BatchSubmitOrdersForApprovalRequestObject()
         {
@@ -857,6 +746,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchSubmitOrdersForApprovalResponse response = orderServiceClient.BatchSubmitOrdersForApproval(request);
@@ -879,6 +769,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchSubmitOrdersForApprovalResponse response = await orderServiceClient.BatchSubmitOrdersForApprovalAsync(request);
@@ -952,117 +843,6 @@ namespace GoogleCSharpSnippets
             };
             // Make the request
             BatchSubmitOrdersForApprovalResponse response = await orderServiceClient.BatchSubmitOrdersForApprovalAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbook</summary>
-        public void BatchSubmitOrdersForApprovalAndOverbookRequestObject()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbook(BatchSubmitOrdersForApprovalAndOverbookRequest, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            BatchSubmitOrdersForApprovalAndOverbookRequest request = new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = orderServiceClient.BatchSubmitOrdersForApprovalAndOverbook(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbookAsync</summary>
-        public async Task BatchSubmitOrdersForApprovalAndOverbookRequestObjectAsync()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbookAsync(BatchSubmitOrdersForApprovalAndOverbookRequest, CallSettings)
-            // Additional: BatchSubmitOrdersForApprovalAndOverbookAsync(BatchSubmitOrdersForApprovalAndOverbookRequest, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            BatchSubmitOrdersForApprovalAndOverbookRequest request = new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = await orderServiceClient.BatchSubmitOrdersForApprovalAndOverbookAsync(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbook</summary>
-        public void BatchSubmitOrdersForApprovalAndOverbook()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbook(string, IEnumerable<string>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = orderServiceClient.BatchSubmitOrdersForApprovalAndOverbook(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbookAsync</summary>
-        public async Task BatchSubmitOrdersForApprovalAndOverbookAsync()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbookAsync(string, IEnumerable<string>, CallSettings)
-            // Additional: BatchSubmitOrdersForApprovalAndOverbookAsync(string, IEnumerable<string>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = await orderServiceClient.BatchSubmitOrdersForApprovalAndOverbookAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbook</summary>
-        public void BatchSubmitOrdersForApprovalAndOverbookResourceNames()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbook(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = orderServiceClient.BatchSubmitOrdersForApprovalAndOverbook(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchSubmitOrdersForApprovalAndOverbookAsync</summary>
-        public async Task BatchSubmitOrdersForApprovalAndOverbookResourceNamesAsync()
-        {
-            // Snippet: BatchSubmitOrdersForApprovalAndOverbookAsync(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Additional: BatchSubmitOrdersForApprovalAndOverbookAsync(NetworkName, IEnumerable<OrderName>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchSubmitOrdersForApprovalAndOverbookResponse response = await orderServiceClient.BatchSubmitOrdersForApprovalAndOverbookAsync(parent, names);
             // End snippet
         }
 
@@ -1303,6 +1083,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchResumeOrdersResponse response = orderServiceClient.BatchResumeOrders(request);
@@ -1325,6 +1106,7 @@ namespace GoogleCSharpSnippets
                     OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
                 },
                 SkipInventoryCheck = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchResumeOrdersResponse response = await orderServiceClient.BatchResumeOrdersAsync(request);
@@ -1398,117 +1180,6 @@ namespace GoogleCSharpSnippets
             };
             // Make the request
             BatchResumeOrdersResponse response = await orderServiceClient.BatchResumeOrdersAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrders</summary>
-        public void BatchResumeAndOverbookOrdersRequestObject()
-        {
-            // Snippet: BatchResumeAndOverbookOrders(BatchResumeAndOverbookOrdersRequest, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            BatchResumeAndOverbookOrdersRequest request = new BatchResumeAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = orderServiceClient.BatchResumeAndOverbookOrders(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrdersAsync</summary>
-        public async Task BatchResumeAndOverbookOrdersRequestObjectAsync()
-        {
-            // Snippet: BatchResumeAndOverbookOrdersAsync(BatchResumeAndOverbookOrdersRequest, CallSettings)
-            // Additional: BatchResumeAndOverbookOrdersAsync(BatchResumeAndOverbookOrdersRequest, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            BatchResumeAndOverbookOrdersRequest request = new BatchResumeAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                OrderNames =
-                {
-                    OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-                },
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = await orderServiceClient.BatchResumeAndOverbookOrdersAsync(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrders</summary>
-        public void BatchResumeAndOverbookOrders()
-        {
-            // Snippet: BatchResumeAndOverbookOrders(string, IEnumerable<string>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = orderServiceClient.BatchResumeAndOverbookOrders(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrdersAsync</summary>
-        public async Task BatchResumeAndOverbookOrdersAsync()
-        {
-            // Snippet: BatchResumeAndOverbookOrdersAsync(string, IEnumerable<string>, CallSettings)
-            // Additional: BatchResumeAndOverbookOrdersAsync(string, IEnumerable<string>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/orders/[ORDER]",
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = await orderServiceClient.BatchResumeAndOverbookOrdersAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrders</summary>
-        public void BatchResumeAndOverbookOrdersResourceNames()
-        {
-            // Snippet: BatchResumeAndOverbookOrders(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Create client
-            OrderServiceClient orderServiceClient = OrderServiceClient.Create();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = orderServiceClient.BatchResumeAndOverbookOrders(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookOrdersAsync</summary>
-        public async Task BatchResumeAndOverbookOrdersResourceNamesAsync()
-        {
-            // Snippet: BatchResumeAndOverbookOrdersAsync(NetworkName, IEnumerable<OrderName>, CallSettings)
-            // Additional: BatchResumeAndOverbookOrdersAsync(NetworkName, IEnumerable<OrderName>, CancellationToken)
-            // Create client
-            OrderServiceClient orderServiceClient = await OrderServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<OrderName> names = new OrderName[]
-            {
-                OrderName.FromNetworkCodeOrder("[NETWORK_CODE]", "[ORDER]"),
-            };
-            // Make the request
-            BatchResumeAndOverbookOrdersResponse response = await orderServiceClient.BatchResumeAndOverbookOrdersAsync(parent, names);
             // End snippet
         }
 

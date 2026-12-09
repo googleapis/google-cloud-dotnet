@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateSitesRequest request = new BatchDeactivateSitesRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchDeactivateSitesResponse response = siteServiceClient.BatchDeactivateSites(request);

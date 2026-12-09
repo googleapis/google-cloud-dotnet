@@ -29,6 +29,24 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Parent) ? null : WebPropertyName.Parse(Parent, allowUnparsed: true);
             set => Parent = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="AdReviewCenterAdName"/>-typed view over the <see cref="AdReviewCenterAds"/> resource name
+        /// property.
+        /// </summary>
+        public gax::ResourceNameList<AdReviewCenterAdName> AdReviewCenterAdsAsAdReviewCenterAdNames
+        {
+            get => new gax::ResourceNameList<AdReviewCenterAdName>(AdReviewCenterAds, s => string.IsNullOrEmpty(s) ? null : AdReviewCenterAdName.Parse(s, allowUnparsed: true));
+        }
+
+        /// <summary>
+        /// <see cref="ProgrammaticBuyerName"/>-typed view over the <see cref="ProgrammaticBuyers"/> resource name
+        /// property.
+        /// </summary>
+        public gax::ResourceNameList<ProgrammaticBuyerName> ProgrammaticBuyersAsProgrammaticBuyerNames
+        {
+            get => new gax::ResourceNameList<ProgrammaticBuyerName>(ProgrammaticBuyers, s => string.IsNullOrEmpty(s) ? null : ProgrammaticBuyerName.Parse(s, allowUnparsed: true));
+        }
     }
 
     public partial class BatchAllowAdReviewCenterAdsRequest

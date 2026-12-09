@@ -424,7 +424,6 @@ namespace Google.Ads.AdManager.V1 {
     /// **Filterable fields:**
     ///
     /// * `archived`
-    /// * `auctionPriorityEnabled`
     /// * `blockOverrideEnabled`
     /// * `buyerAccountId`
     /// * `buyerPermissionType`
@@ -432,9 +431,10 @@ namespace Google.Ads.AdManager.V1 {
     /// * `externalDealId`
     /// * `floorPrice`
     /// * `name`
-    /// * `privateAuctionDealId`
+    /// * `privateAuction`
     /// * `privateAuctionDisplayName`
     /// * `privateAuctionId`
+    /// * `programmaticBuyer`
     /// * `publisherFloorExempt`
     /// * `status`
     /// * `updateTime`

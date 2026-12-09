@@ -264,5 +264,22 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Name) ? null : gaav::AdCategoryName.Parse(Name, allowUnparsed: true);
             set => Name = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="gaav::AdCategoryName"/>-typed view over the <see cref="Parent"/> resource name property.
+        /// </summary>
+        public gaav::AdCategoryName ParentAsAdCategoryName
+        {
+            get => string.IsNullOrEmpty(Parent) ? null : gaav::AdCategoryName.Parse(Parent, allowUnparsed: true);
+            set => Parent = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="gaav::AdCategoryName"/>-typed view over the <see cref="Children"/> resource name property.
+        /// </summary>
+        public gax::ResourceNameList<gaav::AdCategoryName> ChildrenAsAdCategoryNames
+        {
+            get => new gax::ResourceNameList<gaav::AdCategoryName>(Children, s => string.IsNullOrEmpty(s) ? null : gaav::AdCategoryName.Parse(s, allowUnparsed: true));
+        }
     }
 }

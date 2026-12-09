@@ -38,7 +38,10 @@ namespace GoogleCSharpSnippets
             BatchActivateUsersRequest request = new BatchActivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchActivateUsersResponse response = await userServiceClient.BatchActivateUsersAsync(request);

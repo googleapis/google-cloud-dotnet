@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = await SiteServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchDeactivateSitesResponse response = await siteServiceClient.BatchDeactivateSitesAsync(parent, names);
         }

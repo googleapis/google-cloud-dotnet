@@ -281,6 +281,15 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(ParentAdUnit) ? null : gaav::AdUnitName.Parse(ParentAdUnit, allowUnparsed: true);
             set => ParentAdUnit = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="ApplicationName"/>-typed view over the <see cref="CtvApplication"/> resource name property.
+        /// </summary>
+        public ApplicationName CtvApplicationAsApplicationName
+        {
+            get => string.IsNullOrEmpty(CtvApplication) ? null : ApplicationName.Parse(CtvApplication, allowUnparsed: true);
+            set => CtvApplication = value?.ToString() ?? "";
+        }
     }
 
     public partial class AdUnitParent

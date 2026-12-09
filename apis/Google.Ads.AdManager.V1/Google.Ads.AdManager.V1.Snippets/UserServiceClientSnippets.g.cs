@@ -609,7 +609,10 @@ namespace GoogleCSharpSnippets
             BatchActivateUsersRequest request = new BatchActivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchActivateUsersResponse response = userServiceClient.BatchActivateUsers(request);
@@ -627,7 +630,10 @@ namespace GoogleCSharpSnippets
             BatchActivateUsersRequest request = new BatchActivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchActivateUsersResponse response = await userServiceClient.BatchActivateUsersAsync(request);
@@ -642,7 +648,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/users/[USER]",
+            };
             // Make the request
             BatchActivateUsersResponse response = userServiceClient.BatchActivateUsers(parent, names);
             // End snippet
@@ -657,7 +666,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = await UserServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/users/[USER]",
+            };
             // Make the request
             BatchActivateUsersResponse response = await userServiceClient.BatchActivateUsersAsync(parent, names);
             // End snippet
@@ -666,12 +678,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchActivateUsers</summary>
         public void BatchActivateUsersResourceNames()
         {
-            // Snippet: BatchActivateUsers(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchActivateUsers(NetworkName, IEnumerable<UserName>, CallSettings)
             // Create client
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchActivateUsersResponse response = userServiceClient.BatchActivateUsers(parent, names);
             // End snippet
@@ -680,13 +695,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchActivateUsersAsync</summary>
         public async Task BatchActivateUsersResourceNamesAsync()
         {
-            // Snippet: BatchActivateUsersAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchActivateUsersAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchActivateUsersAsync(NetworkName, IEnumerable<UserName>, CallSettings)
+            // Additional: BatchActivateUsersAsync(NetworkName, IEnumerable<UserName>, CancellationToken)
             // Create client
             UserServiceClient userServiceClient = await UserServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchActivateUsersResponse response = await userServiceClient.BatchActivateUsersAsync(parent, names);
             // End snippet
@@ -702,7 +720,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateUsersRequest request = new BatchDeactivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchDeactivateUsersResponse response = userServiceClient.BatchDeactivateUsers(request);
@@ -720,7 +741,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateUsersRequest request = new BatchDeactivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchDeactivateUsersResponse response = await userServiceClient.BatchDeactivateUsersAsync(request);
@@ -735,7 +759,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/users/[USER]",
+            };
             // Make the request
             BatchDeactivateUsersResponse response = userServiceClient.BatchDeactivateUsers(parent, names);
             // End snippet
@@ -750,7 +777,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = await UserServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/users/[USER]",
+            };
             // Make the request
             BatchDeactivateUsersResponse response = await userServiceClient.BatchDeactivateUsersAsync(parent, names);
             // End snippet
@@ -759,12 +789,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateUsers</summary>
         public void BatchDeactivateUsersResourceNames()
         {
-            // Snippet: BatchDeactivateUsers(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchDeactivateUsers(NetworkName, IEnumerable<UserName>, CallSettings)
             // Create client
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchDeactivateUsersResponse response = userServiceClient.BatchDeactivateUsers(parent, names);
             // End snippet
@@ -773,13 +806,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateUsersAsync</summary>
         public async Task BatchDeactivateUsersResourceNamesAsync()
         {
-            // Snippet: BatchDeactivateUsersAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchDeactivateUsersAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchDeactivateUsersAsync(NetworkName, IEnumerable<UserName>, CallSettings)
+            // Additional: BatchDeactivateUsersAsync(NetworkName, IEnumerable<UserName>, CancellationToken)
             // Create client
             UserServiceClient userServiceClient = await UserServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchDeactivateUsersResponse response = await userServiceClient.BatchDeactivateUsersAsync(parent, names);
             // End snippet

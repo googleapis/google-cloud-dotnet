@@ -22,12 +22,12 @@ namespace Google.Ads.AdManager.V1
     public partial class ThirdPartyDataDeclaration
     {
         /// <summary>
-        /// <see cref="ThirdPartyCompanyName"/>-typed view over the <see cref="ThirdPartyCompanies"/> resource name
+        /// <see cref="RichMediaAdsCompanyName"/>-typed view over the <see cref="RichMediaAdsCompanies"/> resource name
         /// property.
         /// </summary>
-        public gax::ResourceNameList<ThirdPartyCompanyName> ThirdPartyCompaniesAsThirdPartyCompanyNames
+        public gax::ResourceNameList<RichMediaAdsCompanyName> RichMediaAdsCompaniesAsRichMediaAdsCompanyNames
         {
-            get => new gax::ResourceNameList<ThirdPartyCompanyName>(ThirdPartyCompanies, s => string.IsNullOrEmpty(s) ? null : ThirdPartyCompanyName.Parse(s, allowUnparsed: true));
+            get => new gax::ResourceNameList<RichMediaAdsCompanyName>(RichMediaAdsCompanies, s => string.IsNullOrEmpty(s) ? null : RichMediaAdsCompanyName.Parse(s, allowUnparsed: true));
         }
     }
 }

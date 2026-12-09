@@ -516,6 +516,7 @@ namespace Google.Ads.AdManager.V1 {
     /// **Filterable fields:**
     ///
     /// * `adIdSize`
+    /// * `audienceSegmentCategories`
     /// * `categoryIds`
     /// * `dataProviderDisplayName`
     /// * `displayName`

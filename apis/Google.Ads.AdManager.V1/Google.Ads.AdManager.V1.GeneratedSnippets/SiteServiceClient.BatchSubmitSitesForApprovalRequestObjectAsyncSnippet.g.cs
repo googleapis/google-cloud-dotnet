@@ -38,7 +38,10 @@ namespace GoogleCSharpSnippets
             BatchSubmitSitesForApprovalRequest request = new BatchSubmitSitesForApprovalRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = await siteServiceClient.BatchSubmitSitesForApprovalAsync(request);

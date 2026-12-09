@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             BatchActivateForecastAdjustmentsRequest request = new BatchActivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                ForecastAdjustmentNames =
+                {
+                    ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+                },
             };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchActivateForecastAdjustments(request);

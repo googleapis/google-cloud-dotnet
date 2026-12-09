@@ -311,6 +311,19 @@ namespace Google.Ads.AdManager.V1
         }
     }
 
+    public partial class TemplateCreativeDetails
+    {
+        /// <summary>
+        /// <see cref="CreativeTemplateName"/>-typed view over the <see cref="CreativeTemplate"/> resource name
+        /// property.
+        /// </summary>
+        public CreativeTemplateName CreativeTemplateAsCreativeTemplateName
+        {
+            get => string.IsNullOrEmpty(CreativeTemplate) ? null : CreativeTemplateName.Parse(CreativeTemplate, allowUnparsed: true);
+            set => CreativeTemplate = value?.ToString() ?? "";
+        }
+    }
+
     public partial class VastInfo
     {
         /// <summary>

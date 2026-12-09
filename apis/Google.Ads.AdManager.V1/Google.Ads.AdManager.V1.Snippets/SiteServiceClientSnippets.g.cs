@@ -784,7 +784,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateSitesRequest request = new BatchDeactivateSitesRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchDeactivateSitesResponse response = siteServiceClient.BatchDeactivateSites(request);
@@ -802,7 +805,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateSitesRequest request = new BatchDeactivateSitesRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchDeactivateSitesResponse response = await siteServiceClient.BatchDeactivateSitesAsync(request);
@@ -817,7 +823,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = SiteServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchDeactivateSitesResponse response = siteServiceClient.BatchDeactivateSites(parent, names);
             // End snippet
@@ -832,7 +841,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = await SiteServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchDeactivateSitesResponse response = await siteServiceClient.BatchDeactivateSitesAsync(parent, names);
             // End snippet
@@ -841,12 +853,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateSites</summary>
         public void BatchDeactivateSitesResourceNames()
         {
-            // Snippet: BatchDeactivateSites(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchDeactivateSites(NetworkName, IEnumerable<SiteName>, CallSettings)
             // Create client
             SiteServiceClient siteServiceClient = SiteServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<SiteName> names = new SiteName[]
+            {
+                SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+            };
             // Make the request
             BatchDeactivateSitesResponse response = siteServiceClient.BatchDeactivateSites(parent, names);
             // End snippet
@@ -855,13 +870,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateSitesAsync</summary>
         public async Task BatchDeactivateSitesResourceNamesAsync()
         {
-            // Snippet: BatchDeactivateSitesAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchDeactivateSitesAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchDeactivateSitesAsync(NetworkName, IEnumerable<SiteName>, CallSettings)
+            // Additional: BatchDeactivateSitesAsync(NetworkName, IEnumerable<SiteName>, CancellationToken)
             // Create client
             SiteServiceClient siteServiceClient = await SiteServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<SiteName> names = new SiteName[]
+            {
+                SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+            };
             // Make the request
             BatchDeactivateSitesResponse response = await siteServiceClient.BatchDeactivateSitesAsync(parent, names);
             // End snippet
@@ -877,7 +895,10 @@ namespace GoogleCSharpSnippets
             BatchSubmitSitesForApprovalRequest request = new BatchSubmitSitesForApprovalRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = siteServiceClient.BatchSubmitSitesForApproval(request);
@@ -895,7 +916,10 @@ namespace GoogleCSharpSnippets
             BatchSubmitSitesForApprovalRequest request = new BatchSubmitSitesForApprovalRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                SiteNames =
+                {
+                    SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+                },
             };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = await siteServiceClient.BatchSubmitSitesForApprovalAsync(request);
@@ -910,7 +934,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = SiteServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = siteServiceClient.BatchSubmitSitesForApproval(parent, names);
             // End snippet
@@ -925,7 +952,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = await SiteServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = await siteServiceClient.BatchSubmitSitesForApprovalAsync(parent, names);
             // End snippet
@@ -934,12 +964,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchSubmitSitesForApproval</summary>
         public void BatchSubmitSitesForApprovalResourceNames()
         {
-            // Snippet: BatchSubmitSitesForApproval(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchSubmitSitesForApproval(NetworkName, IEnumerable<SiteName>, CallSettings)
             // Create client
             SiteServiceClient siteServiceClient = SiteServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<SiteName> names = new SiteName[]
+            {
+                SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+            };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = siteServiceClient.BatchSubmitSitesForApproval(parent, names);
             // End snippet
@@ -948,13 +981,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchSubmitSitesForApprovalAsync</summary>
         public async Task BatchSubmitSitesForApprovalResourceNamesAsync()
         {
-            // Snippet: BatchSubmitSitesForApprovalAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchSubmitSitesForApprovalAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchSubmitSitesForApprovalAsync(NetworkName, IEnumerable<SiteName>, CallSettings)
+            // Additional: BatchSubmitSitesForApprovalAsync(NetworkName, IEnumerable<SiteName>, CancellationToken)
             // Create client
             SiteServiceClient siteServiceClient = await SiteServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<SiteName> names = new SiteName[]
+            {
+                SiteName.FromNetworkCodeSite("[NETWORK_CODE]", "[SITE]"),
+            };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = await siteServiceClient.BatchSubmitSitesForApprovalAsync(parent, names);
             // End snippet

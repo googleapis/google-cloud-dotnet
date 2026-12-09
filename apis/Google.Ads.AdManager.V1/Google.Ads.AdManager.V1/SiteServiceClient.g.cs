@@ -1140,6 +1140,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1161,6 +1162,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1182,6 +1184,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1196,14 +1199,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchDeactivateSitesResponse BatchDeactivateSites(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchDeactivateSitesResponse BatchDeactivateSites(NetworkName parent, scg::IEnumerable<SiteName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateSites(new BatchDeactivateSitesRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                SiteNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1217,14 +1221,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateSitesResponse> BatchDeactivateSitesAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchDeactivateSitesResponse> BatchDeactivateSitesAsync(NetworkName parent, scg::IEnumerable<SiteName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateSitesAsync(new BatchDeactivateSitesRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                SiteNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1238,10 +1243,11 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to deactivate.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateSitesResponse> BatchDeactivateSitesAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchDeactivateSitesResponse> BatchDeactivateSitesAsync(NetworkName parent, scg::IEnumerable<SiteName> names, st::CancellationToken cancellationToken) =>
             BatchDeactivateSitesAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
@@ -1279,6 +1285,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1300,6 +1307,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1321,6 +1329,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1335,14 +1344,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchSubmitSitesForApprovalResponse BatchSubmitSitesForApproval(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchSubmitSitesForApprovalResponse BatchSubmitSitesForApproval(NetworkName parent, scg::IEnumerable<SiteName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchSubmitSitesForApproval(new BatchSubmitSitesForApprovalRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                SiteNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1356,14 +1366,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitSitesForApprovalResponse> BatchSubmitSitesForApprovalAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchSubmitSitesForApprovalResponse> BatchSubmitSitesForApprovalAsync(NetworkName parent, scg::IEnumerable<SiteName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchSubmitSitesForApprovalAsync(new BatchSubmitSitesForApprovalRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                SiteNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1377,10 +1388,11 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `Site` objects to submit for approval.
+        /// Format: `networks/{network_code}/sites/{site_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitSitesForApprovalResponse> BatchSubmitSitesForApprovalAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchSubmitSitesForApprovalResponse> BatchSubmitSitesForApprovalAsync(NetworkName parent, scg::IEnumerable<SiteName> names, st::CancellationToken cancellationToken) =>
             BatchSubmitSitesForApprovalAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
     }
 

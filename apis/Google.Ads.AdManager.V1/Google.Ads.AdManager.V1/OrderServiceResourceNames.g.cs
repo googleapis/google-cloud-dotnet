@@ -20,24 +20,6 @@ using gax = Google.Api.Gax;
 
 namespace Google.Ads.AdManager.V1
 {
-    public partial class BatchApproveAndOverbookOrdersRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary><see cref="OrderName"/>-typed view over the <see cref="Names"/> resource name property.</summary>
-        public gax::ResourceNameList<OrderName> OrderNames
-        {
-            get => new gax::ResourceNameList<OrderName>(Names, s => string.IsNullOrEmpty(s) ? null : OrderName.Parse(s, allowUnparsed: true));
-        }
-    }
-
     public partial class BatchApproveOrdersRequest
     {
         /// <summary>
@@ -74,24 +56,6 @@ namespace Google.Ads.AdManager.V1
         }
     }
 
-    public partial class BatchSubmitOrdersForApprovalAndOverbookRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary><see cref="OrderName"/>-typed view over the <see cref="Names"/> resource name property.</summary>
-        public gax::ResourceNameList<OrderName> OrderNames
-        {
-            get => new gax::ResourceNameList<OrderName>(Names, s => string.IsNullOrEmpty(s) ? null : OrderName.Parse(s, allowUnparsed: true));
-        }
-    }
-
     public partial class BatchPauseOrdersRequest
     {
         /// <summary>
@@ -111,24 +75,6 @@ namespace Google.Ads.AdManager.V1
     }
 
     public partial class BatchResumeOrdersRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary><see cref="OrderName"/>-typed view over the <see cref="Names"/> resource name property.</summary>
-        public gax::ResourceNameList<OrderName> OrderNames
-        {
-            get => new gax::ResourceNameList<OrderName>(Names, s => string.IsNullOrEmpty(s) ? null : OrderName.Parse(s, allowUnparsed: true));
-        }
-    }
-
-    public partial class BatchResumeAndOverbookOrdersRequest
     {
         /// <summary>
         /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.

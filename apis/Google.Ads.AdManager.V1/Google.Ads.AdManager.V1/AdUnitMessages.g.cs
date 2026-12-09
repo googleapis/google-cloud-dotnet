@@ -33,76 +33,77 @@ namespace Google.Ads.AdManager.V1 {
             "YWRzL2FkbWFuYWdlci92MS9zaXplLnByb3RvGh9nb29nbGUvYXBpL2ZpZWxk",
             "X2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jlc291cmNlLnByb3RvGh5n",
             "b29nbGUvcHJvdG9idWYvZHVyYXRpb24ucHJvdG8aH2dvb2dsZS9wcm90b2J1",
-            "Zi90aW1lc3RhbXAucHJvdG8ijhAKBkFkVW5pdBISCgRuYW1lGAEgASgJQgTi",
-            "QQEIEhoKCmFkX3VuaXRfaWQYDyABKANCBhgB4kEBAxJGCg5wYXJlbnRfYWRf",
-            "dW5pdBgKIAEoCUIp4kECAgX6QSEKH2FkbWFuYWdlci5nb29nbGVhcGlzLmNv",
-            "bS9BZFVuaXRIAIgBARJACgtwYXJlbnRfcGF0aBgLIAMoCzIlLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkFkVW5pdFBhcmVudEIE4kEBAxIfCgxkaXNwbGF5",
-            "X25hbWUYCSABKAlCBOJBAQJIAYgBARIgCgxhZF91bml0X2NvZGUYAiABKAlC",
-            "BeJBAgEFSAKIAQESUQoGc3RhdHVzGA0gASgOMjYuZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjEuQWRVbml0U3RhdHVzRW51bS5BZFVuaXRTdGF0dXNCBOJBAQNI",
-            "A4gBARJgChVhcHBsaWVkX3RhcmdldF93aW5kb3cYLCABKA4yNi5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5UYXJnZXRXaW5kb3dFbnVtLlRhcmdldFdpbmRv",
-            "d0IE4kEBAUgEiAEBEmMKF2VmZmVjdGl2ZV90YXJnZXRfd2luZG93GC0gASgO",
-            "MjYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuVGFyZ2V0V2luZG93RW51bS5U",
-            "YXJnZXRXaW5kb3dCBeJBAgcDSAWIAQESPQoNYXBwbGllZF90ZWFtcxgDIAMo",
-            "CUIm4kEBAfpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1RlYW0SNQoF",
-            "dGVhbXMYBCADKAlCJuJBAQP6QR8KHWFkbWFuYWdlci5nb29nbGVhcGlzLmNv",
-            "bS9UZWFtEh4KC2Rlc2NyaXB0aW9uGAUgASgJQgTiQQEBSAaIAQESJgoTZXhw",
-            "bGljaXRseV90YXJnZXRlZBgGIAEoCEIE4kEBAUgHiAEBEh8KDGhhc19jaGls",
-            "ZHJlbhgHIAEoCEIE4kEBA0gIiAEBEjoKC3VwZGF0ZV90aW1lGAggASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBA0gJiAEBEkAKDWFkX3Vu",
-            "aXRfc2l6ZXMYDiADKAsyIy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFVu",
-            "aXRTaXplQgTiQQEBEjQKH2V4dGVybmFsX3NldF90b3BfYm94X2NoYW5uZWxf",
-            "aWQYESABKAlCBhgB4kEBAUgKiAEBEjsKDXJlZnJlc2hfZGVsYXkYEyABKAsy",
-            "GS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQFIC4gBARJDCg5hcHBs",
-            "aWVkX2xhYmVscxgVIAMoCzIlLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFw",
-            "cGxpZWRMYWJlbEIE4kEBARJNChhlZmZlY3RpdmVfYXBwbGllZF9sYWJlbHMY",
-            "FiADKAsyJS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BcHBsaWVkTGFiZWxC",
-            "BOJBAQMSVgocYXBwbGllZF9sYWJlbF9mcmVxdWVuY3lfY2FwcxgXIAMoCzIq",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxhYmVsRnJlcXVlbmN5Q2FwQgTi",
-            "QQEBElgKHmVmZmVjdGl2ZV9sYWJlbF9mcmVxdWVuY3lfY2FwcxgYIAMoCzIq",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxhYmVsRnJlcXVlbmN5Q2FwQgTi",
-            "QQEDEl0KD3NtYXJ0X3NpemVfbW9kZRgZIAEoDjI4Lmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLlNtYXJ0U2l6ZU1vZGVFbnVtLlNtYXJ0U2l6ZU1vZGVCBeJB",
-            "AgEHSAyIAQESKgoXYXBwbGllZF9hZHNlbnNlX2VuYWJsZWQYGiABKAhCBOJB",
-            "AQFIDYgBARIsChllZmZlY3RpdmVfYWRzZW5zZV9lbmFibGVkGBsgASgIQgTi",
-            "QQEDSA6IAQESYwoRcmVmcmVzaF9yYXRlX3R5cGUYTiABKA4yPC5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5SZWZyZXNoUmF0ZVR5cGVFbnVtLlJlZnJlc2hS",
-            "YXRlVHlwZUIF4kECAQdID4gBATpg6kFdCh9hZG1hbmFnZXIuZ29vZ2xlYXBp",
-            "cy5jb20vQWRVbml0EiluZXR3b3Jrcy97bmV0d29ya19jb2RlfS9hZFVuaXRz",
-            "L3thZF91bml0fSoHYWRVbml0czIGYWRVbml0QhEKD19wYXJlbnRfYWRfdW5p",
-            "dEIPCg1fZGlzcGxheV9uYW1lQg8KDV9hZF91bml0X2NvZGVCCQoHX3N0YXR1",
-            "c0IYChZfYXBwbGllZF90YXJnZXRfd2luZG93QhoKGF9lZmZlY3RpdmVfdGFy",
-            "Z2V0X3dpbmRvd0IOCgxfZGVzY3JpcHRpb25CFgoUX2V4cGxpY2l0bHlfdGFy",
-            "Z2V0ZWRCDwoNX2hhc19jaGlsZHJlbkIOCgxfdXBkYXRlX3RpbWVCIgogX2V4",
-            "dGVybmFsX3NldF90b3BfYm94X2NoYW5uZWxfaWRCEAoOX3JlZnJlc2hfZGVs",
-            "YXlCEgoQX3NtYXJ0X3NpemVfbW9kZUIaChhfYXBwbGllZF9hZHNlbnNlX2Vu",
-            "YWJsZWRCHAoaX2VmZmVjdGl2ZV9hZHNlbnNlX2VuYWJsZWRCFAoSX3JlZnJl",
-            "c2hfcmF0ZV90eXBlIvgBCgpBZFVuaXRTaXplEjYKBHNpemUYASABKAsyHS5n",
-            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5TaXplQgTiQQECSACIAQESYQoQZW52",
-            "aXJvbm1lbnRfdHlwZRgCIAEoDjI8Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
-            "LkVudmlyb25tZW50VHlwZUVudW0uRW52aXJvbm1lbnRUeXBlQgTiQQECSAGI",
-            "AQESMQoKY29tcGFuaW9ucxgDIAMoCzIdLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxLlNpemVCBwoFX3NpemVCEwoRX2Vudmlyb25tZW50X3R5cGUizAEKDEFk",
-            "VW5pdFBhcmVudBJFCg5wYXJlbnRfYWRfdW5pdBgBIAEoCUIo4kEBA/pBIQof",
-            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0FkVW5pdEgAiAEBEh8KDGRpc3Bs",
-            "YXlfbmFtZRgCIAEoCUIE4kEBA0gBiAEBEh8KDGFkX3VuaXRfY29kZRgDIAEo",
-            "CUIE4kEBA0gCiAEBQhEKD19wYXJlbnRfYWRfdW5pdEIPCg1fZGlzcGxheV9u",
-            "YW1lQg8KDV9hZF91bml0X2NvZGUirwEKEUxhYmVsRnJlcXVlbmN5Q2FwEjsK",
-            "BWxhYmVsGAEgASgJQifiQQEC+kEgCh5hZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vTGFiZWxIAIgBARJBCg1mcmVxdWVuY3lfY2FwGAIgASgLMiUuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuRnJlcXVlbmN5Q2FwSAGIAQFCCAoGX2xhYmVs",
-            "QhAKDl9mcmVxdWVuY3lfY2FwQscBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFn",
-            "ZXIudjFCE0FkVW5pdE1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5v",
-            "cmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFu",
-            "YWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xB",
-            "ZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJv",
-            "dG8z"));
+            "Zi90aW1lc3RhbXAucHJvdG8i0xAKBkFkVW5pdBISCgRuYW1lGAEgASgJQgTi",
+            "QQEIEkYKDnBhcmVudF9hZF91bml0GAogASgJQiniQQICBfpBIQofYWRtYW5h",
+            "Z2VyLmdvb2dsZWFwaXMuY29tL0FkVW5pdEgAiAEBEkAKC3BhcmVudF9wYXRo",
+            "GAsgAygLMiUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQWRVbml0UGFyZW50",
+            "QgTiQQEDEh8KDGRpc3BsYXlfbmFtZRgJIAEoCUIE4kEBAkgBiAEBEiAKDGFk",
+            "X3VuaXRfY29kZRgCIAEoCUIF4kECAQVIAogBARJRCgZzdGF0dXMYDSABKA4y",
+            "Ni5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFVuaXRTdGF0dXNFbnVtLkFk",
+            "VW5pdFN0YXR1c0IE4kEBA0gDiAEBEmAKFWFwcGxpZWRfdGFyZ2V0X3dpbmRv",
+            "dxgsIAEoDjI2Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlRhcmdldFdpbmRv",
+            "d0VudW0uVGFyZ2V0V2luZG93QgTiQQEBSASIAQESYwoXZWZmZWN0aXZlX3Rh",
+            "cmdldF93aW5kb3cYLSABKA4yNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5U",
+            "YXJnZXRXaW5kb3dFbnVtLlRhcmdldFdpbmRvd0IF4kECBwNIBYgBARI9Cg1h",
+            "cHBsaWVkX3RlYW1zGAMgAygJQibiQQEB+kEfCh1hZG1hbmFnZXIuZ29vZ2xl",
+            "YXBpcy5jb20vVGVhbRI1CgV0ZWFtcxgEIAMoCUIm4kEBA/pBHwodYWRtYW5h",
+            "Z2VyLmdvb2dsZWFwaXMuY29tL1RlYW0SHgoLZGVzY3JpcHRpb24YBSABKAlC",
+            "BOJBAQFIBogBARImChNleHBsaWNpdGx5X3RhcmdldGVkGAYgASgIQgTiQQEB",
+            "SAeIAQESHwoMaGFzX2NoaWxkcmVuGAcgASgIQgTiQQEDSAiIAQESOgoLdXBk",
+            "YXRlX3RpbWUYCCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTi",
+            "QQEDSAmIAQESQAoNYWRfdW5pdF9zaXplcxgOIAMoCzIjLmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxLkFkVW5pdFNpemVCBOJBAQESNAofZXh0ZXJuYWxfc2V0",
+            "X3RvcF9ib3hfY2hhbm5lbF9pZBgRIAEoCUIGGAHiQQEBSAqIAQESOwoNcmVm",
+            "cmVzaF9kZWxheRgTIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE",
+            "4kEBAUgLiAEBEkMKDmFwcGxpZWRfbGFiZWxzGBUgAygLMiUuZ29vZ2xlLmFk",
+            "cy5hZG1hbmFnZXIudjEuQXBwbGllZExhYmVsQgTiQQEBEk0KGGVmZmVjdGl2",
+            "ZV9hcHBsaWVkX2xhYmVscxgWIAMoCzIlLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
+            "LnYxLkFwcGxpZWRMYWJlbEIE4kEBAxJWChxhcHBsaWVkX2xhYmVsX2ZyZXF1",
+            "ZW5jeV9jYXBzGBcgAygLMiouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTGFi",
+            "ZWxGcmVxdWVuY3lDYXBCBOJBAQESWAoeZWZmZWN0aXZlX2xhYmVsX2ZyZXF1",
+            "ZW5jeV9jYXBzGBggAygLMiouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTGFi",
+            "ZWxGcmVxdWVuY3lDYXBCBOJBAQMSXQoPc21hcnRfc2l6ZV9tb2RlGBkgASgO",
+            "MjguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU21hcnRTaXplTW9kZUVudW0u",
+            "U21hcnRTaXplTW9kZUIF4kECAQdIDIgBARIqChdhcHBsaWVkX2Fkc2Vuc2Vf",
+            "ZW5hYmxlZBgaIAEoCEIE4kEBAUgNiAEBEiwKGWVmZmVjdGl2ZV9hZHNlbnNl",
+            "X2VuYWJsZWQYGyABKAhCBOJBAQNIDogBARJjChFyZWZyZXNoX3JhdGVfdHlw",
+            "ZRhOIAEoDjI8Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlJlZnJlc2hSYXRl",
+            "VHlwZUVudW0uUmVmcmVzaFJhdGVUeXBlQgXiQQIBB0gPiAEBEksKD2N0dl9h",
+            "cHBsaWNhdGlvbhhPIAEoCUIt4kEBAfpBJgokYWRtYW5hZ2VyLmdvb2dsZWFw",
+            "aXMuY29tL0FwcGxpY2F0aW9uSBCIAQE6YOpBXQofYWRtYW5hZ2VyLmdvb2ds",
+            "ZWFwaXMuY29tL0FkVW5pdBIpbmV0d29ya3Mve25ldHdvcmtfY29kZX0vYWRV",
+            "bml0cy97YWRfdW5pdH0qB2FkVW5pdHMyBmFkVW5pdEIRCg9fcGFyZW50X2Fk",
+            "X3VuaXRCDwoNX2Rpc3BsYXlfbmFtZUIPCg1fYWRfdW5pdF9jb2RlQgkKB19z",
+            "dGF0dXNCGAoWX2FwcGxpZWRfdGFyZ2V0X3dpbmRvd0IaChhfZWZmZWN0aXZl",
+            "X3RhcmdldF93aW5kb3dCDgoMX2Rlc2NyaXB0aW9uQhYKFF9leHBsaWNpdGx5",
+            "X3RhcmdldGVkQg8KDV9oYXNfY2hpbGRyZW5CDgoMX3VwZGF0ZV90aW1lQiIK",
+            "IF9leHRlcm5hbF9zZXRfdG9wX2JveF9jaGFubmVsX2lkQhAKDl9yZWZyZXNo",
+            "X2RlbGF5QhIKEF9zbWFydF9zaXplX21vZGVCGgoYX2FwcGxpZWRfYWRzZW5z",
+            "ZV9lbmFibGVkQhwKGl9lZmZlY3RpdmVfYWRzZW5zZV9lbmFibGVkQhQKEl9y",
+            "ZWZyZXNoX3JhdGVfdHlwZUISChBfY3R2X2FwcGxpY2F0aW9uIvgBCgpBZFVu",
+            "aXRTaXplEjYKBHNpemUYASABKAsyHS5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MS5TaXplQgTiQQECSACIAQESYQoQZW52aXJvbm1lbnRfdHlwZRgCIAEoDjI8",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkVudmlyb25tZW50VHlwZUVudW0u",
+            "RW52aXJvbm1lbnRUeXBlQgTiQQECSAGIAQESMQoKY29tcGFuaW9ucxgDIAMo",
+            "CzIdLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNpemVCBwoFX3NpemVCEwoR",
+            "X2Vudmlyb25tZW50X3R5cGUizAEKDEFkVW5pdFBhcmVudBJFCg5wYXJlbnRf",
+            "YWRfdW5pdBgBIAEoCUIo4kEBA/pBIQofYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
+            "Y29tL0FkVW5pdEgAiAEBEh8KDGRpc3BsYXlfbmFtZRgCIAEoCUIE4kEBA0gB",
+            "iAEBEh8KDGFkX3VuaXRfY29kZRgDIAEoCUIE4kEBA0gCiAEBQhEKD19wYXJl",
+            "bnRfYWRfdW5pdEIPCg1fZGlzcGxheV9uYW1lQg8KDV9hZF91bml0X2NvZGUi",
+            "rwEKEUxhYmVsRnJlcXVlbmN5Q2FwEjsKBWxhYmVsGAEgASgJQifiQQEC+kEg",
+            "Ch5hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTGFiZWxIAIgBARJBCg1mcmVx",
+            "dWVuY3lfY2FwGAIgASgLMiUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuRnJl",
+            "cXVlbmN5Q2FwSAGIAQFCCAoGX2xhYmVsQhAKDl9mcmVxdWVuY3lfY2FwQscB",
+            "Chtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCE0FkVW5pdE1lc3NhZ2Vz",
+            "UHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBp",
+            "cy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRN",
+            "YW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6",
+            "OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AdUnitEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.AppliedLabelReflection.Descriptor, global::Google.Ads.AdManager.V1.EnvironmentTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.FrequencyCapReflection.Descriptor, global::Google.Ads.AdManager.V1.SizeReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdUnit), global::Google.Ads.AdManager.V1.AdUnit.Parser, new[]{ "Name", "AdUnitId", "ParentAdUnit", "ParentPath", "DisplayName", "AdUnitCode", "Status", "AppliedTargetWindow", "EffectiveTargetWindow", "AppliedTeams", "Teams", "Description", "ExplicitlyTargeted", "HasChildren", "UpdateTime", "AdUnitSizes", "ExternalSetTopBoxChannelId", "RefreshDelay", "AppliedLabels", "EffectiveAppliedLabels", "AppliedLabelFrequencyCaps", "EffectiveLabelFrequencyCaps", "SmartSizeMode", "AppliedAdsenseEnabled", "EffectiveAdsenseEnabled", "RefreshRateType" }, new[]{ "ParentAdUnit", "DisplayName", "AdUnitCode", "Status", "AppliedTargetWindow", "EffectiveTargetWindow", "Description", "ExplicitlyTargeted", "HasChildren", "UpdateTime", "ExternalSetTopBoxChannelId", "RefreshDelay", "SmartSizeMode", "AppliedAdsenseEnabled", "EffectiveAdsenseEnabled", "RefreshRateType" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdUnit), global::Google.Ads.AdManager.V1.AdUnit.Parser, new[]{ "Name", "ParentAdUnit", "ParentPath", "DisplayName", "AdUnitCode", "Status", "AppliedTargetWindow", "EffectiveTargetWindow", "AppliedTeams", "Teams", "Description", "ExplicitlyTargeted", "HasChildren", "UpdateTime", "AdUnitSizes", "ExternalSetTopBoxChannelId", "RefreshDelay", "AppliedLabels", "EffectiveAppliedLabels", "AppliedLabelFrequencyCaps", "EffectiveLabelFrequencyCaps", "SmartSizeMode", "AppliedAdsenseEnabled", "EffectiveAdsenseEnabled", "RefreshRateType", "CtvApplication" }, new[]{ "ParentAdUnit", "DisplayName", "AdUnitCode", "Status", "AppliedTargetWindow", "EffectiveTargetWindow", "Description", "ExplicitlyTargeted", "HasChildren", "UpdateTime", "ExternalSetTopBoxChannelId", "RefreshDelay", "SmartSizeMode", "AppliedAdsenseEnabled", "EffectiveAdsenseEnabled", "RefreshRateType", "CtvApplication" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdUnitSize), global::Google.Ads.AdManager.V1.AdUnitSize.Parser, new[]{ "Size", "EnvironmentType", "Companions" }, new[]{ "Size", "EnvironmentType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdUnitParent), global::Google.Ads.AdManager.V1.AdUnitParent.Parser, new[]{ "ParentAdUnit", "DisplayName", "AdUnitCode" }, new[]{ "ParentAdUnit", "DisplayName", "AdUnitCode" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.LabelFrequencyCap), global::Google.Ads.AdManager.V1.LabelFrequencyCap.Parser, new[]{ "Label", "FrequencyCap" }, new[]{ "Label", "FrequencyCap" }, null, null, null)
@@ -153,7 +154,6 @@ namespace Google.Ads.AdManager.V1 {
     public AdUnit(AdUnit other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      adUnitId_ = other.adUnitId_;
       parentAdUnit_ = other.parentAdUnit_;
       parentPath_ = other.parentPath_.Clone();
       displayName_ = other.displayName_;
@@ -178,6 +178,7 @@ namespace Google.Ads.AdManager.V1 {
       appliedAdsenseEnabled_ = other.appliedAdsenseEnabled_;
       effectiveAdsenseEnabled_ = other.effectiveAdsenseEnabled_;
       refreshRateType_ = other.refreshRateType_;
+      ctvApplication_ = other.ctvApplication_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -200,22 +201,6 @@ namespace Google.Ads.AdManager.V1 {
       get { return name_; }
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-
-    /// <summary>Field number for the "ad_unit_id" field.</summary>
-    public const int AdUnitIdFieldNumber = 15;
-    private long adUnitId_;
-    /// <summary>
-    /// Output only. Deprecated: AdUnit ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long AdUnitId {
-      get { return adUnitId_; }
-      set {
-        adUnitId_ = value;
       }
     }
 
@@ -813,6 +798,36 @@ namespace Google.Ads.AdManager.V1 {
       _hasBits0 &= ~256;
     }
 
+    /// <summary>Field number for the "ctv_application" field.</summary>
+    public const int CtvApplicationFieldNumber = 79;
+    private readonly static string CtvApplicationDefaultValue = "";
+
+    private string ctvApplication_;
+    /// <summary>
+    /// Optional. The CTV application that this ad unit is associated with.
+    /// Format: `networks/{network_code}/applications/{application_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CtvApplication {
+      get { return ctvApplication_ ?? CtvApplicationDefaultValue; }
+      set {
+        ctvApplication_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "ctv_application" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCtvApplication {
+      get { return ctvApplication_ != null; }
+    }
+    /// <summary>Clears the value of the "ctv_application" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCtvApplication() {
+      ctvApplication_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -829,7 +844,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (AdUnitId != other.AdUnitId) return false;
       if (ParentAdUnit != other.ParentAdUnit) return false;
       if(!parentPath_.Equals(other.parentPath_)) return false;
       if (DisplayName != other.DisplayName) return false;
@@ -854,6 +868,7 @@ namespace Google.Ads.AdManager.V1 {
       if (AppliedAdsenseEnabled != other.AppliedAdsenseEnabled) return false;
       if (EffectiveAdsenseEnabled != other.EffectiveAdsenseEnabled) return false;
       if (RefreshRateType != other.RefreshRateType) return false;
+      if (CtvApplication != other.CtvApplication) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -862,7 +877,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (AdUnitId != 0L) hash ^= AdUnitId.GetHashCode();
       if (HasParentAdUnit) hash ^= ParentAdUnit.GetHashCode();
       hash ^= parentPath_.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
@@ -887,6 +901,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasAppliedAdsenseEnabled) hash ^= AppliedAdsenseEnabled.GetHashCode();
       if (HasEffectiveAdsenseEnabled) hash ^= EffectiveAdsenseEnabled.GetHashCode();
       if (HasRefreshRateType) hash ^= RefreshRateType.GetHashCode();
+      if (HasCtvApplication) hash ^= CtvApplication.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -945,10 +960,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteEnum((int) Status);
       }
       adUnitSizes_.WriteTo(output, _repeated_adUnitSizes_codec);
-      if (AdUnitId != 0L) {
-        output.WriteRawTag(120);
-        output.WriteInt64(AdUnitId);
-      }
       if (HasExternalSetTopBoxChannelId) {
         output.WriteRawTag(138, 1);
         output.WriteString(ExternalSetTopBoxChannelId);
@@ -984,6 +995,10 @@ namespace Google.Ads.AdManager.V1 {
       if (HasRefreshRateType) {
         output.WriteRawTag(240, 4);
         output.WriteEnum((int) RefreshRateType);
+      }
+      if (HasCtvApplication) {
+        output.WriteRawTag(250, 4);
+        output.WriteString(CtvApplication);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -1035,10 +1050,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteEnum((int) Status);
       }
       adUnitSizes_.WriteTo(ref output, _repeated_adUnitSizes_codec);
-      if (AdUnitId != 0L) {
-        output.WriteRawTag(120);
-        output.WriteInt64(AdUnitId);
-      }
       if (HasExternalSetTopBoxChannelId) {
         output.WriteRawTag(138, 1);
         output.WriteString(ExternalSetTopBoxChannelId);
@@ -1075,6 +1086,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(240, 4);
         output.WriteEnum((int) RefreshRateType);
       }
+      if (HasCtvApplication) {
+        output.WriteRawTag(250, 4);
+        output.WriteString(CtvApplication);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1087,9 +1102,6 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
-      }
-      if (AdUnitId != 0L) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(AdUnitId);
       }
       if (HasParentAdUnit) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ParentAdUnit);
@@ -1147,6 +1159,9 @@ namespace Google.Ads.AdManager.V1 {
       if (HasRefreshRateType) {
         size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) RefreshRateType);
       }
+      if (HasCtvApplication) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(CtvApplication);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -1161,9 +1176,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.AdUnitId != 0L) {
-        AdUnitId = other.AdUnitId;
       }
       if (other.HasParentAdUnit) {
         ParentAdUnit = other.ParentAdUnit;
@@ -1226,6 +1238,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.HasRefreshRateType) {
         RefreshRateType = other.RefreshRateType;
+      }
+      if (other.HasCtvApplication) {
+        CtvApplication = other.CtvApplication;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1301,10 +1316,6 @@ namespace Google.Ads.AdManager.V1 {
             adUnitSizes_.AddEntriesFrom(input, _repeated_adUnitSizes_codec);
             break;
           }
-          case 120: {
-            AdUnitId = input.ReadInt64();
-            break;
-          }
           case 138: {
             ExternalSetTopBoxChannelId = input.ReadString();
             break;
@@ -1354,6 +1365,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 624: {
             RefreshRateType = (global::Google.Ads.AdManager.V1.RefreshRateTypeEnum.Types.RefreshRateType) input.ReadEnum();
+            break;
+          }
+          case 634: {
+            CtvApplication = input.ReadString();
             break;
           }
         }
@@ -1430,10 +1445,6 @@ namespace Google.Ads.AdManager.V1 {
             adUnitSizes_.AddEntriesFrom(ref input, _repeated_adUnitSizes_codec);
             break;
           }
-          case 120: {
-            AdUnitId = input.ReadInt64();
-            break;
-          }
           case 138: {
             ExternalSetTopBoxChannelId = input.ReadString();
             break;
@@ -1483,6 +1494,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 624: {
             RefreshRateType = (global::Google.Ads.AdManager.V1.RefreshRateTypeEnum.Types.RefreshRateType) input.ReadEnum();
+            break;
+          }
+          case 634: {
+            CtvApplication = input.ReadString();
             break;
           }
         }

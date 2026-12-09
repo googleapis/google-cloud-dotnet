@@ -920,6 +920,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -941,6 +942,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -962,6 +964,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -976,14 +979,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchActivateUsersResponse BatchActivateUsers(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchActivateUsersResponse BatchActivateUsers(NetworkName parent, scg::IEnumerable<UserName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchActivateUsers(new BatchActivateUsersRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                UserNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -997,14 +1001,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchActivateUsersResponse> BatchActivateUsersAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchActivateUsersResponse> BatchActivateUsersAsync(NetworkName parent, scg::IEnumerable<UserName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchActivateUsersAsync(new BatchActivateUsersRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                UserNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1018,10 +1023,11 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to activate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchActivateUsersResponse> BatchActivateUsersAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchActivateUsersResponse> BatchActivateUsersAsync(NetworkName parent, scg::IEnumerable<UserName> names, st::CancellationToken cancellationToken) =>
             BatchActivateUsersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
@@ -1059,6 +1065,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1080,6 +1087,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1101,6 +1109,7 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1115,14 +1124,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchDeactivateUsersResponse BatchDeactivateUsers(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchDeactivateUsersResponse BatchDeactivateUsers(NetworkName parent, scg::IEnumerable<UserName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateUsers(new BatchDeactivateUsersRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                UserNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1136,14 +1146,15 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateUsersResponse> BatchDeactivateUsersAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchDeactivateUsersResponse> BatchDeactivateUsersAsync(NetworkName parent, scg::IEnumerable<UserName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateUsersAsync(new BatchDeactivateUsersRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                UserNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1157,10 +1168,11 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `User` objects to deactivate.
+        /// Format: `networks/{network_code}/users/{user_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateUsersResponse> BatchDeactivateUsersAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchDeactivateUsersResponse> BatchDeactivateUsersAsync(NetworkName parent, scg::IEnumerable<UserName> names, st::CancellationToken cancellationToken) =>
             BatchDeactivateUsersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>

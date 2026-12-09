@@ -55,10 +55,8 @@ namespace Google.Ads.AdManager.V1
             BatchActivateLineItemsSettings = existing.BatchActivateLineItemsSettings;
             BatchPauseLineItemsSettings = existing.BatchPauseLineItemsSettings;
             BatchResumeLineItemsSettings = existing.BatchResumeLineItemsSettings;
-            BatchResumeAndOverbookLineItemsSettings = existing.BatchResumeAndOverbookLineItemsSettings;
             BatchDeleteLineItemsSettings = existing.BatchDeleteLineItemsSettings;
             BatchReserveLineItemsSettings = existing.BatchReserveLineItemsSettings;
-            BatchReserveAndOverbookLineItemsSettings = existing.BatchReserveAndOverbookLineItemsSettings;
             BatchReleaseLineItemsSettings = existing.BatchReleaseLineItemsSettings;
             BatchArchiveLineItemsSettings = existing.BatchArchiveLineItemsSettings;
             BatchUnarchiveLineItemsSettings = existing.BatchUnarchiveLineItemsSettings;
@@ -181,19 +179,6 @@ namespace Google.Ads.AdManager.V1
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>LineItemServiceClient.BatchResumeAndOverbookLineItems</c> and
-        /// <c>LineItemServiceClient.BatchResumeAndOverbookLineItemsAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>This call will not be retried.</description></item>
-        /// <item><description>No timeout is applied.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchResumeAndOverbookLineItemsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
         /// <c>LineItemServiceClient.BatchDeleteLineItems</c> and <c>LineItemServiceClient.BatchDeleteLineItemsAsync</c>
         /// .
         /// </summary>
@@ -217,19 +202,6 @@ namespace Google.Ads.AdManager.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings BatchReserveLineItemsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>LineItemServiceClient.BatchReserveAndOverbookLineItems</c> and
-        /// <c>LineItemServiceClient.BatchReserveAndOverbookLineItemsAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>This call will not be retried.</description></item>
-        /// <item><description>No timeout is applied.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchReserveAndOverbookLineItemsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -1674,157 +1646,6 @@ namespace Google.Ads.AdManager.V1
             BatchResumeLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(BatchResumeAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(BatchResumeAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(BatchResumeAndOverbookLineItemsRequest request, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookLineItemsAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookLineItems(new BatchResumeAndOverbookLineItemsRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookLineItemsAsync(new BatchResumeAndOverbookLineItemsRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(NetworkName parent, scg::IEnumerable<LineItemName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookLineItems(new BatchResumeAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                LineItemNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(NetworkName parent, scg::IEnumerable<LineItemName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookLineItemsAsync(new BatchResumeAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                LineItemNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to resume and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(NetworkName parent, scg::IEnumerable<LineItemName> names, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
         /// Batch deletes `LineItem` objects.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -2125,157 +1946,6 @@ namespace Google.Ads.AdManager.V1
         /// <returns>A Task containing the RPC response.</returns>
         public virtual stt::Task<BatchReserveLineItemsResponse> BatchReserveLineItemsAsync(NetworkName parent, scg::IEnumerable<LineItemName> names, st::CancellationToken cancellationToken) =>
             BatchReserveLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(BatchReserveAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(BatchReserveAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(BatchReserveAndOverbookLineItemsRequest request, st::CancellationToken cancellationToken) =>
-            BatchReserveAndOverbookLineItemsAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchReserveAndOverbookLineItems(new BatchReserveAndOverbookLineItemsRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchReserveAndOverbookLineItemsAsync(new BatchReserveAndOverbookLineItemsRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchReserveAndOverbookLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(NetworkName parent, scg::IEnumerable<LineItemName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchReserveAndOverbookLineItems(new BatchReserveAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                LineItemNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(NetworkName parent, scg::IEnumerable<LineItemName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchReserveAndOverbookLineItemsAsync(new BatchReserveAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                LineItemNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent resource where `LineItems` will be updated.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The names of the `LineItem` objects to reserve and overbook.
-        /// Format: `networks/{network_code}/lineItems/{line_item}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(NetworkName parent, scg::IEnumerable<LineItemName> names, st::CancellationToken cancellationToken) =>
-            BatchReserveAndOverbookLineItemsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Batch releases `LineItem` objects.
@@ -2755,13 +2425,9 @@ namespace Google.Ads.AdManager.V1
 
         private readonly gaxgrpc::ApiCall<BatchResumeLineItemsRequest, BatchResumeLineItemsResponse> _callBatchResumeLineItems;
 
-        private readonly gaxgrpc::ApiCall<BatchResumeAndOverbookLineItemsRequest, BatchResumeAndOverbookLineItemsResponse> _callBatchResumeAndOverbookLineItems;
-
         private readonly gaxgrpc::ApiCall<BatchDeleteLineItemsRequest, wkt::Empty> _callBatchDeleteLineItems;
 
         private readonly gaxgrpc::ApiCall<BatchReserveLineItemsRequest, BatchReserveLineItemsResponse> _callBatchReserveLineItems;
-
-        private readonly gaxgrpc::ApiCall<BatchReserveAndOverbookLineItemsRequest, BatchReserveAndOverbookLineItemsResponse> _callBatchReserveAndOverbookLineItems;
 
         private readonly gaxgrpc::ApiCall<BatchReleaseLineItemsRequest, BatchReleaseLineItemsResponse> _callBatchReleaseLineItems;
 
@@ -2811,18 +2477,12 @@ namespace Google.Ads.AdManager.V1
             _callBatchResumeLineItems = clientHelper.BuildApiCall<BatchResumeLineItemsRequest, BatchResumeLineItemsResponse>("BatchResumeLineItems", grpcClient.BatchResumeLineItemsAsync, grpcClient.BatchResumeLineItems, effectiveSettings.BatchResumeLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchResumeLineItems);
             Modify_BatchResumeLineItemsApiCall(ref _callBatchResumeLineItems);
-            _callBatchResumeAndOverbookLineItems = clientHelper.BuildApiCall<BatchResumeAndOverbookLineItemsRequest, BatchResumeAndOverbookLineItemsResponse>("BatchResumeAndOverbookLineItems", grpcClient.BatchResumeAndOverbookLineItemsAsync, grpcClient.BatchResumeAndOverbookLineItems, effectiveSettings.BatchResumeAndOverbookLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchResumeAndOverbookLineItems);
-            Modify_BatchResumeAndOverbookLineItemsApiCall(ref _callBatchResumeAndOverbookLineItems);
             _callBatchDeleteLineItems = clientHelper.BuildApiCall<BatchDeleteLineItemsRequest, wkt::Empty>("BatchDeleteLineItems", grpcClient.BatchDeleteLineItemsAsync, grpcClient.BatchDeleteLineItems, effectiveSettings.BatchDeleteLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchDeleteLineItems);
             Modify_BatchDeleteLineItemsApiCall(ref _callBatchDeleteLineItems);
             _callBatchReserveLineItems = clientHelper.BuildApiCall<BatchReserveLineItemsRequest, BatchReserveLineItemsResponse>("BatchReserveLineItems", grpcClient.BatchReserveLineItemsAsync, grpcClient.BatchReserveLineItems, effectiveSettings.BatchReserveLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchReserveLineItems);
             Modify_BatchReserveLineItemsApiCall(ref _callBatchReserveLineItems);
-            _callBatchReserveAndOverbookLineItems = clientHelper.BuildApiCall<BatchReserveAndOverbookLineItemsRequest, BatchReserveAndOverbookLineItemsResponse>("BatchReserveAndOverbookLineItems", grpcClient.BatchReserveAndOverbookLineItemsAsync, grpcClient.BatchReserveAndOverbookLineItems, effectiveSettings.BatchReserveAndOverbookLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchReserveAndOverbookLineItems);
-            Modify_BatchReserveAndOverbookLineItemsApiCall(ref _callBatchReserveAndOverbookLineItems);
             _callBatchReleaseLineItems = clientHelper.BuildApiCall<BatchReleaseLineItemsRequest, BatchReleaseLineItemsResponse>("BatchReleaseLineItems", grpcClient.BatchReleaseLineItemsAsync, grpcClient.BatchReleaseLineItems, effectiveSettings.BatchReleaseLineItemsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchReleaseLineItems);
             Modify_BatchReleaseLineItemsApiCall(ref _callBatchReleaseLineItems);
@@ -2855,13 +2515,9 @@ namespace Google.Ads.AdManager.V1
 
         partial void Modify_BatchResumeLineItemsApiCall(ref gaxgrpc::ApiCall<BatchResumeLineItemsRequest, BatchResumeLineItemsResponse> call);
 
-        partial void Modify_BatchResumeAndOverbookLineItemsApiCall(ref gaxgrpc::ApiCall<BatchResumeAndOverbookLineItemsRequest, BatchResumeAndOverbookLineItemsResponse> call);
-
         partial void Modify_BatchDeleteLineItemsApiCall(ref gaxgrpc::ApiCall<BatchDeleteLineItemsRequest, wkt::Empty> call);
 
         partial void Modify_BatchReserveLineItemsApiCall(ref gaxgrpc::ApiCall<BatchReserveLineItemsRequest, BatchReserveLineItemsResponse> call);
-
-        partial void Modify_BatchReserveAndOverbookLineItemsApiCall(ref gaxgrpc::ApiCall<BatchReserveAndOverbookLineItemsRequest, BatchReserveAndOverbookLineItemsResponse> call);
 
         partial void Modify_BatchReleaseLineItemsApiCall(ref gaxgrpc::ApiCall<BatchReleaseLineItemsRequest, BatchReleaseLineItemsResponse> call);
 
@@ -2892,13 +2548,9 @@ namespace Google.Ads.AdManager.V1
 
         partial void Modify_BatchResumeLineItemsRequest(ref BatchResumeLineItemsRequest request, ref gaxgrpc::CallSettings settings);
 
-        partial void Modify_BatchResumeAndOverbookLineItemsRequest(ref BatchResumeAndOverbookLineItemsRequest request, ref gaxgrpc::CallSettings settings);
-
         partial void Modify_BatchDeleteLineItemsRequest(ref BatchDeleteLineItemsRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchReserveLineItemsRequest(ref BatchReserveLineItemsRequest request, ref gaxgrpc::CallSettings settings);
-
-        partial void Modify_BatchReserveAndOverbookLineItemsRequest(ref BatchReserveAndOverbookLineItemsRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchReleaseLineItemsRequest(ref BatchReleaseLineItemsRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -3123,30 +2775,6 @@ namespace Google.Ads.AdManager.V1
         }
 
         /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(BatchResumeAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchResumeAndOverbookLineItemsRequest(ref request, ref callSettings);
-            return _callBatchResumeAndOverbookLineItems.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Batch resumes and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(BatchResumeAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchResumeAndOverbookLineItemsRequest(ref request, ref callSettings);
-            return _callBatchResumeAndOverbookLineItems.Async(request, callSettings);
-        }
-
-        /// <summary>
         /// Batch deletes `LineItem` objects.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -3192,30 +2820,6 @@ namespace Google.Ads.AdManager.V1
         {
             Modify_BatchReserveLineItemsRequest(ref request, ref callSettings);
             return _callBatchReserveLineItems.Async(request, callSettings);
-        }
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(BatchReserveAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchReserveAndOverbookLineItemsRequest(ref request, ref callSettings);
-            return _callBatchReserveAndOverbookLineItems.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Batch reserves and overbooks `LineItem` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(BatchReserveAndOverbookLineItemsRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchReserveAndOverbookLineItemsRequest(ref request, ref callSettings);
-            return _callBatchReserveAndOverbookLineItems.Async(request, callSettings);
         }
 
         /// <summary>

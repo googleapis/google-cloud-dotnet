@@ -36,7 +36,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<UserName> names = new UserName[]
+            {
+                UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+            };
             // Make the request
             BatchDeactivateUsersResponse response = userServiceClient.BatchDeactivateUsers(parent, names);
         }

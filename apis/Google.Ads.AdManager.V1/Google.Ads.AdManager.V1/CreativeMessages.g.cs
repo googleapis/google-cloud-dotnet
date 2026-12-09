@@ -136,258 +136,279 @@ namespace Google.Ads.AdManager.V1 {
             "QgoMaW1hZ2VfYXNzZXRzGAQgAygLMiYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
             "djEuQ3JlYXRpdmVBc3NldEIE4kEBAhIyCiR0aGlyZF9wYXJ0eV9pbXByZXNz",
             "aW9uX3RyYWNraW5nX3VybHMYBSADKAlCBOJBAQFCCwoJX2FsdF90ZXh0QhIK",
-            "EF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90eXBlIlIK",
-            "FEF1ZGlvQ3JlYXRpdmVEZXRhaWxzEjoKCXZhc3RfaW5mbxgBIAEoCzIhLmdv",
-            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZhc3RJbmZvQgTiQQEBIloKHEF1ZGlv",
-            "UmVkaXJlY3RDcmVhdGl2ZURldGFpbHMSOgoJdmFzdF9pbmZvGAEgASgLMiEu",
-            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuVmFzdEluZm9CBOJBAQEiXAocQ2xp",
-            "Y2tUcmFja2luZ0NyZWF0aXZlRGV0YWlscxIlChJjbGlja190cmFja2luZ191",
-            "cmwYASABKAlCBOJBAQFIAIgBAUIVChNfY2xpY2tfdHJhY2tpbmdfdXJsIqsG",
-            "ChVDdXN0b21DcmVhdGl2ZURldGFpbHMSHwoMaHRtbF9zbmlwcGV0GAEgASgJ",
-            "QgTiQQECSACIAQESHQoQYW1wX2h0bWxfc25pcHBldBgCIAEoCUgBiAEBEhkK",
-            "DGludGVyc3RpdGlhbBgDIAEoCEgCiAEBEiIKD2Rlc3RpbmF0aW9uX3VybBgM",
-            "IAEoCUIE4kEBAUgDiAEBEnsKFGRlc3RpbmF0aW9uX3VybF90eXBlGA0gASgO",
-            "MlIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVEZXN0aW5hdGlv",
-            "blVybFR5cGVFbnVtLkNyZWF0aXZlRGVzdGluYXRpb25VcmxUeXBlQgTiQQEB",
-            "SASIAQESKAoVc2FmZV9mcmFtZV9jb21wYXRpYmxlGAUgASgIQgTiQQEESAWI",
-            "AQESMgofZWZmZWN0aXZlX3NhZmVfZnJhbWVfY29tcGF0aWJsZRgGIAEoCEIE",
-            "4kEBA0gGiAEBEjIKJHRoaXJkX3BhcnR5X2ltcHJlc3Npb25fdHJhY2tpbmdf",
-            "dXJscxgHIAMoCUIE4kEBARJ3ChJsb2NrZWRfb3JpZW50YXRpb24YCCABKA4y",
-            "UC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVu",
-            "dGF0aW9uRW51bS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uQgTiQQEBSAeI",
-            "AQESUgoWY3VzdG9tX2NyZWF0aXZlX2Fzc2V0cxgOIAMoCzIsLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkN1c3RvbUNyZWF0aXZlQXNzZXRCBOJBAQFCDwoN",
-            "X2h0bWxfc25pcHBldEITChFfYW1wX2h0bWxfc25pcHBldEIPCg1faW50ZXJz",
-            "dGl0aWFsQhIKEF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rlc3RpbmF0aW9uX3Vy",
-            "bF90eXBlQhgKFl9zYWZlX2ZyYW1lX2NvbXBhdGlibGVCIgogX2VmZmVjdGl2",
-            "ZV9zYWZlX2ZyYW1lX2NvbXBhdGlibGVCFQoTX2xvY2tlZF9vcmllbnRhdGlv",
-            "biKABAoUSHRtbDVDcmVhdGl2ZURldGFpbHMSdwoSbG9ja2VkX29yaWVudGF0",
-            "aW9uGAEgASgOMlAuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVM",
-            "b2NrZWRPcmllbnRhdGlvbkVudW0uQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlv",
-            "bkIE4kEBAUgAiAEBEiAKDW92ZXJyaWRlX3NpemUYAiABKAhCBOJBAQFIAYgB",
-            "ARIyCiR0aGlyZF9wYXJ0eV9pbXByZXNzaW9uX3RyYWNraW5nX3VybHMYAyAD",
-            "KAlCBOJBAQESMQoedGhpcmRfcGFydHlfY2xpY2tfdHJhY2tpbmdfdXJsGAQg",
-            "ASgJQgTiQQEBSAKIAQESKAoVc2FmZV9mcmFtZV9jb21wYXRpYmxlGAcgASgI",
-            "QgTiQQEBSAOIAQESRgoLaHRtbDVfYXNzZXQYCCABKAsyJi5nb29nbGUuYWRz",
-            "LmFkbWFuYWdlci52MS5DcmVhdGl2ZUFzc2V0QgTiQQECSASIAQFCFQoTX2xv",
-            "Y2tlZF9vcmllbnRhdGlvbkIQCg5fb3ZlcnJpZGVfc2l6ZUIhCh9fdGhpcmRf",
-            "cGFydHlfY2xpY2tfdHJhY2tpbmdfdXJsQhgKFl9zYWZlX2ZyYW1lX2NvbXBh",
-            "dGlibGVCDgoMX2h0bWw1X2Fzc2V0Is0FChRJbWFnZUNyZWF0aXZlRGV0YWls",
-            "cxIVCghhbHRfdGV4dBgBIAEoCUgAiAEBEiIKD2Rlc3RpbmF0aW9uX3VybBgI",
-            "IAEoCUIE4kEBAUgBiAEBEnsKFGRlc3RpbmF0aW9uX3VybF90eXBlGAkgASgO",
-            "MlIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVEZXN0aW5hdGlv",
-            "blVybFR5cGVFbnVtLkNyZWF0aXZlRGVzdGluYXRpb25VcmxUeXBlQgTiQQEB",
-            "SAKIAQESMgokdGhpcmRfcGFydHlfaW1wcmVzc2lvbl90cmFja2luZ191cmxz",
-            "GAMgAygJQgTiQQEBEiYKE2FtcF9kZXN0aW5hdGlvbl91cmwYBCABKAlCBOJB",
-            "AQFIA4gBARJ3ChJsb2NrZWRfb3JpZW50YXRpb24YBSABKA4yUC5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uRW51",
-            "bS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uQgTiQQEBSASIAQESQwoTcHJp",
-            "bWFyeV9pbWFnZV9hc3NldBgGIAEoCzImLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxLkNyZWF0aXZlQXNzZXQSRgoWc2Vjb25kYXJ5X2ltYWdlX2Fzc2V0cxgH",
-            "IAMoCzImLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlQXNzZXQS",
-            "IAoNb3ZlcnJpZGVfc2l6ZRgKIAEoCEIE4kEBAUgFiAEBQgsKCV9hbHRfdGV4",
-            "dEISChBfZGVzdGluYXRpb25fdXJsQhcKFV9kZXN0aW5hdGlvbl91cmxfdHlw",
-            "ZUIWChRfYW1wX2Rlc3RpbmF0aW9uX3VybEIVChNfbG9ja2VkX29yaWVudGF0",
-            "aW9uQhAKDl9vdmVycmlkZV9zaXplItkJChtJbWFnZU92ZXJsYXlDcmVhdGl2",
-            "ZURldGFpbHMSdwoSbG9ja2VkX29yaWVudGF0aW9uGAEgASgOMlAuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlvbkVu",
-            "dW0uQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlvbkIE4kEBAUgAiAEBEiIKD2Rl",
-            "c3RpbmF0aW9uX3VybBgDIAEoCUIE4kEBAUgBiAEBEnsKFGRlc3RpbmF0aW9u",
-            "X3VybF90eXBlGAQgASgOMlIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3Jl",
-            "YXRpdmVEZXN0aW5hdGlvblVybFR5cGVFbnVtLkNyZWF0aXZlRGVzdGluYXRp",
-            "b25VcmxUeXBlQgTiQQEBSAKIAQESIAoNb3ZlcnJpZGVfc2l6ZRgFIAEoCEIE",
-            "4kEBAUgDiAEBEkkKE3ByaW1hcnlfaW1hZ2VfYXNzZXQYBiABKAsyJi5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUFzc2V0QgTiQQECEiwKGWNy",
-            "ZWF0aXZlX3NldF9kaXNwbGF5X25hbWUYByABKAlCBOJBAQNIBIgBARJICgxj",
-            "cmVhdGl2ZV9zZXQYCCABKAlCLeJBAQP6QSYKJGFkbWFuYWdlci5nb29nbGVh",
-            "cGlzLmNvbS9DcmVhdGl2ZVNldEgFiAEBEkcKE2NvbXBhbmlvbl9jcmVhdGl2",
-            "ZXMYCSADKAlCKuJBAQP6QSMKIWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9D",
-            "cmVhdGl2ZRJGCg10cmFja2luZ191cmxzGAogAygLMikuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuVmlkZW9UcmFja2luZ1VybEIE4kEBARIkChFjdXN0b21f",
-            "cGFyYW1ldGVycxgLIAEoCUIE4kEBAUgGiAEBEjEKCGR1cmF0aW9uGAwgASgL",
-            "MhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBEk8KE2V4cGVjdGVk",
-            "X2NvbXBhbmlvbnMYDSADKAsyLC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5D",
+            "EF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90eXBlIoAB",
+            "ChRBdWRpb0NyZWF0aXZlRGV0YWlscxI6Cgl2YXN0X2luZm8YASABKAsyIS5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5WYXN0SW5mb0IE4kEBARIdCgpzb3Vy",
+            "Y2VfdXJsGAIgASgJQgTiQQEBSACIAQFCDQoLX3NvdXJjZV91cmwiWgocQXVk",
+            "aW9SZWRpcmVjdENyZWF0aXZlRGV0YWlscxI6Cgl2YXN0X2luZm8YASABKAsy",
+            "IS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5WYXN0SW5mb0IE4kEBASJcChxD",
+            "bGlja1RyYWNraW5nQ3JlYXRpdmVEZXRhaWxzEiUKEmNsaWNrX3RyYWNraW5n",
+            "X3VybBgBIAEoCUIE4kEBAUgAiAEBQhUKE19jbGlja190cmFja2luZ191cmwi",
+            "qwYKFUN1c3RvbUNyZWF0aXZlRGV0YWlscxIfCgxodG1sX3NuaXBwZXQYASAB",
+            "KAlCBOJBAQJIAIgBARIdChBhbXBfaHRtbF9zbmlwcGV0GAIgASgJSAGIAQES",
+            "GQoMaW50ZXJzdGl0aWFsGAMgASgISAKIAQESIgoPZGVzdGluYXRpb25fdXJs",
+            "GAwgASgJQgTiQQEBSAOIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYDSAB",
+            "KA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0",
+            "aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJB",
+            "AQFIBIgBARIoChVzYWZlX2ZyYW1lX2NvbXBhdGlibGUYBSABKAhCBOJBAQRI",
+            "BYgBARIyCh9lZmZlY3RpdmVfc2FmZV9mcmFtZV9jb21wYXRpYmxlGAYgASgI",
+            "QgTiQQEDSAaIAQESMgokdGhpcmRfcGFydHlfaW1wcmVzc2lvbl90cmFja2lu",
+            "Z191cmxzGAcgAygJQgTiQQEBEncKEmxvY2tlZF9vcmllbnRhdGlvbhgIIAEo",
+            "DjJQLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlTG9ja2VkT3Jp",
+            "ZW50YXRpb25FbnVtLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRpb25CBOJBAQFI",
+            "B4gBARJSChZjdXN0b21fY3JlYXRpdmVfYXNzZXRzGA4gAygLMiwuZ29vZ2xl",
+            "LmFkcy5hZG1hbmFnZXIudjEuQ3VzdG9tQ3JlYXRpdmVBc3NldEIE4kEBAUIP",
+            "Cg1faHRtbF9zbmlwcGV0QhMKEV9hbXBfaHRtbF9zbmlwcGV0Qg8KDV9pbnRl",
+            "cnN0aXRpYWxCEgoQX2Rlc3RpbmF0aW9uX3VybEIXChVfZGVzdGluYXRpb25f",
+            "dXJsX3R5cGVCGAoWX3NhZmVfZnJhbWVfY29tcGF0aWJsZUIiCiBfZWZmZWN0",
+            "aXZlX3NhZmVfZnJhbWVfY29tcGF0aWJsZUIVChNfbG9ja2VkX29yaWVudGF0",
+            "aW9uIoAEChRIdG1sNUNyZWF0aXZlRGV0YWlscxJ3ChJsb2NrZWRfb3JpZW50",
+            "YXRpb24YASABKA4yUC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2",
+            "ZUxvY2tlZE9yaWVudGF0aW9uRW51bS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0",
+            "aW9uQgTiQQEBSACIAQESIAoNb3ZlcnJpZGVfc2l6ZRgCIAEoCEIE4kEBAUgB",
+            "iAEBEjIKJHRoaXJkX3BhcnR5X2ltcHJlc3Npb25fdHJhY2tpbmdfdXJscxgD",
+            "IAMoCUIE4kEBARIxCh50aGlyZF9wYXJ0eV9jbGlja190cmFja2luZ191cmwY",
+            "BCABKAlCBOJBAQFIAogBARIoChVzYWZlX2ZyYW1lX2NvbXBhdGlibGUYByAB",
+            "KAhCBOJBAQFIA4gBARJGCgtodG1sNV9hc3NldBgIIAEoCzImLmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlQXNzZXRCBOJBAQJIBIgBAUIVChNf",
+            "bG9ja2VkX29yaWVudGF0aW9uQhAKDl9vdmVycmlkZV9zaXplQiEKH190aGly",
+            "ZF9wYXJ0eV9jbGlja190cmFja2luZ191cmxCGAoWX3NhZmVfZnJhbWVfY29t",
+            "cGF0aWJsZUIOCgxfaHRtbDVfYXNzZXQizQUKFEltYWdlQ3JlYXRpdmVEZXRh",
+            "aWxzEhUKCGFsdF90ZXh0GAEgASgJSACIAQESIgoPZGVzdGluYXRpb25fdXJs",
+            "GAggASgJQgTiQQEBSAGIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYCSAB",
+            "KA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0",
+            "aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJB",
+            "AQFIAogBARIyCiR0aGlyZF9wYXJ0eV9pbXByZXNzaW9uX3RyYWNraW5nX3Vy",
+            "bHMYAyADKAlCBOJBAQESJgoTYW1wX2Rlc3RpbmF0aW9uX3VybBgEIAEoCUIE",
+            "4kEBAUgDiAEBEncKEmxvY2tlZF9vcmllbnRhdGlvbhgFIAEoDjJQLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRpb25F",
+            "bnVtLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRpb25CBOJBAQFIBIgBARJDChNw",
+            "cmltYXJ5X2ltYWdlX2Fzc2V0GAYgASgLMiYuZ29vZ2xlLmFkcy5hZG1hbmFn",
+            "ZXIudjEuQ3JlYXRpdmVBc3NldBJGChZzZWNvbmRhcnlfaW1hZ2VfYXNzZXRz",
+            "GAcgAygLMiYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVBc3Nl",
+            "dBIgCg1vdmVycmlkZV9zaXplGAogASgIQgTiQQEBSAWIAQFCCwoJX2FsdF90",
+            "ZXh0QhIKEF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90",
+            "eXBlQhYKFF9hbXBfZGVzdGluYXRpb25fdXJsQhUKE19sb2NrZWRfb3JpZW50",
+            "YXRpb25CEAoOX292ZXJyaWRlX3NpemUi2QkKG0ltYWdlT3ZlcmxheUNyZWF0",
+            "aXZlRGV0YWlscxJ3ChJsb2NrZWRfb3JpZW50YXRpb24YASABKA4yUC5nb29n",
+            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9u",
+            "RW51bS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uQgTiQQEBSACIAQESIgoP",
+            "ZGVzdGluYXRpb25fdXJsGAMgASgJQgTiQQEBSAGIAQESewoUZGVzdGluYXRp",
+            "b25fdXJsX3R5cGUYBCABKA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5D",
+            "cmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5h",
+            "dGlvblVybFR5cGVCBOJBAQFIAogBARIgCg1vdmVycmlkZV9zaXplGAUgASgI",
+            "QgTiQQEBSAOIAQESSQoTcHJpbWFyeV9pbWFnZV9hc3NldBgGIAEoCzImLmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlQXNzZXRCBOJBAQISLAoZ",
+            "Y3JlYXRpdmVfc2V0X2Rpc3BsYXlfbmFtZRgHIAEoCUIE4kEBA0gEiAEBEkgK",
+            "DGNyZWF0aXZlX3NldBgIIAEoCUIt4kEBA/pBJgokYWRtYW5hZ2VyLmdvb2ds",
+            "ZWFwaXMuY29tL0NyZWF0aXZlU2V0SAWIAQESRwoTY29tcGFuaW9uX2NyZWF0",
+            "aXZlcxgJIAMoCUIq4kEBA/pBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
+            "L0NyZWF0aXZlEkYKDXRyYWNraW5nX3VybHMYCiADKAsyKS5nb29nbGUuYWRz",
+            "LmFkbWFuYWdlci52MS5WaWRlb1RyYWNraW5nVXJsQgTiQQEBEiQKEWN1c3Rv",
+            "bV9wYXJhbWV0ZXJzGAsgASgJQgTiQQEBSAaIAQESMQoIZHVyYXRpb24YDCAB",
+            "KAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQESTwoTZXhwZWN0",
+            "ZWRfY29tcGFuaW9ucxgNIAMoCzIsLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
+            "LkNyZWF0aXZlUGxhY2Vob2xkZXJCBOJBAQESgwEKImV4cGVjdGVkX2NvbXBh",
+            "bmlvbl9kZWxpdmVyeV9vcHRpb24YDiABKA4yTC5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5Db21wYW5pb25EZWxpdmVyeU9wdGlvbkVudW0uQ29tcGFuaW9u",
+            "RGVsaXZlcnlPcHRpb25CBOJBAQNIB4gBARIjChB2YXN0X3ByZXZpZXdfdXJs",
+            "GBAgASgJQgTiQQEDSAiIAQFCFQoTX2xvY2tlZF9vcmllbnRhdGlvbkISChBf",
+            "ZGVzdGluYXRpb25fdXJsQhcKFV9kZXN0aW5hdGlvbl91cmxfdHlwZUIQCg5f",
+            "b3ZlcnJpZGVfc2l6ZUIcChpfY3JlYXRpdmVfc2V0X2Rpc3BsYXlfbmFtZUIP",
+            "Cg1fY3JlYXRpdmVfc2V0QhQKEl9jdXN0b21fcGFyYW1ldGVyc0IlCiNfZXhw",
+            "ZWN0ZWRfY29tcGFuaW9uX2RlbGl2ZXJ5X29wdGlvbkITChFfdmFzdF9wcmV2",
+            "aWV3X3VybCL2AgocSW1hZ2VSZWRpcmVjdENyZWF0aXZlRGV0YWlscxIiCg9k",
+            "ZXN0aW5hdGlvbl91cmwYBSABKAlCBOJBAQFIAIgBARJ7ChRkZXN0aW5hdGlv",
+            "bl91cmxfdHlwZRgGIAEoDjJSLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNy",
+            "ZWF0aXZlRGVzdGluYXRpb25VcmxUeXBlRW51bS5DcmVhdGl2ZURlc3RpbmF0",
+            "aW9uVXJsVHlwZUIE4kEBAUgBiAEBEhsKCGFsdF90ZXh0GAIgASgJQgTiQQEB",
+            "SAKIAQESHAoJaW1hZ2VfdXJsGAMgASgJQgTiQQECSAOIAQESMgokdGhpcmRf",
+            "cGFydHlfaW1wcmVzc2lvbl90cmFja2luZ191cmxzGAQgAygJQgTiQQEBQhIK",
+            "EF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90eXBlQgsK",
+            "CV9hbHRfdGV4dEIMCgpfaW1hZ2VfdXJsIt0ICiNJbWFnZVJlZGlyZWN0T3Zl",
+            "cmxheUNyZWF0aXZlRGV0YWlscxIiCg9kZXN0aW5hdGlvbl91cmwYAiABKAlC",
+            "BOJBAQFIAIgBARJ7ChRkZXN0aW5hdGlvbl91cmxfdHlwZRgDIAEoDjJSLmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlRGVzdGluYXRpb25VcmxU",
+            "eXBlRW51bS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlwZUIE4kEBAUgBiAEB",
+            "EhwKCWltYWdlX3VybBgBIAEoCUIE4kEBAkgCiAEBEjwKCmFzc2V0X3NpemUY",
+            "ByABKAsyHS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5TaXplQgTiQQEBSAOI",
+            "AQESNgoIZHVyYXRpb24YCCABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRp",
+            "b25CBOJBAQFIBIgBARJGCg10cmFja2luZ191cmxzGAkgAygLMikuZ29vZ2xl",
+            "LmFkcy5hZG1hbmFnZXIudjEuVmlkZW9UcmFja2luZ1VybEIE4kEBARIkChFj",
+            "dXN0b21fcGFyYW1ldGVycxgKIAEoCUIE4kEBAUgFiAEBEk8KE2V4cGVjdGVk",
+            "X2NvbXBhbmlvbnMYCyADKAsyLC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5D",
             "cmVhdGl2ZVBsYWNlaG9sZGVyQgTiQQEBEoMBCiJleHBlY3RlZF9jb21wYW5p",
-            "b25fZGVsaXZlcnlfb3B0aW9uGA4gASgOMkwuZ29vZ2xlLmFkcy5hZG1hbmFn",
+            "b25fZGVsaXZlcnlfb3B0aW9uGAwgASgOMkwuZ29vZ2xlLmFkcy5hZG1hbmFn",
             "ZXIudjEuQ29tcGFuaW9uRGVsaXZlcnlPcHRpb25FbnVtLkNvbXBhbmlvbkRl",
-            "bGl2ZXJ5T3B0aW9uQgTiQQEDSAeIAQESIwoQdmFzdF9wcmV2aWV3X3VybBgQ",
-            "IAEoCUIE4kEBA0gIiAEBQhUKE19sb2NrZWRfb3JpZW50YXRpb25CEgoQX2Rl",
-            "c3RpbmF0aW9uX3VybEIXChVfZGVzdGluYXRpb25fdXJsX3R5cGVCEAoOX292",
-            "ZXJyaWRlX3NpemVCHAoaX2NyZWF0aXZlX3NldF9kaXNwbGF5X25hbWVCDwoN",
-            "X2NyZWF0aXZlX3NldEIUChJfY3VzdG9tX3BhcmFtZXRlcnNCJQojX2V4cGVj",
-            "dGVkX2NvbXBhbmlvbl9kZWxpdmVyeV9vcHRpb25CEwoRX3Zhc3RfcHJldmll",
-            "d191cmwi9gIKHEltYWdlUmVkaXJlY3RDcmVhdGl2ZURldGFpbHMSIgoPZGVz",
-            "dGluYXRpb25fdXJsGAUgASgJQgTiQQEBSACIAQESewoUZGVzdGluYXRpb25f",
-            "dXJsX3R5cGUYBiABKA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVh",
-            "dGl2ZURlc3RpbmF0aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlv",
-            "blVybFR5cGVCBOJBAQFIAYgBARIbCghhbHRfdGV4dBgCIAEoCUIE4kEBAUgC",
-            "iAEBEhwKCWltYWdlX3VybBgDIAEoCUIE4kEBAkgDiAEBEjIKJHRoaXJkX3Bh",
-            "cnR5X2ltcHJlc3Npb25fdHJhY2tpbmdfdXJscxgEIAMoCUIE4kEBAUISChBf",
-            "ZGVzdGluYXRpb25fdXJsQhcKFV9kZXN0aW5hdGlvbl91cmxfdHlwZUILCglf",
-            "YWx0X3RleHRCDAoKX2ltYWdlX3VybCLdCAojSW1hZ2VSZWRpcmVjdE92ZXJs",
-            "YXlDcmVhdGl2ZURldGFpbHMSIgoPZGVzdGluYXRpb25fdXJsGAIgASgJQgTi",
-            "QQEBSACIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYAyABKA4yUi5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlw",
-            "ZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJBAQFIAYgBARIc",
-            "CglpbWFnZV91cmwYASABKAlCBOJBAQJIAogBARI8Cgphc3NldF9zaXplGAcg",
-            "ASgLMh0uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU2l6ZUIE4kEBAUgDiAEB",
-            "EjYKCGR1cmF0aW9uGAggASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9u",
-            "QgTiQQEBSASIAQESRgoNdHJhY2tpbmdfdXJscxgJIAMoCzIpLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLlZpZGVvVHJhY2tpbmdVcmxCBOJBAQESJAoRY3Vz",
-            "dG9tX3BhcmFtZXRlcnMYCiABKAlCBOJBAQFIBYgBARJPChNleHBlY3RlZF9j",
-            "b21wYW5pb25zGAsgAygLMiwuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3Jl",
-            "YXRpdmVQbGFjZWhvbGRlckIE4kEBARKDAQoiZXhwZWN0ZWRfY29tcGFuaW9u",
-            "X2RlbGl2ZXJ5X29wdGlvbhgMIAEoDjJMLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxLkNvbXBhbmlvbkRlbGl2ZXJ5T3B0aW9uRW51bS5Db21wYW5pb25EZWxp",
-            "dmVyeU9wdGlvbkIE4kEBA0gGiAEBEiMKEHZhc3RfcHJldmlld191cmwYDiAB",
-            "KAlCBOJBAQNIB4gBARIsChljcmVhdGl2ZV9zZXRfZGlzcGxheV9uYW1lGAQg",
-            "ASgJQgTiQQEDSAiIAQESSAoMY3JlYXRpdmVfc2V0GAUgASgJQi3iQQED+kEm",
-            "CiRhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQ3JlYXRpdmVTZXRICYgBARJH",
-            "ChNjb21wYW5pb25fY3JlYXRpdmVzGAYgAygJQiriQQEB+kEjCiFhZG1hbmFn",
-            "ZXIuZ29vZ2xlYXBpcy5jb20vQ3JlYXRpdmVCEgoQX2Rlc3RpbmF0aW9uX3Vy",
-            "bEIXChVfZGVzdGluYXRpb25fdXJsX3R5cGVCDAoKX2ltYWdlX3VybEINCgtf",
-            "YXNzZXRfc2l6ZUILCglfZHVyYXRpb25CFAoSX2N1c3RvbV9wYXJhbWV0ZXJz",
-            "QiUKI19leHBlY3RlZF9jb21wYW5pb25fZGVsaXZlcnlfb3B0aW9uQhMKEV92",
-            "YXN0X3ByZXZpZXdfdXJsQhwKGl9jcmVhdGl2ZV9zZXRfZGlzcGxheV9uYW1l",
-            "Qg8KDV9jcmVhdGl2ZV9zZXQi5AUKH0ludGVybmFsUmVkaXJlY3RDcmVhdGl2",
-            "ZURldGFpbHMSdwoSbG9ja2VkX29yaWVudGF0aW9uGAEgASgOMlAuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlvbkVu",
-            "dW0uQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlvbkIE4kEBAUgAiAEBEjwKCmFz",
-            "c2V0X3NpemUYBSABKAsyHS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5TaXpl",
-            "QgTiQQEDSAGIAQESKAoVaW50ZXJuYWxfcmVkaXJlY3RfdXJsGAYgASgJQgTi",
-            "QQECSAKIAQESIAoNb3ZlcnJpZGVfc2l6ZRgHIAEoCEIE4kEBAUgDiAEBEh8K",
-            "DGludGVyc3RpdGlhbBgCIAEoCEIE4kEBAUgEiAEBEmwKD3NzbF9zY2FuX3Jl",
-            "c3VsdBgDIAEoDjJILmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZl",
-            "U3NsU2NhblJlc3VsdEVudW0uQ3JlYXRpdmVTc2xTY2FuUmVzdWx0QgTiQQED",
-            "SAWIAQESbAoTc3NsX21hbnVhbF9vdmVycmlkZRgEIAEoDjJELmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlU3NsT3ZlcnJpZGVFbnVtLkNyZWF0",
-            "aXZlU3NsT3ZlcnJpZGVCBOJBAQFIBogBARIyCiR0aGlyZF9wYXJ0eV9pbXBy",
-            "ZXNzaW9uX3RyYWNraW5nX3VybHMYCCADKAlCBOJBAQFCFQoTX2xvY2tlZF9v",
-            "cmllbnRhdGlvbkINCgtfYXNzZXRfc2l6ZUIYChZfaW50ZXJuYWxfcmVkaXJl",
-            "Y3RfdXJsQhAKDl9vdmVycmlkZV9zaXplQg8KDV9pbnRlcnN0aXRpYWxCEgoQ",
-            "X3NzbF9zY2FuX3Jlc3VsdEIWChRfc3NsX21hbnVhbF9vdmVycmlkZSIaChhM",
-            "ZWdhY3lEZnBDcmVhdGl2ZURldGFpbHMiHQobUHJvZ3JhbW1hdGljQ3JlYXRp",
-            "dmVEZXRhaWxzIvQLCh5SaWNoTWVkaWFTdHVkaW9DcmVhdGl2ZURldGFpbHMS",
-            "dwoSbG9ja2VkX29yaWVudGF0aW9uGAEgASgOMlAuZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjEuQ3JlYXRpdmVMb2NrZWRPcmllbnRhdGlvbkVudW0uQ3JlYXRp",
-            "dmVMb2NrZWRPcmllbnRhdGlvbkIE4kEBAUgAiAEBEiUKEnN0dWRpb19jcmVh",
-            "dGl2ZV9pZBgDIAEoA0IE4kEBA0gBiAEBEnwKD2NyZWF0aXZlX2Zvcm1hdBgE",
-            "IAEoDjJYLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlJpY2hNZWRpYVN0dWRp",
-            "b0NyZWF0aXZlRm9ybWF0RW51bS5SaWNoTWVkaWFTdHVkaW9DcmVhdGl2ZUZv",
-            "cm1hdEIE4kEBAUgCiAEBEiIKD3RvdGFsX2ZpbGVfc2l6ZRgGIAEoA0IE4kEB",
-            "A0gDiAEBEhkKC2FkX3RhZ19rZXlzGAcgAygJQgTiQQEBEh8KEWN1c3RvbV9r",
-            "ZXlfdmFsdWVzGAggAygJQgTiQQEBEh0KCnN1cnZleV91cmwYCSABKAlCBOJB",
-            "AQFIBIgBARImChNhbGxfaW1wcmVzc2lvbnNfdXJsGAogASgJQgTiQQEBSAWI",
-            "AQESLQoacmljaF9tZWRpYV9pbXByZXNzaW9uc191cmwYCyABKAlCBOJBAQFI",
-            "BogBARIvChxiYWNrdXBfaW1hZ2VfaW1wcmVzc2lvbnNfdXJsGAwgASgJQgTi",
-            "QQEBSAeIAQESHwoMb3ZlcnJpZGVfY3NzGA0gASgJQgTiQQEBSAiIAQESMAod",
-            "cmVxdWlyZWRfZmxhc2hfcGx1Z2luX3ZlcnNpb24YDiABKAlCBOJBAQNICYgB",
-            "ARI2CghkdXJhdGlvbhgPIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlv",
-            "bkIE4kEBAUgKiAEBEpIBChFiaWxsaW5nX2F0dHJpYnV0ZRgQIAEoDjJsLmdv",
-            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlJpY2hNZWRpYVN0dWRpb0NyZWF0aXZl",
-            "QmlsbGluZ0F0dHJpYnV0ZUVudW0uUmljaE1lZGlhU3R1ZGlvQ3JlYXRpdmVC",
-            "aWxsaW5nQXR0cmlidXRlQgTiQQEBSAuIAQEScgoocmljaF9tZWRpYV9zdHVk",
-            "aW9fY2hpbGRfYXNzZXRfcHJvcGVydGllcxgRIAMoCzI6Lmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLlJpY2hNZWRpYVN0dWRpb0NoaWxkQXNzZXRQcm9wZXJ0",
-            "eUIE4kEBAxJsCg9zc2xfc2Nhbl9yZXN1bHQYEiABKA4ySC5nb29nbGUuYWRz",
-            "LmFkbWFuYWdlci52MS5DcmVhdGl2ZVNzbFNjYW5SZXN1bHRFbnVtLkNyZWF0",
-            "aXZlU3NsU2NhblJlc3VsdEIE4kEBA0gMiAEBEmwKE3NzbF9tYW51YWxfb3Zl",
-            "cnJpZGUYEyABKA4yRC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2",
-            "ZVNzbE92ZXJyaWRlRW51bS5DcmVhdGl2ZVNzbE92ZXJyaWRlQgTiQQEBSA2I",
-            "AQFCFQoTX2xvY2tlZF9vcmllbnRhdGlvbkIVChNfc3R1ZGlvX2NyZWF0aXZl",
-            "X2lkQhIKEF9jcmVhdGl2ZV9mb3JtYXRCEgoQX3RvdGFsX2ZpbGVfc2l6ZUIN",
-            "Cgtfc3VydmV5X3VybEIWChRfYWxsX2ltcHJlc3Npb25zX3VybEIdChtfcmlj",
-            "aF9tZWRpYV9pbXByZXNzaW9uc191cmxCHwodX2JhY2t1cF9pbWFnZV9pbXBy",
-            "ZXNzaW9uc191cmxCDwoNX292ZXJyaWRlX2Nzc0IgCh5fcmVxdWlyZWRfZmxh",
-            "c2hfcGx1Z2luX3ZlcnNpb25CCwoJX2R1cmF0aW9uQhQKEl9iaWxsaW5nX2F0",
-            "dHJpYnV0ZUISChBfc3NsX3NjYW5fcmVzdWx0QhYKFF9zc2xfbWFudWFsX292",
-            "ZXJyaWRlIlYKGFNldFRvcEJveENyZWF0aXZlRGV0YWlscxI6Cgl2YXN0X2lu",
-            "Zm8YASABKAsyIS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5WYXN0SW5mb0IE",
-            "4kEBASK3AwoXVGVtcGxhdGVDcmVhdGl2ZURldGFpbHMSJgoTYW1wX2Rlc3Rp",
-            "bmF0aW9uX3VybBgBIAEoCUIE4kEBAUgAiAEBEncKEmxvY2tlZF9vcmllbnRh",
-            "dGlvbhgCIAEoDjJQLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZl",
-            "TG9ja2VkT3JpZW50YXRpb25FbnVtLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRp",
-            "b25CBOJBAQFIAYgBARIiCg9kZXN0aW5hdGlvbl91cmwYEiABKAlCBOJBAQFI",
-            "AogBARJ7ChRkZXN0aW5hdGlvbl91cmxfdHlwZRgTIAEoDjJSLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlRGVzdGluYXRpb25VcmxUeXBlRW51",
-            "bS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlwZUIE4kEBAUgDiAEBQhYKFF9h",
-            "bXBfZGVzdGluYXRpb25fdXJsQhUKE19sb2NrZWRfb3JpZW50YXRpb25CEgoQ",
-            "X2Rlc3RpbmF0aW9uX3VybEIXChVfZGVzdGluYXRpb25fdXJsX3R5cGUijwcK",
-            "GVRoaXJkUGFydHlDcmVhdGl2ZURldGFpbHMSFAoHc25pcHBldBgEIAEoCUgA",
-            "iAEBEiMKEGV4cGFuZGVkX3NuaXBwZXQYBSABKAlCBOJBAQNIAYgBARJ3ChJs",
-            "b2NrZWRfb3JpZW50YXRpb24YASABKA4yUC5nb29nbGUuYWRzLmFkbWFuYWdl",
-            "ci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uRW51bS5DcmVhdGl2ZUxv",
-            "Y2tlZE9yaWVudGF0aW9uQgTiQQEBSAKIAQESbAoPc3NsX3NjYW5fcmVzdWx0",
-            "GAIgASgOMkguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVTc2xT",
-            "Y2FuUmVzdWx0RW51bS5DcmVhdGl2ZVNzbFNjYW5SZXN1bHRCBOJBAQNIA4gB",
-            "ARJsChNzc2xfbWFudWFsX292ZXJyaWRlGAMgASgOMkQuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQ3JlYXRpdmVTc2xPdmVycmlkZUVudW0uQ3JlYXRpdmVT",
-            "c2xPdmVycmlkZUIE4kEBAUgEiAEBEigKFXNhZmVfZnJhbWVfY29tcGF0aWJs",
-            "ZRgGIAEoCEIE4kEBAUgFiAEBEjIKJHRoaXJkX3BhcnR5X2ltcHJlc3Npb25f",
-            "dHJhY2tpbmdfdXJscxgHIAMoCUIE4kEBARIjChBhbXBfcmVkaXJlY3RfdXJs",
-            "GAggASgJQgTiQQEBSAaIAQESIgoPZGVzdGluYXRpb25fdXJsGAogASgJQgTi",
-            "QQEBSAeIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYCyABKA4yUi5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlw",
-            "ZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJBAQFICIgBAUIK",
-            "Cghfc25pcHBldEITChFfZXhwYW5kZWRfc25pcHBldEIVChNfbG9ja2VkX29y",
-            "aWVudGF0aW9uQhIKEF9zc2xfc2Nhbl9yZXN1bHRCFgoUX3NzbF9tYW51YWxf",
-            "b3ZlcnJpZGVCGAoWX3NhZmVfZnJhbWVfY29tcGF0aWJsZUITChFfYW1wX3Jl",
-            "ZGlyZWN0X3VybEISChBfZGVzdGluYXRpb25fdXJsQhcKFV9kZXN0aW5hdGlv",
-            "bl91cmxfdHlwZSLcBgobVmFzdFJlZGlyZWN0Q3JlYXRpdmVEZXRhaWxzEh8K",
-            "DHZhc3RfeG1sX3VybBgWIAEoCUIE4kEBAkgAiAEBEmUKEnZhc3RfcmVkaXJl",
-            "Y3RfdHlwZRgEIAEoDjI+Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZhc3RS",
-            "ZWRpcmVjdFR5cGVFbnVtLlZhc3RSZWRpcmVjdFR5cGVCBOJBAQJIAYgBARIx",
-            "CghkdXJhdGlvbhgFIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE",
-            "4kEBAhInChR2YXN0X3ByaWNpbmdfZW5hYmxlZBgIIAEoCEIE4kEBAUgCiAEB",
-            "Ei0KGnByb2dyYW1tYXRpY19kZW1hbmRfc291cmNlGAkgASgIQgTiQQEBSAOI",
-            "AQESMgofc2VydmVyX3NpZGVfdW53cmFwcGluZ19kaXNhYmxlZBgKIAEoCEIE",
-            "4kEBAUgEiAEBEkYKDXRyYWNraW5nX3VybHMYDCADKAsyKS5nb29nbGUuYWRz",
-            "LmFkbWFuYWdlci52MS5WaWRlb1RyYWNraW5nVXJsQgTiQQEBEiMKEHZhc3Rf",
-            "cHJldmlld191cmwYECABKAlCBOJBAQNIBYgBARIYCgVhdWRpbxgVIAEoCEIE",
-            "4kEBAUgGiAEBEiIKD2Rlc3RpbmF0aW9uX3VybBgCIAEoCUIE4kEBAUgHiAEB",
-            "EnsKFGRlc3RpbmF0aW9uX3VybF90eXBlGAMgASgOMlIuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVFbnVtLkNy",
-            "ZWF0aXZlRGVzdGluYXRpb25VcmxUeXBlQgTiQQEBSAiIAQFCDwoNX3Zhc3Rf",
-            "eG1sX3VybEIVChNfdmFzdF9yZWRpcmVjdF90eXBlQhcKFV92YXN0X3ByaWNp",
-            "bmdfZW5hYmxlZEIdChtfcHJvZ3JhbW1hdGljX2RlbWFuZF9zb3VyY2VCIgog",
-            "X3NlcnZlcl9zaWRlX3Vud3JhcHBpbmdfZGlzYWJsZWRCEwoRX3Zhc3RfcHJl",
-            "dmlld191cmxCCAoGX2F1ZGlvQhIKEF9kZXN0aW5hdGlvbl91cmxCFwoVX2Rl",
-            "c3RpbmF0aW9uX3VybF90eXBlIlIKFFZpZGVvQ3JlYXRpdmVEZXRhaWxzEjoK",
-            "CXZhc3RfaW5mbxgBIAEoCzIhLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZh",
-            "c3RJbmZvQgTiQQEBIloKHFZpZGVvUmVkaXJlY3RDcmVhdGl2ZURldGFpbHMS",
-            "OgoJdmFzdF9pbmZvGAEgASgLMiEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEu",
-            "VmFzdEluZm9CBOJBAQEihQgKCFZhc3RJbmZvEjEKCGR1cmF0aW9uGAEgASgL",
-            "MhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBEioKF2FsbG93X2R1",
-            "cmF0aW9uX292ZXJyaWRlGAIgASgIQgTiQQEBSACIAQESRgoNdHJhY2tpbmdf",
-            "dXJscxgDIAMoCzIpLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZpZGVvVHJh",
-            "Y2tpbmdVcmxCBOJBAQESJAoRY3VzdG9tX3BhcmFtZXRlcnMYBCABKAlCBOJB",
-            "AQFIAYgBARIYCgVhZF9pZBgFIAEoCUIE4kEBAUgCiAEBElUKCmFkX2lkX3R5",
-            "cGUYBiABKA4yNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5WYXN0QWRJZFR5",
-            "cGVFbnVtLlZhc3RBZElkVHlwZUIE4kEBAUgDiAEBEmIKEXNraXBwYWJsZV9h",
-            "ZF90eXBlGAcgASgOMjwuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU2tpcHBh",
-            "YmxlQWRUeXBlRW51bS5Ta2lwcGFibGVBZFR5cGVCBOJBAQFIBIgBARIjChB2",
-            "YXN0X3ByZXZpZXdfdXJsGAggASgJQgTiQQEDSAWIAQESLAoZY3JlYXRpdmVf",
-            "c2V0X2Rpc3BsYXlfbmFtZRgOIAEoCUIE4kEBA0gGiAEBEkgKDGNyZWF0aXZl",
-            "X3NldBgPIAEoCUIt4kEBA/pBJgokYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
-            "L0NyZWF0aXZlU2V0SAeIAQESIgoPZGVzdGluYXRpb25fdXJsGBAgASgJQgTi",
-            "QQEBSAiIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYESABKA4yUi5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlw",
-            "ZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJBAQFICYgBARJH",
-            "ChNjb21wYW5pb25fY3JlYXRpdmVzGBIgAygJQiriQQEB+kEjCiFhZG1hbmFn",
-            "ZXIuZ29vZ2xlYXBpcy5jb20vQ3JlYXRpdmVCGgoYX2FsbG93X2R1cmF0aW9u",
-            "X292ZXJyaWRlQhQKEl9jdXN0b21fcGFyYW1ldGVyc0IICgZfYWRfaWRCDQoL",
-            "X2FkX2lkX3R5cGVCFAoSX3NraXBwYWJsZV9hZF90eXBlQhMKEV92YXN0X3By",
-            "ZXZpZXdfdXJsQhwKGl9jcmVhdGl2ZV9zZXRfZGlzcGxheV9uYW1lQg8KDV9j",
-            "cmVhdGl2ZV9zZXRCEgoQX2Rlc3RpbmF0aW9uX3VybEIXChVfZGVzdGluYXRp",
-            "b25fdXJsX3R5cGUijgEKFEJ1eWVyUGxhY2VtZW50Q29uZmlnEh8KDHBsYWNl",
-            "bWVudF9pZBgBIAEoCUIE4kEBAUgAiAEBEikKFnBsYWNlbWVudF9kaXNwbGF5",
-            "X25hbWUYAiABKAlCBOJBAQFIAYgBAUIPCg1fcGxhY2VtZW50X2lkQhkKF19w",
-            "bGFjZW1lbnRfZGlzcGxheV9uYW1lQskBChtjb20uZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjFCFUNyZWF0aXZlTWVzc2FnZXNQcm90b1ABWkBnb29nbGUuZ29s",
-            "YW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7",
-            "YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVc",
-            "QWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYx",
-            "YgZwcm90bzM="));
+            "bGl2ZXJ5T3B0aW9uQgTiQQEDSAaIAQESIwoQdmFzdF9wcmV2aWV3X3VybBgO",
+            "IAEoCUIE4kEBA0gHiAEBEiwKGWNyZWF0aXZlX3NldF9kaXNwbGF5X25hbWUY",
+            "BCABKAlCBOJBAQNICIgBARJICgxjcmVhdGl2ZV9zZXQYBSABKAlCLeJBAQP6",
+            "QSYKJGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9DcmVhdGl2ZVNldEgJiAEB",
+            "EkcKE2NvbXBhbmlvbl9jcmVhdGl2ZXMYBiADKAlCKuJBAQH6QSMKIWFkbWFu",
+            "YWdlci5nb29nbGVhcGlzLmNvbS9DcmVhdGl2ZUISChBfZGVzdGluYXRpb25f",
+            "dXJsQhcKFV9kZXN0aW5hdGlvbl91cmxfdHlwZUIMCgpfaW1hZ2VfdXJsQg0K",
+            "C19hc3NldF9zaXplQgsKCV9kdXJhdGlvbkIUChJfY3VzdG9tX3BhcmFtZXRl",
+            "cnNCJQojX2V4cGVjdGVkX2NvbXBhbmlvbl9kZWxpdmVyeV9vcHRpb25CEwoR",
+            "X3Zhc3RfcHJldmlld191cmxCHAoaX2NyZWF0aXZlX3NldF9kaXNwbGF5X25h",
+            "bWVCDwoNX2NyZWF0aXZlX3NldCLkBQofSW50ZXJuYWxSZWRpcmVjdENyZWF0",
+            "aXZlRGV0YWlscxJ3ChJsb2NrZWRfb3JpZW50YXRpb24YASABKA4yUC5nb29n",
+            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9u",
+            "RW51bS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uQgTiQQEBSACIAQESPAoK",
+            "YXNzZXRfc2l6ZRgFIAEoCzIdLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNp",
+            "emVCBOJBAQNIAYgBARIoChVpbnRlcm5hbF9yZWRpcmVjdF91cmwYBiABKAlC",
+            "BOJBAQJIAogBARIgCg1vdmVycmlkZV9zaXplGAcgASgIQgTiQQEBSAOIAQES",
+            "HwoMaW50ZXJzdGl0aWFsGAIgASgIQgTiQQEBSASIAQESbAoPc3NsX3NjYW5f",
+            "cmVzdWx0GAMgASgOMkguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRp",
+            "dmVTc2xTY2FuUmVzdWx0RW51bS5DcmVhdGl2ZVNzbFNjYW5SZXN1bHRCBOJB",
+            "AQNIBYgBARJsChNzc2xfbWFudWFsX292ZXJyaWRlGAQgASgOMkQuZ29vZ2xl",
+            "LmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRpdmVTc2xPdmVycmlkZUVudW0uQ3Jl",
+            "YXRpdmVTc2xPdmVycmlkZUIE4kEBAUgGiAEBEjIKJHRoaXJkX3BhcnR5X2lt",
+            "cHJlc3Npb25fdHJhY2tpbmdfdXJscxgIIAMoCUIE4kEBAUIVChNfbG9ja2Vk",
+            "X29yaWVudGF0aW9uQg0KC19hc3NldF9zaXplQhgKFl9pbnRlcm5hbF9yZWRp",
+            "cmVjdF91cmxCEAoOX292ZXJyaWRlX3NpemVCDwoNX2ludGVyc3RpdGlhbEIS",
+            "ChBfc3NsX3NjYW5fcmVzdWx0QhYKFF9zc2xfbWFudWFsX292ZXJyaWRlIhoK",
+            "GExlZ2FjeURmcENyZWF0aXZlRGV0YWlscyIdChtQcm9ncmFtbWF0aWNDcmVh",
+            "dGl2ZURldGFpbHMi9AsKHlJpY2hNZWRpYVN0dWRpb0NyZWF0aXZlRGV0YWls",
+            "cxJ3ChJsb2NrZWRfb3JpZW50YXRpb24YASABKA4yUC5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MS5DcmVhdGl2ZUxvY2tlZE9yaWVudGF0aW9uRW51bS5DcmVh",
+            "dGl2ZUxvY2tlZE9yaWVudGF0aW9uQgTiQQEBSACIAQESJQoSc3R1ZGlvX2Ny",
+            "ZWF0aXZlX2lkGAMgASgDQgTiQQEDSAGIAQESfAoPY3JlYXRpdmVfZm9ybWF0",
+            "GAQgASgOMlguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuUmljaE1lZGlhU3R1",
+            "ZGlvQ3JlYXRpdmVGb3JtYXRFbnVtLlJpY2hNZWRpYVN0dWRpb0NyZWF0aXZl",
+            "Rm9ybWF0QgTiQQEBSAKIAQESIgoPdG90YWxfZmlsZV9zaXplGAYgASgDQgTi",
+            "QQEDSAOIAQESGQoLYWRfdGFnX2tleXMYByADKAlCBOJBAQESHwoRY3VzdG9t",
+            "X2tleV92YWx1ZXMYCCADKAlCBOJBAQESHQoKc3VydmV5X3VybBgJIAEoCUIE",
+            "4kEBAUgEiAEBEiYKE2FsbF9pbXByZXNzaW9uc191cmwYCiABKAlCBOJBAQFI",
+            "BYgBARItChpyaWNoX21lZGlhX2ltcHJlc3Npb25zX3VybBgLIAEoCUIE4kEB",
+            "AUgGiAEBEi8KHGJhY2t1cF9pbWFnZV9pbXByZXNzaW9uc191cmwYDCABKAlC",
+            "BOJBAQFIB4gBARIfCgxvdmVycmlkZV9jc3MYDSABKAlCBOJBAQFICIgBARIw",
+            "Ch1yZXF1aXJlZF9mbGFzaF9wbHVnaW5fdmVyc2lvbhgOIAEoCUIE4kEBA0gJ",
+            "iAEBEjYKCGR1cmF0aW9uGA8gASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0",
+            "aW9uQgTiQQEBSAqIAQESkgEKEWJpbGxpbmdfYXR0cmlidXRlGBAgASgOMmwu",
+            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuUmljaE1lZGlhU3R1ZGlvQ3JlYXRp",
+            "dmVCaWxsaW5nQXR0cmlidXRlRW51bS5SaWNoTWVkaWFTdHVkaW9DcmVhdGl2",
+            "ZUJpbGxpbmdBdHRyaWJ1dGVCBOJBAQFIC4gBARJyCihyaWNoX21lZGlhX3N0",
+            "dWRpb19jaGlsZF9hc3NldF9wcm9wZXJ0aWVzGBEgAygLMjouZ29vZ2xlLmFk",
+            "cy5hZG1hbmFnZXIudjEuUmljaE1lZGlhU3R1ZGlvQ2hpbGRBc3NldFByb3Bl",
+            "cnR5QgTiQQEDEmwKD3NzbF9zY2FuX3Jlc3VsdBgSIAEoDjJILmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlU3NsU2NhblJlc3VsdEVudW0uQ3Jl",
+            "YXRpdmVTc2xTY2FuUmVzdWx0QgTiQQEDSAyIAQESbAoTc3NsX21hbnVhbF9v",
+            "dmVycmlkZRgTIAEoDjJELmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0",
+            "aXZlU3NsT3ZlcnJpZGVFbnVtLkNyZWF0aXZlU3NsT3ZlcnJpZGVCBOJBAQFI",
+            "DYgBAUIVChNfbG9ja2VkX29yaWVudGF0aW9uQhUKE19zdHVkaW9fY3JlYXRp",
+            "dmVfaWRCEgoQX2NyZWF0aXZlX2Zvcm1hdEISChBfdG90YWxfZmlsZV9zaXpl",
+            "Qg0KC19zdXJ2ZXlfdXJsQhYKFF9hbGxfaW1wcmVzc2lvbnNfdXJsQh0KG19y",
+            "aWNoX21lZGlhX2ltcHJlc3Npb25zX3VybEIfCh1fYmFja3VwX2ltYWdlX2lt",
+            "cHJlc3Npb25zX3VybEIPCg1fb3ZlcnJpZGVfY3NzQiAKHl9yZXF1aXJlZF9m",
+            "bGFzaF9wbHVnaW5fdmVyc2lvbkILCglfZHVyYXRpb25CFAoSX2JpbGxpbmdf",
+            "YXR0cmlidXRlQhIKEF9zc2xfc2Nhbl9yZXN1bHRCFgoUX3NzbF9tYW51YWxf",
+            "b3ZlcnJpZGUiVgoYU2V0VG9wQm94Q3JlYXRpdmVEZXRhaWxzEjoKCXZhc3Rf",
+            "aW5mbxgBIAEoCzIhLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZhc3RJbmZv",
+            "QgTiQQEBIo8IChdUZW1wbGF0ZUNyZWF0aXZlRGV0YWlscxImChNhbXBfZGVz",
+            "dGluYXRpb25fdXJsGAEgASgJQgTiQQEBSACIAQESdwoSbG9ja2VkX29yaWVu",
+            "dGF0aW9uGAIgASgOMlAuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRp",
+            "dmVMb2NrZWRPcmllbnRhdGlvbkVudW0uQ3JlYXRpdmVMb2NrZWRPcmllbnRh",
+            "dGlvbkIE4kEBAUgBiAEBEmwKD3NzbF9zY2FuX3Jlc3VsdBgEIAEoDjJILmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlU3NsU2NhblJlc3VsdEVu",
+            "dW0uQ3JlYXRpdmVTc2xTY2FuUmVzdWx0QgTiQQEDSAKIAQESbAoTc3NsX21h",
+            "bnVhbF9vdmVycmlkZRgFIAEoDjJELmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
+            "LkNyZWF0aXZlU3NsT3ZlcnJpZGVFbnVtLkNyZWF0aXZlU3NsT3ZlcnJpZGVC",
+            "BOJBAQFIA4gBARJTChFjcmVhdGl2ZV90ZW1wbGF0ZRgGIAEoCUIz4kECAgX6",
+            "QSsKKWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9DcmVhdGl2ZVRlbXBsYXRl",
+            "SASIAQESIgoPbmF0aXZlX2VsaWdpYmxlGAcgASgIQgTiQQEDSAWIAQESIgoP",
+            "ZGVzdGluYXRpb25fdXJsGBIgASgJQgTiQQEBSAaIAQESewoUZGVzdGluYXRp",
+            "b25fdXJsX3R5cGUYEyABKA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5D",
+            "cmVhdGl2ZURlc3RpbmF0aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5h",
+            "dGlvblVybFR5cGVCBOJBAQFIB4gBARIoChVzYWZlX2ZyYW1lX2NvbXBhdGli",
+            "bGUYCSABKAhCBOJBAQNICIgBARJnCiFjcmVhdGl2ZV90ZW1wbGF0ZV92YXJp",
+            "YWJsZV92YWx1ZXMYESADKAsyNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5D",
+            "cmVhdGl2ZVRlbXBsYXRlVmFyaWFibGVWYWx1ZUIE4kEBAUIWChRfYW1wX2Rl",
+            "c3RpbmF0aW9uX3VybEIVChNfbG9ja2VkX29yaWVudGF0aW9uQhIKEF9zc2xf",
+            "c2Nhbl9yZXN1bHRCFgoUX3NzbF9tYW51YWxfb3ZlcnJpZGVCFAoSX2NyZWF0",
+            "aXZlX3RlbXBsYXRlQhIKEF9uYXRpdmVfZWxpZ2libGVCEgoQX2Rlc3RpbmF0",
+            "aW9uX3VybEIXChVfZGVzdGluYXRpb25fdXJsX3R5cGVCGAoWX3NhZmVfZnJh",
+            "bWVfY29tcGF0aWJsZSKPBwoZVGhpcmRQYXJ0eUNyZWF0aXZlRGV0YWlscxIU",
+            "CgdzbmlwcGV0GAQgASgJSACIAQESIwoQZXhwYW5kZWRfc25pcHBldBgFIAEo",
+            "CUIE4kEBA0gBiAEBEncKEmxvY2tlZF9vcmllbnRhdGlvbhgBIAEoDjJQLmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRp",
+            "b25FbnVtLkNyZWF0aXZlTG9ja2VkT3JpZW50YXRpb25CBOJBAQFIAogBARJs",
+            "Cg9zc2xfc2Nhbl9yZXN1bHQYAiABKA4ySC5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5DcmVhdGl2ZVNzbFNjYW5SZXN1bHRFbnVtLkNyZWF0aXZlU3NsU2Nh",
+            "blJlc3VsdEIE4kEBA0gDiAEBEmwKE3NzbF9tYW51YWxfb3ZlcnJpZGUYAyAB",
+            "KA4yRC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZVNzbE92ZXJy",
+            "aWRlRW51bS5DcmVhdGl2ZVNzbE92ZXJyaWRlQgTiQQEBSASIAQESKAoVc2Fm",
+            "ZV9mcmFtZV9jb21wYXRpYmxlGAYgASgIQgTiQQEBSAWIAQESMgokdGhpcmRf",
+            "cGFydHlfaW1wcmVzc2lvbl90cmFja2luZ191cmxzGAcgAygJQgTiQQEBEiMK",
+            "EGFtcF9yZWRpcmVjdF91cmwYCCABKAlCBOJBAQFIBogBARIiCg9kZXN0aW5h",
+            "dGlvbl91cmwYCiABKAlCBOJBAQFIB4gBARJ7ChRkZXN0aW5hdGlvbl91cmxf",
+            "dHlwZRgLIAEoDjJSLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNyZWF0aXZl",
+            "RGVzdGluYXRpb25VcmxUeXBlRW51bS5DcmVhdGl2ZURlc3RpbmF0aW9uVXJs",
+            "VHlwZUIE4kEBAUgIiAEBQgoKCF9zbmlwcGV0QhMKEV9leHBhbmRlZF9zbmlw",
+            "cGV0QhUKE19sb2NrZWRfb3JpZW50YXRpb25CEgoQX3NzbF9zY2FuX3Jlc3Vs",
+            "dEIWChRfc3NsX21hbnVhbF9vdmVycmlkZUIYChZfc2FmZV9mcmFtZV9jb21w",
+            "YXRpYmxlQhMKEV9hbXBfcmVkaXJlY3RfdXJsQhIKEF9kZXN0aW5hdGlvbl91",
+            "cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90eXBlItwGChtWYXN0UmVkaXJlY3RD",
+            "cmVhdGl2ZURldGFpbHMSHwoMdmFzdF94bWxfdXJsGBYgASgJQgTiQQECSACI",
+            "AQESZQoSdmFzdF9yZWRpcmVjdF90eXBlGAQgASgOMj4uZ29vZ2xlLmFkcy5h",
+            "ZG1hbmFnZXIudjEuVmFzdFJlZGlyZWN0VHlwZUVudW0uVmFzdFJlZGlyZWN0",
+            "VHlwZUIE4kEBAkgBiAEBEjEKCGR1cmF0aW9uGAUgASgLMhkuZ29vZ2xlLnBy",
+            "b3RvYnVmLkR1cmF0aW9uQgTiQQECEicKFHZhc3RfcHJpY2luZ19lbmFibGVk",
+            "GAggASgIQgTiQQEBSAKIAQESLQoacHJvZ3JhbW1hdGljX2RlbWFuZF9zb3Vy",
+            "Y2UYCSABKAhCBOJBAQFIA4gBARIyCh9zZXJ2ZXJfc2lkZV91bndyYXBwaW5n",
+            "X2Rpc2FibGVkGAogASgIQgTiQQEBSASIAQESRgoNdHJhY2tpbmdfdXJscxgM",
+            "IAMoCzIpLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZpZGVvVHJhY2tpbmdV",
+            "cmxCBOJBAQESIwoQdmFzdF9wcmV2aWV3X3VybBgQIAEoCUIE4kEBA0gFiAEB",
+            "EhgKBWF1ZGlvGBUgASgIQgTiQQEBSAaIAQESIgoPZGVzdGluYXRpb25fdXJs",
+            "GAIgASgJQgTiQQEBSAeIAQESewoUZGVzdGluYXRpb25fdXJsX3R5cGUYAyAB",
+            "KA4yUi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZURlc3RpbmF0",
+            "aW9uVXJsVHlwZUVudW0uQ3JlYXRpdmVEZXN0aW5hdGlvblVybFR5cGVCBOJB",
+            "AQFICIgBAUIPCg1fdmFzdF94bWxfdXJsQhUKE192YXN0X3JlZGlyZWN0X3R5",
+            "cGVCFwoVX3Zhc3RfcHJpY2luZ19lbmFibGVkQh0KG19wcm9ncmFtbWF0aWNf",
+            "ZGVtYW5kX3NvdXJjZUIiCiBfc2VydmVyX3NpZGVfdW53cmFwcGluZ19kaXNh",
+            "YmxlZEITChFfdmFzdF9wcmV2aWV3X3VybEIICgZfYXVkaW9CEgoQX2Rlc3Rp",
+            "bmF0aW9uX3VybEIXChVfZGVzdGluYXRpb25fdXJsX3R5cGUigAEKFFZpZGVv",
+            "Q3JlYXRpdmVEZXRhaWxzEjoKCXZhc3RfaW5mbxgBIAEoCzIhLmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLlZhc3RJbmZvQgTiQQEBEh0KCnNvdXJjZV91cmwY",
+            "AiABKAlCBOJBAQFIAIgBAUINCgtfc291cmNlX3VybCJaChxWaWRlb1JlZGly",
+            "ZWN0Q3JlYXRpdmVEZXRhaWxzEjoKCXZhc3RfaW5mbxgBIAEoCzIhLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLlZhc3RJbmZvQgTiQQEBIoUICghWYXN0SW5m",
+            "bxIxCghkdXJhdGlvbhgBIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlv",
+            "bkIE4kEBARIqChdhbGxvd19kdXJhdGlvbl9vdmVycmlkZRgCIAEoCEIE4kEB",
+            "AUgAiAEBEkYKDXRyYWNraW5nX3VybHMYAyADKAsyKS5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MS5WaWRlb1RyYWNraW5nVXJsQgTiQQEBEiQKEWN1c3RvbV9w",
+            "YXJhbWV0ZXJzGAQgASgJQgTiQQEBSAGIAQESGAoFYWRfaWQYBSABKAlCBOJB",
+            "AQFIAogBARJVCgphZF9pZF90eXBlGAYgASgOMjYuZ29vZ2xlLmFkcy5hZG1h",
+            "bmFnZXIudjEuVmFzdEFkSWRUeXBlRW51bS5WYXN0QWRJZFR5cGVCBOJBAQFI",
+            "A4gBARJiChFza2lwcGFibGVfYWRfdHlwZRgHIAEoDjI8Lmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxLlNraXBwYWJsZUFkVHlwZUVudW0uU2tpcHBhYmxlQWRU",
+            "eXBlQgTiQQEBSASIAQESIwoQdmFzdF9wcmV2aWV3X3VybBgIIAEoCUIE4kEB",
+            "A0gFiAEBEiwKGWNyZWF0aXZlX3NldF9kaXNwbGF5X25hbWUYDiABKAlCBOJB",
+            "AQNIBogBARJICgxjcmVhdGl2ZV9zZXQYDyABKAlCLeJBAQP6QSYKJGFkbWFu",
+            "YWdlci5nb29nbGVhcGlzLmNvbS9DcmVhdGl2ZVNldEgHiAEBEiIKD2Rlc3Rp",
+            "bmF0aW9uX3VybBgQIAEoCUIE4kEBAUgIiAEBEnsKFGRlc3RpbmF0aW9uX3Vy",
+            "bF90eXBlGBEgASgOMlIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRp",
+            "dmVEZXN0aW5hdGlvblVybFR5cGVFbnVtLkNyZWF0aXZlRGVzdGluYXRpb25V",
+            "cmxUeXBlQgTiQQEBSAmIAQESRwoTY29tcGFuaW9uX2NyZWF0aXZlcxgSIAMo",
+            "CUIq4kEBAfpBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0NyZWF0aXZl",
+            "QhoKGF9hbGxvd19kdXJhdGlvbl9vdmVycmlkZUIUChJfY3VzdG9tX3BhcmFt",
+            "ZXRlcnNCCAoGX2FkX2lkQg0KC19hZF9pZF90eXBlQhQKEl9za2lwcGFibGVf",
+            "YWRfdHlwZUITChFfdmFzdF9wcmV2aWV3X3VybEIcChpfY3JlYXRpdmVfc2V0",
+            "X2Rpc3BsYXlfbmFtZUIPCg1fY3JlYXRpdmVfc2V0QhIKEF9kZXN0aW5hdGlv",
+            "bl91cmxCFwoVX2Rlc3RpbmF0aW9uX3VybF90eXBlIvUBCh1DcmVhdGl2ZVRl",
+            "bXBsYXRlVmFyaWFibGVWYWx1ZRIcCgxzdHJpbmdfdmFsdWUYAiABKAlCBOJB",
+            "AQFIABIaCgpsb25nX3ZhbHVlGAMgASgDQgTiQQEBSAASGQoJdXJsX3ZhbHVl",
+            "GAQgASgJQgTiQQEBSAASRgoOY3JlYXRpdmVfYXNzZXQYBSABKAsyJi5nb29n",
+            "bGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGl2ZUFzc2V0QgTiQQEBSAASHgoL",
+            "dW5pcXVlX25hbWUYASABKAlCBOJBAQJIAYgBAUIHCgV2YWx1ZUIOCgxfdW5p",
+            "cXVlX25hbWUijgEKFEJ1eWVyUGxhY2VtZW50Q29uZmlnEh8KDHBsYWNlbWVu",
+            "dF9pZBgBIAEoCUIE4kEBAUgAiAEBEikKFnBsYWNlbWVudF9kaXNwbGF5X25h",
+            "bWUYAiABKAlCBOJBAQFIAYgBAUIPCg1fcGxhY2VtZW50X2lkQhkKF19wbGFj",
+            "ZW1lbnRfZGlzcGxheV9uYW1lQskBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFn",
+            "ZXIudjFCFUNyZWF0aXZlTWVzc2FnZXNQcm90b1ABWkBnb29nbGUuZ29sYW5n",
+            "Lm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRt",
+            "YW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRz",
+            "XEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AppliedLabelReflection.Descriptor, global::Google.Ads.AdManager.V1.CreativeAssetReflection.Descriptor, global::Google.Ads.AdManager.V1.CreativeEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.CreativePlaceholderReflection.Descriptor, global::Google.Ads.AdManager.V1.CreativeThirdPartyDataDeclarationStatusEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.CustomCreativeAssetReflection.Descriptor, global::Google.Ads.AdManager.V1.CustomFieldValueReflection.Descriptor, global::Google.Ads.AdManager.V1.DeliveryEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.RichMediaStudioCreativeBillingAttributeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.RichMediaStudioCreativeFormatEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.RichMediaStudioMessagesReflection.Descriptor, global::Google.Ads.AdManager.V1.SizeReflection.Descriptor, global::Google.Ads.AdManager.V1.SkippableAdTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationReflection.Descriptor, global::Google.Ads.AdManager.V1.VastRedirectTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.VideoTrackingUrlReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -395,7 +416,7 @@ namespace Google.Ads.AdManager.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdExchangeCreativeDetails), global::Google.Ads.AdManager.V1.AdExchangeCreativeDetails.Parser, new[]{ "NativeEligible", "Interstitial", "AllowsAllRequestedSizes", "SlotId", "BackfillSnippet" }, new[]{ "NativeEligible", "Interstitial", "AllowsAllRequestedSizes", "SlotId", "BackfillSnippet" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdSenseCreativeDetails), global::Google.Ads.AdManager.V1.AdSenseCreativeDetails.Parser, new[]{ "SlotId", "BackfillSnippet" }, new[]{ "SlotId", "BackfillSnippet" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AspectRatioImageCreativeDetails), global::Google.Ads.AdManager.V1.AspectRatioImageCreativeDetails.Parser, new[]{ "AltText", "DestinationUrl", "DestinationUrlType", "ImageAssets", "ThirdPartyImpressionTrackingUrls" }, new[]{ "AltText", "DestinationUrl", "DestinationUrlType" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudioCreativeDetails), global::Google.Ads.AdManager.V1.AudioCreativeDetails.Parser, new[]{ "VastInfo" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudioCreativeDetails), global::Google.Ads.AdManager.V1.AudioCreativeDetails.Parser, new[]{ "VastInfo", "SourceUrl" }, new[]{ "SourceUrl" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AudioRedirectCreativeDetails), global::Google.Ads.AdManager.V1.AudioRedirectCreativeDetails.Parser, new[]{ "VastInfo" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ClickTrackingCreativeDetails), global::Google.Ads.AdManager.V1.ClickTrackingCreativeDetails.Parser, new[]{ "ClickTrackingUrl" }, new[]{ "ClickTrackingUrl" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomCreativeDetails), global::Google.Ads.AdManager.V1.CustomCreativeDetails.Parser, new[]{ "HtmlSnippet", "AmpHtmlSnippet", "Interstitial", "DestinationUrl", "DestinationUrlType", "SafeFrameCompatible", "EffectiveSafeFrameCompatible", "ThirdPartyImpressionTrackingUrls", "LockedOrientation", "CustomCreativeAssets" }, new[]{ "HtmlSnippet", "AmpHtmlSnippet", "Interstitial", "DestinationUrl", "DestinationUrlType", "SafeFrameCompatible", "EffectiveSafeFrameCompatible", "LockedOrientation" }, null, null, null),
@@ -409,12 +430,13 @@ namespace Google.Ads.AdManager.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ProgrammaticCreativeDetails), global::Google.Ads.AdManager.V1.ProgrammaticCreativeDetails.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.RichMediaStudioCreativeDetails), global::Google.Ads.AdManager.V1.RichMediaStudioCreativeDetails.Parser, new[]{ "LockedOrientation", "StudioCreativeId", "CreativeFormat", "TotalFileSize", "AdTagKeys", "CustomKeyValues", "SurveyUrl", "AllImpressionsUrl", "RichMediaImpressionsUrl", "BackupImageImpressionsUrl", "OverrideCss", "RequiredFlashPluginVersion", "Duration", "BillingAttribute", "RichMediaStudioChildAssetProperties", "SslScanResult", "SslManualOverride" }, new[]{ "LockedOrientation", "StudioCreativeId", "CreativeFormat", "TotalFileSize", "SurveyUrl", "AllImpressionsUrl", "RichMediaImpressionsUrl", "BackupImageImpressionsUrl", "OverrideCss", "RequiredFlashPluginVersion", "Duration", "BillingAttribute", "SslScanResult", "SslManualOverride" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.SetTopBoxCreativeDetails), global::Google.Ads.AdManager.V1.SetTopBoxCreativeDetails.Parser, new[]{ "VastInfo" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.TemplateCreativeDetails), global::Google.Ads.AdManager.V1.TemplateCreativeDetails.Parser, new[]{ "AmpDestinationUrl", "LockedOrientation", "DestinationUrl", "DestinationUrlType" }, new[]{ "AmpDestinationUrl", "LockedOrientation", "DestinationUrl", "DestinationUrlType" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.TemplateCreativeDetails), global::Google.Ads.AdManager.V1.TemplateCreativeDetails.Parser, new[]{ "AmpDestinationUrl", "LockedOrientation", "SslScanResult", "SslManualOverride", "CreativeTemplate", "NativeEligible", "DestinationUrl", "DestinationUrlType", "SafeFrameCompatible", "CreativeTemplateVariableValues" }, new[]{ "AmpDestinationUrl", "LockedOrientation", "SslScanResult", "SslManualOverride", "CreativeTemplate", "NativeEligible", "DestinationUrl", "DestinationUrlType", "SafeFrameCompatible" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ThirdPartyCreativeDetails), global::Google.Ads.AdManager.V1.ThirdPartyCreativeDetails.Parser, new[]{ "Snippet", "ExpandedSnippet", "LockedOrientation", "SslScanResult", "SslManualOverride", "SafeFrameCompatible", "ThirdPartyImpressionTrackingUrls", "AmpRedirectUrl", "DestinationUrl", "DestinationUrlType" }, new[]{ "Snippet", "ExpandedSnippet", "LockedOrientation", "SslScanResult", "SslManualOverride", "SafeFrameCompatible", "AmpRedirectUrl", "DestinationUrl", "DestinationUrlType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.VastRedirectCreativeDetails), global::Google.Ads.AdManager.V1.VastRedirectCreativeDetails.Parser, new[]{ "VastXmlUrl", "VastRedirectType", "Duration", "VastPricingEnabled", "ProgrammaticDemandSource", "ServerSideUnwrappingDisabled", "TrackingUrls", "VastPreviewUrl", "Audio", "DestinationUrl", "DestinationUrlType" }, new[]{ "VastXmlUrl", "VastRedirectType", "VastPricingEnabled", "ProgrammaticDemandSource", "ServerSideUnwrappingDisabled", "VastPreviewUrl", "Audio", "DestinationUrl", "DestinationUrlType" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.VideoCreativeDetails), global::Google.Ads.AdManager.V1.VideoCreativeDetails.Parser, new[]{ "VastInfo" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.VideoCreativeDetails), global::Google.Ads.AdManager.V1.VideoCreativeDetails.Parser, new[]{ "VastInfo", "SourceUrl" }, new[]{ "SourceUrl" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.VideoRedirectCreativeDetails), global::Google.Ads.AdManager.V1.VideoRedirectCreativeDetails.Parser, new[]{ "VastInfo" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.VastInfo), global::Google.Ads.AdManager.V1.VastInfo.Parser, new[]{ "Duration", "AllowDurationOverride", "TrackingUrls", "CustomParameters", "AdId", "AdIdType", "SkippableAdType", "VastPreviewUrl", "CreativeSetDisplayName", "CreativeSet", "DestinationUrl", "DestinationUrlType", "CompanionCreatives" }, new[]{ "AllowDurationOverride", "CustomParameters", "AdId", "AdIdType", "SkippableAdType", "VastPreviewUrl", "CreativeSetDisplayName", "CreativeSet", "DestinationUrl", "DestinationUrlType" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue), global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue.Parser, new[]{ "StringValue", "LongValue", "UrlValue", "CreativeAsset", "UniqueName" }, new[]{ "Value", "UniqueName" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BuyerPlacementConfig), global::Google.Ads.AdManager.V1.BuyerPlacementConfig.Parser, new[]{ "PlacementId", "PlacementDisplayName" }, new[]{ "PlacementId", "PlacementDisplayName" }, null, null, null)
           }));
     }
@@ -768,8 +790,9 @@ namespace Google.Ads.AdManager.V1 {
     /// <summary>Field number for the "legacy_dfp_creative" field.</summary>
     public const int LegacyDfpCreativeFieldNumber = 39;
     /// <summary>
-    /// Optional. A Creative that isn't supported by Google DFP, but was migrated
-    /// from DART. Creatives of this type cannot be created or modified.
+    /// Optional. A Creative that is not supported by Google Ad Manager (formerly
+    /// DFP/DART), but was migrated from legacy systems. Creatives of this
+    /// type cannot be created or modified.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3677,6 +3700,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public AudioCreativeDetails(AudioCreativeDetails other) : this() {
       vastInfo_ = other.vastInfo_ != null ? other.vastInfo_.Clone() : null;
+      sourceUrl_ = other.sourceUrl_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3701,6 +3725,36 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
+    /// <summary>Field number for the "source_url" field.</summary>
+    public const int SourceUrlFieldNumber = 2;
+    private readonly static string SourceUrlDefaultValue = "";
+
+    private string sourceUrl_;
+    /// <summary>
+    /// Optional. A URL that points to the source media that will be used for
+    /// transcoding.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string SourceUrl {
+      get { return sourceUrl_ ?? SourceUrlDefaultValue; }
+      set {
+        sourceUrl_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "source_url" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSourceUrl {
+      get { return sourceUrl_ != null; }
+    }
+    /// <summary>Clears the value of the "source_url" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSourceUrl() {
+      sourceUrl_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3717,6 +3771,7 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (!object.Equals(VastInfo, other.VastInfo)) return false;
+      if (SourceUrl != other.SourceUrl) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3725,6 +3780,7 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (vastInfo_ != null) hash ^= VastInfo.GetHashCode();
+      if (HasSourceUrl) hash ^= SourceUrl.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3747,6 +3803,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(VastInfo);
       }
+      if (HasSourceUrl) {
+        output.WriteRawTag(18);
+        output.WriteString(SourceUrl);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3761,6 +3821,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(VastInfo);
       }
+      if (HasSourceUrl) {
+        output.WriteRawTag(18);
+        output.WriteString(SourceUrl);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3773,6 +3837,9 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (vastInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(VastInfo);
+      }
+      if (HasSourceUrl) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(SourceUrl);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -3791,6 +3858,9 @@ namespace Google.Ads.AdManager.V1 {
           VastInfo = new global::Google.Ads.AdManager.V1.VastInfo();
         }
         VastInfo.MergeFrom(other.VastInfo);
+      }
+      if (other.HasSourceUrl) {
+        SourceUrl = other.SourceUrl;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -3818,6 +3888,10 @@ namespace Google.Ads.AdManager.V1 {
             input.ReadMessage(VastInfo);
             break;
           }
+          case 18: {
+            SourceUrl = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -3842,6 +3916,10 @@ namespace Google.Ads.AdManager.V1 {
               VastInfo = new global::Google.Ads.AdManager.V1.VastInfo();
             }
             input.ReadMessage(VastInfo);
+            break;
+          }
+          case 18: {
+            SourceUrl = input.ReadString();
             break;
           }
         }
@@ -8682,8 +8760,9 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// A Creative that isn't supported by Google DFP, but was migrated from DART.
-  /// Creatives of this type cannot be created or modified.
+  /// A Creative that is not supported by Google Ad Manager (formerly DFP/DART),
+  /// but was migrated from legacy systems. Creatives of this type cannot be
+  /// created or modified.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LegacyDfpCreativeDetails : pb::IMessage<LegacyDfpCreativeDetails>
@@ -10289,8 +10368,14 @@ namespace Google.Ads.AdManager.V1 {
       _hasBits0 = other._hasBits0;
       ampDestinationUrl_ = other.ampDestinationUrl_;
       lockedOrientation_ = other.lockedOrientation_;
+      sslScanResult_ = other.sslScanResult_;
+      sslManualOverride_ = other.sslManualOverride_;
+      creativeTemplate_ = other.creativeTemplate_;
+      nativeEligible_ = other.nativeEligible_;
       destinationUrl_ = other.destinationUrl_;
       destinationUrlType_ = other.destinationUrlType_;
+      safeFrameCompatible_ = other.safeFrameCompatible_;
+      creativeTemplateVariableValues_ = other.creativeTemplateVariableValues_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -10360,6 +10445,130 @@ namespace Google.Ads.AdManager.V1 {
       _hasBits0 &= ~1;
     }
 
+    /// <summary>Field number for the "ssl_scan_result" field.</summary>
+    public const int SslScanResultFieldNumber = 4;
+    private readonly static global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult SslScanResultDefaultValue = global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult.Unspecified;
+
+    private global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult sslScanResult_;
+    /// <summary>
+    /// Output only. The SSL compatibility scan result of this creative.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult SslScanResult {
+      get { if ((_hasBits0 & 2) != 0) { return sslScanResult_; } else { return SslScanResultDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        sslScanResult_ = value;
+      }
+    }
+    /// <summary>Gets whether the "ssl_scan_result" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSslScanResult {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "ssl_scan_result" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSslScanResult() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "ssl_manual_override" field.</summary>
+    public const int SslManualOverrideFieldNumber = 5;
+    private readonly static global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride SslManualOverrideDefaultValue = global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride.Unspecified;
+
+    private global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride sslManualOverride_;
+    /// <summary>
+    /// Optional. The manual override for the SSL compatibility of this creative.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride SslManualOverride {
+      get { if ((_hasBits0 & 4) != 0) { return sslManualOverride_; } else { return SslManualOverrideDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        sslManualOverride_ = value;
+      }
+    }
+    /// <summary>Gets whether the "ssl_manual_override" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSslManualOverride {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "ssl_manual_override" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSslManualOverride() {
+      _hasBits0 &= ~4;
+    }
+
+    /// <summary>Field number for the "creative_template" field.</summary>
+    public const int CreativeTemplateFieldNumber = 6;
+    private readonly static string CreativeTemplateDefaultValue = "";
+
+    private string creativeTemplate_;
+    /// <summary>
+    /// Required. Immutable. The resource name of the
+    /// [CreativeTemplate][google.ads.admanager.v1.CreativeTemplate] that this
+    /// creative is created from. Format:
+    /// `networks/{network_code}/creativeTemplates/{creative_template_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CreativeTemplate {
+      get { return creativeTemplate_ ?? CreativeTemplateDefaultValue; }
+      set {
+        creativeTemplate_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "creative_template" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCreativeTemplate {
+      get { return creativeTemplate_ != null; }
+    }
+    /// <summary>Clears the value of the "creative_template" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCreativeTemplate() {
+      creativeTemplate_ = null;
+    }
+
+    /// <summary>Field number for the "native_eligible" field.</summary>
+    public const int NativeEligibleFieldNumber = 7;
+    private readonly static bool NativeEligibleDefaultValue = false;
+
+    private bool nativeEligible_;
+    /// <summary>
+    /// Output only. Whether this template creative is eligible for native
+    /// adserving. This value is based on the
+    /// [CreativeTemplate][google.ads.admanager.v1.CreativeTemplate].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool NativeEligible {
+      get { if ((_hasBits0 & 8) != 0) { return nativeEligible_; } else { return NativeEligibleDefaultValue; } }
+      set {
+        _hasBits0 |= 8;
+        nativeEligible_ = value;
+      }
+    }
+    /// <summary>Gets whether the "native_eligible" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasNativeEligible {
+      get { return (_hasBits0 & 8) != 0; }
+    }
+    /// <summary>Clears the value of the "native_eligible" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearNativeEligible() {
+      _hasBits0 &= ~8;
+    }
+
     /// <summary>Field number for the "destination_url" field.</summary>
     public const int DestinationUrlFieldNumber = 18;
     private readonly static string DestinationUrlDefaultValue = "";
@@ -10403,9 +10612,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CreativeDestinationUrlTypeEnum.Types.CreativeDestinationUrlType DestinationUrlType {
-      get { if ((_hasBits0 & 2) != 0) { return destinationUrlType_; } else { return DestinationUrlTypeDefaultValue; } }
+      get { if ((_hasBits0 & 32) != 0) { return destinationUrlType_; } else { return DestinationUrlTypeDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 32;
         destinationUrlType_ = value;
       }
     }
@@ -10413,13 +10622,60 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasDestinationUrlType {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 32) != 0; }
     }
     /// <summary>Clears the value of the "destination_url_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearDestinationUrlType() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~32;
+    }
+
+    /// <summary>Field number for the "safe_frame_compatible" field.</summary>
+    public const int SafeFrameCompatibleFieldNumber = 9;
+    private readonly static bool SafeFrameCompatibleDefaultValue = false;
+
+    private bool safeFrameCompatible_;
+    /// <summary>
+    /// Output only. Whether the [Creative][google.ads.admanager.v1.Creative] is
+    /// compatible for SafeFrame rendering. This value is based on the
+    /// [CreativeTemplate][google.ads.admanager.v1.CreativeTemplate].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool SafeFrameCompatible {
+      get { if ((_hasBits0 & 16) != 0) { return safeFrameCompatible_; } else { return SafeFrameCompatibleDefaultValue; } }
+      set {
+        _hasBits0 |= 16;
+        safeFrameCompatible_ = value;
+      }
+    }
+    /// <summary>Gets whether the "safe_frame_compatible" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSafeFrameCompatible {
+      get { return (_hasBits0 & 16) != 0; }
+    }
+    /// <summary>Clears the value of the "safe_frame_compatible" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSafeFrameCompatible() {
+      _hasBits0 &= ~16;
+    }
+
+    /// <summary>Field number for the "creative_template_variable_values" field.</summary>
+    public const int CreativeTemplateVariableValuesFieldNumber = 17;
+    private static readonly pb::FieldCodec<global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue> _repeated_creativeTemplateVariableValues_codec
+        = pb::FieldCodec.ForMessage(138, global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue.Parser);
+    private readonly pbc::RepeatedField<global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue> creativeTemplateVariableValues_ = new pbc::RepeatedField<global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue>();
+    /// <summary>
+    /// Optional. The values of the variables in the
+    /// [CreativeTemplate][google.ads.admanager.v1.CreativeTemplate].
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Ads.AdManager.V1.CreativeTemplateVariableValue> CreativeTemplateVariableValues {
+      get { return creativeTemplateVariableValues_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10439,8 +10695,14 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (AmpDestinationUrl != other.AmpDestinationUrl) return false;
       if (LockedOrientation != other.LockedOrientation) return false;
+      if (SslScanResult != other.SslScanResult) return false;
+      if (SslManualOverride != other.SslManualOverride) return false;
+      if (CreativeTemplate != other.CreativeTemplate) return false;
+      if (NativeEligible != other.NativeEligible) return false;
       if (DestinationUrl != other.DestinationUrl) return false;
       if (DestinationUrlType != other.DestinationUrlType) return false;
+      if (SafeFrameCompatible != other.SafeFrameCompatible) return false;
+      if(!creativeTemplateVariableValues_.Equals(other.creativeTemplateVariableValues_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -10450,8 +10712,14 @@ namespace Google.Ads.AdManager.V1 {
       int hash = 1;
       if (HasAmpDestinationUrl) hash ^= AmpDestinationUrl.GetHashCode();
       if (HasLockedOrientation) hash ^= LockedOrientation.GetHashCode();
+      if (HasSslScanResult) hash ^= SslScanResult.GetHashCode();
+      if (HasSslManualOverride) hash ^= SslManualOverride.GetHashCode();
+      if (HasCreativeTemplate) hash ^= CreativeTemplate.GetHashCode();
+      if (HasNativeEligible) hash ^= NativeEligible.GetHashCode();
       if (HasDestinationUrl) hash ^= DestinationUrl.GetHashCode();
       if (HasDestinationUrlType) hash ^= DestinationUrlType.GetHashCode();
+      if (HasSafeFrameCompatible) hash ^= SafeFrameCompatible.GetHashCode();
+      hash ^= creativeTemplateVariableValues_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -10478,6 +10746,27 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(16);
         output.WriteEnum((int) LockedOrientation);
       }
+      if (HasSslScanResult) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) SslScanResult);
+      }
+      if (HasSslManualOverride) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) SslManualOverride);
+      }
+      if (HasCreativeTemplate) {
+        output.WriteRawTag(50);
+        output.WriteString(CreativeTemplate);
+      }
+      if (HasNativeEligible) {
+        output.WriteRawTag(56);
+        output.WriteBool(NativeEligible);
+      }
+      if (HasSafeFrameCompatible) {
+        output.WriteRawTag(72);
+        output.WriteBool(SafeFrameCompatible);
+      }
+      creativeTemplateVariableValues_.WriteTo(output, _repeated_creativeTemplateVariableValues_codec);
       if (HasDestinationUrl) {
         output.WriteRawTag(146, 1);
         output.WriteString(DestinationUrl);
@@ -10504,6 +10793,27 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(16);
         output.WriteEnum((int) LockedOrientation);
       }
+      if (HasSslScanResult) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) SslScanResult);
+      }
+      if (HasSslManualOverride) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) SslManualOverride);
+      }
+      if (HasCreativeTemplate) {
+        output.WriteRawTag(50);
+        output.WriteString(CreativeTemplate);
+      }
+      if (HasNativeEligible) {
+        output.WriteRawTag(56);
+        output.WriteBool(NativeEligible);
+      }
+      if (HasSafeFrameCompatible) {
+        output.WriteRawTag(72);
+        output.WriteBool(SafeFrameCompatible);
+      }
+      creativeTemplateVariableValues_.WriteTo(ref output, _repeated_creativeTemplateVariableValues_codec);
       if (HasDestinationUrl) {
         output.WriteRawTag(146, 1);
         output.WriteString(DestinationUrl);
@@ -10528,12 +10838,28 @@ namespace Google.Ads.AdManager.V1 {
       if (HasLockedOrientation) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) LockedOrientation);
       }
+      if (HasSslScanResult) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) SslScanResult);
+      }
+      if (HasSslManualOverride) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) SslManualOverride);
+      }
+      if (HasCreativeTemplate) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(CreativeTemplate);
+      }
+      if (HasNativeEligible) {
+        size += 1 + 1;
+      }
       if (HasDestinationUrl) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(DestinationUrl);
       }
       if (HasDestinationUrlType) {
         size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) DestinationUrlType);
       }
+      if (HasSafeFrameCompatible) {
+        size += 1 + 1;
+      }
+      size += creativeTemplateVariableValues_.CalculateSize(_repeated_creativeTemplateVariableValues_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -10552,12 +10878,28 @@ namespace Google.Ads.AdManager.V1 {
       if (other.HasLockedOrientation) {
         LockedOrientation = other.LockedOrientation;
       }
+      if (other.HasSslScanResult) {
+        SslScanResult = other.SslScanResult;
+      }
+      if (other.HasSslManualOverride) {
+        SslManualOverride = other.SslManualOverride;
+      }
+      if (other.HasCreativeTemplate) {
+        CreativeTemplate = other.CreativeTemplate;
+      }
+      if (other.HasNativeEligible) {
+        NativeEligible = other.NativeEligible;
+      }
       if (other.HasDestinationUrl) {
         DestinationUrl = other.DestinationUrl;
       }
       if (other.HasDestinationUrlType) {
         DestinationUrlType = other.DestinationUrlType;
       }
+      if (other.HasSafeFrameCompatible) {
+        SafeFrameCompatible = other.SafeFrameCompatible;
+      }
+      creativeTemplateVariableValues_.Add(other.creativeTemplateVariableValues_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -10583,6 +10925,30 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 16: {
             LockedOrientation = (global::Google.Ads.AdManager.V1.CreativeLockedOrientationEnum.Types.CreativeLockedOrientation) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            SslScanResult = (global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult) input.ReadEnum();
+            break;
+          }
+          case 40: {
+            SslManualOverride = (global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride) input.ReadEnum();
+            break;
+          }
+          case 50: {
+            CreativeTemplate = input.ReadString();
+            break;
+          }
+          case 56: {
+            NativeEligible = input.ReadBool();
+            break;
+          }
+          case 72: {
+            SafeFrameCompatible = input.ReadBool();
+            break;
+          }
+          case 138: {
+            creativeTemplateVariableValues_.AddEntriesFrom(input, _repeated_creativeTemplateVariableValues_codec);
             break;
           }
           case 146: {
@@ -10618,6 +10984,30 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 16: {
             LockedOrientation = (global::Google.Ads.AdManager.V1.CreativeLockedOrientationEnum.Types.CreativeLockedOrientation) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            SslScanResult = (global::Google.Ads.AdManager.V1.CreativeSslScanResultEnum.Types.CreativeSslScanResult) input.ReadEnum();
+            break;
+          }
+          case 40: {
+            SslManualOverride = (global::Google.Ads.AdManager.V1.CreativeSslOverrideEnum.Types.CreativeSslOverride) input.ReadEnum();
+            break;
+          }
+          case 50: {
+            CreativeTemplate = input.ReadString();
+            break;
+          }
+          case 56: {
+            NativeEligible = input.ReadBool();
+            break;
+          }
+          case 72: {
+            SafeFrameCompatible = input.ReadBool();
+            break;
+          }
+          case 138: {
+            creativeTemplateVariableValues_.AddEntriesFrom(ref input, _repeated_creativeTemplateVariableValues_codec);
             break;
           }
           case 146: {
@@ -12109,6 +12499,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public VideoCreativeDetails(VideoCreativeDetails other) : this() {
       vastInfo_ = other.vastInfo_ != null ? other.vastInfo_.Clone() : null;
+      sourceUrl_ = other.sourceUrl_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -12133,6 +12524,36 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
+    /// <summary>Field number for the "source_url" field.</summary>
+    public const int SourceUrlFieldNumber = 2;
+    private readonly static string SourceUrlDefaultValue = "";
+
+    private string sourceUrl_;
+    /// <summary>
+    /// Optional. A URL that points to the source media that will be used for
+    /// transcoding.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string SourceUrl {
+      get { return sourceUrl_ ?? SourceUrlDefaultValue; }
+      set {
+        sourceUrl_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "source_url" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSourceUrl {
+      get { return sourceUrl_ != null; }
+    }
+    /// <summary>Clears the value of the "source_url" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSourceUrl() {
+      sourceUrl_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -12149,6 +12570,7 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (!object.Equals(VastInfo, other.VastInfo)) return false;
+      if (SourceUrl != other.SourceUrl) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -12157,6 +12579,7 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (vastInfo_ != null) hash ^= VastInfo.GetHashCode();
+      if (HasSourceUrl) hash ^= SourceUrl.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -12179,6 +12602,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(VastInfo);
       }
+      if (HasSourceUrl) {
+        output.WriteRawTag(18);
+        output.WriteString(SourceUrl);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -12193,6 +12620,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(VastInfo);
       }
+      if (HasSourceUrl) {
+        output.WriteRawTag(18);
+        output.WriteString(SourceUrl);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -12205,6 +12636,9 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (vastInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(VastInfo);
+      }
+      if (HasSourceUrl) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(SourceUrl);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -12223,6 +12657,9 @@ namespace Google.Ads.AdManager.V1 {
           VastInfo = new global::Google.Ads.AdManager.V1.VastInfo();
         }
         VastInfo.MergeFrom(other.VastInfo);
+      }
+      if (other.HasSourceUrl) {
+        SourceUrl = other.SourceUrl;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -12250,6 +12687,10 @@ namespace Google.Ads.AdManager.V1 {
             input.ReadMessage(VastInfo);
             break;
           }
+          case 18: {
+            SourceUrl = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -12274,6 +12715,10 @@ namespace Google.Ads.AdManager.V1 {
               VastInfo = new global::Google.Ads.AdManager.V1.VastInfo();
             }
             input.ReadMessage(VastInfo);
+            break;
+          }
+          case 18: {
+            SourceUrl = input.ReadString();
             break;
           }
         }
@@ -13325,6 +13770,479 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
+  /// Represents a value for a variable in a creative template.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreativeTemplateVariableValue : pb::IMessage<CreativeTemplateVariableValue>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreativeTemplateVariableValue> _parser = new pb::MessageParser<CreativeTemplateVariableValue>(() => new CreativeTemplateVariableValue());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreativeTemplateVariableValue> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Ads.AdManager.V1.CreativeMessagesReflection.Descriptor.MessageTypes[24]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreativeTemplateVariableValue() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreativeTemplateVariableValue(CreativeTemplateVariableValue other) : this() {
+      uniqueName_ = other.uniqueName_;
+      switch (other.ValueCase) {
+        case ValueOneofCase.StringValue:
+          StringValue = other.StringValue;
+          break;
+        case ValueOneofCase.LongValue:
+          LongValue = other.LongValue;
+          break;
+        case ValueOneofCase.UrlValue:
+          UrlValue = other.UrlValue;
+          break;
+        case ValueOneofCase.CreativeAsset:
+          CreativeAsset = other.CreativeAsset.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreativeTemplateVariableValue Clone() {
+      return new CreativeTemplateVariableValue(this);
+    }
+
+    /// <summary>Field number for the "string_value" field.</summary>
+    public const int StringValueFieldNumber = 2;
+    /// <summary>
+    /// Optional. The string value of the variable, used for string and list
+    /// variables.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string StringValue {
+      get { return HasStringValue ? (string) value_ : ""; }
+      set {
+        value_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        valueCase_ = ValueOneofCase.StringValue;
+      }
+    }
+    /// <summary>Gets whether the "string_value" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasStringValue {
+      get { return valueCase_ == ValueOneofCase.StringValue; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "string_value" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearStringValue() {
+      if (HasStringValue) {
+        ClearValue();
+      }
+    }
+
+    /// <summary>Field number for the "long_value" field.</summary>
+    public const int LongValueFieldNumber = 3;
+    /// <summary>
+    /// Optional. The long value of the variable.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long LongValue {
+      get { return HasLongValue ? (long) value_ : 0L; }
+      set {
+        value_ = value;
+        valueCase_ = ValueOneofCase.LongValue;
+      }
+    }
+    /// <summary>Gets whether the "long_value" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasLongValue {
+      get { return valueCase_ == ValueOneofCase.LongValue; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "long_value" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearLongValue() {
+      if (HasLongValue) {
+        ClearValue();
+      }
+    }
+
+    /// <summary>Field number for the "url_value" field.</summary>
+    public const int UrlValueFieldNumber = 4;
+    /// <summary>
+    /// Optional. The URL value of the variable.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string UrlValue {
+      get { return HasUrlValue ? (string) value_ : ""; }
+      set {
+        value_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        valueCase_ = ValueOneofCase.UrlValue;
+      }
+    }
+    /// <summary>Gets whether the "url_value" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasUrlValue {
+      get { return valueCase_ == ValueOneofCase.UrlValue; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "url_value" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearUrlValue() {
+      if (HasUrlValue) {
+        ClearValue();
+      }
+    }
+
+    /// <summary>Field number for the "creative_asset" field.</summary>
+    public const int CreativeAssetFieldNumber = 5;
+    /// <summary>
+    /// Optional. The asset value of the variable.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.CreativeAsset CreativeAsset {
+      get { return valueCase_ == ValueOneofCase.CreativeAsset ? (global::Google.Ads.AdManager.V1.CreativeAsset) value_ : null; }
+      set {
+        value_ = value;
+        valueCase_ = value == null ? ValueOneofCase.None : ValueOneofCase.CreativeAsset;
+      }
+    }
+
+    /// <summary>Field number for the "unique_name" field.</summary>
+    public const int UniqueNameFieldNumber = 1;
+    private readonly static string UniqueNameDefaultValue = "";
+
+    private string uniqueName_;
+    /// <summary>
+    /// Required. The unique name of the variable.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string UniqueName {
+      get { return uniqueName_ ?? UniqueNameDefaultValue; }
+      set {
+        uniqueName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "unique_name" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasUniqueName {
+      get { return uniqueName_ != null; }
+    }
+    /// <summary>Clears the value of the "unique_name" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearUniqueName() {
+      uniqueName_ = null;
+    }
+
+    private object value_;
+    /// <summary>Enum of possible cases for the "value" oneof.</summary>
+    public enum ValueOneofCase {
+      None = 0,
+      StringValue = 2,
+      LongValue = 3,
+      UrlValue = 4,
+      CreativeAsset = 5,
+    }
+    private ValueOneofCase valueCase_ = ValueOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ValueOneofCase ValueCase {
+      get { return valueCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearValue() {
+      valueCase_ = ValueOneofCase.None;
+      value_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreativeTemplateVariableValue);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreativeTemplateVariableValue other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (StringValue != other.StringValue) return false;
+      if (LongValue != other.LongValue) return false;
+      if (UrlValue != other.UrlValue) return false;
+      if (!object.Equals(CreativeAsset, other.CreativeAsset)) return false;
+      if (UniqueName != other.UniqueName) return false;
+      if (ValueCase != other.ValueCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasStringValue) hash ^= StringValue.GetHashCode();
+      if (HasLongValue) hash ^= LongValue.GetHashCode();
+      if (HasUrlValue) hash ^= UrlValue.GetHashCode();
+      if (valueCase_ == ValueOneofCase.CreativeAsset) hash ^= CreativeAsset.GetHashCode();
+      if (HasUniqueName) hash ^= UniqueName.GetHashCode();
+      hash ^= (int) valueCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasUniqueName) {
+        output.WriteRawTag(10);
+        output.WriteString(UniqueName);
+      }
+      if (HasStringValue) {
+        output.WriteRawTag(18);
+        output.WriteString(StringValue);
+      }
+      if (HasLongValue) {
+        output.WriteRawTag(24);
+        output.WriteInt64(LongValue);
+      }
+      if (HasUrlValue) {
+        output.WriteRawTag(34);
+        output.WriteString(UrlValue);
+      }
+      if (valueCase_ == ValueOneofCase.CreativeAsset) {
+        output.WriteRawTag(42);
+        output.WriteMessage(CreativeAsset);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasUniqueName) {
+        output.WriteRawTag(10);
+        output.WriteString(UniqueName);
+      }
+      if (HasStringValue) {
+        output.WriteRawTag(18);
+        output.WriteString(StringValue);
+      }
+      if (HasLongValue) {
+        output.WriteRawTag(24);
+        output.WriteInt64(LongValue);
+      }
+      if (HasUrlValue) {
+        output.WriteRawTag(34);
+        output.WriteString(UrlValue);
+      }
+      if (valueCase_ == ValueOneofCase.CreativeAsset) {
+        output.WriteRawTag(42);
+        output.WriteMessage(CreativeAsset);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasStringValue) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(StringValue);
+      }
+      if (HasLongValue) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(LongValue);
+      }
+      if (HasUrlValue) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(UrlValue);
+      }
+      if (valueCase_ == ValueOneofCase.CreativeAsset) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreativeAsset);
+      }
+      if (HasUniqueName) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(UniqueName);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreativeTemplateVariableValue other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasUniqueName) {
+        UniqueName = other.UniqueName;
+      }
+      switch (other.ValueCase) {
+        case ValueOneofCase.StringValue:
+          StringValue = other.StringValue;
+          break;
+        case ValueOneofCase.LongValue:
+          LongValue = other.LongValue;
+          break;
+        case ValueOneofCase.UrlValue:
+          UrlValue = other.UrlValue;
+          break;
+        case ValueOneofCase.CreativeAsset:
+          if (CreativeAsset == null) {
+            CreativeAsset = new global::Google.Ads.AdManager.V1.CreativeAsset();
+          }
+          CreativeAsset.MergeFrom(other.CreativeAsset);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            UniqueName = input.ReadString();
+            break;
+          }
+          case 18: {
+            StringValue = input.ReadString();
+            break;
+          }
+          case 24: {
+            LongValue = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            UrlValue = input.ReadString();
+            break;
+          }
+          case 42: {
+            global::Google.Ads.AdManager.V1.CreativeAsset subBuilder = new global::Google.Ads.AdManager.V1.CreativeAsset();
+            if (valueCase_ == ValueOneofCase.CreativeAsset) {
+              subBuilder.MergeFrom(CreativeAsset);
+            }
+            input.ReadMessage(subBuilder);
+            CreativeAsset = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            UniqueName = input.ReadString();
+            break;
+          }
+          case 18: {
+            StringValue = input.ReadString();
+            break;
+          }
+          case 24: {
+            LongValue = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            UrlValue = input.ReadString();
+            break;
+          }
+          case 42: {
+            global::Google.Ads.AdManager.V1.CreativeAsset subBuilder = new global::Google.Ads.AdManager.V1.CreativeAsset();
+            if (valueCase_ == ValueOneofCase.CreativeAsset) {
+              subBuilder.MergeFrom(CreativeAsset);
+            }
+            input.ReadMessage(subBuilder);
+            CreativeAsset = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Represents the buyer placement configuration for a creative.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -13342,7 +14260,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.CreativeMessagesReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Ads.AdManager.V1.CreativeMessagesReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

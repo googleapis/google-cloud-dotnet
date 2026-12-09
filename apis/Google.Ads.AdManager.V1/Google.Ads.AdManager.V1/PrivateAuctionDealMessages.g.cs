@@ -34,56 +34,58 @@ namespace Google.Ads.AdManager.V1 {
             "YWRtYW5hZ2VyL3YxL3RhcmdldGluZy5wcm90bxofZ29vZ2xlL2FwaS9maWVs",
             "ZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90bxof",
             "Z29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90bxoXZ29vZ2xlL3R5cGUv",
-            "bW9uZXkucHJvdG8ilw4KElByaXZhdGVBdWN0aW9uRGVhbBISCgRuYW1lGAEg",
-            "ASgJQgTiQQEIEiwKF3ByaXZhdGVfYXVjdGlvbl9kZWFsX2lkGAIgASgDQgYY",
-            "AeJBAQNIAIgBARIlChJwcml2YXRlX2F1Y3Rpb25faWQYAyABKANCBOJBAQVI",
-            "AYgBARIvChxwcml2YXRlX2F1Y3Rpb25fZGlzcGxheV9uYW1lGBQgASgJQgTi",
-            "QQEDSAKIAQESIwoQYnV5ZXJfYWNjb3VudF9pZBgEIAEoA0IE4kEBBUgDiAEB",
-            "EiMKEGV4dGVybmFsX2RlYWxfaWQYBSABKANCBOJBAQNIBIgBARJACgl0YXJn",
-            "ZXRpbmcYBiABKAsyIi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5UYXJnZXRp",
-            "bmdCBOJBAQFIBYgBARI6CgpzdGFydF90aW1lGBogASgLMhouZ29vZ2xlLnBy",
-            "b3RvYnVmLlRpbWVzdGFtcEIF4kECAQdIBogBARI3CghlbmRfdGltZRgIIAEo",
-            "CzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQFIB4gBARIyCgtm",
-            "bG9vcl9wcmljZRgJIAEoCzISLmdvb2dsZS50eXBlLk1vbmV5QgTiQQECSAiI",
-            "AQESOwoOY3JlYXRpdmVfc2l6ZXMYEiADKAsyHS5nb29nbGUuYWRzLmFkbWFu",
-            "YWdlci52MS5TaXplQgTiQQEBEnEKBnN0YXR1cxgKIAEoDjJWLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLlByaXZhdGVNYXJrZXRwbGFjZURlYWxTdGF0dXNF",
-            "bnVtLlByaXZhdGVNYXJrZXRwbGFjZURlYWxTdGF0dXNCBOJBAQNICYgBARIr",
-            "ChhhdWN0aW9uX3ByaW9yaXR5X2VuYWJsZWQYCyABKAhCBOJBAQFICogBARIp",
-            "ChZibG9ja19vdmVycmlkZV9lbmFibGVkGAwgASgIQgTiQQEBSAuIAQESKQoW",
-            "cHVibGlzaGVyX2Zsb29yX2V4ZW1wdBgYIAEoCEIE4kEBAUgMiAEBEnYKFWJ1",
-            "eWVyX3Blcm1pc3Npb25fdHlwZRgNIAEoDjJMLmdvb2dsZS5hZHMuYWRtYW5h",
-            "Z2VyLnYxLkRlYWxCdXllclBlcm1pc3Npb25UeXBlRW51bS5EZWFsQnV5ZXJQ",
-            "ZXJtaXNzaW9uVHlwZUIE4kEBAUgNiAEBElQKCmJ1eWVyX2RhdGEYDiABKAsy",
-            "NS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5Qcml2YXRlQXVjdGlvbkRlYWwu",
-            "QnV5ZXJEYXRhQgTiQQEBSA6IAQESVAoNZGVhbF9wcmlvcml0eRgWIAEoCzIy",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLk5vbkd1YXJhbnRlZWREZWFsUHJp",
-            "b3JpdHlCBOJBAQFID4gBARIbCghhcmNoaXZlZBgXIAEoCEIE4kEBA0gQiAEB",
-            "EjoKC2NyZWF0ZV90aW1lGA8gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcEIE4kEBA0gRiAEBEjoKC3VwZGF0ZV90aW1lGBAgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBA0gSiAEBGicKCUJ1eWVyRGF0YRIa",
-            "CgxidXllcl9lbWFpbHMYASADKAlCBOJBAQE6ngHqQZoBCithZG1hbmFnZXIu",
-            "Z29vZ2xlYXBpcy5jb20vUHJpdmF0ZUF1Y3Rpb25EZWFsEkJuZXR3b3Jrcy97",
-            "bmV0d29ya19jb2RlfS9wcml2YXRlQXVjdGlvbkRlYWxzL3twcml2YXRlX2F1",
-            "Y3Rpb25fZGVhbH0qE3ByaXZhdGVBdWN0aW9uRGVhbHMyEnByaXZhdGVBdWN0",
-            "aW9uRGVhbEIaChhfcHJpdmF0ZV9hdWN0aW9uX2RlYWxfaWRCFQoTX3ByaXZh",
-            "dGVfYXVjdGlvbl9pZEIfCh1fcHJpdmF0ZV9hdWN0aW9uX2Rpc3BsYXlfbmFt",
-            "ZUITChFfYnV5ZXJfYWNjb3VudF9pZEITChFfZXh0ZXJuYWxfZGVhbF9pZEIM",
-            "CgpfdGFyZ2V0aW5nQg0KC19zdGFydF90aW1lQgsKCV9lbmRfdGltZUIOCgxf",
-            "Zmxvb3JfcHJpY2VCCQoHX3N0YXR1c0IbChlfYXVjdGlvbl9wcmlvcml0eV9l",
-            "bmFibGVkQhkKF19ibG9ja19vdmVycmlkZV9lbmFibGVkQhkKF19wdWJsaXNo",
-            "ZXJfZmxvb3JfZXhlbXB0QhgKFl9idXllcl9wZXJtaXNzaW9uX3R5cGVCDQoL",
-            "X2J1eWVyX2RhdGFCEAoOX2RlYWxfcHJpb3JpdHlCCwoJX2FyY2hpdmVkQg4K",
-            "DF9jcmVhdGVfdGltZUIOCgxfdXBkYXRlX3RpbWVC0wEKG2NvbS5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MUIfUHJpdmF0ZUF1Y3Rpb25EZWFsTWVzc2FnZXNQ",
-            "cm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlz",
-            "L2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1h",
-            "bmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6",
-            "QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
+            "bW9uZXkucHJvdG8i2A4KElByaXZhdGVBdWN0aW9uRGVhbBISCgRuYW1lGAEg",
+            "ASgJQgTiQQEIEicKEnByaXZhdGVfYXVjdGlvbl9pZBgDIAEoA0IGGAHiQQEF",
+            "SACIAQESTgoPcHJpdmF0ZV9hdWN0aW9uGB0gASgJQjDiQQEF+kEpCidhZG1h",
+            "bmFnZXIuZ29vZ2xlYXBpcy5jb20vUHJpdmF0ZUF1Y3Rpb25IAYgBARIvChxw",
+            "cml2YXRlX2F1Y3Rpb25fZGlzcGxheV9uYW1lGBQgASgJQgTiQQEDSAKIAQES",
+            "JQoQYnV5ZXJfYWNjb3VudF9pZBgEIAEoA0IGGAHiQQEFSAOIAQESVAoScHJv",
+            "Z3JhbW1hdGljX2J1eWVyGB4gASgJQjPiQQEF+kEsCiphZG1hbmFnZXIuZ29v",
+            "Z2xlYXBpcy5jb20vUHJvZ3JhbW1hdGljQnV5ZXJIBIgBARIjChBleHRlcm5h",
+            "bF9kZWFsX2lkGAUgASgDQgTiQQEDSAWIAQESQAoJdGFyZ2V0aW5nGAYgASgL",
+            "MiIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuVGFyZ2V0aW5nQgTiQQEBSAaI",
+            "AQESOgoKc3RhcnRfdGltZRgaIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXBCBeJBAgEHSAeIAQESNwoIZW5kX3RpbWUYCCABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wQgTiQQEBSAiIAQESMgoLZmxvb3JfcHJpY2UY",
+            "CSABKAsyEi5nb29nbGUudHlwZS5Nb25leUIE4kEBAkgJiAEBEjsKDmNyZWF0",
+            "aXZlX3NpemVzGBIgAygLMh0uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU2l6",
+            "ZUIE4kEBARJxCgZzdGF0dXMYCiABKA4yVi5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5Qcml2YXRlTWFya2V0cGxhY2VEZWFsU3RhdHVzRW51bS5Qcml2YXRl",
+            "TWFya2V0cGxhY2VEZWFsU3RhdHVzQgTiQQEDSAqIAQESKQoWYmxvY2tfb3Zl",
+            "cnJpZGVfZW5hYmxlZBgMIAEoCEIE4kEBAUgLiAEBEikKFnB1Ymxpc2hlcl9m",
+            "bG9vcl9leGVtcHQYGCABKAhCBOJBAQFIDIgBARJ2ChVidXllcl9wZXJtaXNz",
+            "aW9uX3R5cGUYDSABKA4yTC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5EZWFs",
+            "QnV5ZXJQZXJtaXNzaW9uVHlwZUVudW0uRGVhbEJ1eWVyUGVybWlzc2lvblR5",
+            "cGVCBOJBAQFIDYgBARJUCgpidXllcl9kYXRhGA4gASgLMjUuZ29vZ2xlLmFk",
+            "cy5hZG1hbmFnZXIudjEuUHJpdmF0ZUF1Y3Rpb25EZWFsLkJ1eWVyRGF0YUIE",
+            "4kEBAUgOiAEBElQKDWRlYWxfcHJpb3JpdHkYFiABKAsyMi5nb29nbGUuYWRz",
+            "LmFkbWFuYWdlci52MS5Ob25HdWFyYW50ZWVkRGVhbFByaW9yaXR5QgTiQQEB",
+            "SA+IAQESGwoIYXJjaGl2ZWQYFyABKAhCBOJBAQNIEIgBARI6CgtjcmVhdGVf",
+            "dGltZRgPIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQNI",
+            "EYgBARI6Cgt1cGRhdGVfdGltZRgQIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
+            "aW1lc3RhbXBCBOJBAQNIEogBARonCglCdXllckRhdGESGgoMYnV5ZXJfZW1h",
+            "aWxzGAEgAygJQgTiQQEBOp4B6kGaAQorYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
+            "Y29tL1ByaXZhdGVBdWN0aW9uRGVhbBJCbmV0d29ya3Mve25ldHdvcmtfY29k",
+            "ZX0vcHJpdmF0ZUF1Y3Rpb25EZWFscy97cHJpdmF0ZV9hdWN0aW9uX2RlYWx9",
+            "KhNwcml2YXRlQXVjdGlvbkRlYWxzMhJwcml2YXRlQXVjdGlvbkRlYWxCFQoT",
+            "X3ByaXZhdGVfYXVjdGlvbl9pZEISChBfcHJpdmF0ZV9hdWN0aW9uQh8KHV9w",
+            "cml2YXRlX2F1Y3Rpb25fZGlzcGxheV9uYW1lQhMKEV9idXllcl9hY2NvdW50",
+            "X2lkQhUKE19wcm9ncmFtbWF0aWNfYnV5ZXJCEwoRX2V4dGVybmFsX2RlYWxf",
+            "aWRCDAoKX3RhcmdldGluZ0INCgtfc3RhcnRfdGltZUILCglfZW5kX3RpbWVC",
+            "DgoMX2Zsb29yX3ByaWNlQgkKB19zdGF0dXNCGQoXX2Jsb2NrX292ZXJyaWRl",
+            "X2VuYWJsZWRCGQoXX3B1Ymxpc2hlcl9mbG9vcl9leGVtcHRCGAoWX2J1eWVy",
+            "X3Blcm1pc3Npb25fdHlwZUINCgtfYnV5ZXJfZGF0YUIQCg5fZGVhbF9wcmlv",
+            "cml0eUILCglfYXJjaGl2ZWRCDgoMX2NyZWF0ZV90aW1lQg4KDF91cGRhdGVf",
+            "dGltZULTAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQh9Qcml2YXRl",
+            "QXVjdGlvbkRlYWxNZXNzYWdlc1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcub3Jn",
+            "L2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFn",
+            "ZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRN",
+            "YW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.DealBuyerPermissionTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.NonGuaranteedDealPriorityReflection.Descriptor, global::Google.Ads.AdManager.V1.PrivateMarketplaceEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.SizeReflection.Descriptor, global::Google.Ads.AdManager.V1.TargetingReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.MoneyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.PrivateAuctionDeal), global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Parser, new[]{ "Name", "PrivateAuctionDealId", "PrivateAuctionId", "PrivateAuctionDisplayName", "BuyerAccountId", "ExternalDealId", "Targeting", "StartTime", "EndTime", "FloorPrice", "CreativeSizes", "Status", "AuctionPriorityEnabled", "BlockOverrideEnabled", "PublisherFloorExempt", "BuyerPermissionType", "BuyerData", "DealPriority", "Archived", "CreateTime", "UpdateTime" }, new[]{ "PrivateAuctionDealId", "PrivateAuctionId", "PrivateAuctionDisplayName", "BuyerAccountId", "ExternalDealId", "Targeting", "StartTime", "EndTime", "FloorPrice", "Status", "AuctionPriorityEnabled", "BlockOverrideEnabled", "PublisherFloorExempt", "BuyerPermissionType", "BuyerData", "DealPriority", "Archived", "CreateTime", "UpdateTime" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Types.BuyerData), global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Types.BuyerData.Parser, new[]{ "BuyerEmails" }, null, null, null, null)})
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.PrivateAuctionDeal), global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Parser, new[]{ "Name", "PrivateAuctionId", "PrivateAuction", "PrivateAuctionDisplayName", "BuyerAccountId", "ProgrammaticBuyer", "ExternalDealId", "Targeting", "StartTime", "EndTime", "FloorPrice", "CreativeSizes", "Status", "BlockOverrideEnabled", "PublisherFloorExempt", "BuyerPermissionType", "BuyerData", "DealPriority", "Archived", "CreateTime", "UpdateTime" }, new[]{ "PrivateAuctionId", "PrivateAuction", "PrivateAuctionDisplayName", "BuyerAccountId", "ProgrammaticBuyer", "ExternalDealId", "Targeting", "StartTime", "EndTime", "FloorPrice", "Status", "BlockOverrideEnabled", "PublisherFloorExempt", "BuyerPermissionType", "BuyerData", "DealPriority", "Archived", "CreateTime", "UpdateTime" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Types.BuyerData), global::Google.Ads.AdManager.V1.PrivateAuctionDeal.Types.BuyerData.Parser, new[]{ "BuyerEmails" }, null, null, null, null)})
           }));
     }
     #endregion
@@ -131,10 +133,11 @@ namespace Google.Ads.AdManager.V1 {
     public PrivateAuctionDeal(PrivateAuctionDeal other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      privateAuctionDealId_ = other.privateAuctionDealId_;
       privateAuctionId_ = other.privateAuctionId_;
+      privateAuction_ = other.privateAuction_;
       privateAuctionDisplayName_ = other.privateAuctionDisplayName_;
       buyerAccountId_ = other.buyerAccountId_;
+      programmaticBuyer_ = other.programmaticBuyer_;
       externalDealId_ = other.externalDealId_;
       targeting_ = other.targeting_ != null ? other.targeting_.Clone() : null;
       startTime_ = other.startTime_ != null ? other.startTime_.Clone() : null;
@@ -142,7 +145,6 @@ namespace Google.Ads.AdManager.V1 {
       floorPrice_ = other.floorPrice_ != null ? other.floorPrice_.Clone() : null;
       creativeSizes_ = other.creativeSizes_.Clone();
       status_ = other.status_;
-      auctionPriorityEnabled_ = other.auctionPriorityEnabled_;
       blockOverrideEnabled_ = other.blockOverrideEnabled_;
       publisherFloorExempt_ = other.publisherFloorExempt_;
       buyerPermissionType_ = other.buyerPermissionType_;
@@ -177,68 +179,69 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
-    /// <summary>Field number for the "private_auction_deal_id" field.</summary>
-    public const int PrivateAuctionDealIdFieldNumber = 2;
-    private readonly static long PrivateAuctionDealIdDefaultValue = 0L;
-
-    private long privateAuctionDealId_;
-    /// <summary>
-    /// Output only. Deprecated: `PrivateAuctionDeal` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long PrivateAuctionDealId {
-      get { if ((_hasBits0 & 1) != 0) { return privateAuctionDealId_; } else { return PrivateAuctionDealIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        privateAuctionDealId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "private_auction_deal_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasPrivateAuctionDealId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "private_auction_deal_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearPrivateAuctionDealId() {
-      _hasBits0 &= ~1;
-    }
-
     /// <summary>Field number for the "private_auction_id" field.</summary>
     public const int PrivateAuctionIdFieldNumber = 3;
     private readonly static long PrivateAuctionIdDefaultValue = 0L;
 
     private long privateAuctionId_;
     /// <summary>
-    /// Immutable. The ID of the
+    /// Immutable. Deprecated: The ID of the
     /// [PrivateAuction][google.ads.admanager.v1.PrivateAuction].
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long PrivateAuctionId {
-      get { if ((_hasBits0 & 2) != 0) { return privateAuctionId_; } else { return PrivateAuctionIdDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return privateAuctionId_; } else { return PrivateAuctionIdDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 1;
         privateAuctionId_ = value;
       }
     }
     /// <summary>Gets whether the "private_auction_id" field is set</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasPrivateAuctionId {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 1) != 0; }
     }
     /// <summary>Clears the value of the "private_auction_id" field</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearPrivateAuctionId() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "private_auction" field.</summary>
+    public const int PrivateAuctionFieldNumber = 29;
+    private readonly static string PrivateAuctionDefaultValue = "";
+
+    private string privateAuction_;
+    /// <summary>
+    /// Immutable. The resource name of the
+    /// [PrivateAuction][google.ads.admanager.v1.PrivateAuction]. Format:
+    /// `networks/{network_code}/privateAuctions/{private_auction_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PrivateAuction {
+      get { return privateAuction_ ?? PrivateAuctionDefaultValue; }
+      set {
+        privateAuction_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "private_auction" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasPrivateAuction {
+      get { return privateAuction_ != null; }
+    }
+    /// <summary>Clears the value of the "private_auction" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearPrivateAuction() {
+      privateAuction_ = null;
     }
 
     /// <summary>Field number for the "private_auction_display_name" field.</summary>
@@ -277,28 +280,65 @@ namespace Google.Ads.AdManager.V1 {
 
     private long buyerAccountId_;
     /// <summary>
-    /// Immutable. The account ID of the buyer of the `PrivateAuctionDeal`.
+    /// Immutable. Deprecated: The account ID of the buyer of the
+    /// `PrivateAuctionDeal`.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long BuyerAccountId {
-      get { if ((_hasBits0 & 4) != 0) { return buyerAccountId_; } else { return BuyerAccountIdDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return buyerAccountId_; } else { return BuyerAccountIdDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         buyerAccountId_ = value;
       }
     }
     /// <summary>Gets whether the "buyer_account_id" field is set</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasBuyerAccountId {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "buyer_account_id" field</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearBuyerAccountId() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "programmatic_buyer" field.</summary>
+    public const int ProgrammaticBuyerFieldNumber = 30;
+    private readonly static string ProgrammaticBuyerDefaultValue = "";
+
+    private string programmaticBuyer_;
+    /// <summary>
+    /// Immutable. The resource name of the buyer
+    /// [ProgrammaticBuyer][google.ads.admanager.v1.ProgrammaticBuyer] of the
+    /// `PrivateAuctionDeal`.
+    /// Format:
+    /// `networks/{network_code}/programmaticBuyers/{buyer_account_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProgrammaticBuyer {
+      get { return programmaticBuyer_ ?? ProgrammaticBuyerDefaultValue; }
+      set {
+        programmaticBuyer_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "programmatic_buyer" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProgrammaticBuyer {
+      get { return programmaticBuyer_ != null; }
+    }
+    /// <summary>Clears the value of the "programmatic_buyer" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProgrammaticBuyer() {
+      programmaticBuyer_ = null;
     }
 
     /// <summary>Field number for the "external_deal_id" field.</summary>
@@ -312,9 +352,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long ExternalDealId {
-      get { if ((_hasBits0 & 8) != 0) { return externalDealId_; } else { return ExternalDealIdDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return externalDealId_; } else { return ExternalDealIdDefaultValue; } }
       set {
-        _hasBits0 |= 8;
+        _hasBits0 |= 4;
         externalDealId_ = value;
       }
     }
@@ -322,13 +362,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasExternalDealId {
-      get { return (_hasBits0 & 8) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "external_deal_id" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearExternalDealId() {
-      _hasBits0 &= ~8;
+      _hasBits0 &= ~4;
     }
 
     /// <summary>Field number for the "targeting" field.</summary>
@@ -419,9 +459,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.PrivateMarketplaceDealStatusEnum.Types.PrivateMarketplaceDealStatus Status {
-      get { if ((_hasBits0 & 16) != 0) { return status_; } else { return StatusDefaultValue; } }
+      get { if ((_hasBits0 & 8) != 0) { return status_; } else { return StatusDefaultValue; } }
       set {
-        _hasBits0 |= 16;
+        _hasBits0 |= 8;
         status_ = value;
       }
     }
@@ -429,43 +469,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasStatus {
-      get { return (_hasBits0 & 16) != 0; }
+      get { return (_hasBits0 & 8) != 0; }
     }
     /// <summary>Clears the value of the "status" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearStatus() {
-      _hasBits0 &= ~16;
-    }
-
-    /// <summary>Field number for the "auction_priority_enabled" field.</summary>
-    public const int AuctionPriorityEnabledFieldNumber = 11;
-    private readonly static bool AuctionPriorityEnabledDefaultValue = false;
-
-    private bool auctionPriorityEnabled_;
-    /// <summary>
-    /// Optional. Whether the deal is enabled with priority over open auction.
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool AuctionPriorityEnabled {
-      get { if ((_hasBits0 & 32) != 0) { return auctionPriorityEnabled_; } else { return AuctionPriorityEnabledDefaultValue; } }
-      set {
-        _hasBits0 |= 32;
-        auctionPriorityEnabled_ = value;
-      }
-    }
-    /// <summary>Gets whether the "auction_priority_enabled" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasAuctionPriorityEnabled {
-      get { return (_hasBits0 & 32) != 0; }
-    }
-    /// <summary>Clears the value of the "auction_priority_enabled" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearAuctionPriorityEnabled() {
-      _hasBits0 &= ~32;
+      _hasBits0 &= ~8;
     }
 
     /// <summary>Field number for the "block_override_enabled" field.</summary>
@@ -479,9 +489,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool BlockOverrideEnabled {
-      get { if ((_hasBits0 & 64) != 0) { return blockOverrideEnabled_; } else { return BlockOverrideEnabledDefaultValue; } }
+      get { if ((_hasBits0 & 16) != 0) { return blockOverrideEnabled_; } else { return BlockOverrideEnabledDefaultValue; } }
       set {
-        _hasBits0 |= 64;
+        _hasBits0 |= 16;
         blockOverrideEnabled_ = value;
       }
     }
@@ -489,13 +499,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasBlockOverrideEnabled {
-      get { return (_hasBits0 & 64) != 0; }
+      get { return (_hasBits0 & 16) != 0; }
     }
     /// <summary>Clears the value of the "block_override_enabled" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearBlockOverrideEnabled() {
-      _hasBits0 &= ~64;
+      _hasBits0 &= ~16;
     }
 
     /// <summary>Field number for the "publisher_floor_exempt" field.</summary>
@@ -509,9 +519,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool PublisherFloorExempt {
-      get { if ((_hasBits0 & 512) != 0) { return publisherFloorExempt_; } else { return PublisherFloorExemptDefaultValue; } }
+      get { if ((_hasBits0 & 128) != 0) { return publisherFloorExempt_; } else { return PublisherFloorExemptDefaultValue; } }
       set {
-        _hasBits0 |= 512;
+        _hasBits0 |= 128;
         publisherFloorExempt_ = value;
       }
     }
@@ -519,13 +529,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasPublisherFloorExempt {
-      get { return (_hasBits0 & 512) != 0; }
+      get { return (_hasBits0 & 128) != 0; }
     }
     /// <summary>Clears the value of the "publisher_floor_exempt" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearPublisherFloorExempt() {
-      _hasBits0 &= ~512;
+      _hasBits0 &= ~128;
     }
 
     /// <summary>Field number for the "buyer_permission_type" field.</summary>
@@ -540,9 +550,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.DealBuyerPermissionTypeEnum.Types.DealBuyerPermissionType BuyerPermissionType {
-      get { if ((_hasBits0 & 128) != 0) { return buyerPermissionType_; } else { return BuyerPermissionTypeDefaultValue; } }
+      get { if ((_hasBits0 & 32) != 0) { return buyerPermissionType_; } else { return BuyerPermissionTypeDefaultValue; } }
       set {
-        _hasBits0 |= 128;
+        _hasBits0 |= 32;
         buyerPermissionType_ = value;
       }
     }
@@ -550,13 +560,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasBuyerPermissionType {
-      get { return (_hasBits0 & 128) != 0; }
+      get { return (_hasBits0 & 32) != 0; }
     }
     /// <summary>Clears the value of the "buyer_permission_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearBuyerPermissionType() {
-      _hasBits0 &= ~128;
+      _hasBits0 &= ~32;
     }
 
     /// <summary>Field number for the "buyer_data" field.</summary>
@@ -600,9 +610,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Archived {
-      get { if ((_hasBits0 & 256) != 0) { return archived_; } else { return ArchivedDefaultValue; } }
+      get { if ((_hasBits0 & 64) != 0) { return archived_; } else { return ArchivedDefaultValue; } }
       set {
-        _hasBits0 |= 256;
+        _hasBits0 |= 64;
         archived_ = value;
       }
     }
@@ -610,13 +620,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasArchived {
-      get { return (_hasBits0 & 256) != 0; }
+      get { return (_hasBits0 & 64) != 0; }
     }
     /// <summary>Clears the value of the "archived" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearArchived() {
-      _hasBits0 &= ~256;
+      _hasBits0 &= ~64;
     }
 
     /// <summary>Field number for the "create_time" field.</summary>
@@ -666,10 +676,11 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (PrivateAuctionDealId != other.PrivateAuctionDealId) return false;
       if (PrivateAuctionId != other.PrivateAuctionId) return false;
+      if (PrivateAuction != other.PrivateAuction) return false;
       if (PrivateAuctionDisplayName != other.PrivateAuctionDisplayName) return false;
       if (BuyerAccountId != other.BuyerAccountId) return false;
+      if (ProgrammaticBuyer != other.ProgrammaticBuyer) return false;
       if (ExternalDealId != other.ExternalDealId) return false;
       if (!object.Equals(Targeting, other.Targeting)) return false;
       if (!object.Equals(StartTime, other.StartTime)) return false;
@@ -677,7 +688,6 @@ namespace Google.Ads.AdManager.V1 {
       if (!object.Equals(FloorPrice, other.FloorPrice)) return false;
       if(!creativeSizes_.Equals(other.creativeSizes_)) return false;
       if (Status != other.Status) return false;
-      if (AuctionPriorityEnabled != other.AuctionPriorityEnabled) return false;
       if (BlockOverrideEnabled != other.BlockOverrideEnabled) return false;
       if (PublisherFloorExempt != other.PublisherFloorExempt) return false;
       if (BuyerPermissionType != other.BuyerPermissionType) return false;
@@ -694,10 +704,11 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasPrivateAuctionDealId) hash ^= PrivateAuctionDealId.GetHashCode();
       if (HasPrivateAuctionId) hash ^= PrivateAuctionId.GetHashCode();
+      if (HasPrivateAuction) hash ^= PrivateAuction.GetHashCode();
       if (HasPrivateAuctionDisplayName) hash ^= PrivateAuctionDisplayName.GetHashCode();
       if (HasBuyerAccountId) hash ^= BuyerAccountId.GetHashCode();
+      if (HasProgrammaticBuyer) hash ^= ProgrammaticBuyer.GetHashCode();
       if (HasExternalDealId) hash ^= ExternalDealId.GetHashCode();
       if (targeting_ != null) hash ^= Targeting.GetHashCode();
       if (startTime_ != null) hash ^= StartTime.GetHashCode();
@@ -705,7 +716,6 @@ namespace Google.Ads.AdManager.V1 {
       if (floorPrice_ != null) hash ^= FloorPrice.GetHashCode();
       hash ^= creativeSizes_.GetHashCode();
       if (HasStatus) hash ^= Status.GetHashCode();
-      if (HasAuctionPriorityEnabled) hash ^= AuctionPriorityEnabled.GetHashCode();
       if (HasBlockOverrideEnabled) hash ^= BlockOverrideEnabled.GetHashCode();
       if (HasPublisherFloorExempt) hash ^= PublisherFloorExempt.GetHashCode();
       if (HasBuyerPermissionType) hash ^= BuyerPermissionType.GetHashCode();
@@ -736,10 +746,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasPrivateAuctionDealId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(PrivateAuctionDealId);
-      }
       if (HasPrivateAuctionId) {
         output.WriteRawTag(24);
         output.WriteInt64(PrivateAuctionId);
@@ -767,10 +773,6 @@ namespace Google.Ads.AdManager.V1 {
       if (HasStatus) {
         output.WriteRawTag(80);
         output.WriteEnum((int) Status);
-      }
-      if (HasAuctionPriorityEnabled) {
-        output.WriteRawTag(88);
-        output.WriteBool(AuctionPriorityEnabled);
       }
       if (HasBlockOverrideEnabled) {
         output.WriteRawTag(96);
@@ -813,6 +815,14 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(210, 1);
         output.WriteMessage(StartTime);
       }
+      if (HasPrivateAuction) {
+        output.WriteRawTag(234, 1);
+        output.WriteString(PrivateAuction);
+      }
+      if (HasProgrammaticBuyer) {
+        output.WriteRawTag(242, 1);
+        output.WriteString(ProgrammaticBuyer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -826,10 +836,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (HasPrivateAuctionDealId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(PrivateAuctionDealId);
       }
       if (HasPrivateAuctionId) {
         output.WriteRawTag(24);
@@ -858,10 +864,6 @@ namespace Google.Ads.AdManager.V1 {
       if (HasStatus) {
         output.WriteRawTag(80);
         output.WriteEnum((int) Status);
-      }
-      if (HasAuctionPriorityEnabled) {
-        output.WriteRawTag(88);
-        output.WriteBool(AuctionPriorityEnabled);
       }
       if (HasBlockOverrideEnabled) {
         output.WriteRawTag(96);
@@ -904,6 +906,14 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(210, 1);
         output.WriteMessage(StartTime);
       }
+      if (HasPrivateAuction) {
+        output.WriteRawTag(234, 1);
+        output.WriteString(PrivateAuction);
+      }
+      if (HasProgrammaticBuyer) {
+        output.WriteRawTag(242, 1);
+        output.WriteString(ProgrammaticBuyer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -917,17 +927,20 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasPrivateAuctionDealId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(PrivateAuctionDealId);
-      }
       if (HasPrivateAuctionId) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(PrivateAuctionId);
+      }
+      if (HasPrivateAuction) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(PrivateAuction);
       }
       if (HasPrivateAuctionDisplayName) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(PrivateAuctionDisplayName);
       }
       if (HasBuyerAccountId) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(BuyerAccountId);
+      }
+      if (HasProgrammaticBuyer) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(ProgrammaticBuyer);
       }
       if (HasExternalDealId) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExternalDealId);
@@ -947,9 +960,6 @@ namespace Google.Ads.AdManager.V1 {
       size += creativeSizes_.CalculateSize(_repeated_creativeSizes_codec);
       if (HasStatus) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Status);
-      }
-      if (HasAuctionPriorityEnabled) {
-        size += 1 + 1;
       }
       if (HasBlockOverrideEnabled) {
         size += 1 + 1;
@@ -990,17 +1000,20 @@ namespace Google.Ads.AdManager.V1 {
       if (other.Name.Length != 0) {
         Name = other.Name;
       }
-      if (other.HasPrivateAuctionDealId) {
-        PrivateAuctionDealId = other.PrivateAuctionDealId;
-      }
       if (other.HasPrivateAuctionId) {
         PrivateAuctionId = other.PrivateAuctionId;
+      }
+      if (other.HasPrivateAuction) {
+        PrivateAuction = other.PrivateAuction;
       }
       if (other.HasPrivateAuctionDisplayName) {
         PrivateAuctionDisplayName = other.PrivateAuctionDisplayName;
       }
       if (other.HasBuyerAccountId) {
         BuyerAccountId = other.BuyerAccountId;
+      }
+      if (other.HasProgrammaticBuyer) {
+        ProgrammaticBuyer = other.ProgrammaticBuyer;
       }
       if (other.HasExternalDealId) {
         ExternalDealId = other.ExternalDealId;
@@ -1032,9 +1045,6 @@ namespace Google.Ads.AdManager.V1 {
       creativeSizes_.Add(other.creativeSizes_);
       if (other.HasStatus) {
         Status = other.Status;
-      }
-      if (other.HasAuctionPriorityEnabled) {
-        AuctionPriorityEnabled = other.AuctionPriorityEnabled;
       }
       if (other.HasBlockOverrideEnabled) {
         BlockOverrideEnabled = other.BlockOverrideEnabled;
@@ -1095,10 +1105,6 @@ namespace Google.Ads.AdManager.V1 {
             Name = input.ReadString();
             break;
           }
-          case 16: {
-            PrivateAuctionDealId = input.ReadInt64();
-            break;
-          }
           case 24: {
             PrivateAuctionId = input.ReadInt64();
             break;
@@ -1134,10 +1140,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 80: {
             Status = (global::Google.Ads.AdManager.V1.PrivateMarketplaceDealStatusEnum.Types.PrivateMarketplaceDealStatus) input.ReadEnum();
-            break;
-          }
-          case 88: {
-            AuctionPriorityEnabled = input.ReadBool();
             break;
           }
           case 96: {
@@ -1199,6 +1201,14 @@ namespace Google.Ads.AdManager.V1 {
             input.ReadMessage(StartTime);
             break;
           }
+          case 234: {
+            PrivateAuction = input.ReadString();
+            break;
+          }
+          case 242: {
+            ProgrammaticBuyer = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -1220,10 +1230,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            PrivateAuctionDealId = input.ReadInt64();
             break;
           }
           case 24: {
@@ -1261,10 +1267,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 80: {
             Status = (global::Google.Ads.AdManager.V1.PrivateMarketplaceDealStatusEnum.Types.PrivateMarketplaceDealStatus) input.ReadEnum();
-            break;
-          }
-          case 88: {
-            AuctionPriorityEnabled = input.ReadBool();
             break;
           }
           case 96: {
@@ -1324,6 +1326,14 @@ namespace Google.Ads.AdManager.V1 {
               StartTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
             }
             input.ReadMessage(StartTime);
+            break;
+          }
+          case 234: {
+            PrivateAuction = input.ReadString();
+            break;
+          }
+          case 242: {
+            ProgrammaticBuyer = input.ReadString();
             break;
           }
         }

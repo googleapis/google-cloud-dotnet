@@ -16,6 +16,7 @@
 
 #pragma warning disable CS8981
 using gaav = Google.Ads.AdManager.V1;
+using gax = Google.Api.Gax;
 
 namespace Google.Ads.AdManager.V1
 {
@@ -89,6 +90,14 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
             set => Parent = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="ForecastAdjustmentName"/>-typed view over the <see cref="Names"/> resource name property.
+        /// </summary>
+        public gax::ResourceNameList<ForecastAdjustmentName> ForecastAdjustmentNames
+        {
+            get => new gax::ResourceNameList<ForecastAdjustmentName>(Names, s => string.IsNullOrEmpty(s) ? null : ForecastAdjustmentName.Parse(s, allowUnparsed: true));
+        }
     }
 
     public partial class BatchDeactivateForecastAdjustmentsRequest
@@ -100,6 +109,14 @@ namespace Google.Ads.AdManager.V1
         {
             get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
             set => Parent = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="ForecastAdjustmentName"/>-typed view over the <see cref="Names"/> resource name property.
+        /// </summary>
+        public gax::ResourceNameList<ForecastAdjustmentName> ForecastAdjustmentNames
+        {
+            get => new gax::ResourceNameList<ForecastAdjustmentName>(Names, s => string.IsNullOrEmpty(s) ? null : ForecastAdjustmentName.Parse(s, allowUnparsed: true));
         }
     }
 

@@ -96,10 +96,6 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeLineItemsResponse> __Marshaller_google_ads_admanager_v1_BatchResumeLineItemsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeLineItemsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest> __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookLineItemsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse> __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookLineItemsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest> __Marshaller_google_ads_admanager_v1_BatchDeleteLineItemsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Protobuf.WellKnownTypes.Empty> __Marshaller_google_protobuf_Empty = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Protobuf.WellKnownTypes.Empty.Parser));
@@ -107,10 +103,6 @@ namespace Google.Ads.AdManager.V1 {
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest> __Marshaller_google_ads_admanager_v1_BatchReserveLineItemsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse> __Marshaller_google_ads_admanager_v1_BatchReserveLineItemsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest> __Marshaller_google_ads_admanager_v1_BatchReserveAndOverbookLineItemsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse> __Marshaller_google_ads_admanager_v1_BatchReserveAndOverbookLineItemsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest> __Marshaller_google_ads_admanager_v1_BatchReleaseLineItemsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -197,14 +189,6 @@ namespace Google.Ads.AdManager.V1 {
         __Marshaller_google_ads_admanager_v1_BatchResumeLineItemsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse> __Method_BatchResumeAndOverbookLineItems = new grpc::Method<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "BatchResumeAndOverbookLineItems",
-        __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookLineItemsRequest,
-        __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookLineItemsResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_BatchDeleteLineItems = new grpc::Method<global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -219,14 +203,6 @@ namespace Google.Ads.AdManager.V1 {
         "BatchReserveLineItems",
         __Marshaller_google_ads_admanager_v1_BatchReserveLineItemsRequest,
         __Marshaller_google_ads_admanager_v1_BatchReserveLineItemsResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse> __Method_BatchReserveAndOverbookLineItems = new grpc::Method<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "BatchReserveAndOverbookLineItems",
-        __Marshaller_google_ads_admanager_v1_BatchReserveAndOverbookLineItemsRequest,
-        __Marshaller_google_ads_admanager_v1_BatchReserveAndOverbookLineItemsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReleaseLineItemsResponse> __Method_BatchReleaseLineItems = new grpc::Method<global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReleaseLineItemsResponse>(
@@ -371,18 +347,6 @@ namespace Google.Ads.AdManager.V1 {
       }
 
       /// <summary>
-      /// Batch resumes and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
       /// Batch deletes `LineItem` objects.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -402,18 +366,6 @@ namespace Google.Ads.AdManager.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse> BatchReserveLineItems(global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
-      /// Batch reserves and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -916,54 +868,6 @@ namespace Google.Ads.AdManager.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_BatchResumeLineItems, null, options, request);
       }
       /// <summary>
-      /// Batch resumes and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchResumeAndOverbookLineItems(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Batch resumes and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse BatchResumeAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_BatchResumeAndOverbookLineItems, null, options, request);
-      }
-      /// <summary>
-      /// Batch resumes and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchResumeAndOverbookLineItemsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Batch resumes and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse> BatchResumeAndOverbookLineItemsAsync(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_BatchResumeAndOverbookLineItems, null, options, request);
-      }
-      /// <summary>
       /// Batch deletes `LineItem` objects.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -1058,54 +962,6 @@ namespace Google.Ads.AdManager.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse> BatchReserveLineItemsAsync(global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_BatchReserveLineItems, null, options, request);
-      }
-      /// <summary>
-      /// Batch reserves and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchReserveAndOverbookLineItems(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Batch reserves and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse BatchReserveAndOverbookLineItems(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_BatchReserveAndOverbookLineItems, null, options, request);
-      }
-      /// <summary>
-      /// Batch reserves and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchReserveAndOverbookLineItemsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Batch reserves and overbooks `LineItem` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse> BatchReserveAndOverbookLineItemsAsync(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_BatchReserveAndOverbookLineItems, null, options, request);
       }
       /// <summary>
       /// Batch releases `LineItem` objects.
@@ -1274,10 +1130,8 @@ namespace Google.Ads.AdManager.V1 {
           .AddMethod(__Method_BatchActivateLineItems, serviceImpl.BatchActivateLineItems)
           .AddMethod(__Method_BatchPauseLineItems, serviceImpl.BatchPauseLineItems)
           .AddMethod(__Method_BatchResumeLineItems, serviceImpl.BatchResumeLineItems)
-          .AddMethod(__Method_BatchResumeAndOverbookLineItems, serviceImpl.BatchResumeAndOverbookLineItems)
           .AddMethod(__Method_BatchDeleteLineItems, serviceImpl.BatchDeleteLineItems)
           .AddMethod(__Method_BatchReserveLineItems, serviceImpl.BatchReserveLineItems)
-          .AddMethod(__Method_BatchReserveAndOverbookLineItems, serviceImpl.BatchReserveAndOverbookLineItems)
           .AddMethod(__Method_BatchReleaseLineItems, serviceImpl.BatchReleaseLineItems)
           .AddMethod(__Method_BatchArchiveLineItems, serviceImpl.BatchArchiveLineItems)
           .AddMethod(__Method_BatchUnarchiveLineItems, serviceImpl.BatchUnarchiveLineItems).Build();
@@ -1299,10 +1153,8 @@ namespace Google.Ads.AdManager.V1 {
       serviceBinder.AddMethod(__Method_BatchActivateLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchActivateLineItemsRequest, global::Google.Ads.AdManager.V1.BatchActivateLineItemsResponse>(serviceImpl.BatchActivateLineItems));
       serviceBinder.AddMethod(__Method_BatchPauseLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchPauseLineItemsRequest, global::Google.Ads.AdManager.V1.BatchPauseLineItemsResponse>(serviceImpl.BatchPauseLineItems));
       serviceBinder.AddMethod(__Method_BatchResumeLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchResumeLineItemsRequest, global::Google.Ads.AdManager.V1.BatchResumeLineItemsResponse>(serviceImpl.BatchResumeLineItems));
-      serviceBinder.AddMethod(__Method_BatchResumeAndOverbookLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse>(serviceImpl.BatchResumeAndOverbookLineItems));
       serviceBinder.AddMethod(__Method_BatchDeleteLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.BatchDeleteLineItems));
       serviceBinder.AddMethod(__Method_BatchReserveLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse>(serviceImpl.BatchReserveLineItems));
-      serviceBinder.AddMethod(__Method_BatchReserveAndOverbookLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse>(serviceImpl.BatchReserveAndOverbookLineItems));
       serviceBinder.AddMethod(__Method_BatchReleaseLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest, global::Google.Ads.AdManager.V1.BatchReleaseLineItemsResponse>(serviceImpl.BatchReleaseLineItems));
       serviceBinder.AddMethod(__Method_BatchArchiveLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchArchiveLineItemsRequest, global::Google.Ads.AdManager.V1.BatchArchiveLineItemsResponse>(serviceImpl.BatchArchiveLineItems));
       serviceBinder.AddMethod(__Method_BatchUnarchiveLineItems, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchUnarchiveLineItemsRequest, global::Google.Ads.AdManager.V1.BatchUnarchiveLineItemsResponse>(serviceImpl.BatchUnarchiveLineItems));

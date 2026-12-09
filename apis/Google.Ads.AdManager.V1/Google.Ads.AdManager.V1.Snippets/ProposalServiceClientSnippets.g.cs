@@ -1349,7 +1349,7 @@ namespace GoogleCSharpSnippets
                 {
                     ProposalName.FromNetworkCodeProposal("[NETWORK_CODE]", "[PROPOSAL]"),
                 },
-                OverbookingAllowed = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchRequestBuyerAcceptProposalsResponse response = proposalServiceClient.BatchRequestBuyerAcceptProposals(request);
@@ -1371,7 +1371,7 @@ namespace GoogleCSharpSnippets
                 {
                     ProposalName.FromNetworkCodeProposal("[NETWORK_CODE]", "[PROPOSAL]"),
                 },
-                OverbookingAllowed = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchRequestBuyerAcceptProposalsResponse response = await proposalServiceClient.BatchRequestBuyerAcceptProposalsAsync(request);
@@ -1462,7 +1462,7 @@ namespace GoogleCSharpSnippets
                 {
                     ProposalName.FromNetworkCodeProposal("[NETWORK_CODE]", "[PROPOSAL]"),
                 },
-                OverbookingAllowed = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchReserveProposalsResponse response = proposalServiceClient.BatchReserveProposals(request);
@@ -1484,7 +1484,7 @@ namespace GoogleCSharpSnippets
                 {
                     ProposalName.FromNetworkCodeProposal("[NETWORK_CODE]", "[PROPOSAL]"),
                 },
-                OverbookingAllowed = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchReserveProposalsResponse response = await proposalServiceClient.BatchReserveProposalsAsync(request);

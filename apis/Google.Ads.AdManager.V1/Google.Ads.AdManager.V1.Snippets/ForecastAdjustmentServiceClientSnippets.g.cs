@@ -609,7 +609,10 @@ namespace GoogleCSharpSnippets
             BatchActivateForecastAdjustmentsRequest request = new BatchActivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                ForecastAdjustmentNames =
+                {
+                    ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+                },
             };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchActivateForecastAdjustments(request);
@@ -627,7 +630,10 @@ namespace GoogleCSharpSnippets
             BatchActivateForecastAdjustmentsRequest request = new BatchActivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                ForecastAdjustmentNames =
+                {
+                    ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+                },
             };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchActivateForecastAdjustmentsAsync(request);
@@ -642,7 +648,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = ForecastAdjustmentServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/forecastAdjustments/[FORECAST_ADJUSTMENT]",
+            };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchActivateForecastAdjustments(parent, names);
             // End snippet
@@ -657,7 +666,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = await ForecastAdjustmentServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/forecastAdjustments/[FORECAST_ADJUSTMENT]",
+            };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchActivateForecastAdjustmentsAsync(parent, names);
             // End snippet
@@ -666,12 +678,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchActivateForecastAdjustments</summary>
         public void BatchActivateForecastAdjustmentsResourceNames()
         {
-            // Snippet: BatchActivateForecastAdjustments(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchActivateForecastAdjustments(NetworkName, IEnumerable<ForecastAdjustmentName>, CallSettings)
             // Create client
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = ForecastAdjustmentServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<ForecastAdjustmentName> names = new ForecastAdjustmentName[]
+            {
+                ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+            };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchActivateForecastAdjustments(parent, names);
             // End snippet
@@ -680,13 +695,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchActivateForecastAdjustmentsAsync</summary>
         public async Task BatchActivateForecastAdjustmentsResourceNamesAsync()
         {
-            // Snippet: BatchActivateForecastAdjustmentsAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchActivateForecastAdjustmentsAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchActivateForecastAdjustmentsAsync(NetworkName, IEnumerable<ForecastAdjustmentName>, CallSettings)
+            // Additional: BatchActivateForecastAdjustmentsAsync(NetworkName, IEnumerable<ForecastAdjustmentName>, CancellationToken)
             // Create client
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = await ForecastAdjustmentServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<ForecastAdjustmentName> names = new ForecastAdjustmentName[]
+            {
+                ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+            };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchActivateForecastAdjustmentsAsync(parent, names);
             // End snippet
@@ -702,7 +720,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateForecastAdjustmentsRequest request = new BatchDeactivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                ForecastAdjustmentNames =
+                {
+                    ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+                },
             };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustments(request);
@@ -720,7 +741,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateForecastAdjustmentsRequest request = new BatchDeactivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                ForecastAdjustmentNames =
+                {
+                    ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+                },
             };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustmentsAsync(request);
@@ -735,7 +759,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = ForecastAdjustmentServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/forecastAdjustments/[FORECAST_ADJUSTMENT]",
+            };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustments(parent, names);
             // End snippet
@@ -750,7 +777,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = await ForecastAdjustmentServiceClient.CreateAsync();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/forecastAdjustments/[FORECAST_ADJUSTMENT]",
+            };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustmentsAsync(parent, names);
             // End snippet
@@ -759,12 +789,15 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateForecastAdjustments</summary>
         public void BatchDeactivateForecastAdjustmentsResourceNames()
         {
-            // Snippet: BatchDeactivateForecastAdjustments(NetworkName, IEnumerable<string>, CallSettings)
+            // Snippet: BatchDeactivateForecastAdjustments(NetworkName, IEnumerable<ForecastAdjustmentName>, CallSettings)
             // Create client
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = ForecastAdjustmentServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<ForecastAdjustmentName> names = new ForecastAdjustmentName[]
+            {
+                ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+            };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustments(parent, names);
             // End snippet
@@ -773,13 +806,16 @@ namespace GoogleCSharpSnippets
         /// <summary>Snippet for BatchDeactivateForecastAdjustmentsAsync</summary>
         public async Task BatchDeactivateForecastAdjustmentsResourceNamesAsync()
         {
-            // Snippet: BatchDeactivateForecastAdjustmentsAsync(NetworkName, IEnumerable<string>, CallSettings)
-            // Additional: BatchDeactivateForecastAdjustmentsAsync(NetworkName, IEnumerable<string>, CancellationToken)
+            // Snippet: BatchDeactivateForecastAdjustmentsAsync(NetworkName, IEnumerable<ForecastAdjustmentName>, CallSettings)
+            // Additional: BatchDeactivateForecastAdjustmentsAsync(NetworkName, IEnumerable<ForecastAdjustmentName>, CancellationToken)
             // Create client
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = await ForecastAdjustmentServiceClient.CreateAsync();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<ForecastAdjustmentName> names = new ForecastAdjustmentName[]
+            {
+                ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+            };
             // Make the request
             BatchDeactivateForecastAdjustmentsResponse response = await forecastAdjustmentServiceClient.BatchDeactivateForecastAdjustmentsAsync(parent, names);
             // End snippet
