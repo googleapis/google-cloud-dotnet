@@ -33,7 +33,7 @@ namespace Google.Ads.AdManager.V1 {
             "aWVsZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90",
             "bxojZ29vZ2xlL2xvbmdydW5uaW5nL29wZXJhdGlvbnMucHJvdG8aF2dvb2ds",
             "ZS9ycGMvc3RhdHVzLnByb3RvGhpnb29nbGUvdHlwZS9pbnRlcnZhbC5wcm90",
-            "byKMBwoeU2VhcmNoQWRSZXZpZXdDZW50ZXJBZHNSZXF1ZXN0EmIKBnN0YXR1",
+            "byK0CAoeU2VhcmNoQWRSZXZpZXdDZW50ZXJBZHNSZXF1ZXN0EmIKBnN0YXR1",
             "cxgEIAEoDjJKLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFkUmV2aWV3Q2Vu",
             "dGVyQWRTdGF0dXNFbnVtLkFkUmV2aWV3Q2VudGVyQWRTdGF0dXNCBOJBAQFI",
             "ABJ8ChRtYW51YWxfcmV2aWV3X3N0YXR1cxgJIAEoDjJWLmdvb2dsZS5hZHMu",
@@ -41,98 +41,102 @@ namespace Google.Ads.AdManager.V1 {
             "Lk1hbnVhbEFkUmV2aWV3Q2VudGVyQWRTdGF0dXNCBOJBAQFIABI9CgZwYXJl",
             "bnQYASABKAlCLeJBAQL6QSYKJGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9X",
             "ZWJQcm9wZXJ0eRIXCglwYWdlX3NpemUYAiABKAVCBOJBAQESGAoKcGFnZV90",
-            "b2tlbhgDIAEoCUIE4kEBARIkChZhZF9yZXZpZXdfY2VudGVyX2FkX2lkGAUg",
-            "AygJQgTiQQEBEjQKD2RhdGVfdGltZV9yYW5nZRgGIAEoCzIVLmdvb2dsZS50",
-            "eXBlLkludGVydmFsQgTiQQEBEhkKC3NlYXJjaF90ZXh0GAcgAygJQgTiQQEB",
-            "Eh4KEGJ1eWVyX2FjY291bnRfaWQYCCADKANCBOJBAQESHAoOYWRfcmVzcG9u",
-            "c2VfaWQYCiADKAlCBOJBAQESJgoYYWR2ZXJ0aXNlcl9kaXNwbGF5X25hbWVz",
-            "GAsgAygJQgTiQQEBEhwKDmxhbmd1YWdlX2NvZGVzGAwgAygJQgTiQQEBEhoK",
-            "DHJlZ2lvbl9jb2RlcxgNIAMoCUIE4kEBARJYCghhZF90eXBlcxgOIAMoDjJA",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFyY0NyZWF0aXZlRm9ybWF0RW51",
-            "bS5BcmNDcmVhdGl2ZUZvcm1hdEIE4kEBARIdCg9hZHZlcnRpc2VyX2FwcHMY",
-            "DyADKAlCBOJBAQESHwoRcHVibGlzaGVyX2RvbWFpbnMYECADKAlCBOJBAQES",
-            "IwoQbmV3X2luX2xhc3RfZGF5cxgRIAEoBUIE4kEBAUgBiAEBEhcKCWxhYmVs",
-            "X2lkcxgSIAMoCUIE4kEBAUISChBhZF9yZXZpZXdfc3RhdHVzQhMKEV9uZXdf",
-            "aW5fbGFzdF9kYXlzIoMBCh9TZWFyY2hBZFJldmlld0NlbnRlckFkc1Jlc3Bv",
-            "bnNlEkcKFGFkX3Jldmlld19jZW50ZXJfYWRzGAEgAygLMikuZ29vZ2xlLmFk",
-            "cy5hZG1hbmFnZXIudjEuQWRSZXZpZXdDZW50ZXJBZBIXCg9uZXh0X3BhZ2Vf",
-            "dG9rZW4YAiABKAkipgEKIkJhdGNoQWxsb3dBZFJldmlld0NlbnRlckFkc1Jl",
-            "cXVlc3QSPQoGcGFyZW50GAEgASgJQi3iQQEC+kEmCiRhZG1hbmFnZXIuZ29v",
-            "Z2xlYXBpcy5jb20vV2ViUHJvcGVydHkSQQoFbmFtZXMYAiADKAlCMuJBAQL6",
-            "QSsKKWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9BZFJldmlld0NlbnRlckFk",
-            "IiUKI0JhdGNoQWxsb3dBZFJldmlld0NlbnRlckFkc1Jlc3BvbnNlIqYBCiJC",
-            "YXRjaEJsb2NrQWRSZXZpZXdDZW50ZXJBZHNSZXF1ZXN0Ej0KBnBhcmVudBgB",
-            "IAEoCUIt4kEBAvpBJgokYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1dlYlBy",
-            "b3BlcnR5EkEKBW5hbWVzGAIgAygJQjLiQQEC+kErCilhZG1hbmFnZXIuZ29v",
-            "Z2xlYXBpcy5jb20vQWRSZXZpZXdDZW50ZXJBZCIlCiNCYXRjaEJsb2NrQWRS",
-            "ZXZpZXdDZW50ZXJBZHNSZXNwb25zZSLjAQonQmF0Y2hBZFJldmlld0NlbnRl",
-            "ckFkc09wZXJhdGlvbk1ldGFkYXRhEm0KD2ZhaWxlZF9yZXF1ZXN0cxgBIAMo",
-            "CzJULmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQWRSZXZpZXdDZW50",
-            "ZXJBZHNPcGVyYXRpb25NZXRhZGF0YS5GYWlsZWRSZXF1ZXN0c0VudHJ5GkkK",
-            "E0ZhaWxlZFJlcXVlc3RzRW50cnkSCwoDa2V5GAEgASgFEiEKBXZhbHVlGAIg",
-            "ASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXM6AjgBImcKJkZldGNoQWRSZXZpZXdD",
-            "ZW50ZXJDdXN0b21MYWJlbHNSZXF1ZXN0Ej0KBnBhcmVudBgBIAEoCUIt4kEB",
-            "AvpBJgokYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1dlYlByb3BlcnR5ItcB",
-            "CidGZXRjaEFkUmV2aWV3Q2VudGVyQ3VzdG9tTGFiZWxzUmVzcG9uc2USaQoN",
-            "Y3VzdG9tX2xhYmVscxgBIAMoCzJMLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
-            "LkZldGNoQWRSZXZpZXdDZW50ZXJDdXN0b21MYWJlbHNSZXNwb25zZS5DdXN0",
-            "b21MYWJlbEIE4kEBAxpBCgtDdXN0b21MYWJlbBIWCghsYWJlbF9pZBgBIAEo",
-            "CUIE4kEBAxIaCgxkaXNwbGF5X25hbWUYAiABKAlCBOJBAQMi7AMKK0JhdGNo",
-            "QXBwbHlBZFJldmlld0NlbnRlckN1c3RvbUxhYmVsc1JlcXVlc3QSPQoGcGFy",
+            "b2tlbhgDIAEoCUIE4kEBARImChZhZF9yZXZpZXdfY2VudGVyX2FkX2lkGAUg",
+            "AygJQgYYAeJBAQESUAoUYWRfcmV2aWV3X2NlbnRlcl9hZHMYEyADKAlCMuJB",
+            "AQH6QSsKKWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9BZFJldmlld0NlbnRl",
+            "ckFkEjQKD2RhdGVfdGltZV9yYW5nZRgGIAEoCzIVLmdvb2dsZS50eXBlLklu",
+            "dGVydmFsQgTiQQEBEhkKC3NlYXJjaF90ZXh0GAcgAygJQgTiQQEBEiAKEGJ1",
+            "eWVyX2FjY291bnRfaWQYCCADKANCBhgB4kEBARJQChNwcm9ncmFtbWF0aWNf",
+            "YnV5ZXJzGBQgAygJQjPiQQEB+kEsCiphZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
+            "b20vUHJvZ3JhbW1hdGljQnV5ZXISHAoOYWRfcmVzcG9uc2VfaWQYCiADKAlC",
+            "BOJBAQESJgoYYWR2ZXJ0aXNlcl9kaXNwbGF5X25hbWVzGAsgAygJQgTiQQEB",
+            "EhwKDmxhbmd1YWdlX2NvZGVzGAwgAygJQgTiQQEBEhoKDHJlZ2lvbl9jb2Rl",
+            "cxgNIAMoCUIE4kEBARJYCghhZF90eXBlcxgOIAMoDjJALmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxLkFyY0NyZWF0aXZlRm9ybWF0RW51bS5BcmNDcmVhdGl2",
+            "ZUZvcm1hdEIE4kEBARIdCg9hZHZlcnRpc2VyX2FwcHMYDyADKAlCBOJBAQES",
+            "HwoRcHVibGlzaGVyX2RvbWFpbnMYECADKAlCBOJBAQESIwoQbmV3X2luX2xh",
+            "c3RfZGF5cxgRIAEoBUIE4kEBAUgBiAEBEhcKCWxhYmVsX2lkcxgSIAMoCUIE",
+            "4kEBAUISChBhZF9yZXZpZXdfc3RhdHVzQhMKEV9uZXdfaW5fbGFzdF9kYXlz",
+            "IoMBCh9TZWFyY2hBZFJldmlld0NlbnRlckFkc1Jlc3BvbnNlEkcKFGFkX3Jl",
+            "dmlld19jZW50ZXJfYWRzGAEgAygLMikuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuQWRSZXZpZXdDZW50ZXJBZBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAki",
+            "pgEKIkJhdGNoQWxsb3dBZFJldmlld0NlbnRlckFkc1JlcXVlc3QSPQoGcGFy",
             "ZW50GAEgASgJQi3iQQEC+kEmCiRhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20v",
-            "V2ViUHJvcGVydHkSdAoKYWRkX2xhYmVscxgCIAEoCzJVLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLkJhdGNoQXBwbHlBZFJldmlld0NlbnRlckN1c3RvbUxh",
-            "YmVsc1JlcXVlc3QuQmF0Y2hMYWJlbEFjdGlvbkIE4kEBAUgAiAEBEncKDXJl",
-            "bW92ZV9sYWJlbHMYAyABKAsyVS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5C",
-            "YXRjaEFwcGx5QWRSZXZpZXdDZW50ZXJDdXN0b21MYWJlbHNSZXF1ZXN0LkJh",
-            "dGNoTGFiZWxBY3Rpb25CBOJBAQFIAYgBARpuChBCYXRjaExhYmVsQWN0aW9u",
-            "EkEKBW5hbWVzGAEgAygJQjLiQQEC+kErCilhZG1hbmFnZXIuZ29vZ2xlYXBp",
-            "cy5jb20vQWRSZXZpZXdDZW50ZXJBZBIXCglsYWJlbF9pZHMYAiADKAlCBOJB",
-            "AQJCDQoLX2FkZF9sYWJlbHNCEAoOX3JlbW92ZV9sYWJlbHMiLgosQmF0Y2hB",
-            "cHBseUFkUmV2aWV3Q2VudGVyQ3VzdG9tTGFiZWxzUmVzcG9uc2Uy6AsKF0Fk",
-            "UmV2aWV3Q2VudGVyQWRTZXJ2aWNlEt8BChdTZWFyY2hBZFJldmlld0NlbnRl",
-            "ckFkcxI3Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNlYXJjaEFkUmV2aWV3",
-            "Q2VudGVyQWRzUmVxdWVzdBo4Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNl",
-            "YXJjaEFkUmV2aWV3Q2VudGVyQWRzUmVzcG9uc2UiUdpBBnBhcmVudILT5JMC",
-            "QhJAL3YxL3twYXJlbnQ9bmV0d29ya3MvKi93ZWJQcm9wZXJ0aWVzLyp9L2Fk",
-            "UmV2aWV3Q2VudGVyQWRzOnNlYXJjaBKlAgobQmF0Y2hBbGxvd0FkUmV2aWV3",
-            "Q2VudGVyQWRzEjsuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hBbGxv",
-            "d0FkUmV2aWV3Q2VudGVyQWRzUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmlu",
-            "Zy5PcGVyYXRpb24iqQHKQU4KI0JhdGNoQWxsb3dBZFJldmlld0NlbnRlckFk",
-            "c1Jlc3BvbnNlEidCYXRjaEFkUmV2aWV3Q2VudGVyQWRzT3BlcmF0aW9uTWV0",
-            "YWRhdGHaQQZwYXJlbnSC0+STAkkiRC92MS97cGFyZW50PW5ldHdvcmtzLyov",
-            "d2ViUHJvcGVydGllcy8qfS9hZFJldmlld0NlbnRlckFkczpiYXRjaEFsbG93",
-            "OgEqEqUCChtCYXRjaEJsb2NrQWRSZXZpZXdDZW50ZXJBZHMSOy5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5CYXRjaEJsb2NrQWRSZXZpZXdDZW50ZXJBZHNS",
-            "ZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKpAcpBTgoj",
-            "QmF0Y2hCbG9ja0FkUmV2aWV3Q2VudGVyQWRzUmVzcG9uc2USJ0JhdGNoQWRS",
-            "ZXZpZXdDZW50ZXJBZHNPcGVyYXRpb25NZXRhZGF0YdpBBnBhcmVudILT5JMC",
-            "SSJEL3YxL3twYXJlbnQ9bmV0d29ya3MvKi93ZWJQcm9wZXJ0aWVzLyp9L2Fk",
-            "UmV2aWV3Q2VudGVyQWRzOmJhdGNoQmxvY2s6ASoSggIKH0ZldGNoQWRSZXZp",
-            "ZXdDZW50ZXJDdXN0b21MYWJlbHMSPy5nb29nbGUuYWRzLmFkbWFuYWdlci52",
-            "MS5GZXRjaEFkUmV2aWV3Q2VudGVyQ3VzdG9tTGFiZWxzUmVxdWVzdBpALmdv",
-            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkZldGNoQWRSZXZpZXdDZW50ZXJDdXN0",
-            "b21MYWJlbHNSZXNwb25zZSJc2kEGcGFyZW50gtPkkwJNEksvdjEve3BhcmVu",
-            "dD1uZXR3b3Jrcy8qL3dlYlByb3BlcnRpZXMvKn0vYWRSZXZpZXdDZW50ZXJB",
-            "ZHM6ZmV0Y2hDdXN0b21MYWJlbHMSmQIKJEJhdGNoQXBwbHlBZFJldmlld0Nl",
-            "bnRlckN1c3RvbUxhYmVscxJELmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJh",
-            "dGNoQXBwbHlBZFJldmlld0NlbnRlckN1c3RvbUxhYmVsc1JlcXVlc3QaRS5n",
-            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaEFwcGx5QWRSZXZpZXdDZW50",
-            "ZXJDdXN0b21MYWJlbHNSZXNwb25zZSJk2kEGcGFyZW50gtPkkwJVIlAvdjEv",
-            "e3BhcmVudD1uZXR3b3Jrcy8qL3dlYlByb3BlcnRpZXMvKn0vYWRSZXZpZXdD",
-            "ZW50ZXJBZHM6YmF0Y2hBcHBseUN1c3RvbUxhYmVsczoBKhp6ykEYYWRtYW5h",
-            "Z2VyLmdvb2dsZWFwaXMuY29t0kFcaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5j",
-            "b20vYXV0aC9hZG1hbmFnZXIsaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20v",
-            "YXV0aC9hZG1hbmFnZXIucmVhZG9ubHlC0AEKG2NvbS5nb29nbGUuYWRzLmFk",
-            "bWFuYWdlci52MUIcQWRSZXZpZXdDZW50ZXJBZFNlcnZpY2VQcm90b1ABWkBn",
-            "b29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1h",
-            "bmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHK",
-            "AhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1h",
-            "bmFnZXI6OlYxYgZwcm90bzM="));
+            "V2ViUHJvcGVydHkSQQoFbmFtZXMYAiADKAlCMuJBAQL6QSsKKWFkbWFuYWdl",
+            "ci5nb29nbGVhcGlzLmNvbS9BZFJldmlld0NlbnRlckFkIiUKI0JhdGNoQWxs",
+            "b3dBZFJldmlld0NlbnRlckFkc1Jlc3BvbnNlIqYBCiJCYXRjaEJsb2NrQWRS",
+            "ZXZpZXdDZW50ZXJBZHNSZXF1ZXN0Ej0KBnBhcmVudBgBIAEoCUIt4kEBAvpB",
+            "JgokYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1dlYlByb3BlcnR5EkEKBW5h",
+            "bWVzGAIgAygJQjLiQQEC+kErCilhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20v",
+            "QWRSZXZpZXdDZW50ZXJBZCIlCiNCYXRjaEJsb2NrQWRSZXZpZXdDZW50ZXJB",
+            "ZHNSZXNwb25zZSLjAQonQmF0Y2hBZFJldmlld0NlbnRlckFkc09wZXJhdGlv",
+            "bk1ldGFkYXRhEm0KD2ZhaWxlZF9yZXF1ZXN0cxgBIAMoCzJULmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQWRSZXZpZXdDZW50ZXJBZHNPcGVyYXRp",
+            "b25NZXRhZGF0YS5GYWlsZWRSZXF1ZXN0c0VudHJ5GkkKE0ZhaWxlZFJlcXVl",
+            "c3RzRW50cnkSCwoDa2V5GAEgASgFEiEKBXZhbHVlGAIgASgLMhIuZ29vZ2xl",
+            "LnJwYy5TdGF0dXM6AjgBImcKJkZldGNoQWRSZXZpZXdDZW50ZXJDdXN0b21M",
+            "YWJlbHNSZXF1ZXN0Ej0KBnBhcmVudBgBIAEoCUIt4kEBAvpBJgokYWRtYW5h",
+            "Z2VyLmdvb2dsZWFwaXMuY29tL1dlYlByb3BlcnR5ItcBCidGZXRjaEFkUmV2",
+            "aWV3Q2VudGVyQ3VzdG9tTGFiZWxzUmVzcG9uc2USaQoNY3VzdG9tX2xhYmVs",
+            "cxgBIAMoCzJMLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkZldGNoQWRSZXZp",
+            "ZXdDZW50ZXJDdXN0b21MYWJlbHNSZXNwb25zZS5DdXN0b21MYWJlbEIE4kEB",
+            "AxpBCgtDdXN0b21MYWJlbBIWCghsYWJlbF9pZBgBIAEoCUIE4kEBAxIaCgxk",
+            "aXNwbGF5X25hbWUYAiABKAlCBOJBAQMi7AMKK0JhdGNoQXBwbHlBZFJldmll",
+            "d0NlbnRlckN1c3RvbUxhYmVsc1JlcXVlc3QSPQoGcGFyZW50GAEgASgJQi3i",
+            "QQEC+kEmCiRhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vV2ViUHJvcGVydHkS",
+            "dAoKYWRkX2xhYmVscxgCIAEoCzJVLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
+            "LkJhdGNoQXBwbHlBZFJldmlld0NlbnRlckN1c3RvbUxhYmVsc1JlcXVlc3Qu",
+            "QmF0Y2hMYWJlbEFjdGlvbkIE4kEBAUgAiAEBEncKDXJlbW92ZV9sYWJlbHMY",
+            "AyABKAsyVS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaEFwcGx5QWRS",
+            "ZXZpZXdDZW50ZXJDdXN0b21MYWJlbHNSZXF1ZXN0LkJhdGNoTGFiZWxBY3Rp",
+            "b25CBOJBAQFIAYgBARpuChBCYXRjaExhYmVsQWN0aW9uEkEKBW5hbWVzGAEg",
+            "AygJQjLiQQEC+kErCilhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQWRSZXZp",
+            "ZXdDZW50ZXJBZBIXCglsYWJlbF9pZHMYAiADKAlCBOJBAQJCDQoLX2FkZF9s",
+            "YWJlbHNCEAoOX3JlbW92ZV9sYWJlbHMiLgosQmF0Y2hBcHBseUFkUmV2aWV3",
+            "Q2VudGVyQ3VzdG9tTGFiZWxzUmVzcG9uc2Uy6AsKF0FkUmV2aWV3Q2VudGVy",
+            "QWRTZXJ2aWNlEt8BChdTZWFyY2hBZFJldmlld0NlbnRlckFkcxI3Lmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLlNlYXJjaEFkUmV2aWV3Q2VudGVyQWRzUmVx",
+            "dWVzdBo4Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNlYXJjaEFkUmV2aWV3",
+            "Q2VudGVyQWRzUmVzcG9uc2UiUdpBBnBhcmVudILT5JMCQhJAL3YxL3twYXJl",
+            "bnQ9bmV0d29ya3MvKi93ZWJQcm9wZXJ0aWVzLyp9L2FkUmV2aWV3Q2VudGVy",
+            "QWRzOnNlYXJjaBKlAgobQmF0Y2hBbGxvd0FkUmV2aWV3Q2VudGVyQWRzEjsu",
+            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hBbGxvd0FkUmV2aWV3Q2Vu",
+            "dGVyQWRzUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24i",
+            "qQHKQU4KI0JhdGNoQWxsb3dBZFJldmlld0NlbnRlckFkc1Jlc3BvbnNlEidC",
+            "YXRjaEFkUmV2aWV3Q2VudGVyQWRzT3BlcmF0aW9uTWV0YWRhdGHaQQZwYXJl",
+            "bnSC0+STAkkiRC92MS97cGFyZW50PW5ldHdvcmtzLyovd2ViUHJvcGVydGll",
+            "cy8qfS9hZFJldmlld0NlbnRlckFkczpiYXRjaEFsbG93OgEqEqUCChtCYXRj",
+            "aEJsb2NrQWRSZXZpZXdDZW50ZXJBZHMSOy5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5CYXRjaEJsb2NrQWRSZXZpZXdDZW50ZXJBZHNSZXF1ZXN0Gh0uZ29v",
+            "Z2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKpAcpBTgojQmF0Y2hCbG9ja0Fk",
+            "UmV2aWV3Q2VudGVyQWRzUmVzcG9uc2USJ0JhdGNoQWRSZXZpZXdDZW50ZXJB",
+            "ZHNPcGVyYXRpb25NZXRhZGF0YdpBBnBhcmVudILT5JMCSSJEL3YxL3twYXJl",
+            "bnQ9bmV0d29ya3MvKi93ZWJQcm9wZXJ0aWVzLyp9L2FkUmV2aWV3Q2VudGVy",
+            "QWRzOmJhdGNoQmxvY2s6ASoSggIKH0ZldGNoQWRSZXZpZXdDZW50ZXJDdXN0",
+            "b21MYWJlbHMSPy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5GZXRjaEFkUmV2",
+            "aWV3Q2VudGVyQ3VzdG9tTGFiZWxzUmVxdWVzdBpALmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkZldGNoQWRSZXZpZXdDZW50ZXJDdXN0b21MYWJlbHNSZXNw",
+            "b25zZSJc2kEGcGFyZW50gtPkkwJNEksvdjEve3BhcmVudD1uZXR3b3Jrcy8q",
+            "L3dlYlByb3BlcnRpZXMvKn0vYWRSZXZpZXdDZW50ZXJBZHM6ZmV0Y2hDdXN0",
+            "b21MYWJlbHMSmQIKJEJhdGNoQXBwbHlBZFJldmlld0NlbnRlckN1c3RvbUxh",
+            "YmVscxJELmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQXBwbHlBZFJl",
+            "dmlld0NlbnRlckN1c3RvbUxhYmVsc1JlcXVlc3QaRS5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MS5CYXRjaEFwcGx5QWRSZXZpZXdDZW50ZXJDdXN0b21MYWJl",
+            "bHNSZXNwb25zZSJk2kEGcGFyZW50gtPkkwJVIlAvdjEve3BhcmVudD1uZXR3",
+            "b3Jrcy8qL3dlYlByb3BlcnRpZXMvKn0vYWRSZXZpZXdDZW50ZXJBZHM6YmF0",
+            "Y2hBcHBseUN1c3RvbUxhYmVsczoBKhp6ykEYYWRtYW5hZ2VyLmdvb2dsZWFw",
+            "aXMuY29t0kFcaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9hZG1h",
+            "bmFnZXIsaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9hZG1hbmFn",
+            "ZXIucmVhZG9ubHlC0AEKG2NvbS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIc",
+            "QWRSZXZpZXdDZW50ZXJBZFNlcnZpY2VQcm90b1ABWkBnb29nbGUuZ29sYW5n",
+            "Lm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRt",
+            "YW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRz",
+            "XEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AdReviewCenterAdEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.AdReviewCenterAdMessagesReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, global::Google.Type.IntervalReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsRequest), global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsRequest.Parser, new[]{ "Status", "ManualReviewStatus", "Parent", "PageSize", "PageToken", "AdReviewCenterAdId", "DateTimeRange", "SearchText", "BuyerAccountId", "AdResponseId", "AdvertiserDisplayNames", "LanguageCodes", "RegionCodes", "AdTypes", "AdvertiserApps", "PublisherDomains", "NewInLastDays", "LabelIds" }, new[]{ "AdReviewStatus", "NewInLastDays" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsRequest), global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsRequest.Parser, new[]{ "Status", "ManualReviewStatus", "Parent", "PageSize", "PageToken", "AdReviewCenterAdId", "AdReviewCenterAds", "DateTimeRange", "SearchText", "BuyerAccountId", "ProgrammaticBuyers", "AdResponseId", "AdvertiserDisplayNames", "LanguageCodes", "RegionCodes", "AdTypes", "AdvertiserApps", "PublisherDomains", "NewInLastDays", "LabelIds" }, new[]{ "AdReviewStatus", "NewInLastDays" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsResponse), global::Google.Ads.AdManager.V1.SearchAdReviewCenterAdsResponse.Parser, new[]{ "AdReviewCenterAds", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchAllowAdReviewCenterAdsRequest), global::Google.Ads.AdManager.V1.BatchAllowAdReviewCenterAdsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchAllowAdReviewCenterAdsResponse), global::Google.Ads.AdManager.V1.BatchAllowAdReviewCenterAdsResponse.Parser, null, null, null, null, null),
@@ -193,9 +197,11 @@ namespace Google.Ads.AdManager.V1 {
       pageSize_ = other.pageSize_;
       pageToken_ = other.pageToken_;
       adReviewCenterAdId_ = other.adReviewCenterAdId_.Clone();
+      adReviewCenterAds_ = other.adReviewCenterAds_.Clone();
       dateTimeRange_ = other.dateTimeRange_ != null ? other.dateTimeRange_.Clone() : null;
       searchText_ = other.searchText_.Clone();
       buyerAccountId_ = other.buyerAccountId_.Clone();
+      programmaticBuyers_ = other.programmaticBuyers_.Clone();
       adResponseId_ = other.adResponseId_.Clone();
       advertiserDisplayNames_ = other.advertiserDisplayNames_.Clone();
       languageCodes_ = other.languageCodes_.Clone();
@@ -354,13 +360,33 @@ namespace Google.Ads.AdManager.V1 {
         = pb::FieldCodec.ForString(42);
     private readonly pbc::RepeatedField<string> adReviewCenterAdId_ = new pbc::RepeatedField<string>();
     /// <summary>
-    /// Optional. Only return ads with the given AdReviewCenterAd IDs. If provided,
-    /// no other filter can be set (other than page size and page token).
+    /// Optional. Deprecated: Use `ad_review_center_ads` instead.
+    /// Only return ads with the given AdReviewCenterAd IDs. If provided, no other
+    /// filter can be set (other than page size and page token).
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> AdReviewCenterAdId {
       get { return adReviewCenterAdId_; }
+    }
+
+    /// <summary>Field number for the "ad_review_center_ads" field.</summary>
+    public const int AdReviewCenterAdsFieldNumber = 19;
+    private static readonly pb::FieldCodec<string> _repeated_adReviewCenterAds_codec
+        = pb::FieldCodec.ForString(154);
+    private readonly pbc::RepeatedField<string> adReviewCenterAds_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Optional. Only return ads with the given
+    /// [AdReviewCenterAd][google.ads.admanager.v1.AdReviewCenterAd] instances. If
+    /// provided, no other filter can be set (other than page size and page token).
+    /// Format:
+    /// `networks/{network_code}/webProperties/{web_property_code}/adReviewCenterAds/{ad_review_center_ad_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> AdReviewCenterAds {
+      get { return adReviewCenterAds_; }
     }
 
     /// <summary>Field number for the "date_time_range" field.</summary>
@@ -404,14 +430,33 @@ namespace Google.Ads.AdManager.V1 {
         = pb::FieldCodec.ForInt64(66);
     private readonly pbc::RepeatedField<long> buyerAccountId_ = new pbc::RepeatedField<long>();
     /// <summary>
-    /// Optional. If provided, restrict the search to creatives belonging to one of
-    /// the given Adx buyer account IDs. Only applicable to RTB creatives. Adx
-    /// buyer account IDs can be found using the `ProgrammaticBuyerService`.
+    /// Optional. Deprecated: Use `programmatic_buyers` instead.
+    /// If provided, restrict the search to creatives belonging to one of the given
+    /// Adx buyer account IDs. Only applicable to RTB creatives. Adx buyer account
+    /// IDs can be found using the `ProgrammaticBuyerService`.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<long> BuyerAccountId {
       get { return buyerAccountId_; }
+    }
+
+    /// <summary>Field number for the "programmatic_buyers" field.</summary>
+    public const int ProgrammaticBuyersFieldNumber = 20;
+    private static readonly pb::FieldCodec<string> _repeated_programmaticBuyers_codec
+        = pb::FieldCodec.ForString(162);
+    private readonly pbc::RepeatedField<string> programmaticBuyers_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Optional. If provided, restrict the search to creatives belonging to one of
+    /// the given [ProgrammaticBuyer][google.ads.admanager.v1.ProgrammaticBuyer]
+    /// instances. Only applicable to RTB creatives. Format:
+    /// `networks/{network_code}/programmaticBuyers/{programmatic_buyer_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> ProgrammaticBuyers {
+      get { return programmaticBuyers_; }
     }
 
     /// <summary>Field number for the "ad_response_id" field.</summary>
@@ -609,9 +654,11 @@ namespace Google.Ads.AdManager.V1 {
       if (PageSize != other.PageSize) return false;
       if (PageToken != other.PageToken) return false;
       if(!adReviewCenterAdId_.Equals(other.adReviewCenterAdId_)) return false;
+      if(!adReviewCenterAds_.Equals(other.adReviewCenterAds_)) return false;
       if (!object.Equals(DateTimeRange, other.DateTimeRange)) return false;
       if(!searchText_.Equals(other.searchText_)) return false;
       if(!buyerAccountId_.Equals(other.buyerAccountId_)) return false;
+      if(!programmaticBuyers_.Equals(other.programmaticBuyers_)) return false;
       if(!adResponseId_.Equals(other.adResponseId_)) return false;
       if(!advertiserDisplayNames_.Equals(other.advertiserDisplayNames_)) return false;
       if(!languageCodes_.Equals(other.languageCodes_)) return false;
@@ -635,9 +682,11 @@ namespace Google.Ads.AdManager.V1 {
       if (PageSize != 0) hash ^= PageSize.GetHashCode();
       if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
       hash ^= adReviewCenterAdId_.GetHashCode();
+      hash ^= adReviewCenterAds_.GetHashCode();
       if (dateTimeRange_ != null) hash ^= DateTimeRange.GetHashCode();
       hash ^= searchText_.GetHashCode();
       hash ^= buyerAccountId_.GetHashCode();
+      hash ^= programmaticBuyers_.GetHashCode();
       hash ^= adResponseId_.GetHashCode();
       hash ^= advertiserDisplayNames_.GetHashCode();
       hash ^= languageCodes_.GetHashCode();
@@ -705,6 +754,8 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteInt32(NewInLastDays);
       }
       labelIds_.WriteTo(output, _repeated_labelIds_codec);
+      adReviewCenterAds_.WriteTo(output, _repeated_adReviewCenterAds_codec);
+      programmaticBuyers_.WriteTo(output, _repeated_programmaticBuyers_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -754,6 +805,8 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteInt32(NewInLastDays);
       }
       labelIds_.WriteTo(ref output, _repeated_labelIds_codec);
+      adReviewCenterAds_.WriteTo(ref output, _repeated_adReviewCenterAds_codec);
+      programmaticBuyers_.WriteTo(ref output, _repeated_programmaticBuyers_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -780,11 +833,13 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
       }
       size += adReviewCenterAdId_.CalculateSize(_repeated_adReviewCenterAdId_codec);
+      size += adReviewCenterAds_.CalculateSize(_repeated_adReviewCenterAds_codec);
       if (dateTimeRange_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(DateTimeRange);
       }
       size += searchText_.CalculateSize(_repeated_searchText_codec);
       size += buyerAccountId_.CalculateSize(_repeated_buyerAccountId_codec);
+      size += programmaticBuyers_.CalculateSize(_repeated_programmaticBuyers_codec);
       size += adResponseId_.CalculateSize(_repeated_adResponseId_codec);
       size += advertiserDisplayNames_.CalculateSize(_repeated_advertiserDisplayNames_codec);
       size += languageCodes_.CalculateSize(_repeated_languageCodes_codec);
@@ -818,6 +873,7 @@ namespace Google.Ads.AdManager.V1 {
         PageToken = other.PageToken;
       }
       adReviewCenterAdId_.Add(other.adReviewCenterAdId_);
+      adReviewCenterAds_.Add(other.adReviewCenterAds_);
       if (other.dateTimeRange_ != null) {
         if (dateTimeRange_ == null) {
           DateTimeRange = new global::Google.Type.Interval();
@@ -826,6 +882,7 @@ namespace Google.Ads.AdManager.V1 {
       }
       searchText_.Add(other.searchText_);
       buyerAccountId_.Add(other.buyerAccountId_);
+      programmaticBuyers_.Add(other.programmaticBuyers_);
       adResponseId_.Add(other.adResponseId_);
       advertiserDisplayNames_.Add(other.advertiserDisplayNames_);
       languageCodes_.Add(other.languageCodes_);
@@ -944,6 +1001,14 @@ namespace Google.Ads.AdManager.V1 {
             labelIds_.AddEntriesFrom(input, _repeated_labelIds_codec);
             break;
           }
+          case 154: {
+            adReviewCenterAds_.AddEntriesFrom(input, _repeated_adReviewCenterAds_codec);
+            break;
+          }
+          case 162: {
+            programmaticBuyers_.AddEntriesFrom(input, _repeated_programmaticBuyers_codec);
+            break;
+          }
         }
       }
     #endif
@@ -1040,6 +1105,14 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 146: {
             labelIds_.AddEntriesFrom(ref input, _repeated_labelIds_codec);
+            break;
+          }
+          case 154: {
+            adReviewCenterAds_.AddEntriesFrom(ref input, _repeated_adReviewCenterAds_codec);
+            break;
+          }
+          case 162: {
+            programmaticBuyers_.AddEntriesFrom(ref input, _repeated_programmaticBuyers_codec);
             break;
           }
         }

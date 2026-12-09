@@ -37,7 +37,10 @@ namespace GoogleCSharpSnippets
             BatchDeactivateUsersRequest request = new BatchDeactivateUsersRequest
             {
                 ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                Names = { "", },
+                UserNames =
+                {
+                    UserName.FromNetworkCodeUser("[NETWORK_CODE]", "[USER]"),
+                },
             };
             // Make the request
             BatchDeactivateUsersResponse response = userServiceClient.BatchDeactivateUsers(request);

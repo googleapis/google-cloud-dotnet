@@ -26,28 +26,27 @@ namespace Google.Ads.AdManager.V1 {
           string.Concat(
             "Citnb29nbGUvYWRzL2FkbWFuYWdlci92MS91c2VyX21lc3NhZ2VzLnByb3Rv",
             "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MRofZ29vZ2xlL2FwaS9maWVsZF9i",
-            "ZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byKPBAoE",
-            "VXNlchISCgRuYW1lGAEgASgJQgTiQQEIEhwKB3VzZXJfaWQYCiABKANCBhgB",
-            "4kEBA0gAiAEBEh8KDGRpc3BsYXlfbmFtZRgCIAEoCUIE4kEBAkgBiAEBEhgK",
-            "BWVtYWlsGAMgASgJQgTiQQECSAKIAQESOQoEcm9sZRgEIAEoCUIm4kEBAvpB",
-            "HwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1JvbGVIA4gBARIZCgZhY3Rp",
-            "dmUYBiABKAhCBOJBAQNIBIgBARIeCgtleHRlcm5hbF9pZBgHIAEoCUIE4kEB",
-            "AUgFiAEBEiIKD3NlcnZpY2VfYWNjb3VudBgIIAEoCEIE4kEBA0gGiAEBEiwK",
-            "GW9yZGVyc191aV9sb2NhbF90aW1lX3pvbmUYCSABKAlCBOJBAQFIB4gBATpV",
-            "6kFSCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vVXNlchIkbmV0d29ya3Mv",
-            "e25ldHdvcmtfY29kZX0vdXNlcnMve3VzZXJ9KgV1c2VyczIEdXNlckIKCghf",
-            "dXNlcl9pZEIPCg1fZGlzcGxheV9uYW1lQggKBl9lbWFpbEIHCgVfcm9sZUIJ",
-            "CgdfYWN0aXZlQg4KDF9leHRlcm5hbF9pZEISChBfc2VydmljZV9hY2NvdW50",
-            "QhwKGl9vcmRlcnNfdWlfbG9jYWxfdGltZV96b25lQsUBChtjb20uZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjFCEVVzZXJNZXNzYWdlc1Byb3RvUAFaQGdvb2ds",
-            "ZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdl",
-            "ci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dv",
-            "b2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdl",
-            "cjo6VjFiBnByb3RvMw=="));
+            "ZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byLlAwoE",
+            "VXNlchISCgRuYW1lGAEgASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgCIAEo",
+            "CUIE4kEBAkgAiAEBEhgKBWVtYWlsGAMgASgJQgTiQQECSAGIAQESOQoEcm9s",
+            "ZRgEIAEoCUIm4kEBAvpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Jv",
+            "bGVIAogBARIZCgZhY3RpdmUYBiABKAhCBOJBAQNIA4gBARIeCgtleHRlcm5h",
+            "bF9pZBgHIAEoCUIE4kEBAUgEiAEBEiIKD3NlcnZpY2VfYWNjb3VudBgIIAEo",
+            "CEIE4kEBA0gFiAEBEiwKGW9yZGVyc191aV9sb2NhbF90aW1lX3pvbmUYCSAB",
+            "KAlCBOJBAQFIBogBATpV6kFSCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20v",
+            "VXNlchIkbmV0d29ya3Mve25ldHdvcmtfY29kZX0vdXNlcnMve3VzZXJ9KgV1",
+            "c2VyczIEdXNlckIPCg1fZGlzcGxheV9uYW1lQggKBl9lbWFpbEIHCgVfcm9s",
+            "ZUIJCgdfYWN0aXZlQg4KDF9leHRlcm5hbF9pZEISChBfc2VydmljZV9hY2Nv",
+            "dW50QhwKGl9vcmRlcnNfdWlfbG9jYWxfdGltZV96b25lQsUBChtjb20uZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjFCEVVzZXJNZXNzYWdlc1Byb3RvUAFaQGdv",
+            "b2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFu",
+            "YWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoC",
+            "F0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFu",
+            "YWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.User), global::Google.Ads.AdManager.V1.User.Parser, new[]{ "Name", "UserId", "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, new[]{ "UserId", "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.User), global::Google.Ads.AdManager.V1.User.Parser, new[]{ "Name", "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, new[]{ "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, null, null, null)
           }));
     }
     #endregion
@@ -95,7 +94,6 @@ namespace Google.Ads.AdManager.V1 {
     public User(User other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      userId_ = other.userId_;
       displayName_ = other.displayName_;
       email_ = other.email_;
       role_ = other.role_;
@@ -126,39 +124,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "user_id" field.</summary>
-    public const int UserIdFieldNumber = 10;
-    private readonly static long UserIdDefaultValue = 0L;
-
-    private long userId_;
-    /// <summary>
-    /// Output only. Deprecated: `User` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long UserId {
-      get { if ((_hasBits0 & 4) != 0) { return userId_; } else { return UserIdDefaultValue; } }
-      set {
-        _hasBits0 |= 4;
-        userId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "user_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasUserId {
-      get { return (_hasBits0 & 4) != 0; }
-    }
-    /// <summary>Clears the value of the "user_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearUserId() {
-      _hasBits0 &= ~4;
     }
 
     /// <summary>Field number for the "display_name" field.</summary>
@@ -391,7 +356,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (UserId != other.UserId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Email != other.Email) return false;
       if (Role != other.Role) return false;
@@ -407,7 +371,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasUserId) hash ^= UserId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasEmail) hash ^= Email.GetHashCode();
       if (HasRole) hash ^= Role.GetHashCode();
@@ -465,10 +428,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(74);
         output.WriteString(OrdersUiLocalTimeZone);
       }
-      if (HasUserId) {
-        output.WriteRawTag(80);
-        output.WriteInt64(UserId);
-      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -511,10 +470,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(74);
         output.WriteString(OrdersUiLocalTimeZone);
       }
-      if (HasUserId) {
-        output.WriteRawTag(80);
-        output.WriteInt64(UserId);
-      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -527,9 +482,6 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
-      }
-      if (HasUserId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(UserId);
       }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
@@ -566,9 +518,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.HasUserId) {
-        UserId = other.UserId;
       }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
@@ -642,10 +591,6 @@ namespace Google.Ads.AdManager.V1 {
             OrdersUiLocalTimeZone = input.ReadString();
             break;
           }
-          case 80: {
-            UserId = input.ReadInt64();
-            break;
-          }
         }
       }
     #endif
@@ -695,10 +640,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 74: {
             OrdersUiLocalTimeZone = input.ReadString();
-            break;
-          }
-          case 80: {
-            UserId = input.ReadInt64();
             break;
           }
         }

@@ -28,36 +28,35 @@ namespace Google.Ads.AdManager.V1 {
             "ZXMucHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxGjBnb29nbGUvYWRz",
             "L2FkbWFuYWdlci92MS9jdXN0b21fZmllbGRfZW51bXMucHJvdG8aH2dvb2ds",
             "ZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3Vy",
-            "Y2UucHJvdG8ixwYKC0N1c3RvbUZpZWxkEhIKBG5hbWUYASABKAlCBOJBAQgS",
-            "JAoPY3VzdG9tX2ZpZWxkX2lkGAIgASgDQgYYAeJBAQNIAIgBARIfCgxkaXNw",
-            "bGF5X25hbWUYAyABKAlCBOJBAQJIAYgBARIeCgtkZXNjcmlwdGlvbhgEIAEo",
-            "CUIE4kEBAUgCiAEBElsKBnN0YXR1cxgFIAEoDjJALmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLkN1c3RvbUZpZWxkU3RhdHVzRW51bS5DdXN0b21GaWVsZFN0",
-            "YXR1c0IE4kEBA0gDiAEBEmgKC2VudGl0eV90eXBlGAcgASgOMkguZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuQ3VzdG9tRmllbGRFbnRpdHlUeXBlRW51bS5D",
-            "dXN0b21GaWVsZEVudGl0eVR5cGVCBOJBAQJIBIgBARJiCglkYXRhX3R5cGUY",
-            "CCABKA4yRC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DdXN0b21GaWVsZERh",
-            "dGFUeXBlRW51bS5DdXN0b21GaWVsZERhdGFUeXBlQgTiQQECSAWIAQESZwoK",
-            "dmlzaWJpbGl0eRgJIAEoDjJILmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkN1",
-            "c3RvbUZpZWxkVmlzaWJpbGl0eUVudW0uQ3VzdG9tRmllbGRWaXNpYmlsaXR5",
-            "QgTiQQECSAaIAQESQQoHb3B0aW9ucxgKIAMoCzIqLmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLkN1c3RvbUZpZWxkT3B0aW9uQgTiQQEBOnnqQXYKJGFkbWFu",
-            "YWdlci5nb29nbGVhcGlzLmNvbS9DdXN0b21GaWVsZBIzbmV0d29ya3Mve25l",
-            "dHdvcmtfY29kZX0vY3VzdG9tRmllbGRzL3tjdXN0b21fZmllbGR9KgxjdXN0",
-            "b21GaWVsZHMyC2N1c3RvbUZpZWxkQhIKEF9jdXN0b21fZmllbGRfaWRCDwoN",
-            "X2Rpc3BsYXlfbmFtZUIOCgxfZGVzY3JpcHRpb25CCQoHX3N0YXR1c0IOCgxf",
-            "ZW50aXR5X3R5cGVCDAoKX2RhdGFfdHlwZUINCgtfdmlzaWJpbGl0eSJWChFD",
-            "dXN0b21GaWVsZE9wdGlvbhIlChZjdXN0b21fZmllbGRfb3B0aW9uX2lkGAEg",
-            "ASgDQgXiQQIBBxIaCgxkaXNwbGF5X25hbWUYAiABKAlCBOJBAQJCzAEKG2Nv",
-            "bS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIYQ3VzdG9tRmllbGRNZXNzYWdl",
-            "c1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFw",
-            "aXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFk",
-            "TWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xl",
-            "OjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
+            "Y2UucHJvdG8ijQYKC0N1c3RvbUZpZWxkEhIKBG5hbWUYASABKAlCBOJBAQgS",
+            "HwoMZGlzcGxheV9uYW1lGAMgASgJQgTiQQECSACIAQESHgoLZGVzY3JpcHRp",
+            "b24YBCABKAlCBOJBAQFIAYgBARJbCgZzdGF0dXMYBSABKA4yQC5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5DdXN0b21GaWVsZFN0YXR1c0VudW0uQ3VzdG9t",
+            "RmllbGRTdGF0dXNCBOJBAQNIAogBARJoCgtlbnRpdHlfdHlwZRgHIAEoDjJI",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkN1c3RvbUZpZWxkRW50aXR5VHlw",
+            "ZUVudW0uQ3VzdG9tRmllbGRFbnRpdHlUeXBlQgTiQQECSAOIAQESYgoJZGF0",
+            "YV90eXBlGAggASgOMkQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3VzdG9t",
+            "RmllbGREYXRhVHlwZUVudW0uQ3VzdG9tRmllbGREYXRhVHlwZUIE4kEBAkgE",
+            "iAEBEmcKCnZpc2liaWxpdHkYCSABKA4ySC5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5DdXN0b21GaWVsZFZpc2liaWxpdHlFbnVtLkN1c3RvbUZpZWxkVmlz",
+            "aWJpbGl0eUIE4kEBAkgFiAEBEkEKB29wdGlvbnMYCiADKAsyKi5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5DdXN0b21GaWVsZE9wdGlvbkIE4kEBATp56kF2",
+            "CiRhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQ3VzdG9tRmllbGQSM25ldHdv",
+            "cmtzL3tuZXR3b3JrX2NvZGV9L2N1c3RvbUZpZWxkcy97Y3VzdG9tX2ZpZWxk",
+            "fSoMY3VzdG9tRmllbGRzMgtjdXN0b21GaWVsZEIPCg1fZGlzcGxheV9uYW1l",
+            "Qg4KDF9kZXNjcmlwdGlvbkIJCgdfc3RhdHVzQg4KDF9lbnRpdHlfdHlwZUIM",
+            "CgpfZGF0YV90eXBlQg0KC192aXNpYmlsaXR5IlYKEUN1c3RvbUZpZWxkT3B0",
+            "aW9uEiUKFmN1c3RvbV9maWVsZF9vcHRpb25faWQYASABKANCBeJBAgEHEhoK",
+            "DGRpc3BsYXlfbmFtZRgCIAEoCUIE4kEBAkLMAQobY29tLmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxQhhDdXN0b21GaWVsZE1lc3NhZ2VzUHJvdG9QAVpAZ29v",
+            "Z2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5h",
+            "Z2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIX",
+            "R29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5h",
+            "Z2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.CustomFieldEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomField), global::Google.Ads.AdManager.V1.CustomField.Parser, new[]{ "Name", "CustomFieldId", "DisplayName", "Description", "Status", "EntityType", "DataType", "Visibility", "Options" }, new[]{ "CustomFieldId", "DisplayName", "Description", "Status", "EntityType", "DataType", "Visibility" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomField), global::Google.Ads.AdManager.V1.CustomField.Parser, new[]{ "Name", "DisplayName", "Description", "Status", "EntityType", "DataType", "Visibility", "Options" }, new[]{ "DisplayName", "Description", "Status", "EntityType", "DataType", "Visibility" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomFieldOption), global::Google.Ads.AdManager.V1.CustomFieldOption.Parser, new[]{ "CustomFieldOptionId", "DisplayName" }, null, null, null, null)
           }));
     }
@@ -106,7 +105,6 @@ namespace Google.Ads.AdManager.V1 {
     public CustomField(CustomField other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      customFieldId_ = other.customFieldId_;
       displayName_ = other.displayName_;
       description_ = other.description_;
       status_ = other.status_;
@@ -137,39 +135,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "custom_field_id" field.</summary>
-    public const int CustomFieldIdFieldNumber = 2;
-    private readonly static long CustomFieldIdDefaultValue = 0L;
-
-    private long customFieldId_;
-    /// <summary>
-    /// Output only. Deprecated: Unique ID of the CustomField.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long CustomFieldId {
-      get { if ((_hasBits0 & 1) != 0) { return customFieldId_; } else { return CustomFieldIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        customFieldId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "custom_field_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasCustomFieldId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "custom_field_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearCustomFieldId() {
-      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "display_name" field.</summary>
@@ -242,9 +207,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomFieldStatusEnum.Types.CustomFieldStatus Status {
-      get { if ((_hasBits0 & 2) != 0) { return status_; } else { return StatusDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return status_; } else { return StatusDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 1;
         status_ = value;
       }
     }
@@ -252,13 +217,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasStatus {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 1) != 0; }
     }
     /// <summary>Clears the value of the "status" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearStatus() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "entity_type" field.</summary>
@@ -272,9 +237,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomFieldEntityTypeEnum.Types.CustomFieldEntityType EntityType {
-      get { if ((_hasBits0 & 4) != 0) { return entityType_; } else { return EntityTypeDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return entityType_; } else { return EntityTypeDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         entityType_ = value;
       }
     }
@@ -282,13 +247,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasEntityType {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "entity_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearEntityType() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
     }
 
     /// <summary>Field number for the "data_type" field.</summary>
@@ -302,9 +267,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomFieldDataTypeEnum.Types.CustomFieldDataType DataType {
-      get { if ((_hasBits0 & 8) != 0) { return dataType_; } else { return DataTypeDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return dataType_; } else { return DataTypeDefaultValue; } }
       set {
-        _hasBits0 |= 8;
+        _hasBits0 |= 4;
         dataType_ = value;
       }
     }
@@ -312,13 +277,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasDataType {
-      get { return (_hasBits0 & 8) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "data_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearDataType() {
-      _hasBits0 &= ~8;
+      _hasBits0 &= ~4;
     }
 
     /// <summary>Field number for the "visibility" field.</summary>
@@ -332,9 +297,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomFieldVisibilityEnum.Types.CustomFieldVisibility Visibility {
-      get { if ((_hasBits0 & 16) != 0) { return visibility_; } else { return VisibilityDefaultValue; } }
+      get { if ((_hasBits0 & 8) != 0) { return visibility_; } else { return VisibilityDefaultValue; } }
       set {
-        _hasBits0 |= 16;
+        _hasBits0 |= 8;
         visibility_ = value;
       }
     }
@@ -342,13 +307,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasVisibility {
-      get { return (_hasBits0 & 16) != 0; }
+      get { return (_hasBits0 & 8) != 0; }
     }
     /// <summary>Clears the value of the "visibility" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearVisibility() {
-      _hasBits0 &= ~16;
+      _hasBits0 &= ~8;
     }
 
     /// <summary>Field number for the "options" field.</summary>
@@ -383,7 +348,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (CustomFieldId != other.CustomFieldId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Description != other.Description) return false;
       if (Status != other.Status) return false;
@@ -399,7 +363,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasCustomFieldId) hash ^= CustomFieldId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasDescription) hash ^= Description.GetHashCode();
       if (HasStatus) hash ^= Status.GetHashCode();
@@ -428,10 +391,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (HasCustomFieldId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(CustomFieldId);
       }
       if (HasDisplayName) {
         output.WriteRawTag(26);
@@ -472,10 +431,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasCustomFieldId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(CustomFieldId);
-      }
       if (HasDisplayName) {
         output.WriteRawTag(26);
         output.WriteString(DisplayName);
@@ -514,9 +469,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasCustomFieldId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(CustomFieldId);
-      }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
       }
@@ -550,9 +502,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.HasCustomFieldId) {
-        CustomFieldId = other.CustomFieldId;
       }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
@@ -594,10 +543,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            CustomFieldId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -649,10 +594,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            CustomFieldId = input.ReadInt64();
             break;
           }
           case 26: {

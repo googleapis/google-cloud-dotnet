@@ -98,40 +98,42 @@ namespace Google.Ads.AdManager.V1 {
             "ci52MS5Qcm9wb3NhbENvbXBhbnlBc3NvY2lhdGlvblR5cGVFbnVtLlByb3Bv",
             "c2FsQ29tcGFueUFzc29jaWF0aW9uVHlwZUIE4kEBAkgBiAEBEkIKD3NlbGxl",
             "cl9jb250YWN0cxgFIAMoCUIp4kEBAfpBIgogYWRtYW5hZ2VyLmdvb2dsZWFw",
-            "aXMuY29tL0NvbnRhY3RCCgoIX2NvbXBhbnlCBwoFX3R5cGUinQQKF1Byb3Bv",
+            "aXMuY29tL0NvbnRhY3RCCgoIX2NvbXBhbnlCBwoFX3R5cGUijAUKF1Byb3Bv",
             "c2FsTWFya2V0cGxhY2VJbmZvEicKFG1hcmtldHBsYWNlX29yZGVyX2lkGAEg",
             "ASgJQgTiQQEDSACIAQESIQoOZHJhZnRfcHJvcG9zYWwYAyABKAhCBOJBAQNI",
             "AYgBARJ3ChJuZWdvdGlhdGlvbl9zdGF0dXMYBCABKA4yUC5nb29nbGUuYWRz",
             "LmFkbWFuYWdlci52MS5Qcm9wb3NhbE5lZ290aWF0aW9uU3RhdHVzRW51bS5Q",
             "cm9wb3NhbE5lZ290aWF0aW9uU3RhdHVzQgTiQQEDSAKIAQESJgoTbWFya2V0",
             "cGxhY2VfY29tbWVudBgFIAEoCUIE4kEBAUgDiAEBEikKFm5ld192ZXJzaW9u",
-            "X2Zyb21fYnV5ZXIYByABKAhCBOJBAQNIBIgBARIjChBidXllcl9hY2NvdW50",
-            "X2lkGAkgASgDQgTiQQECSAWIAQESJAoRcGFydG5lcl9jbGllbnRfaWQYCiAB",
-            "KAlCBOJBAQNIBogBAUIXChVfbWFya2V0cGxhY2Vfb3JkZXJfaWRCEQoPX2Ry",
-            "YWZ0X3Byb3Bvc2FsQhUKE19uZWdvdGlhdGlvbl9zdGF0dXNCFgoUX21hcmtl",
-            "dHBsYWNlX2NvbW1lbnRCGQoXX25ld192ZXJzaW9uX2Zyb21fYnV5ZXJCEwoR",
-            "X2J1eWVyX2FjY291bnRfaWRCFAoSX3BhcnRuZXJfY2xpZW50X2lkIvwCChJN",
-            "YXJrZXRwbGFjZUNvbW1lbnQSQQoIcHJvcG9zYWwYASABKAlCKuJBAQP6QSMK",
-            "IWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Qcm9wb3NhbEgAiAEBEhoKB2Nv",
-            "bW1lbnQYAiABKAlCBOJBAQNIAYgBARI1CgtjcmVhdGVfdGltZRgDIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSXAoOY29tbWVudGVy",
-            "X3JvbGUYBCABKA4yOS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5NYXJrZXRw",
-            "bGFjZUNvbW1lbnQuQ29tbWVudGVyUm9sZUIE4kEBA0gCiAEBIkYKDUNvbW1l",
-            "bnRlclJvbGUSHgoaQ09NTUVOVEVSX1JPTEVfVU5TUEVDSUZJRUQQABIJCgVC",
-            "VVlFUhABEgoKBlNFTExFUhACQgsKCV9wcm9wb3NhbEIKCghfY29tbWVudEIR",
-            "Cg9fY29tbWVudGVyX3JvbGVCyQEKG2NvbS5nb29nbGUuYWRzLmFkbWFuYWdl",
-            "ci52MUIVUHJvcG9zYWxNZXNzYWdlc1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcu",
-            "b3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1h",
-            "bmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNc",
-            "QWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnBy",
-            "b3RvMw=="));
+            "X2Zyb21fYnV5ZXIYByABKAhCBOJBAQNIBIgBARIlChBidXllcl9hY2NvdW50",
+            "X2lkGAkgASgDQgYYAeJBAQFIBYgBARIkChFwYXJ0bmVyX2NsaWVudF9pZBgK",
+            "IAEoCUIE4kEBA0gGiAEBElQKEnByb2dyYW1tYXRpY19idXllchgMIAEoCUIz",
+            "4kEBAfpBLAoqYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Byb2dyYW1tYXRp",
+            "Y0J1eWVySAeIAQFCFwoVX21hcmtldHBsYWNlX29yZGVyX2lkQhEKD19kcmFm",
+            "dF9wcm9wb3NhbEIVChNfbmVnb3RpYXRpb25fc3RhdHVzQhYKFF9tYXJrZXRw",
+            "bGFjZV9jb21tZW50QhkKF19uZXdfdmVyc2lvbl9mcm9tX2J1eWVyQhMKEV9i",
+            "dXllcl9hY2NvdW50X2lkQhQKEl9wYXJ0bmVyX2NsaWVudF9pZEIVChNfcHJv",
+            "Z3JhbW1hdGljX2J1eWVyIvwCChJNYXJrZXRwbGFjZUNvbW1lbnQSQQoIcHJv",
+            "cG9zYWwYASABKAlCKuJBAQP6QSMKIWFkbWFuYWdlci5nb29nbGVhcGlzLmNv",
+            "bS9Qcm9wb3NhbEgAiAEBEhoKB2NvbW1lbnQYAiABKAlCBOJBAQNIAYgBARI1",
+            "CgtjcmVhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
+            "bXBCBOJBAQMSXAoOY29tbWVudGVyX3JvbGUYBCABKA4yOS5nb29nbGUuYWRz",
+            "LmFkbWFuYWdlci52MS5NYXJrZXRwbGFjZUNvbW1lbnQuQ29tbWVudGVyUm9s",
+            "ZUIE4kEBA0gCiAEBIkYKDUNvbW1lbnRlclJvbGUSHgoaQ09NTUVOVEVSX1JP",
+            "TEVfVU5TUEVDSUZJRUQQABIJCgVCVVlFUhABEgoKBlNFTExFUhACQgsKCV9w",
+            "cm9wb3NhbEIKCghfY29tbWVudEIRCg9fY29tbWVudGVyX3JvbGVCyQEKG2Nv",
+            "bS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIVUHJvcG9zYWxNZXNzYWdlc1By",
+            "b3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMv",
+            "YWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFu",
+            "YWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpB",
+            "ZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AppliedLabelReflection.Descriptor, global::Google.Ads.AdManager.V1.CreativePlaceholderReflection.Descriptor, global::Google.Ads.AdManager.V1.CustomFieldValueReflection.Descriptor, global::Google.Ads.AdManager.V1.ProposalEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.ProposalEnvironmentTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.ProposalNegotiationStatusEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.SupplyPathTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.TargetingReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.MoneyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Proposal), global::Google.Ads.AdManager.V1.Proposal.Parser, new[]{ "Name", "Order", "DisplayName", "StartTime", "EndTime", "Archived", "Advertiser", "Agencies", "Notes", "PrimarySalesperson", "SalesPlannerUsers", "Trafficker", "SellerContactUsers", "AppliedTeams", "CustomFieldValues", "AppliedLabels", "EffectiveAppliedLabels", "CurrencyCode", "Sold", "UpdateTime", "MarketplaceInfo", "BuyerRfp", "DeliveryPausingEnabled", "SupplyPath" }, new[]{ "Order", "DisplayName", "StartTime", "EndTime", "Archived", "Advertiser", "Notes", "PrimarySalesperson", "Trafficker", "Sold", "UpdateTime", "DeliveryPausingEnabled", "SupplyPath" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BuyerRfp), global::Google.Ads.AdManager.V1.BuyerRfp.Parser, new[]{ "CostPerUnit", "Units", "Budget", "StartTime", "EndTime", "Description", "CreativePlaceholders", "Targeting", "AdditionalTerms", "AdExchangeEnvironment", "RfpType" }, new[]{ "Units", "Description", "AdditionalTerms", "AdExchangeEnvironment", "RfpType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ProposalCompanyAssociation), global::Google.Ads.AdManager.V1.ProposalCompanyAssociation.Parser, new[]{ "Company", "Type", "SellerContacts" }, new[]{ "Company", "Type" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ProposalMarketplaceInfo), global::Google.Ads.AdManager.V1.ProposalMarketplaceInfo.Parser, new[]{ "MarketplaceOrderId", "DraftProposal", "NegotiationStatus", "MarketplaceComment", "NewVersionFromBuyer", "BuyerAccountId", "PartnerClientId" }, new[]{ "MarketplaceOrderId", "DraftProposal", "NegotiationStatus", "MarketplaceComment", "NewVersionFromBuyer", "BuyerAccountId", "PartnerClientId" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ProposalMarketplaceInfo), global::Google.Ads.AdManager.V1.ProposalMarketplaceInfo.Parser, new[]{ "MarketplaceOrderId", "DraftProposal", "NegotiationStatus", "MarketplaceComment", "NewVersionFromBuyer", "BuyerAccountId", "PartnerClientId", "ProgrammaticBuyer" }, new[]{ "MarketplaceOrderId", "DraftProposal", "NegotiationStatus", "MarketplaceComment", "NewVersionFromBuyer", "BuyerAccountId", "PartnerClientId", "ProgrammaticBuyer" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.MarketplaceComment), global::Google.Ads.AdManager.V1.MarketplaceComment.Parser, new[]{ "Proposal", "Comment", "CreateTime", "CommenterRole" }, new[]{ "Proposal", "Comment", "CommenterRole" }, new[]{ typeof(global::Google.Ads.AdManager.V1.MarketplaceComment.Types.CommenterRole) }, null, null)
           }));
     }
@@ -299,10 +301,12 @@ namespace Google.Ads.AdManager.V1 {
     /// Output only. The time at which the [Order][google.ads.admanager.v1.Order]
     /// and [LineItems][google.ads.admanager.v1.LineItem] associated with the
     /// Proposal are eligible to begin serving. This attribute is derived from the
-    /// [ProposalLineItem][] with the earliest
-    /// [startTime][ProposalLineItem.start_time]. This attribute will be empty if
-    /// this Proposal has no associated [ProposalLineItems][ProposalLineItem] or if
-    /// none of its [ProposalLineItems][ProposalLineItem] have a start time.
+    /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] with the
+    /// earliest [startTime][google.ads.admanager.v1.ProposalLineItem.start_time].
+    /// This attribute will be empty if this Proposal has no associated
+    /// [ProposalLineItems][google.ads.admanager.v1.ProposalLineItem] or if none of
+    /// its [ProposalLineItems][google.ads.admanager.v1.ProposalLineItem] have a
+    /// start time.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -320,10 +324,12 @@ namespace Google.Ads.AdManager.V1 {
     /// Output only. The time at which the [Order][google.ads.admanager.v1.Order]
     /// and [LineItems][google.ads.admanager.v1.LineItem] associated with the
     /// Proposal stop serving. This attribute is derived from the
-    /// [ProposalLineItem][] with the latest [endTime][ProposalLineItem.end_time].
-    /// This attribute will be empty if this Proposal has no associated
-    /// [ProposalLineItems][ProposalLineItem] or if none of its
-    /// [ProposalLineItems][ProposalLineItem] have an end time.
+    /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] with the
+    /// latest [endTime][google.ads.admanager.v1.ProposalLineItem.end_time]. This
+    /// attribute will be empty if this Proposal has no associated
+    /// [ProposalLineItems][google.ads.admanager.v1.ProposalLineItem] or if none of
+    /// its [ProposalLineItems][google.ads.admanager.v1.ProposalLineItem] have an
+    /// end time.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2539,6 +2545,7 @@ namespace Google.Ads.AdManager.V1 {
       newVersionFromBuyer_ = other.newVersionFromBuyer_;
       buyerAccountId_ = other.buyerAccountId_;
       partnerClientId_ = other.partnerClientId_;
+      programmaticBuyer_ = other.programmaticBuyer_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2590,9 +2597,9 @@ namespace Google.Ads.AdManager.V1 {
     /// from Marketplace. If the buyer updates the Proposal while this is open for
     /// local editing, Google will set
     /// [newVersionFromBuyer][google.ads.admanager.v1.ProposalMarketplaceInfo.new_version_from_buyer]
-    /// to `true`. You will then need to call
-    /// [ProposalService.BatchDiscardDraftProposals][google.ads.admanager.v1.ProposalService.BatchDiscardDraftProposals]
-    /// to revert your edits to get the buyer's latest changes.
+    /// to `true`. To revert your local edits and get the buyer's latest changes,
+    /// call
+    /// [ProposalService.BatchDiscardDraftProposals][google.ads.admanager.v1.ProposalService.BatchDiscardDraftProposals].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2715,9 +2722,10 @@ namespace Google.Ads.AdManager.V1 {
 
     private long buyerAccountId_;
     /// <summary>
-    /// Required. The account ID of the buyer that this Proposal is being
-    /// negotiated with.
+    /// Optional. Deprecated: The account ID of the buyer that this Proposal is
+    /// being negotiated with.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long BuyerAccountId {
@@ -2728,12 +2736,14 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
     /// <summary>Gets whether the "buyer_account_id" field is set</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasBuyerAccountId {
       get { return (_hasBits0 & 8) != 0; }
     }
     /// <summary>Clears the value of the "buyer_account_id" field</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearBuyerAccountId() {
@@ -2771,6 +2781,38 @@ namespace Google.Ads.AdManager.V1 {
       partnerClientId_ = null;
     }
 
+    /// <summary>Field number for the "programmatic_buyer" field.</summary>
+    public const int ProgrammaticBuyerFieldNumber = 12;
+    private readonly static string ProgrammaticBuyerDefaultValue = "";
+
+    private string programmaticBuyer_;
+    /// <summary>
+    /// Optional. The resource name of the
+    /// [ProgrammaticBuyer][google.ads.admanager.v1.ProgrammaticBuyer] that this
+    /// Proposal is being negotiated with. Format:
+    /// `networks/{network_code}/programmaticBuyers/{buyer_account_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ProgrammaticBuyer {
+      get { return programmaticBuyer_ ?? ProgrammaticBuyerDefaultValue; }
+      set {
+        programmaticBuyer_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "programmatic_buyer" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProgrammaticBuyer {
+      get { return programmaticBuyer_ != null; }
+    }
+    /// <summary>Clears the value of the "programmatic_buyer" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProgrammaticBuyer() {
+      programmaticBuyer_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2793,6 +2835,7 @@ namespace Google.Ads.AdManager.V1 {
       if (NewVersionFromBuyer != other.NewVersionFromBuyer) return false;
       if (BuyerAccountId != other.BuyerAccountId) return false;
       if (PartnerClientId != other.PartnerClientId) return false;
+      if (ProgrammaticBuyer != other.ProgrammaticBuyer) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2807,6 +2850,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasNewVersionFromBuyer) hash ^= NewVersionFromBuyer.GetHashCode();
       if (HasBuyerAccountId) hash ^= BuyerAccountId.GetHashCode();
       if (HasPartnerClientId) hash ^= PartnerClientId.GetHashCode();
+      if (HasProgrammaticBuyer) hash ^= ProgrammaticBuyer.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2853,6 +2897,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(82);
         output.WriteString(PartnerClientId);
       }
+      if (HasProgrammaticBuyer) {
+        output.WriteRawTag(98);
+        output.WriteString(ProgrammaticBuyer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2891,6 +2939,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(82);
         output.WriteString(PartnerClientId);
       }
+      if (HasProgrammaticBuyer) {
+        output.WriteRawTag(98);
+        output.WriteString(ProgrammaticBuyer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2921,6 +2973,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (HasPartnerClientId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(PartnerClientId);
+      }
+      if (HasProgrammaticBuyer) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ProgrammaticBuyer);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2954,6 +3009,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.HasPartnerClientId) {
         PartnerClientId = other.PartnerClientId;
+      }
+      if (other.HasProgrammaticBuyer) {
+        ProgrammaticBuyer = other.ProgrammaticBuyer;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -3002,6 +3060,10 @@ namespace Google.Ads.AdManager.V1 {
             PartnerClientId = input.ReadString();
             break;
           }
+          case 98: {
+            ProgrammaticBuyer = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -3047,6 +3109,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 82: {
             PartnerClientId = input.ReadString();
+            break;
+          }
+          case 98: {
+            ProgrammaticBuyer = input.ReadString();
             break;
           }
         }

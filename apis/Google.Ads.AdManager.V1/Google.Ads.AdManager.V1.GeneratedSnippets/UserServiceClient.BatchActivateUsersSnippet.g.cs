@@ -36,7 +36,10 @@ namespace GoogleCSharpSnippets
             UserServiceClient userServiceClient = UserServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/users/[USER]",
+            };
             // Make the request
             BatchActivateUsersResponse response = userServiceClient.BatchActivateUsers(parent, names);
         }

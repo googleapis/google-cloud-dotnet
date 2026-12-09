@@ -41,7 +41,7 @@ namespace GoogleCSharpSnippets
                 {
                     ProposalName.FromNetworkCodeProposal("[NETWORK_CODE]", "[PROPOSAL]"),
                 },
-                OverbookingAllowed = false,
+                AllowOverbook = false,
             };
             // Make the request
             BatchRequestBuyerAcceptProposalsResponse response = proposalServiceClient.BatchRequestBuyerAcceptProposals(request);

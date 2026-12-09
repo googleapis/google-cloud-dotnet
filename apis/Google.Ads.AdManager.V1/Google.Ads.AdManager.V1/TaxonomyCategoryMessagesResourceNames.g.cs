@@ -275,5 +275,24 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Name) ? null : gaav::TaxonomyCategoryName.Parse(Name, allowUnparsed: true);
             set => Name = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="gaav::TaxonomyCategoryName"/>-typed view over the <see cref="ParentTaxonomyCategory"/> resource
+        /// name property.
+        /// </summary>
+        public gaav::TaxonomyCategoryName ParentTaxonomyCategoryAsTaxonomyCategoryName
+        {
+            get => string.IsNullOrEmpty(ParentTaxonomyCategory) ? null : gaav::TaxonomyCategoryName.Parse(ParentTaxonomyCategory, allowUnparsed: true);
+            set => ParentTaxonomyCategory = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="gaav::TaxonomyCategoryName"/>-typed view over the <see cref="AncestorTaxonomyCategories"/>
+        /// resource name property.
+        /// </summary>
+        public gax::ResourceNameList<gaav::TaxonomyCategoryName> AncestorTaxonomyCategoriesAsTaxonomyCategoryNames
+        {
+            get => new gax::ResourceNameList<gaav::TaxonomyCategoryName>(AncestorTaxonomyCategories, s => string.IsNullOrEmpty(s) ? null : gaav::TaxonomyCategoryName.Parse(s, allowUnparsed: true));
+        }
     }
 }

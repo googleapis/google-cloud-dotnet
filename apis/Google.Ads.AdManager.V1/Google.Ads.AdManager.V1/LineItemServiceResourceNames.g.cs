@@ -140,26 +140,6 @@ namespace Google.Ads.AdManager.V1
         }
     }
 
-    public partial class BatchResumeAndOverbookLineItemsRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary>
-        /// <see cref="LineItemName"/>-typed view over the <see cref="Names"/> resource name property.
-        /// </summary>
-        public gax::ResourceNameList<LineItemName> LineItemNames
-        {
-            get => new gax::ResourceNameList<LineItemName>(Names, s => string.IsNullOrEmpty(s) ? null : LineItemName.Parse(s, allowUnparsed: true));
-        }
-    }
-
     public partial class BatchDeleteLineItemsRequest
     {
         /// <summary>
@@ -181,26 +161,6 @@ namespace Google.Ads.AdManager.V1
     }
 
     public partial class BatchReserveLineItemsRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary>
-        /// <see cref="LineItemName"/>-typed view over the <see cref="Names"/> resource name property.
-        /// </summary>
-        public gax::ResourceNameList<LineItemName> LineItemNames
-        {
-            get => new gax::ResourceNameList<LineItemName>(Names, s => string.IsNullOrEmpty(s) ? null : LineItemName.Parse(s, allowUnparsed: true));
-        }
-    }
-
-    public partial class BatchReserveAndOverbookLineItemsRequest
     {
         /// <summary>
         /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.

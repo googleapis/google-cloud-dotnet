@@ -28,30 +28,33 @@ namespace Google.Ads.AdManager.V1 {
             "ZXNzYWdlcy5wcm90bxIXZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEaMGdvb2ds",
             "ZS9hZHMvYWRtYW5hZ2VyL3YxL3RheG9ub215X3R5cGVfZW51bS5wcm90bxof",
             "Z29vZ2xlL2FwaS9maWVsZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9y",
-            "ZXNvdXJjZS5wcm90byLwBAoQVGF4b25vbXlDYXRlZ29yeRISCgRuYW1lGAEg",
-            "ASgJQgTiQQEIEikKFHRheG9ub215X2NhdGVnb3J5X2lkGAIgASgDQgYYAeJB",
-            "AQNIAIgBARIfCgxkaXNwbGF5X25hbWUYAyABKAlCBOJBAQNIAYgBARIgCg1n",
-            "cm91cGluZ19vbmx5GAUgASgIQgTiQQEDSAKIAQESLgobcGFyZW50X3RheG9u",
-            "b215X2NhdGVnb3J5X2lkGAYgASgDQgTiQQEDSAOIAQESWAoNdGF4b25vbXlf",
-            "dHlwZRgJIAEoDjI2Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlRheG9ub215",
-            "VHlwZUVudW0uVGF4b25vbXlUeXBlQgTiQQEDSASIAQESHAoOYW5jZXN0b3Jf",
-            "bmFtZXMYByADKAlCBOJBAQMSLAoeYW5jZXN0b3JfdGF4b25vbXlfY2F0ZWdv",
-            "cnlfaWRzGAggAygDQgTiQQEDOpUB6kGRAQopYWRtYW5hZ2VyLmdvb2dsZWFw",
-            "aXMuY29tL1RheG9ub215Q2F0ZWdvcnkSPm5ldHdvcmtzL3tuZXR3b3JrX2Nv",
-            "ZGV9L3RheG9ub215Q2F0ZWdvcmllcy97dGF4b25vbXlfY2F0ZWdvcnl9KhJ0",
-            "YXhvbm9teUNhdGVnb3JpZXMyEHRheG9ub215Q2F0ZWdvcnlCFwoVX3RheG9u",
-            "b215X2NhdGVnb3J5X2lkQg8KDV9kaXNwbGF5X25hbWVCEAoOX2dyb3VwaW5n",
-            "X29ubHlCHgocX3BhcmVudF90YXhvbm9teV9jYXRlZ29yeV9pZEIQCg5fdGF4",
-            "b25vbXlfdHlwZULRAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQh1U",
-            "YXhvbm9teUNhdGVnb3J5TWVzc2FnZXNQcm90b1ABWkBnb29nbGUuZ29sYW5n",
-            "Lm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRt",
-            "YW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRz",
-            "XEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZw",
-            "cm90bzM="));
+            "ZXNvdXJjZS5wcm90byKCBgoQVGF4b25vbXlDYXRlZ29yeRISCgRuYW1lGAEg",
+            "ASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgDIAEoCUIE4kEBA0gAiAEBEiAK",
+            "DWdyb3VwaW5nX29ubHkYBSABKAhCBOJBAQNIAYgBARIwChtwYXJlbnRfdGF4",
+            "b25vbXlfY2F0ZWdvcnlfaWQYBiABKANCBhgB4kEBA0gCiAEBElkKGHBhcmVu",
+            "dF90YXhvbm9teV9jYXRlZ29yeRgKIAEoCUIy4kEBA/pBKwopYWRtYW5hZ2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1RheG9ub215Q2F0ZWdvcnlIA4gBARJYCg10YXhv",
+            "bm9teV90eXBlGAkgASgOMjYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuVGF4",
+            "b25vbXlUeXBlRW51bS5UYXhvbm9teVR5cGVCBOJBAQNIBIgBARIcCg5hbmNl",
+            "c3Rvcl9uYW1lcxgHIAMoCUIE4kEBAxIuCh5hbmNlc3Rvcl90YXhvbm9teV9j",
+            "YXRlZ29yeV9pZHMYCCADKANCBhgB4kEBAxJYChxhbmNlc3Rvcl90YXhvbm9t",
+            "eV9jYXRlZ29yaWVzGAsgAygJQjLiQQED+kErCilhZG1hbmFnZXIuZ29vZ2xl",
+            "YXBpcy5jb20vVGF4b25vbXlDYXRlZ29yeTqVAepBkQEKKWFkbWFuYWdlci5n",
+            "b29nbGVhcGlzLmNvbS9UYXhvbm9teUNhdGVnb3J5Ej5uZXR3b3Jrcy97bmV0",
+            "d29ya19jb2RlfS90YXhvbm9teUNhdGVnb3JpZXMve3RheG9ub215X2NhdGVn",
+            "b3J5fSoSdGF4b25vbXlDYXRlZ29yaWVzMhB0YXhvbm9teUNhdGVnb3J5Qg8K",
+            "DV9kaXNwbGF5X25hbWVCEAoOX2dyb3VwaW5nX29ubHlCHgocX3BhcmVudF90",
+            "YXhvbm9teV9jYXRlZ29yeV9pZEIbChlfcGFyZW50X3RheG9ub215X2NhdGVn",
+            "b3J5QhAKDl90YXhvbm9teV90eXBlQtEBChtjb20uZ29vZ2xlLmFkcy5hZG1h",
+            "bmFnZXIudjFCHVRheG9ub215Q2F0ZWdvcnlNZXNzYWdlc1Byb3RvUAFaQGdv",
+            "b2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFu",
+            "YWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoC",
+            "F0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFu",
+            "YWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.TaxonomyTypeEnumReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.TaxonomyCategory), global::Google.Ads.AdManager.V1.TaxonomyCategory.Parser, new[]{ "Name", "TaxonomyCategoryId", "DisplayName", "GroupingOnly", "ParentTaxonomyCategoryId", "TaxonomyType", "AncestorNames", "AncestorTaxonomyCategoryIds" }, new[]{ "TaxonomyCategoryId", "DisplayName", "GroupingOnly", "ParentTaxonomyCategoryId", "TaxonomyType" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.TaxonomyCategory), global::Google.Ads.AdManager.V1.TaxonomyCategory.Parser, new[]{ "Name", "DisplayName", "GroupingOnly", "ParentTaxonomyCategoryId", "ParentTaxonomyCategory", "TaxonomyType", "AncestorNames", "AncestorTaxonomyCategoryIds", "AncestorTaxonomyCategories" }, new[]{ "DisplayName", "GroupingOnly", "ParentTaxonomyCategoryId", "ParentTaxonomyCategory", "TaxonomyType" }, null, null, null)
           }));
     }
     #endregion
@@ -99,13 +102,14 @@ namespace Google.Ads.AdManager.V1 {
     public TaxonomyCategory(TaxonomyCategory other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      taxonomyCategoryId_ = other.taxonomyCategoryId_;
       displayName_ = other.displayName_;
       groupingOnly_ = other.groupingOnly_;
       parentTaxonomyCategoryId_ = other.parentTaxonomyCategoryId_;
+      parentTaxonomyCategory_ = other.parentTaxonomyCategory_;
       taxonomyType_ = other.taxonomyType_;
       ancestorNames_ = other.ancestorNames_.Clone();
       ancestorTaxonomyCategoryIds_ = other.ancestorTaxonomyCategoryIds_.Clone();
+      ancestorTaxonomyCategories_ = other.ancestorTaxonomyCategories_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -129,39 +133,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "taxonomy_category_id" field.</summary>
-    public const int TaxonomyCategoryIdFieldNumber = 2;
-    private readonly static long TaxonomyCategoryIdDefaultValue = 0L;
-
-    private long taxonomyCategoryId_;
-    /// <summary>
-    /// Output only. Deprecated: `TaxonomyCategory` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long TaxonomyCategoryId {
-      get { if ((_hasBits0 & 1) != 0) { return taxonomyCategoryId_; } else { return TaxonomyCategoryIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        taxonomyCategoryId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "taxonomy_category_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasTaxonomyCategoryId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "taxonomy_category_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearTaxonomyCategoryId() {
-      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "display_name" field.</summary>
@@ -205,9 +176,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool GroupingOnly {
-      get { if ((_hasBits0 & 2) != 0) { return groupingOnly_; } else { return GroupingOnlyDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return groupingOnly_; } else { return GroupingOnlyDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 1;
         groupingOnly_ = value;
       }
     }
@@ -215,13 +186,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasGroupingOnly {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 1) != 0; }
     }
     /// <summary>Clears the value of the "grouping_only" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearGroupingOnly() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "parent_taxonomy_category_id" field.</summary>
@@ -230,29 +201,63 @@ namespace Google.Ads.AdManager.V1 {
 
     private long parentTaxonomyCategoryId_;
     /// <summary>
-    /// Output only. The ID of the parent category this `TaxonomyCategory` descends
-    /// from.
+    /// Output only. Deprecated: Use `parent_taxonomy_category` instead.
+    /// The ID of the parent category this `TaxonomyCategory` descends from.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long ParentTaxonomyCategoryId {
-      get { if ((_hasBits0 & 4) != 0) { return parentTaxonomyCategoryId_; } else { return ParentTaxonomyCategoryIdDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return parentTaxonomyCategoryId_; } else { return ParentTaxonomyCategoryIdDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         parentTaxonomyCategoryId_ = value;
       }
     }
     /// <summary>Gets whether the "parent_taxonomy_category_id" field is set</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasParentTaxonomyCategoryId {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "parent_taxonomy_category_id" field</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearParentTaxonomyCategoryId() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "parent_taxonomy_category" field.</summary>
+    public const int ParentTaxonomyCategoryFieldNumber = 10;
+    private readonly static string ParentTaxonomyCategoryDefaultValue = "";
+
+    private string parentTaxonomyCategory_;
+    /// <summary>
+    /// Output only. The resource name of the parent `TaxonomyCategory` this
+    /// category descends from. Format:
+    /// `networks/{network_code}/taxonomyCategories/{taxonomy_category_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ParentTaxonomyCategory {
+      get { return parentTaxonomyCategory_ ?? ParentTaxonomyCategoryDefaultValue; }
+      set {
+        parentTaxonomyCategory_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "parent_taxonomy_category" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasParentTaxonomyCategory {
+      get { return parentTaxonomyCategory_ != null; }
+    }
+    /// <summary>Clears the value of the "parent_taxonomy_category" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearParentTaxonomyCategory() {
+      parentTaxonomyCategory_ = null;
     }
 
     /// <summary>Field number for the "taxonomy_type" field.</summary>
@@ -266,9 +271,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.TaxonomyTypeEnum.Types.TaxonomyType TaxonomyType {
-      get { if ((_hasBits0 & 8) != 0) { return taxonomyType_; } else { return TaxonomyTypeDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return taxonomyType_; } else { return TaxonomyTypeDefaultValue; } }
       set {
-        _hasBits0 |= 8;
+        _hasBits0 |= 4;
         taxonomyType_ = value;
       }
     }
@@ -276,13 +281,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasTaxonomyType {
-      get { return (_hasBits0 & 8) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "taxonomy_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearTaxonomyType() {
-      _hasBits0 &= ~8;
+      _hasBits0 &= ~4;
     }
 
     /// <summary>Field number for the "ancestor_names" field.</summary>
@@ -305,12 +310,30 @@ namespace Google.Ads.AdManager.V1 {
         = pb::FieldCodec.ForInt64(66);
     private readonly pbc::RepeatedField<long> ancestorTaxonomyCategoryIds_ = new pbc::RepeatedField<long>();
     /// <summary>
-    /// Output only. The list of IDs of the ancestors of this `TaxonomyCategory`.
+    /// Output only. Deprecated: Use `ancestor_taxonomy_categories` instead.
+    /// The list of IDs of the ancestors of this `TaxonomyCategory`.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<long> AncestorTaxonomyCategoryIds {
       get { return ancestorTaxonomyCategoryIds_; }
+    }
+
+    /// <summary>Field number for the "ancestor_taxonomy_categories" field.</summary>
+    public const int AncestorTaxonomyCategoriesFieldNumber = 11;
+    private static readonly pb::FieldCodec<string> _repeated_ancestorTaxonomyCategories_codec
+        = pb::FieldCodec.ForString(90);
+    private readonly pbc::RepeatedField<string> ancestorTaxonomyCategories_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Output only. The resource names of the ancestor `TaxonomyCategory`
+    /// resources of this category. Format:
+    /// `networks/{network_code}/taxonomyCategories/{taxonomy_category_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> AncestorTaxonomyCategories {
+      get { return ancestorTaxonomyCategories_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -329,13 +352,14 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (TaxonomyCategoryId != other.TaxonomyCategoryId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (GroupingOnly != other.GroupingOnly) return false;
       if (ParentTaxonomyCategoryId != other.ParentTaxonomyCategoryId) return false;
+      if (ParentTaxonomyCategory != other.ParentTaxonomyCategory) return false;
       if (TaxonomyType != other.TaxonomyType) return false;
       if(!ancestorNames_.Equals(other.ancestorNames_)) return false;
       if(!ancestorTaxonomyCategoryIds_.Equals(other.ancestorTaxonomyCategoryIds_)) return false;
+      if(!ancestorTaxonomyCategories_.Equals(other.ancestorTaxonomyCategories_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -344,13 +368,14 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasTaxonomyCategoryId) hash ^= TaxonomyCategoryId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasGroupingOnly) hash ^= GroupingOnly.GetHashCode();
       if (HasParentTaxonomyCategoryId) hash ^= ParentTaxonomyCategoryId.GetHashCode();
+      if (HasParentTaxonomyCategory) hash ^= ParentTaxonomyCategory.GetHashCode();
       if (HasTaxonomyType) hash ^= TaxonomyType.GetHashCode();
       hash ^= ancestorNames_.GetHashCode();
       hash ^= ancestorTaxonomyCategoryIds_.GetHashCode();
+      hash ^= ancestorTaxonomyCategories_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -373,10 +398,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasTaxonomyCategoryId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(TaxonomyCategoryId);
-      }
       if (HasDisplayName) {
         output.WriteRawTag(26);
         output.WriteString(DisplayName);
@@ -395,6 +416,11 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(72);
         output.WriteEnum((int) TaxonomyType);
       }
+      if (HasParentTaxonomyCategory) {
+        output.WriteRawTag(82);
+        output.WriteString(ParentTaxonomyCategory);
+      }
+      ancestorTaxonomyCategories_.WriteTo(output, _repeated_ancestorTaxonomyCategories_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -408,10 +434,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (HasTaxonomyCategoryId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(TaxonomyCategoryId);
       }
       if (HasDisplayName) {
         output.WriteRawTag(26);
@@ -431,6 +453,11 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(72);
         output.WriteEnum((int) TaxonomyType);
       }
+      if (HasParentTaxonomyCategory) {
+        output.WriteRawTag(82);
+        output.WriteString(ParentTaxonomyCategory);
+      }
+      ancestorTaxonomyCategories_.WriteTo(ref output, _repeated_ancestorTaxonomyCategories_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -444,9 +471,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasTaxonomyCategoryId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(TaxonomyCategoryId);
-      }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
       }
@@ -456,11 +480,15 @@ namespace Google.Ads.AdManager.V1 {
       if (HasParentTaxonomyCategoryId) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(ParentTaxonomyCategoryId);
       }
+      if (HasParentTaxonomyCategory) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ParentTaxonomyCategory);
+      }
       if (HasTaxonomyType) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) TaxonomyType);
       }
       size += ancestorNames_.CalculateSize(_repeated_ancestorNames_codec);
       size += ancestorTaxonomyCategoryIds_.CalculateSize(_repeated_ancestorTaxonomyCategoryIds_codec);
+      size += ancestorTaxonomyCategories_.CalculateSize(_repeated_ancestorTaxonomyCategories_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -476,9 +504,6 @@ namespace Google.Ads.AdManager.V1 {
       if (other.Name.Length != 0) {
         Name = other.Name;
       }
-      if (other.HasTaxonomyCategoryId) {
-        TaxonomyCategoryId = other.TaxonomyCategoryId;
-      }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
       }
@@ -488,11 +513,15 @@ namespace Google.Ads.AdManager.V1 {
       if (other.HasParentTaxonomyCategoryId) {
         ParentTaxonomyCategoryId = other.ParentTaxonomyCategoryId;
       }
+      if (other.HasParentTaxonomyCategory) {
+        ParentTaxonomyCategory = other.ParentTaxonomyCategory;
+      }
       if (other.HasTaxonomyType) {
         TaxonomyType = other.TaxonomyType;
       }
       ancestorNames_.Add(other.ancestorNames_);
       ancestorTaxonomyCategoryIds_.Add(other.ancestorTaxonomyCategoryIds_);
+      ancestorTaxonomyCategories_.Add(other.ancestorTaxonomyCategories_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -514,10 +543,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            TaxonomyCategoryId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -545,6 +570,14 @@ namespace Google.Ads.AdManager.V1 {
             TaxonomyType = (global::Google.Ads.AdManager.V1.TaxonomyTypeEnum.Types.TaxonomyType) input.ReadEnum();
             break;
           }
+          case 82: {
+            ParentTaxonomyCategory = input.ReadString();
+            break;
+          }
+          case 90: {
+            ancestorTaxonomyCategories_.AddEntriesFrom(input, _repeated_ancestorTaxonomyCategories_codec);
+            break;
+          }
         }
       }
     #endif
@@ -566,10 +599,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            TaxonomyCategoryId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -595,6 +624,14 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 72: {
             TaxonomyType = (global::Google.Ads.AdManager.V1.TaxonomyTypeEnum.Types.TaxonomyType) input.ReadEnum();
+            break;
+          }
+          case 82: {
+            ParentTaxonomyCategory = input.ReadString();
+            break;
+          }
+          case 90: {
+            ancestorTaxonomyCategories_.AddEntriesFrom(ref input, _repeated_ancestorTaxonomyCategories_codec);
             break;
           }
         }

@@ -28,21 +28,22 @@ namespace Google.Ads.AdManager.V1 {
             "Y2xhcmF0aW9uLnByb3RvEhdnb29nbGUuYWRzLmFkbWFuYWdlci52MRpEZ29v",
             "Z2xlL2Fkcy9hZG1hbmFnZXIvdjEvdGhpcmRfcGFydHlfZGF0YV9kZWNsYXJh",
             "dGlvbl90eXBlX2VudW0ucHJvdG8aH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZp",
-            "b3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8i6QEKGVRoaXJk",
+            "b3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8i7gEKGVRoaXJk",
             "UGFydHlEYXRhRGVjbGFyYXRpb24SeAoQZGVjbGFyYXRpb25fdHlwZRgBIAEo",
             "DjJYLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlRoaXJkUGFydHlEYXRhRGVj",
             "bGFyYXRpb25UeXBlRW51bS5UaGlyZFBhcnR5RGF0YURlY2xhcmF0aW9uVHlw",
-            "ZUIE4kEBARJSChV0aGlyZF9wYXJ0eV9jb21wYW5pZXMYAiADKAlCM+JBAQH6",
-            "QSwKKmFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9UaGlyZFBhcnR5Q29tcGFu",
-            "eULSAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQh5UaGlyZFBhcnR5",
-            "RGF0YURlY2xhcmF0aW9uUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2Vu",
-            "cHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoC",
-            "F0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFn",
-            "ZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "ZUIE4kEBARJXChhyaWNoX21lZGlhX2Fkc19jb21wYW5pZXMYBCADKAlCNeJB",
+            "AQH6QS4KLGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9SaWNoTWVkaWFBZHND",
+            "b21wYW55QtIBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCHlRoaXJk",
+            "UGFydHlEYXRhRGVjbGFyYXRpb25Qcm90b1ABWkBnb29nbGUuZ29sYW5nLm9y",
+            "Zy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5h",
+            "Z2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFk",
+            "TWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90",
+            "bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnumReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ThirdPartyDataDeclaration), global::Google.Ads.AdManager.V1.ThirdPartyDataDeclaration.Parser, new[]{ "DeclarationType", "ThirdPartyCompanies" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.ThirdPartyDataDeclaration), global::Google.Ads.AdManager.V1.ThirdPartyDataDeclaration.Parser, new[]{ "DeclarationType", "RichMediaAdsCompanies" }, null, null, null, null)
           }));
     }
     #endregion
@@ -90,7 +91,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ThirdPartyDataDeclaration(ThirdPartyDataDeclaration other) : this() {
       declarationType_ = other.declarationType_;
-      thirdPartyCompanies_ = other.thirdPartyCompanies_.Clone();
+      richMediaAdsCompanies_ = other.richMediaAdsCompanies_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -116,19 +117,21 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
-    /// <summary>Field number for the "third_party_companies" field.</summary>
-    public const int ThirdPartyCompaniesFieldNumber = 2;
-    private static readonly pb::FieldCodec<string> _repeated_thirdPartyCompanies_codec
-        = pb::FieldCodec.ForString(18);
-    private readonly pbc::RepeatedField<string> thirdPartyCompanies_ = new pbc::RepeatedField<string>();
+    /// <summary>Field number for the "rich_media_ads_companies" field.</summary>
+    public const int RichMediaAdsCompaniesFieldNumber = 4;
+    private static readonly pb::FieldCodec<string> _repeated_richMediaAdsCompanies_codec
+        = pb::FieldCodec.ForString(34);
+    private readonly pbc::RepeatedField<string> richMediaAdsCompanies_ = new pbc::RepeatedField<string>();
     /// <summary>
-    /// Optional. A list of ThirdPartyCompanies associated with this entity.
-    /// Format: "networks/{network_code}/thirdPartyCompanies/{third_party_company}"
+    /// Optional. A list of
+    /// [RichMediaAdsCompany][google.ads.admanager.v1.RichMediaAdsCompany]
+    /// resources associated with this entity. Format:
+    /// `networks/{network_code}/richMediaAdsCompanies/{rich_media_ads_company}`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<string> ThirdPartyCompanies {
-      get { return thirdPartyCompanies_; }
+    public pbc::RepeatedField<string> RichMediaAdsCompanies {
+      get { return richMediaAdsCompanies_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -147,7 +150,7 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (DeclarationType != other.DeclarationType) return false;
-      if(!thirdPartyCompanies_.Equals(other.thirdPartyCompanies_)) return false;
+      if(!richMediaAdsCompanies_.Equals(other.richMediaAdsCompanies_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -156,7 +159,7 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (DeclarationType != global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnum.Types.ThirdPartyDataDeclarationType.Unspecified) hash ^= DeclarationType.GetHashCode();
-      hash ^= thirdPartyCompanies_.GetHashCode();
+      hash ^= richMediaAdsCompanies_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -179,7 +182,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(8);
         output.WriteEnum((int) DeclarationType);
       }
-      thirdPartyCompanies_.WriteTo(output, _repeated_thirdPartyCompanies_codec);
+      richMediaAdsCompanies_.WriteTo(output, _repeated_richMediaAdsCompanies_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -194,7 +197,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(8);
         output.WriteEnum((int) DeclarationType);
       }
-      thirdPartyCompanies_.WriteTo(ref output, _repeated_thirdPartyCompanies_codec);
+      richMediaAdsCompanies_.WriteTo(ref output, _repeated_richMediaAdsCompanies_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -208,7 +211,7 @@ namespace Google.Ads.AdManager.V1 {
       if (DeclarationType != global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnum.Types.ThirdPartyDataDeclarationType.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) DeclarationType);
       }
-      size += thirdPartyCompanies_.CalculateSize(_repeated_thirdPartyCompanies_codec);
+      size += richMediaAdsCompanies_.CalculateSize(_repeated_richMediaAdsCompanies_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -224,7 +227,7 @@ namespace Google.Ads.AdManager.V1 {
       if (other.DeclarationType != global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnum.Types.ThirdPartyDataDeclarationType.Unspecified) {
         DeclarationType = other.DeclarationType;
       }
-      thirdPartyCompanies_.Add(other.thirdPartyCompanies_);
+      richMediaAdsCompanies_.Add(other.richMediaAdsCompanies_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -248,8 +251,8 @@ namespace Google.Ads.AdManager.V1 {
             DeclarationType = (global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnum.Types.ThirdPartyDataDeclarationType) input.ReadEnum();
             break;
           }
-          case 18: {
-            thirdPartyCompanies_.AddEntriesFrom(input, _repeated_thirdPartyCompanies_codec);
+          case 34: {
+            richMediaAdsCompanies_.AddEntriesFrom(input, _repeated_richMediaAdsCompanies_codec);
             break;
           }
         }
@@ -275,8 +278,8 @@ namespace Google.Ads.AdManager.V1 {
             DeclarationType = (global::Google.Ads.AdManager.V1.ThirdPartyDataDeclarationTypeEnum.Types.ThirdPartyDataDeclarationType) input.ReadEnum();
             break;
           }
-          case 18: {
-            thirdPartyCompanies_.AddEntriesFrom(ref input, _repeated_thirdPartyCompanies_codec);
+          case 34: {
+            richMediaAdsCompanies_.AddEntriesFrom(ref input, _repeated_richMediaAdsCompanies_codec);
             break;
           }
         }

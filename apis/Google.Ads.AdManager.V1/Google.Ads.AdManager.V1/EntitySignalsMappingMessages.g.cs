@@ -27,33 +27,28 @@ namespace Google.Ads.AdManager.V1 {
             "Cj1nb29nbGUvYWRzL2FkbWFuYWdlci92MS9lbnRpdHlfc2lnbmFsc19tYXBw",
             "aW5nX21lc3NhZ2VzLnByb3RvEhdnb29nbGUuYWRzLmFkbWFuYWdlci52MRof",
             "Z29vZ2xlL2FwaS9maWVsZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9y",
-            "ZXNvdXJjZS5wcm90byKJBgoURW50aXR5U2lnbmFsc01hcHBpbmcSIQoTYXVk",
-            "aWVuY2Vfc2VnbWVudF9pZBgDIAEoA0ICGAFIABIfChFjb250ZW50X2J1bmRs",
-            "ZV9pZBgEIAEoA0ICGAFIABInChljdXN0b21fdGFyZ2V0aW5nX3ZhbHVlX2lk",
-            "GAUgASgDQgIYAUgAEkkKEGF1ZGllbmNlX3NlZ21lbnQYCiABKAlCLfpBKgoo",
-            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0F1ZGllbmNlU2VnbWVudEgBEkUK",
-            "DmNvbnRlbnRfYnVuZGxlGAsgASgJQiv6QSgKJmFkbWFuYWdlci5nb29nbGVh",
-            "cGlzLmNvbS9Db250ZW50QnVuZGxlSAESVAoWY3VzdG9tX3RhcmdldGluZ192",
-            "YWx1ZRgMIAEoCUIy+kEvCi1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQ3Vz",
-            "dG9tVGFyZ2V0aW5nVmFsdWVIARISCgRuYW1lGAEgASgJQgTiQQEIEi4KGWVu",
-            "dGl0eV9zaWduYWxzX21hcHBpbmdfaWQYAiABKANCBhgB4kEBA0gCiAEBEiUK",
-            "FXRheG9ub215X2NhdGVnb3J5X2lkcxgGIAMoA0IGGAHiQQEBEk8KE3RheG9u",
-            "b215X2NhdGVnb3JpZXMYDSADKAlCMuJBAQH6QSsKKWFkbWFuYWdlci5nb29n",
-            "bGVhcGlzLmNvbS9UYXhvbm9teUNhdGVnb3J5OqgB6kGkAQotYWRtYW5hZ2Vy",
-            "Lmdvb2dsZWFwaXMuY29tL0VudGl0eVNpZ25hbHNNYXBwaW5nEkZuZXR3b3Jr",
-            "cy97bmV0d29ya19jb2RlfS9lbnRpdHlTaWduYWxzTWFwcGluZ3Mve2VudGl0",
-            "eV9zaWduYWxzX21hcHBpbmd9KhVlbnRpdHlTaWduYWxzTWFwcGluZ3MyFGVu",
-            "dGl0eVNpZ25hbHNNYXBwaW5nQggKBmVudGl0eUINCgtlbnRpdHlfbmFtZUIc",
-            "ChpfZW50aXR5X3NpZ25hbHNfbWFwcGluZ19pZELVAQobY29tLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxQiFFbnRpdHlTaWduYWxzTWFwcGluZ01lc3NhZ2Vz",
-            "UHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBp",
-            "cy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRN",
-            "YW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6",
-            "OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "ZXNvdXJjZS5wcm90byKdBAoURW50aXR5U2lnbmFsc01hcHBpbmcSSQoQYXVk",
+            "aWVuY2Vfc2VnbWVudBgKIAEoCUIt+kEqCihhZG1hbmFnZXIuZ29vZ2xlYXBp",
+            "cy5jb20vQXVkaWVuY2VTZWdtZW50SAASRQoOY29udGVudF9idW5kbGUYCyAB",
+            "KAlCK/pBKAomYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0NvbnRlbnRCdW5k",
+            "bGVIABJUChZjdXN0b21fdGFyZ2V0aW5nX3ZhbHVlGAwgASgJQjL6QS8KLWFk",
+            "bWFuYWdlci5nb29nbGVhcGlzLmNvbS9DdXN0b21UYXJnZXRpbmdWYWx1ZUgA",
+            "EhIKBG5hbWUYASABKAlCBOJBAQgSTwoTdGF4b25vbXlfY2F0ZWdvcmllcxgN",
+            "IAMoCUIy4kEBAfpBKwopYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1RheG9u",
+            "b215Q2F0ZWdvcnk6qAHqQaQBCi1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20v",
+            "RW50aXR5U2lnbmFsc01hcHBpbmcSRm5ldHdvcmtzL3tuZXR3b3JrX2NvZGV9",
+            "L2VudGl0eVNpZ25hbHNNYXBwaW5ncy97ZW50aXR5X3NpZ25hbHNfbWFwcGlu",
+            "Z30qFWVudGl0eVNpZ25hbHNNYXBwaW5nczIUZW50aXR5U2lnbmFsc01hcHBp",
+            "bmdCDQoLZW50aXR5X25hbWVC1QEKG2NvbS5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MUIhRW50aXR5U2lnbmFsc01hcHBpbmdNZXNzYWdlc1Byb3RvUAFaQGdv",
+            "b2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFu",
+            "YWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoC",
+            "F0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFu",
+            "YWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.EntitySignalsMapping), global::Google.Ads.AdManager.V1.EntitySignalsMapping.Parser, new[]{ "AudienceSegmentId", "ContentBundleId", "CustomTargetingValueId", "AudienceSegment", "ContentBundle", "CustomTargetingValue", "Name", "EntitySignalsMappingId", "TaxonomyCategoryIds", "TaxonomyCategories" }, new[]{ "Entity", "EntityName", "EntitySignalsMappingId" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.EntitySignalsMapping), global::Google.Ads.AdManager.V1.EntitySignalsMapping.Parser, new[]{ "AudienceSegment", "ContentBundle", "CustomTargetingValue", "Name", "TaxonomyCategories" }, new[]{ "EntityName" }, null, null, null)
           }));
     }
     #endregion
@@ -71,7 +66,6 @@ namespace Google.Ads.AdManager.V1 {
   {
     private static readonly pb::MessageParser<EntitySignalsMapping> _parser = new pb::MessageParser<EntitySignalsMapping>(() => new EntitySignalsMapping());
     private pb::UnknownFieldSet _unknownFields;
-    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<EntitySignalsMapping> Parser { get { return _parser; } }
@@ -99,23 +93,8 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public EntitySignalsMapping(EntitySignalsMapping other) : this() {
-      _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      entitySignalsMappingId_ = other.entitySignalsMappingId_;
-      taxonomyCategoryIds_ = other.taxonomyCategoryIds_.Clone();
       taxonomyCategories_ = other.taxonomyCategories_.Clone();
-      switch (other.EntityCase) {
-        case EntityOneofCase.AudienceSegmentId:
-          AudienceSegmentId = other.AudienceSegmentId;
-          break;
-        case EntityOneofCase.ContentBundleId:
-          ContentBundleId = other.ContentBundleId;
-          break;
-        case EntityOneofCase.CustomTargetingValueId:
-          CustomTargetingValueId = other.CustomTargetingValueId;
-          break;
-      }
-
       switch (other.EntityNameCase) {
         case EntityNameOneofCase.AudienceSegment:
           AudienceSegment = other.AudienceSegment;
@@ -135,102 +114,6 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public EntitySignalsMapping Clone() {
       return new EntitySignalsMapping(this);
-    }
-
-    /// <summary>Field number for the "audience_segment_id" field.</summary>
-    public const int AudienceSegmentIdFieldNumber = 3;
-    /// <summary>
-    /// Deprecated: ID of an AudienceSegment that this mapping belongs to.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long AudienceSegmentId {
-      get { return HasAudienceSegmentId ? (long) entity_ : 0L; }
-      set {
-        entity_ = value;
-        entityCase_ = EntityOneofCase.AudienceSegmentId;
-      }
-    }
-    /// <summary>Gets whether the "audience_segment_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasAudienceSegmentId {
-      get { return entityCase_ == EntityOneofCase.AudienceSegmentId; }
-    }
-    /// <summary> Clears the value of the oneof if it's currently set to "audience_segment_id" </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearAudienceSegmentId() {
-      if (HasAudienceSegmentId) {
-        ClearEntity();
-      }
-    }
-
-    /// <summary>Field number for the "content_bundle_id" field.</summary>
-    public const int ContentBundleIdFieldNumber = 4;
-    /// <summary>
-    /// Deprecated: ID of a ContentBundle that this mapping belongs to.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long ContentBundleId {
-      get { return HasContentBundleId ? (long) entity_ : 0L; }
-      set {
-        entity_ = value;
-        entityCase_ = EntityOneofCase.ContentBundleId;
-      }
-    }
-    /// <summary>Gets whether the "content_bundle_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasContentBundleId {
-      get { return entityCase_ == EntityOneofCase.ContentBundleId; }
-    }
-    /// <summary> Clears the value of the oneof if it's currently set to "content_bundle_id" </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearContentBundleId() {
-      if (HasContentBundleId) {
-        ClearEntity();
-      }
-    }
-
-    /// <summary>Field number for the "custom_targeting_value_id" field.</summary>
-    public const int CustomTargetingValueIdFieldNumber = 5;
-    /// <summary>
-    /// Deprecated: ID of a CustomTargetingValue that this mapping belongs to.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long CustomTargetingValueId {
-      get { return HasCustomTargetingValueId ? (long) entity_ : 0L; }
-      set {
-        entity_ = value;
-        entityCase_ = EntityOneofCase.CustomTargetingValueId;
-      }
-    }
-    /// <summary>Gets whether the "custom_targeting_value_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasCustomTargetingValueId {
-      get { return entityCase_ == EntityOneofCase.CustomTargetingValueId; }
-    }
-    /// <summary> Clears the value of the oneof if it's currently set to "custom_targeting_value_id" </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearCustomTargetingValueId() {
-      if (HasCustomTargetingValueId) {
-        ClearEntity();
-      }
     }
 
     /// <summary>Field number for the "audience_segment" field.</summary>
@@ -346,55 +229,6 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
-    /// <summary>Field number for the "entity_signals_mapping_id" field.</summary>
-    public const int EntitySignalsMappingIdFieldNumber = 2;
-    private readonly static long EntitySignalsMappingIdDefaultValue = 0L;
-
-    private long entitySignalsMappingId_;
-    /// <summary>
-    /// Output only. Deprecated: `EntitySignalsMapping` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long EntitySignalsMappingId {
-      get { if ((_hasBits0 & 1) != 0) { return entitySignalsMappingId_; } else { return EntitySignalsMappingIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        entitySignalsMappingId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "entity_signals_mapping_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasEntitySignalsMappingId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "entity_signals_mapping_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEntitySignalsMappingId() {
-      _hasBits0 &= ~1;
-    }
-
-    /// <summary>Field number for the "taxonomy_category_ids" field.</summary>
-    public const int TaxonomyCategoryIdsFieldNumber = 6;
-    private static readonly pb::FieldCodec<long> _repeated_taxonomyCategoryIds_codec
-        = pb::FieldCodec.ForInt64(50);
-    private readonly pbc::RepeatedField<long> taxonomyCategoryIds_ = new pbc::RepeatedField<long>();
-    /// <summary>
-    /// Optional. Deprecated: The IDs of the categories that are associated with
-    /// the referencing entity.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<long> TaxonomyCategoryIds {
-      get { return taxonomyCategoryIds_; }
-    }
-
     /// <summary>Field number for the "taxonomy_categories" field.</summary>
     public const int TaxonomyCategoriesFieldNumber = 13;
     private static readonly pb::FieldCodec<string> _repeated_taxonomyCategories_codec
@@ -410,28 +244,6 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> TaxonomyCategories {
       get { return taxonomyCategories_; }
-    }
-
-    private object entity_;
-    /// <summary>Enum of possible cases for the "entity" oneof.</summary>
-    public enum EntityOneofCase {
-      None = 0,
-      AudienceSegmentId = 3,
-      ContentBundleId = 4,
-      CustomTargetingValueId = 5,
-    }
-    private EntityOneofCase entityCase_ = EntityOneofCase.None;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public EntityOneofCase EntityCase {
-      get { return entityCase_; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEntity() {
-      entityCase_ = EntityOneofCase.None;
-      entity_ = null;
     }
 
     private object entityName_;
@@ -471,17 +283,11 @@ namespace Google.Ads.AdManager.V1 {
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if (AudienceSegmentId != other.AudienceSegmentId) return false;
-      if (ContentBundleId != other.ContentBundleId) return false;
-      if (CustomTargetingValueId != other.CustomTargetingValueId) return false;
       if (AudienceSegment != other.AudienceSegment) return false;
       if (ContentBundle != other.ContentBundle) return false;
       if (CustomTargetingValue != other.CustomTargetingValue) return false;
       if (Name != other.Name) return false;
-      if (EntitySignalsMappingId != other.EntitySignalsMappingId) return false;
-      if(!taxonomyCategoryIds_.Equals(other.taxonomyCategoryIds_)) return false;
       if(!taxonomyCategories_.Equals(other.taxonomyCategories_)) return false;
-      if (EntityCase != other.EntityCase) return false;
       if (EntityNameCase != other.EntityNameCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -490,17 +296,11 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (HasAudienceSegmentId) hash ^= AudienceSegmentId.GetHashCode();
-      if (HasContentBundleId) hash ^= ContentBundleId.GetHashCode();
-      if (HasCustomTargetingValueId) hash ^= CustomTargetingValueId.GetHashCode();
       if (HasAudienceSegment) hash ^= AudienceSegment.GetHashCode();
       if (HasContentBundle) hash ^= ContentBundle.GetHashCode();
       if (HasCustomTargetingValue) hash ^= CustomTargetingValue.GetHashCode();
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasEntitySignalsMappingId) hash ^= EntitySignalsMappingId.GetHashCode();
-      hash ^= taxonomyCategoryIds_.GetHashCode();
       hash ^= taxonomyCategories_.GetHashCode();
-      hash ^= (int) entityCase_;
       hash ^= (int) entityNameCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -524,23 +324,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasEntitySignalsMappingId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(EntitySignalsMappingId);
-      }
-      if (HasAudienceSegmentId) {
-        output.WriteRawTag(24);
-        output.WriteInt64(AudienceSegmentId);
-      }
-      if (HasContentBundleId) {
-        output.WriteRawTag(32);
-        output.WriteInt64(ContentBundleId);
-      }
-      if (HasCustomTargetingValueId) {
-        output.WriteRawTag(40);
-        output.WriteInt64(CustomTargetingValueId);
-      }
-      taxonomyCategoryIds_.WriteTo(output, _repeated_taxonomyCategoryIds_codec);
       if (HasAudienceSegment) {
         output.WriteRawTag(82);
         output.WriteString(AudienceSegment);
@@ -568,23 +351,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasEntitySignalsMappingId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(EntitySignalsMappingId);
-      }
-      if (HasAudienceSegmentId) {
-        output.WriteRawTag(24);
-        output.WriteInt64(AudienceSegmentId);
-      }
-      if (HasContentBundleId) {
-        output.WriteRawTag(32);
-        output.WriteInt64(ContentBundleId);
-      }
-      if (HasCustomTargetingValueId) {
-        output.WriteRawTag(40);
-        output.WriteInt64(CustomTargetingValueId);
-      }
-      taxonomyCategoryIds_.WriteTo(ref output, _repeated_taxonomyCategoryIds_codec);
       if (HasAudienceSegment) {
         output.WriteRawTag(82);
         output.WriteString(AudienceSegment);
@@ -608,15 +374,6 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (HasAudienceSegmentId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(AudienceSegmentId);
-      }
-      if (HasContentBundleId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ContentBundleId);
-      }
-      if (HasCustomTargetingValueId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(CustomTargetingValueId);
-      }
       if (HasAudienceSegment) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(AudienceSegment);
       }
@@ -629,10 +386,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasEntitySignalsMappingId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(EntitySignalsMappingId);
-      }
-      size += taxonomyCategoryIds_.CalculateSize(_repeated_taxonomyCategoryIds_codec);
       size += taxonomyCategories_.CalculateSize(_repeated_taxonomyCategories_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -649,23 +402,7 @@ namespace Google.Ads.AdManager.V1 {
       if (other.Name.Length != 0) {
         Name = other.Name;
       }
-      if (other.HasEntitySignalsMappingId) {
-        EntitySignalsMappingId = other.EntitySignalsMappingId;
-      }
-      taxonomyCategoryIds_.Add(other.taxonomyCategoryIds_);
       taxonomyCategories_.Add(other.taxonomyCategories_);
-      switch (other.EntityCase) {
-        case EntityOneofCase.AudienceSegmentId:
-          AudienceSegmentId = other.AudienceSegmentId;
-          break;
-        case EntityOneofCase.ContentBundleId:
-          ContentBundleId = other.ContentBundleId;
-          break;
-        case EntityOneofCase.CustomTargetingValueId:
-          CustomTargetingValueId = other.CustomTargetingValueId;
-          break;
-      }
-
       switch (other.EntityNameCase) {
         case EntityNameOneofCase.AudienceSegment:
           AudienceSegment = other.AudienceSegment;
@@ -699,27 +436,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            EntitySignalsMappingId = input.ReadInt64();
-            break;
-          }
-          case 24: {
-            AudienceSegmentId = input.ReadInt64();
-            break;
-          }
-          case 32: {
-            ContentBundleId = input.ReadInt64();
-            break;
-          }
-          case 40: {
-            CustomTargetingValueId = input.ReadInt64();
-            break;
-          }
-          case 50:
-          case 48: {
-            taxonomyCategoryIds_.AddEntriesFrom(input, _repeated_taxonomyCategoryIds_codec);
             break;
           }
           case 82: {
@@ -759,27 +475,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            EntitySignalsMappingId = input.ReadInt64();
-            break;
-          }
-          case 24: {
-            AudienceSegmentId = input.ReadInt64();
-            break;
-          }
-          case 32: {
-            ContentBundleId = input.ReadInt64();
-            break;
-          }
-          case 40: {
-            CustomTargetingValueId = input.ReadInt64();
-            break;
-          }
-          case 50:
-          case 48: {
-            taxonomyCategoryIds_.AddEntriesFrom(ref input, _repeated_taxonomyCategoryIds_codec);
             break;
           }
           case 82: {

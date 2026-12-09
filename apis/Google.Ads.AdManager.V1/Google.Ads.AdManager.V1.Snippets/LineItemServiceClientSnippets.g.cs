@@ -1010,6 +1010,7 @@ namespace GoogleCSharpSnippets
                 {
                     LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
                 },
+                AllowOverbook = false,
             };
             // Make the request
             BatchResumeLineItemsResponse response = lineItemServiceClient.BatchResumeLineItems(request);
@@ -1031,6 +1032,7 @@ namespace GoogleCSharpSnippets
                 {
                     LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
                 },
+                AllowOverbook = false,
             };
             // Make the request
             BatchResumeLineItemsResponse response = await lineItemServiceClient.BatchResumeLineItemsAsync(request);
@@ -1104,117 +1106,6 @@ namespace GoogleCSharpSnippets
             };
             // Make the request
             BatchResumeLineItemsResponse response = await lineItemServiceClient.BatchResumeLineItemsAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItems</summary>
-        public void BatchResumeAndOverbookLineItemsRequestObject()
-        {
-            // Snippet: BatchResumeAndOverbookLineItems(BatchResumeAndOverbookLineItemsRequest, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            BatchResumeAndOverbookLineItemsRequest request = new BatchResumeAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                LineItemNames =
-                {
-                    LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-                },
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = lineItemServiceClient.BatchResumeAndOverbookLineItems(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItemsAsync</summary>
-        public async Task BatchResumeAndOverbookLineItemsRequestObjectAsync()
-        {
-            // Snippet: BatchResumeAndOverbookLineItemsAsync(BatchResumeAndOverbookLineItemsRequest, CallSettings)
-            // Additional: BatchResumeAndOverbookLineItemsAsync(BatchResumeAndOverbookLineItemsRequest, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            BatchResumeAndOverbookLineItemsRequest request = new BatchResumeAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                LineItemNames =
-                {
-                    LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-                },
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchResumeAndOverbookLineItemsAsync(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItems</summary>
-        public void BatchResumeAndOverbookLineItems()
-        {
-            // Snippet: BatchResumeAndOverbookLineItems(string, IEnumerable<string>, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/lineItems/[LINE_ITEM]",
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = lineItemServiceClient.BatchResumeAndOverbookLineItems(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItemsAsync</summary>
-        public async Task BatchResumeAndOverbookLineItemsAsync()
-        {
-            // Snippet: BatchResumeAndOverbookLineItemsAsync(string, IEnumerable<string>, CallSettings)
-            // Additional: BatchResumeAndOverbookLineItemsAsync(string, IEnumerable<string>, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/lineItems/[LINE_ITEM]",
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchResumeAndOverbookLineItemsAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItems</summary>
-        public void BatchResumeAndOverbookLineItemsResourceNames()
-        {
-            // Snippet: BatchResumeAndOverbookLineItems(NetworkName, IEnumerable<LineItemName>, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<LineItemName> names = new LineItemName[]
-            {
-                LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = lineItemServiceClient.BatchResumeAndOverbookLineItems(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchResumeAndOverbookLineItemsAsync</summary>
-        public async Task BatchResumeAndOverbookLineItemsResourceNamesAsync()
-        {
-            // Snippet: BatchResumeAndOverbookLineItemsAsync(NetworkName, IEnumerable<LineItemName>, CallSettings)
-            // Additional: BatchResumeAndOverbookLineItemsAsync(NetworkName, IEnumerable<LineItemName>, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<LineItemName> names = new LineItemName[]
-            {
-                LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-            };
-            // Make the request
-            BatchResumeAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchResumeAndOverbookLineItemsAsync(parent, names);
             // End snippet
         }
 
@@ -1343,6 +1234,7 @@ namespace GoogleCSharpSnippets
                 {
                     LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
                 },
+                AllowOverbook = false,
             };
             // Make the request
             BatchReserveLineItemsResponse response = lineItemServiceClient.BatchReserveLineItems(request);
@@ -1364,6 +1256,7 @@ namespace GoogleCSharpSnippets
                 {
                     LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
                 },
+                AllowOverbook = false,
             };
             // Make the request
             BatchReserveLineItemsResponse response = await lineItemServiceClient.BatchReserveLineItemsAsync(request);
@@ -1437,117 +1330,6 @@ namespace GoogleCSharpSnippets
             };
             // Make the request
             BatchReserveLineItemsResponse response = await lineItemServiceClient.BatchReserveLineItemsAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItems</summary>
-        public void BatchReserveAndOverbookLineItemsRequestObject()
-        {
-            // Snippet: BatchReserveAndOverbookLineItems(BatchReserveAndOverbookLineItemsRequest, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            BatchReserveAndOverbookLineItemsRequest request = new BatchReserveAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                LineItemNames =
-                {
-                    LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-                },
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = lineItemServiceClient.BatchReserveAndOverbookLineItems(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItemsAsync</summary>
-        public async Task BatchReserveAndOverbookLineItemsRequestObjectAsync()
-        {
-            // Snippet: BatchReserveAndOverbookLineItemsAsync(BatchReserveAndOverbookLineItemsRequest, CallSettings)
-            // Additional: BatchReserveAndOverbookLineItemsAsync(BatchReserveAndOverbookLineItemsRequest, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            BatchReserveAndOverbookLineItemsRequest request = new BatchReserveAndOverbookLineItemsRequest
-            {
-                ParentAsNetworkName = NetworkName.FromNetworkCode("[NETWORK_CODE]"),
-                LineItemNames =
-                {
-                    LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-                },
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchReserveAndOverbookLineItemsAsync(request);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItems</summary>
-        public void BatchReserveAndOverbookLineItems()
-        {
-            // Snippet: BatchReserveAndOverbookLineItems(string, IEnumerable<string>, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/lineItems/[LINE_ITEM]",
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = lineItemServiceClient.BatchReserveAndOverbookLineItems(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItemsAsync</summary>
-        public async Task BatchReserveAndOverbookLineItemsAsync()
-        {
-            // Snippet: BatchReserveAndOverbookLineItemsAsync(string, IEnumerable<string>, CallSettings)
-            // Additional: BatchReserveAndOverbookLineItemsAsync(string, IEnumerable<string>, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[]
-            {
-                "networks/[NETWORK_CODE]/lineItems/[LINE_ITEM]",
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchReserveAndOverbookLineItemsAsync(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItems</summary>
-        public void BatchReserveAndOverbookLineItemsResourceNames()
-        {
-            // Snippet: BatchReserveAndOverbookLineItems(NetworkName, IEnumerable<LineItemName>, CallSettings)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = LineItemServiceClient.Create();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<LineItemName> names = new LineItemName[]
-            {
-                LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = lineItemServiceClient.BatchReserveAndOverbookLineItems(parent, names);
-            // End snippet
-        }
-
-        /// <summary>Snippet for BatchReserveAndOverbookLineItemsAsync</summary>
-        public async Task BatchReserveAndOverbookLineItemsResourceNamesAsync()
-        {
-            // Snippet: BatchReserveAndOverbookLineItemsAsync(NetworkName, IEnumerable<LineItemName>, CallSettings)
-            // Additional: BatchReserveAndOverbookLineItemsAsync(NetworkName, IEnumerable<LineItemName>, CancellationToken)
-            // Create client
-            LineItemServiceClient lineItemServiceClient = await LineItemServiceClient.CreateAsync();
-            // Initialize request argument(s)
-            NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<LineItemName> names = new LineItemName[]
-            {
-                LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
-            };
-            // Make the request
-            BatchReserveAndOverbookLineItemsResponse response = await lineItemServiceClient.BatchReserveAndOverbookLineItemsAsync(parent, names);
             // End snippet
         }
 

@@ -340,6 +340,19 @@ namespace Google.Ads.AdManager.V1
         }
     }
 
+    public partial class ProposalMarketplaceInfo
+    {
+        /// <summary>
+        /// <see cref="ProgrammaticBuyerName"/>-typed view over the <see cref="ProgrammaticBuyer"/> resource name
+        /// property.
+        /// </summary>
+        public ProgrammaticBuyerName ProgrammaticBuyerAsProgrammaticBuyerName
+        {
+            get => string.IsNullOrEmpty(ProgrammaticBuyer) ? null : ProgrammaticBuyerName.Parse(ProgrammaticBuyer, allowUnparsed: true);
+            set => ProgrammaticBuyer = value?.ToString() ?? "";
+        }
+    }
+
     public partial class MarketplaceComment
     {
         /// <summary>

@@ -27,25 +27,24 @@ namespace Google.Ads.AdManager.V1 {
             "Citnb29nbGUvYWRzL2FkbWFuYWdlci92MS9yb2xlX21lc3NhZ2VzLnByb3Rv",
             "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MRooZ29vZ2xlL2Fkcy9hZG1hbmFn",
             "ZXIvdjEvcm9sZV9lbnVtcy5wcm90bxofZ29vZ2xlL2FwaS9maWVsZF9iZWhh",
-            "dmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byKBAwoEUm9s",
-            "ZRISCgRuYW1lGAEgASgJQgTiQQEIEhwKB3JvbGVfaWQYAiABKANCBhgB4kEB",
-            "A0gAiAEBEh8KDGRpc3BsYXlfbmFtZRgDIAEoCUIE4kEBAkgBiAEBEh4KC2Rl",
-            "c2NyaXB0aW9uGAQgASgJQgTiQQEBSAKIAQESGwoIYnVpbHRfaW4YBSABKAhC",
-            "BOJBAQNIA4gBARJNCgZzdGF0dXMYBiABKA4yMi5nb29nbGUuYWRzLmFkbWFu",
-            "YWdlci52MS5Sb2xlU3RhdHVzRW51bS5Sb2xlU3RhdHVzQgTiQQEDSASIAQE6",
-            "VepBUgodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1JvbGUSJG5ldHdvcmtz",
-            "L3tuZXR3b3JrX2NvZGV9L3JvbGVzL3tyb2xlfSoFcm9sZXMyBHJvbGVCCgoI",
-            "X3JvbGVfaWRCDwoNX2Rpc3BsYXlfbmFtZUIOCgxfZGVzY3JpcHRpb25CCwoJ",
-            "X2J1aWx0X2luQgkKB19zdGF0dXNCxQEKG2NvbS5nb29nbGUuYWRzLmFkbWFu",
-            "YWdlci52MUIRUm9sZU1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5v",
-            "cmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFu",
-            "YWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xB",
-            "ZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJv",
-            "dG8z"));
+            "dmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byLXAgoEUm9s",
+            "ZRISCgRuYW1lGAEgASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgDIAEoCUIE",
+            "4kEBAkgAiAEBEh4KC2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBSAGIAQESGwoI",
+            "YnVpbHRfaW4YBSABKAhCBOJBAQNIAogBARJNCgZzdGF0dXMYBiABKA4yMi5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5Sb2xlU3RhdHVzRW51bS5Sb2xlU3Rh",
+            "dHVzQgTiQQEDSAOIAQE6VepBUgodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
+            "L1JvbGUSJG5ldHdvcmtzL3tuZXR3b3JrX2NvZGV9L3JvbGVzL3tyb2xlfSoF",
+            "cm9sZXMyBHJvbGVCDwoNX2Rpc3BsYXlfbmFtZUIOCgxfZGVzY3JpcHRpb25C",
+            "CwoJX2J1aWx0X2luQgkKB19zdGF0dXNCxQEKG2NvbS5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MUIRUm9sZU1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFu",
+            "Zy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2Fk",
+            "bWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFk",
+            "c1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIG",
+            "cHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.RoleEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Role), global::Google.Ads.AdManager.V1.Role.Parser, new[]{ "Name", "RoleId", "DisplayName", "Description", "BuiltIn", "Status" }, new[]{ "RoleId", "DisplayName", "Description", "BuiltIn", "Status" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Role), global::Google.Ads.AdManager.V1.Role.Parser, new[]{ "Name", "DisplayName", "Description", "BuiltIn", "Status" }, new[]{ "DisplayName", "Description", "BuiltIn", "Status" }, null, null, null)
           }));
     }
     #endregion
@@ -93,7 +92,6 @@ namespace Google.Ads.AdManager.V1 {
     public Role(Role other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      roleId_ = other.roleId_;
       displayName_ = other.displayName_;
       description_ = other.description_;
       builtIn_ = other.builtIn_;
@@ -121,39 +119,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "role_id" field.</summary>
-    public const int RoleIdFieldNumber = 2;
-    private readonly static long RoleIdDefaultValue = 0L;
-
-    private long roleId_;
-    /// <summary>
-    /// Output only. Deprecated: `Role` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long RoleId {
-      get { if ((_hasBits0 & 1) != 0) { return roleId_; } else { return RoleIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        roleId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "role_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasRoleId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "role_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearRoleId() {
-      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "display_name" field.</summary>
@@ -225,9 +190,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool BuiltIn {
-      get { if ((_hasBits0 & 2) != 0) { return builtIn_; } else { return BuiltInDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return builtIn_; } else { return BuiltInDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 1;
         builtIn_ = value;
       }
     }
@@ -235,13 +200,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasBuiltIn {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 1) != 0; }
     }
     /// <summary>Clears the value of the "built_in" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearBuiltIn() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "status" field.</summary>
@@ -255,9 +220,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.RoleStatusEnum.Types.RoleStatus Status {
-      get { if ((_hasBits0 & 4) != 0) { return status_; } else { return StatusDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return status_; } else { return StatusDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         status_ = value;
       }
     }
@@ -265,13 +230,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasStatus {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "status" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearStatus() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -290,7 +255,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (RoleId != other.RoleId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Description != other.Description) return false;
       if (BuiltIn != other.BuiltIn) return false;
@@ -303,7 +267,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasRoleId) hash ^= RoleId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasDescription) hash ^= Description.GetHashCode();
       if (HasBuiltIn) hash ^= BuiltIn.GetHashCode();
@@ -329,10 +292,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (HasRoleId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(RoleId);
       }
       if (HasDisplayName) {
         output.WriteRawTag(26);
@@ -364,10 +323,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasRoleId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(RoleId);
-      }
       if (HasDisplayName) {
         output.WriteRawTag(26);
         output.WriteString(DisplayName);
@@ -397,9 +352,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasRoleId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(RoleId);
-      }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
       }
@@ -426,9 +378,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.HasRoleId) {
-        RoleId = other.RoleId;
       }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
@@ -463,10 +412,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            RoleId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -506,10 +451,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            RoleId = input.ReadInt64();
             break;
           }
           case 26: {

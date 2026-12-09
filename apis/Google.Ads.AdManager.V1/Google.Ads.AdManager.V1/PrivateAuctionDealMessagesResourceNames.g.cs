@@ -283,5 +283,24 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Name) ? null : gaav::PrivateAuctionDealName.Parse(Name, allowUnparsed: true);
             set => Name = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="PrivateAuctionName"/>-typed view over the <see cref="PrivateAuction"/> resource name property.
+        /// </summary>
+        public PrivateAuctionName PrivateAuctionAsPrivateAuctionName
+        {
+            get => string.IsNullOrEmpty(PrivateAuction) ? null : PrivateAuctionName.Parse(PrivateAuction, allowUnparsed: true);
+            set => PrivateAuction = value?.ToString() ?? "";
+        }
+
+        /// <summary>
+        /// <see cref="ProgrammaticBuyerName"/>-typed view over the <see cref="ProgrammaticBuyer"/> resource name
+        /// property.
+        /// </summary>
+        public ProgrammaticBuyerName ProgrammaticBuyerAsProgrammaticBuyerName
+        {
+            get => string.IsNullOrEmpty(ProgrammaticBuyer) ? null : ProgrammaticBuyerName.Parse(ProgrammaticBuyer, allowUnparsed: true);
+            set => ProgrammaticBuyer = value?.ToString() ?? "";
+        }
     }
 }

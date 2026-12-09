@@ -25,21 +25,28 @@ namespace Google.Ads.AdManager.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "CjJnb29nbGUvYWRzL2FkbWFuYWdlci92MS9hZF9jYXRlZ29yeV9tZXNzYWdl",
-            "cy5wcm90bxIXZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEaH2dvb2dsZS9hcGkv",
-            "ZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJv",
-            "dG8imAEKCkFkQ2F0ZWdvcnkSEgoEbmFtZRgBIAEoCUIE4kEBCDp26kFzCiNh",
-            "ZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQWRDYXRlZ29yeRIybmV0d29ya3Mv",
-            "e25ldHdvcmtfY29kZX0vYWRDYXRlZ29yaWVzL3thZF9jYXRlZ29yeX0qDGFk",
-            "Q2F0ZWdvcmllczIKYWRDYXRlZ29yeULLAQobY29tLmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxQhdBZENhdGVnb3J5TWVzc2FnZXNQcm90b1ABWkBnb29nbGUu",
-            "Z29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIv",
-            "djE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29n",
-            "bGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6",
-            "OlYxYgZwcm90bzM="));
+            "cy5wcm90bxIXZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEaL2dvb2dsZS9hZHMv",
+            "YWRtYW5hZ2VyL3YxL2FkX2NhdGVnb3J5X2VudW1zLnByb3RvGh9nb29nbGUv",
+            "YXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jlc291cmNl",
+            "LnByb3RvIrYDCgpBZENhdGVnb3J5EhIKBG5hbWUYASABKAlCBOJBAQgSHwoM",
+            "ZGlzcGxheV9uYW1lGAMgASgJQgTiQQEDSACIAQESQQoGcGFyZW50GAUgASgJ",
+            "QiziQQED+kElCiNhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQWRDYXRlZ29y",
+            "eUgBiAEBEj4KCGNoaWxkcmVuGAYgAygJQiziQQED+kElCiNhZG1hbmFnZXIu",
+            "Z29vZ2xlYXBpcy5jb20vQWRDYXRlZ29yeRJTCgR0eXBlGAcgASgOMjouZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuQWRDYXRlZ29yeVR5cGVFbnVtLkFkQ2F0",
+            "ZWdvcnlUeXBlQgTiQQEDSAKIAQE6dupBcwojYWRtYW5hZ2VyLmdvb2dsZWFw",
+            "aXMuY29tL0FkQ2F0ZWdvcnkSMm5ldHdvcmtzL3tuZXR3b3JrX2NvZGV9L2Fk",
+            "Q2F0ZWdvcmllcy97YWRfY2F0ZWdvcnl9KgxhZENhdGVnb3JpZXMyCmFkQ2F0",
+            "ZWdvcnlCDwoNX2Rpc3BsYXlfbmFtZUIJCgdfcGFyZW50QgcKBV90eXBlQssB",
+            "Chtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCF0FkQ2F0ZWdvcnlNZXNz",
+            "YWdlc1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2ds",
+            "ZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRz",
+            "LkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29v",
+            "Z2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AdCategoryEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdCategory), global::Google.Ads.AdManager.V1.AdCategory.Parser, new[]{ "Name" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.AdCategory), global::Google.Ads.AdManager.V1.AdCategory.Parser, new[]{ "Name", "DisplayName", "Parent", "Children", "Type" }, new[]{ "DisplayName", "Parent", "Type" }, null, null, null)
           }));
     }
     #endregion
@@ -57,6 +64,7 @@ namespace Google.Ads.AdManager.V1 {
   {
     private static readonly pb::MessageParser<AdCategory> _parser = new pb::MessageParser<AdCategory>(() => new AdCategory());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<AdCategory> Parser { get { return _parser; } }
@@ -84,7 +92,12 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public AdCategory(AdCategory other) : this() {
+      _hasBits0 = other._hasBits0;
       name_ = other.name_;
+      displayName_ = other.displayName_;
+      parent_ = other.parent_;
+      children_ = other.children_.Clone();
+      type_ = other.type_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -110,6 +123,110 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
+    /// <summary>Field number for the "display_name" field.</summary>
+    public const int DisplayNameFieldNumber = 3;
+    private readonly static string DisplayNameDefaultValue = "";
+
+    private string displayName_;
+    /// <summary>
+    /// Output only. Display name of the AdCategory.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DisplayName {
+      get { return displayName_ ?? DisplayNameDefaultValue; }
+      set {
+        displayName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "display_name" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDisplayName {
+      get { return displayName_ != null; }
+    }
+    /// <summary>Clears the value of the "display_name" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDisplayName() {
+      displayName_ = null;
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 5;
+    private readonly static string ParentDefaultValue = "";
+
+    private string parent_;
+    /// <summary>
+    /// Output only. The resource name of the `AdCategory` parent.
+    /// Format: `networks/{network_code}/adCategories/{ad_category_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_ ?? ParentDefaultValue; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "parent" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasParent {
+      get { return parent_ != null; }
+    }
+    /// <summary>Clears the value of the "parent" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearParent() {
+      parent_ = null;
+    }
+
+    /// <summary>Field number for the "children" field.</summary>
+    public const int ChildrenFieldNumber = 6;
+    private static readonly pb::FieldCodec<string> _repeated_children_codec
+        = pb::FieldCodec.ForString(50);
+    private readonly pbc::RepeatedField<string> children_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Output only. The resource names of the `AdCategory` children.
+    /// Format: `networks/{network_code}/adCategories/{ad_category_id}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Children {
+      get { return children_; }
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 7;
+    private readonly static global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType TypeDefaultValue = global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType.Unspecified;
+
+    private global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType type_;
+    /// <summary>
+    /// Output only. The type of the AdCategory.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType Type {
+      get { if ((_hasBits0 & 1) != 0) { return type_; } else { return TypeDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        type_ = value;
+      }
+    }
+    /// <summary>Gets whether the "type" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasType {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "type" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearType() {
+      _hasBits0 &= ~1;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -126,6 +243,10 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
+      if (DisplayName != other.DisplayName) return false;
+      if (Parent != other.Parent) return false;
+      if(!children_.Equals(other.children_)) return false;
+      if (Type != other.Type) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -134,6 +255,10 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (HasDisplayName) hash ^= DisplayName.GetHashCode();
+      if (HasParent) hash ^= Parent.GetHashCode();
+      hash ^= children_.GetHashCode();
+      if (HasType) hash ^= Type.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -156,6 +281,19 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
+      if (HasDisplayName) {
+        output.WriteRawTag(26);
+        output.WriteString(DisplayName);
+      }
+      if (HasParent) {
+        output.WriteRawTag(42);
+        output.WriteString(Parent);
+      }
+      children_.WriteTo(output, _repeated_children_codec);
+      if (HasType) {
+        output.WriteRawTag(56);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -170,6 +308,19 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
+      if (HasDisplayName) {
+        output.WriteRawTag(26);
+        output.WriteString(DisplayName);
+      }
+      if (HasParent) {
+        output.WriteRawTag(42);
+        output.WriteString(Parent);
+      }
+      children_.WriteTo(ref output, _repeated_children_codec);
+      if (HasType) {
+        output.WriteRawTag(56);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -182,6 +333,16 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (HasDisplayName) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
+      }
+      if (HasParent) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      size += children_.CalculateSize(_repeated_children_codec);
+      if (HasType) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -197,6 +358,16 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
+      }
+      if (other.HasDisplayName) {
+        DisplayName = other.DisplayName;
+      }
+      if (other.HasParent) {
+        Parent = other.Parent;
+      }
+      children_.Add(other.children_);
+      if (other.HasType) {
+        Type = other.Type;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -221,6 +392,22 @@ namespace Google.Ads.AdManager.V1 {
             Name = input.ReadString();
             break;
           }
+          case 26: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 42: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 50: {
+            children_.AddEntriesFrom(input, _repeated_children_codec);
+            break;
+          }
+          case 56: {
+            Type = (global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType) input.ReadEnum();
+            break;
+          }
         }
       }
     #endif
@@ -242,6 +429,22 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
+            break;
+          }
+          case 26: {
+            DisplayName = input.ReadString();
+            break;
+          }
+          case 42: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 50: {
+            children_.AddEntriesFrom(ref input, _repeated_children_codec);
+            break;
+          }
+          case 56: {
+            Type = (global::Google.Ads.AdManager.V1.AdCategoryTypeEnum.Types.AdCategoryType) input.ReadEnum();
             break;
           }
         }

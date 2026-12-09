@@ -77,134 +77,134 @@ namespace Google.Ads.AdManager.V1 {
             "c1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFnZXIu",
             "Z29vZ2xlYXBpcy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq4kEBAvpB",
             "IwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Byb3Bvc2FsIioKKEJhdGNo",
-            "UmVxdWVzdEJ1eWVyUmV2aWV3UHJvcG9zYWxzUmVzcG9uc2UiwgEKJ0JhdGNo",
+            "UmVxdWVzdEJ1eWVyUmV2aWV3UHJvcG9zYWxzUmVzcG9uc2UivQEKJ0JhdGNo",
             "UmVxdWVzdEJ1eWVyQWNjZXB0UHJvcG9zYWxzUmVxdWVzdBI5CgZwYXJlbnQY",
             "ASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3",
             "b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFnZXIuZ29vZ2xl",
-            "YXBpcy5jb20vUHJvcG9zYWwSIQoTb3ZlcmJvb2tpbmdfYWxsb3dlZBgDIAEo",
-            "CEIE4kEBASIqCihCYXRjaFJlcXVlc3RCdXllckFjY2VwdFByb3Bvc2Fsc1Jl",
-            "c3BvbnNlIrcBChxCYXRjaFJlc2VydmVQcm9wb3NhbHNSZXF1ZXN0EjkKBnBh",
-            "cmVudBgBIAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
-            "L05ldHdvcmsSOQoFbmFtZXMYAiADKAlCKuJBAQL6QSMKIWFkbWFuYWdlci5n",
-            "b29nbGVhcGlzLmNvbS9Qcm9wb3NhbBIhChNvdmVyYm9va2luZ19hbGxvd2Vk",
-            "GAMgASgIQgTiQQEBIh8KHUJhdGNoUmVzZXJ2ZVByb3Bvc2Fsc1Jlc3BvbnNl",
-            "IpQBChxCYXRjaFJlZHJhZnRQcm9wb3NhbHNSZXF1ZXN0EjkKBnBhcmVudBgB",
-            "IAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL05ldHdv",
-            "cmsSOQoFbmFtZXMYAiADKAlCKuJBAQL6QSMKIWFkbWFuYWdlci5nb29nbGVh",
-            "cGlzLmNvbS9Qcm9wb3NhbCIfCh1CYXRjaFJlZHJhZnRQcm9wb3NhbHNSZXNw",
-            "b25zZSKZAQohQmF0Y2hEaXNjYXJkRHJhZnRQcm9wb3NhbHNSZXF1ZXN0EjkK",
-            "BnBhcmVudBgBIAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
-            "Y29tL05ldHdvcmsSOQoFbmFtZXMYAiADKAlCKuJBAQL6QSMKIWFkbWFuYWdl",
-            "ci5nb29nbGVhcGlzLmNvbS9Qcm9wb3NhbCIkCiJCYXRjaERpc2NhcmREcmFm",
-            "dFByb3Bvc2Fsc1Jlc3BvbnNlIpYBCh5CYXRjaFRlcm1pbmF0ZVByb3Bvc2Fs",
+            "YXBpcy5jb20vUHJvcG9zYWwSHAoOYWxsb3dfb3ZlcmJvb2sYAyABKAhCBOJB",
+            "AQEiKgooQmF0Y2hSZXF1ZXN0QnV5ZXJBY2NlcHRQcm9wb3NhbHNSZXNwb25z",
+            "ZSKyAQocQmF0Y2hSZXNlcnZlUHJvcG9zYWxzUmVxdWVzdBI5CgZwYXJlbnQY",
+            "ASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3",
+            "b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFnZXIuZ29vZ2xl",
+            "YXBpcy5jb20vUHJvcG9zYWwSHAoOYWxsb3dfb3ZlcmJvb2sYAyABKAhCBOJB",
+            "AQEiHwodQmF0Y2hSZXNlcnZlUHJvcG9zYWxzUmVzcG9uc2UilAEKHEJhdGNo",
+            "UmVkcmFmdFByb3Bvc2Fsc1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC",
+            "+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxI5CgVuYW1l",
+            "cxgCIAMoCUIq4kEBAvpBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1By",
+            "b3Bvc2FsIh8KHUJhdGNoUmVkcmFmdFByb3Bvc2Fsc1Jlc3BvbnNlIpkBCiFC",
+            "YXRjaERpc2NhcmREcmFmdFByb3Bvc2Fsc1JlcXVlc3QSOQoGcGFyZW50GAEg",
+            "ASgJQiniQQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29y",
+            "axI5CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwohYWRtYW5hZ2VyLmdvb2dsZWFw",
+            "aXMuY29tL1Byb3Bvc2FsIiQKIkJhdGNoRGlzY2FyZERyYWZ0UHJvcG9zYWxz",
+            "UmVzcG9uc2UilgEKHkJhdGNoVGVybWluYXRlUHJvcG9zYWxzUmVxdWVzdBI5",
+            "CgZwYXJlbnQYASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlz",
+            "LmNvbS9OZXR3b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFn",
+            "ZXIuZ29vZ2xlYXBpcy5jb20vUHJvcG9zYWwiIQofQmF0Y2hUZXJtaW5hdGVQ",
+            "cm9wb3NhbHNSZXNwb25zZSKYAQogQmF0Y2hQdXNoVG9PcmRlclByb3Bvc2Fs",
             "c1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFnZXIu",
             "Z29vZ2xlYXBpcy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq4kEBAvpB",
-            "IwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Byb3Bvc2FsIiEKH0JhdGNo",
-            "VGVybWluYXRlUHJvcG9zYWxzUmVzcG9uc2UimAEKIEJhdGNoUHVzaFRvT3Jk",
-            "ZXJQcm9wb3NhbHNSZXF1ZXN0EjkKBnBhcmVudBgBIAEoCUIp4kEBAvpBIgog",
-            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL05ldHdvcmsSOQoFbmFtZXMYAiAD",
-            "KAlCKuJBAQL6QSMKIWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Qcm9wb3Nh",
-            "bCIjCiFCYXRjaFB1c2hUb09yZGVyUHJvcG9zYWxzUmVzcG9uc2Ui3gEKH0Zl",
-            "dGNoTWFya2V0cGxhY2VDb21tZW50c1JlcXVlc3QSOQoGcGFyZW50GAEgASgJ",
-            "QiniQQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxI5",
-            "CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
-            "Y29tL1Byb3Bvc2FsEhcKCXBhZ2Vfc2l6ZRgDIAEoBUIE4kEBARIYCgpwYWdl",
-            "X3Rva2VuGAQgASgJQgTiQQEBEhIKBHNraXAYBSABKAVCBOJBAQEihgEKIEZl",
-            "dGNoTWFya2V0cGxhY2VDb21tZW50c1Jlc3BvbnNlEkkKFG1hcmtldHBsYWNl",
-            "X2NvbW1lbnRzGAEgAygLMisuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTWFy",
-            "a2V0cGxhY2VDb21tZW50EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCTLNHgoP",
-            "UHJvcG9zYWxTZXJ2aWNlEo8BCgtHZXRQcm9wb3NhbBIrLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLkdldFByb3Bvc2FsUmVxdWVzdBohLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLlByb3Bvc2FsIjDaQQRuYW1lgtPkkwIjEiEvdjEve25h",
-            "bWU9bmV0d29ya3MvKi9wcm9wb3NhbHMvKn0SogEKDUxpc3RQcm9wb3NhbHMS",
-            "LS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5MaXN0UHJvcG9zYWxzUmVxdWVz",
-            "dBouLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpc3RQcm9wb3NhbHNSZXNw",
-            "b25zZSIy2kEGcGFyZW50gtPkkwIjEiEvdjEve3BhcmVudD1uZXR3b3Jrcy8q",
-            "fS9wcm9wb3NhbHMSqgEKDkNyZWF0ZVByb3Bvc2FsEi4uZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQ3JlYXRlUHJvcG9zYWxSZXF1ZXN0GiEuZ29vZ2xlLmFk",
-            "cy5hZG1hbmFnZXIudjEuUHJvcG9zYWwiRdpBD3BhcmVudCxwcm9wb3NhbILT",
-            "5JMCLSIhL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcHJvcG9zYWxzOghwcm9w",
-            "b3NhbBLPAQoUQmF0Y2hDcmVhdGVQcm9wb3NhbHMSNC5nb29nbGUuYWRzLmFk",
-            "bWFuYWdlci52MS5CYXRjaENyZWF0ZVByb3Bvc2Fsc1JlcXVlc3QaNS5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaENyZWF0ZVByb3Bvc2Fsc1Jlc3Bv",
-            "bnNlIkraQQ9wYXJlbnQscmVxdWVzdHOC0+STAjIiLS92MS97cGFyZW50PW5l",
-            "dHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaENyZWF0ZToBKhK4AQoOVXBkYXRl",
-            "UHJvcG9zYWwSLi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5VcGRhdGVQcm9w",
-            "b3NhbFJlcXVlc3QaIS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5Qcm9wb3Nh",
-            "bCJT2kEUcHJvcG9zYWwsdXBkYXRlX21hc2uC0+STAjYyKi92MS97cHJvcG9z",
-            "YWwubmFtZT1uZXR3b3Jrcy8qL3Byb3Bvc2Fscy8qfToIcHJvcG9zYWwSzwEK",
-            "FEJhdGNoVXBkYXRlUHJvcG9zYWxzEjQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
-            "djEuQmF0Y2hVcGRhdGVQcm9wb3NhbHNSZXF1ZXN0GjUuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQmF0Y2hVcGRhdGVQcm9wb3NhbHNSZXNwb25zZSJK2kEP",
-            "cGFyZW50LHJlcXVlc3RzgtPkkwIyIi0vdjEve3BhcmVudD1uZXR3b3Jrcy8q",
-            "fS9wcm9wb3NhbHM6YmF0Y2hVcGRhdGU6ASoS0AEKFUJhdGNoQXJjaGl2ZVBy",
-            "b3Bvc2FscxI1Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQXJjaGl2",
-            "ZVByb3Bvc2Fsc1JlcXVlc3QaNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5C",
-            "YXRjaEFyY2hpdmVQcm9wb3NhbHNSZXNwb25zZSJI2kEMcGFyZW50LG5hbWVz",
-            "gtPkkwIzIi4vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0",
-            "Y2hBcmNoaXZlOgEqEtgBChdCYXRjaFVuYXJjaGl2ZVByb3Bvc2FscxI3Lmdv",
-            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoVW5hcmNoaXZlUHJvcG9zYWxz",
-            "UmVxdWVzdBo4Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoVW5hcmNo",
-            "aXZlUHJvcG9zYWxzUmVzcG9uc2UiStpBDHBhcmVudCxuYW1lc4LT5JMCNSIw",
-            "L3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcHJvcG9zYWxzOmJhdGNoVW5hcmNo",
-            "aXZlOgEqEs8BChNCYXRjaFBhdXNlUHJvcG9zYWxzEjMuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQmF0Y2hQYXVzZVByb3Bvc2Fsc1JlcXVlc3QaNC5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFBhdXNlUHJvcG9zYWxzUmVzcG9u",
-            "c2UiTdpBE3BhcmVudCxuYW1lcyxyZWFzb26C0+STAjEiLC92MS97cGFyZW50",
-            "PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaFBhdXNlOgEqEswBChRCYXRj",
-            "aFJlc3VtZVByb3Bvc2FscxI0Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJh",
-            "dGNoUmVzdW1lUHJvcG9zYWxzUmVxdWVzdBo1Lmdvb2dsZS5hZHMuYWRtYW5h",
-            "Z2VyLnYxLkJhdGNoUmVzdW1lUHJvcG9zYWxzUmVzcG9uc2UiR9pBDHBhcmVu",
-            "dCxuYW1lc4LT5JMCMiItL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcHJvcG9z",
-            "YWxzOmJhdGNoUmVzdW1lOgEqEvwBCiBCYXRjaFJlcXVlc3RCdXllclJldmll",
-            "d1Byb3Bvc2FscxJALmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVx",
-            "dWVzdEJ1eWVyUmV2aWV3UHJvcG9zYWxzUmVxdWVzdBpBLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLkJhdGNoUmVxdWVzdEJ1eWVyUmV2aWV3UHJvcG9zYWxz",
-            "UmVzcG9uc2UiU9pBDHBhcmVudCxuYW1lc4LT5JMCPiI5L3YxL3twYXJlbnQ9",
-            "bmV0d29ya3MvKn0vcHJvcG9zYWxzOmJhdGNoUmVxdWVzdEJ1eWVyUmV2aWV3",
-            "OgEqEvwBCiBCYXRjaFJlcXVlc3RCdXllckFjY2VwdFByb3Bvc2FscxJALmdv",
-            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVxdWVzdEJ1eWVyQWNjZXB0",
-            "UHJvcG9zYWxzUmVxdWVzdBpBLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJh",
-            "dGNoUmVxdWVzdEJ1eWVyQWNjZXB0UHJvcG9zYWxzUmVzcG9uc2UiU9pBDHBh",
-            "cmVudCxuYW1lc4LT5JMCPiI5L3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcHJv",
-            "cG9zYWxzOmJhdGNoUmVxdWVzdEJ1eWVyQWNjZXB0OgEqEtABChVCYXRjaFJl",
-            "c2VydmVQcm9wb3NhbHMSNS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRj",
-            "aFJlc2VydmVQcm9wb3NhbHNSZXF1ZXN0GjYuZ29vZ2xlLmFkcy5hZG1hbmFn",
-            "ZXIudjEuQmF0Y2hSZXNlcnZlUHJvcG9zYWxzUmVzcG9uc2UiSNpBDHBhcmVu",
-            "dCxuYW1lc4LT5JMCMyIuL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcHJvcG9z",
-            "YWxzOmJhdGNoUmVzZXJ2ZToBKhLQAQoVQmF0Y2hSZWRyYWZ0UHJvcG9zYWxz",
-            "EjUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZWRyYWZ0UHJvcG9z",
-            "YWxzUmVxdWVzdBo2Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVk",
-            "cmFmdFByb3Bvc2Fsc1Jlc3BvbnNlIkjaQQxwYXJlbnQsbmFtZXOC0+STAjMi",
-            "Li92MS97cGFyZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaFJlZHJh",
-            "ZnQ6ASoS5AEKGkJhdGNoRGlzY2FyZERyYWZ0UHJvcG9zYWxzEjouZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hEaXNjYXJkRHJhZnRQcm9wb3NhbHNS",
-            "ZXF1ZXN0GjsuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hEaXNjYXJk",
-            "RHJhZnRQcm9wb3NhbHNSZXNwb25zZSJN2kEMcGFyZW50LG5hbWVzgtPkkwI4",
-            "IjMvdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hEaXNj",
-            "YXJkRHJhZnQ6ASoS2AEKF0JhdGNoVGVybWluYXRlUHJvcG9zYWxzEjcuZ29v",
-            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hUZXJtaW5hdGVQcm9wb3NhbHNS",
-            "ZXF1ZXN0GjguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hUZXJtaW5h",
-            "dGVQcm9wb3NhbHNSZXNwb25zZSJK2kEMcGFyZW50LG5hbWVzgtPkkwI1IjAv",
-            "djEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hUZXJtaW5h",
-            "dGU6ASoS4AEKGUJhdGNoUHVzaFRvT3JkZXJQcm9wb3NhbHMSOS5nb29nbGUu",
-            "YWRzLmFkbWFuYWdlci52MS5CYXRjaFB1c2hUb09yZGVyUHJvcG9zYWxzUmVx",
-            "dWVzdBo6Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUHVzaFRvT3Jk",
-            "ZXJQcm9wb3NhbHNSZXNwb25zZSJM2kEMcGFyZW50LG5hbWVzgtPkkwI3IjIv",
-            "djEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hQdXNoVG9P",
-            "cmRlcjoBKhLiAQoYRmV0Y2hNYXJrZXRwbGFjZUNvbW1lbnRzEjguZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuRmV0Y2hNYXJrZXRwbGFjZUNvbW1lbnRzUmVx",
-            "dWVzdBo5Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkZldGNoTWFya2V0cGxh",
-            "Y2VDb21tZW50c1Jlc3BvbnNlIlHaQQxwYXJlbnQsbmFtZXOC0+STAjwSOi92",
-            "MS97cGFyZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpmZXRjaE1hcmtldHBs",
-            "YWNlQ29tbWVudHMaespBGGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbdJBXGh0",
-            "dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLGh0dHBz",
-            "Oi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLnJlYWRvbmx5",
-            "QsgBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCFFByb3Bvc2FsU2Vy",
-            "dmljZVByb3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2ds",
-            "ZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRz",
-            "LkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29v",
-            "Z2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
+            "IwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Byb3Bvc2FsIiMKIUJhdGNo",
+            "UHVzaFRvT3JkZXJQcm9wb3NhbHNSZXNwb25zZSLeAQofRmV0Y2hNYXJrZXRw",
+            "bGFjZUNvbW1lbnRzUmVxdWVzdBI5CgZwYXJlbnQYASABKAlCKeJBAQL6QSIK",
+            "IGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEjkKBW5hbWVzGAIg",
+            "AygJQiriQQEC+kEjCiFhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vUHJvcG9z",
+            "YWwSFwoJcGFnZV9zaXplGAMgASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4YBCAB",
+            "KAlCBOJBAQESEgoEc2tpcBgFIAEoBUIE4kEBASKGAQogRmV0Y2hNYXJrZXRw",
+            "bGFjZUNvbW1lbnRzUmVzcG9uc2USSQoUbWFya2V0cGxhY2VfY29tbWVudHMY",
+            "ASADKAsyKy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5NYXJrZXRwbGFjZUNv",
+            "bW1lbnQSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJMs0eCg9Qcm9wb3NhbFNl",
+            "cnZpY2USjwEKC0dldFByb3Bvc2FsEisuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuR2V0UHJvcG9zYWxSZXF1ZXN0GiEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuUHJvcG9zYWwiMNpBBG5hbWWC0+STAiMSIS92MS97bmFtZT1uZXR3b3Jr",
+            "cy8qL3Byb3Bvc2Fscy8qfRKiAQoNTGlzdFByb3Bvc2FscxItLmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLkxpc3RQcm9wb3NhbHNSZXF1ZXN0Gi4uZ29vZ2xl",
+            "LmFkcy5hZG1hbmFnZXIudjEuTGlzdFByb3Bvc2Fsc1Jlc3BvbnNlIjLaQQZw",
+            "YXJlbnSC0+STAiMSIS92MS97cGFyZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2Fs",
+            "cxKqAQoOQ3JlYXRlUHJvcG9zYWwSLi5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MS5DcmVhdGVQcm9wb3NhbFJlcXVlc3QaIS5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5Qcm9wb3NhbCJF2kEPcGFyZW50LHByb3Bvc2FsgtPkkwItIiEvdjEv",
+            "e3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6CHByb3Bvc2FsEs8BChRC",
+            "YXRjaENyZWF0ZVByb3Bvc2FscxI0Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
+            "LkJhdGNoQ3JlYXRlUHJvcG9zYWxzUmVxdWVzdBo1Lmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkJhdGNoQ3JlYXRlUHJvcG9zYWxzUmVzcG9uc2UiStpBD3Bh",
+            "cmVudCxyZXF1ZXN0c4LT5JMCMiItL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0v",
+            "cHJvcG9zYWxzOmJhdGNoQ3JlYXRlOgEqErgBCg5VcGRhdGVQcm9wb3NhbBIu",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlVwZGF0ZVByb3Bvc2FsUmVxdWVz",
+            "dBohLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlByb3Bvc2FsIlPaQRRwcm9w",
+            "b3NhbCx1cGRhdGVfbWFza4LT5JMCNjIqL3YxL3twcm9wb3NhbC5uYW1lPW5l",
+            "dHdvcmtzLyovcHJvcG9zYWxzLyp9Oghwcm9wb3NhbBLPAQoUQmF0Y2hVcGRh",
+            "dGVQcm9wb3NhbHMSNC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFVw",
+            "ZGF0ZVByb3Bvc2Fsc1JlcXVlc3QaNS5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MS5CYXRjaFVwZGF0ZVByb3Bvc2Fsc1Jlc3BvbnNlIkraQQ9wYXJlbnQscmVx",
+            "dWVzdHOC0+STAjIiLS92MS97cGFyZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2Fs",
+            "czpiYXRjaFVwZGF0ZToBKhLQAQoVQmF0Y2hBcmNoaXZlUHJvcG9zYWxzEjUu",
+            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hBcmNoaXZlUHJvcG9zYWxz",
+            "UmVxdWVzdBo2Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQXJjaGl2",
+            "ZVByb3Bvc2Fsc1Jlc3BvbnNlIkjaQQxwYXJlbnQsbmFtZXOC0+STAjMiLi92",
+            "MS97cGFyZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaEFyY2hpdmU6",
+            "ASoS2AEKF0JhdGNoVW5hcmNoaXZlUHJvcG9zYWxzEjcuZ29vZ2xlLmFkcy5h",
+            "ZG1hbmFnZXIudjEuQmF0Y2hVbmFyY2hpdmVQcm9wb3NhbHNSZXF1ZXN0Gjgu",
+            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hVbmFyY2hpdmVQcm9wb3Nh",
+            "bHNSZXNwb25zZSJK2kEMcGFyZW50LG5hbWVzgtPkkwI1IjAvdjEve3BhcmVu",
+            "dD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hVbmFyY2hpdmU6ASoSzwEK",
+            "E0JhdGNoUGF1c2VQcm9wb3NhbHMSMy5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MS5CYXRjaFBhdXNlUHJvcG9zYWxzUmVxdWVzdBo0Lmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkJhdGNoUGF1c2VQcm9wb3NhbHNSZXNwb25zZSJN2kETcGFy",
+            "ZW50LG5hbWVzLHJlYXNvboLT5JMCMSIsL3YxL3twYXJlbnQ9bmV0d29ya3Mv",
+            "Kn0vcHJvcG9zYWxzOmJhdGNoUGF1c2U6ASoSzAEKFEJhdGNoUmVzdW1lUHJv",
+            "cG9zYWxzEjQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZXN1bWVQ",
+            "cm9wb3NhbHNSZXF1ZXN0GjUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0",
+            "Y2hSZXN1bWVQcm9wb3NhbHNSZXNwb25zZSJH2kEMcGFyZW50LG5hbWVzgtPk",
+            "kwIyIi0vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hS",
+            "ZXN1bWU6ASoS/AEKIEJhdGNoUmVxdWVzdEJ1eWVyUmV2aWV3UHJvcG9zYWxz",
+            "EkAuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZXF1ZXN0QnV5ZXJS",
+            "ZXZpZXdQcm9wb3NhbHNSZXF1ZXN0GkEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuQmF0Y2hSZXF1ZXN0QnV5ZXJSZXZpZXdQcm9wb3NhbHNSZXNwb25zZSJT",
+            "2kEMcGFyZW50LG5hbWVzgtPkkwI+IjkvdjEve3BhcmVudD1uZXR3b3Jrcy8q",
+            "fS9wcm9wb3NhbHM6YmF0Y2hSZXF1ZXN0QnV5ZXJSZXZpZXc6ASoS/AEKIEJh",
+            "dGNoUmVxdWVzdEJ1eWVyQWNjZXB0UHJvcG9zYWxzEkAuZ29vZ2xlLmFkcy5h",
+            "ZG1hbmFnZXIudjEuQmF0Y2hSZXF1ZXN0QnV5ZXJBY2NlcHRQcm9wb3NhbHNS",
+            "ZXF1ZXN0GkEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZXF1ZXN0",
+            "QnV5ZXJBY2NlcHRQcm9wb3NhbHNSZXNwb25zZSJT2kEMcGFyZW50LG5hbWVz",
+            "gtPkkwI+IjkvdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0",
+            "Y2hSZXF1ZXN0QnV5ZXJBY2NlcHQ6ASoS0AEKFUJhdGNoUmVzZXJ2ZVByb3Bv",
+            "c2FscxI1Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVzZXJ2ZVBy",
+            "b3Bvc2Fsc1JlcXVlc3QaNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRj",
+            "aFJlc2VydmVQcm9wb3NhbHNSZXNwb25zZSJI2kEMcGFyZW50LG5hbWVzgtPk",
+            "kwIzIi4vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9wcm9wb3NhbHM6YmF0Y2hS",
+            "ZXNlcnZlOgEqEtABChVCYXRjaFJlZHJhZnRQcm9wb3NhbHMSNS5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5CYXRjaFJlZHJhZnRQcm9wb3NhbHNSZXF1ZXN0",
+            "GjYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZWRyYWZ0UHJvcG9z",
+            "YWxzUmVzcG9uc2UiSNpBDHBhcmVudCxuYW1lc4LT5JMCMyIuL3YxL3twYXJl",
+            "bnQ9bmV0d29ya3MvKn0vcHJvcG9zYWxzOmJhdGNoUmVkcmFmdDoBKhLkAQoa",
+            "QmF0Y2hEaXNjYXJkRHJhZnRQcm9wb3NhbHMSOi5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5CYXRjaERpc2NhcmREcmFmdFByb3Bvc2Fsc1JlcXVlc3QaOy5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaERpc2NhcmREcmFmdFByb3Bv",
+            "c2Fsc1Jlc3BvbnNlIk3aQQxwYXJlbnQsbmFtZXOC0+STAjgiMy92MS97cGFy",
+            "ZW50PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaERpc2NhcmREcmFmdDoB",
+            "KhLYAQoXQmF0Y2hUZXJtaW5hdGVQcm9wb3NhbHMSNy5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MS5CYXRjaFRlcm1pbmF0ZVByb3Bvc2Fsc1JlcXVlc3QaOC5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFRlcm1pbmF0ZVByb3Bvc2Fs",
+            "c1Jlc3BvbnNlIkraQQxwYXJlbnQsbmFtZXOC0+STAjUiMC92MS97cGFyZW50",
+            "PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaFRlcm1pbmF0ZToBKhLgAQoZ",
+            "QmF0Y2hQdXNoVG9PcmRlclByb3Bvc2FscxI5Lmdvb2dsZS5hZHMuYWRtYW5h",
+            "Z2VyLnYxLkJhdGNoUHVzaFRvT3JkZXJQcm9wb3NhbHNSZXF1ZXN0GjouZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hQdXNoVG9PcmRlclByb3Bvc2Fs",
+            "c1Jlc3BvbnNlIkzaQQxwYXJlbnQsbmFtZXOC0+STAjciMi92MS97cGFyZW50",
+            "PW5ldHdvcmtzLyp9L3Byb3Bvc2FsczpiYXRjaFB1c2hUb09yZGVyOgEqEuIB",
+            "ChhGZXRjaE1hcmtldHBsYWNlQ29tbWVudHMSOC5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5GZXRjaE1hcmtldHBsYWNlQ29tbWVudHNSZXF1ZXN0GjkuZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuRmV0Y2hNYXJrZXRwbGFjZUNvbW1lbnRz",
+            "UmVzcG9uc2UiUdpBDHBhcmVudCxuYW1lc4LT5JMCPBI6L3YxL3twYXJlbnQ9",
+            "bmV0d29ya3MvKn0vcHJvcG9zYWxzOmZldGNoTWFya2V0cGxhY2VDb21tZW50",
+            "cxp6ykEYYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t0kFcaHR0cHM6Ly93d3cu",
+            "Z29vZ2xlYXBpcy5jb20vYXV0aC9hZG1hbmFnZXIsaHR0cHM6Ly93d3cuZ29v",
+            "Z2xlYXBpcy5jb20vYXV0aC9hZG1hbmFnZXIucmVhZG9ubHlCyAEKG2NvbS5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MUIUUHJvcG9zYWxTZXJ2aWNlUHJvdG9Q",
+            "AVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMv",
+            "YWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2Vy",
+            "LlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6",
+            "QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.ProposalMessagesReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -227,9 +227,9 @@ namespace Google.Ads.AdManager.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeProposalsResponse), global::Google.Ads.AdManager.V1.BatchResumeProposalsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRequestBuyerReviewProposalsRequest), global::Google.Ads.AdManager.V1.BatchRequestBuyerReviewProposalsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRequestBuyerReviewProposalsResponse), global::Google.Ads.AdManager.V1.BatchRequestBuyerReviewProposalsResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsRequest), global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsRequest.Parser, new[]{ "Parent", "Names", "OverbookingAllowed" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsRequest), global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsRequest.Parser, new[]{ "Parent", "Names", "AllowOverbook" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsResponse), global::Google.Ads.AdManager.V1.BatchRequestBuyerAcceptProposalsResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveProposalsRequest), global::Google.Ads.AdManager.V1.BatchReserveProposalsRequest.Parser, new[]{ "Parent", "Names", "OverbookingAllowed" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveProposalsRequest), global::Google.Ads.AdManager.V1.BatchReserveProposalsRequest.Parser, new[]{ "Parent", "Names", "AllowOverbook" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveProposalsResponse), global::Google.Ads.AdManager.V1.BatchReserveProposalsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRedraftProposalsRequest), global::Google.Ads.AdManager.V1.BatchRedraftProposalsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchRedraftProposalsResponse), global::Google.Ads.AdManager.V1.BatchRedraftProposalsResponse.Parser, null, null, null, null, null),
@@ -4635,7 +4635,7 @@ namespace Google.Ads.AdManager.V1 {
     public BatchRequestBuyerAcceptProposalsRequest(BatchRequestBuyerAcceptProposalsRequest other) : this() {
       parent_ = other.parent_;
       names_ = other.names_.Clone();
-      overbookingAllowed_ = other.overbookingAllowed_;
+      allowOverbook_ = other.allowOverbook_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4676,18 +4676,18 @@ namespace Google.Ads.AdManager.V1 {
       get { return names_; }
     }
 
-    /// <summary>Field number for the "overbooking_allowed" field.</summary>
-    public const int OverbookingAllowedFieldNumber = 3;
-    private bool overbookingAllowed_;
+    /// <summary>Field number for the "allow_overbook" field.</summary>
+    public const int AllowOverbookFieldNumber = 3;
+    private bool allowOverbook_;
     /// <summary>
     /// Optional. Whether to allow overbooking when requesting buyer acceptance.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool OverbookingAllowed {
-      get { return overbookingAllowed_; }
+    public bool AllowOverbook {
+      get { return allowOverbook_; }
       set {
-        overbookingAllowed_ = value;
+        allowOverbook_ = value;
       }
     }
 
@@ -4708,7 +4708,7 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (Parent != other.Parent) return false;
       if(!names_.Equals(other.names_)) return false;
-      if (OverbookingAllowed != other.OverbookingAllowed) return false;
+      if (AllowOverbook != other.AllowOverbook) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4718,7 +4718,7 @@ namespace Google.Ads.AdManager.V1 {
       int hash = 1;
       if (Parent.Length != 0) hash ^= Parent.GetHashCode();
       hash ^= names_.GetHashCode();
-      if (OverbookingAllowed != false) hash ^= OverbookingAllowed.GetHashCode();
+      if (AllowOverbook != false) hash ^= AllowOverbook.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4742,9 +4742,9 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(output, _repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         output.WriteRawTag(24);
-        output.WriteBool(OverbookingAllowed);
+        output.WriteBool(AllowOverbook);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -4761,9 +4761,9 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(ref output, _repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         output.WriteRawTag(24);
-        output.WriteBool(OverbookingAllowed);
+        output.WriteBool(AllowOverbook);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -4779,7 +4779,7 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
       }
       size += names_.CalculateSize(_repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -4798,8 +4798,8 @@ namespace Google.Ads.AdManager.V1 {
         Parent = other.Parent;
       }
       names_.Add(other.names_);
-      if (other.OverbookingAllowed != false) {
-        OverbookingAllowed = other.OverbookingAllowed;
+      if (other.AllowOverbook != false) {
+        AllowOverbook = other.AllowOverbook;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4829,7 +4829,7 @@ namespace Google.Ads.AdManager.V1 {
             break;
           }
           case 24: {
-            OverbookingAllowed = input.ReadBool();
+            AllowOverbook = input.ReadBool();
             break;
           }
         }
@@ -4860,7 +4860,7 @@ namespace Google.Ads.AdManager.V1 {
             break;
           }
           case 24: {
-            OverbookingAllowed = input.ReadBool();
+            AllowOverbook = input.ReadBool();
             break;
           }
         }
@@ -5074,7 +5074,7 @@ namespace Google.Ads.AdManager.V1 {
     public BatchReserveProposalsRequest(BatchReserveProposalsRequest other) : this() {
       parent_ = other.parent_;
       names_ = other.names_.Clone();
-      overbookingAllowed_ = other.overbookingAllowed_;
+      allowOverbook_ = other.allowOverbook_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -5115,18 +5115,18 @@ namespace Google.Ads.AdManager.V1 {
       get { return names_; }
     }
 
-    /// <summary>Field number for the "overbooking_allowed" field.</summary>
-    public const int OverbookingAllowedFieldNumber = 3;
-    private bool overbookingAllowed_;
+    /// <summary>Field number for the "allow_overbook" field.</summary>
+    public const int AllowOverbookFieldNumber = 3;
+    private bool allowOverbook_;
     /// <summary>
     /// Optional. Whether to allow overbooking when reserving inventory.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool OverbookingAllowed {
-      get { return overbookingAllowed_; }
+    public bool AllowOverbook {
+      get { return allowOverbook_; }
       set {
-        overbookingAllowed_ = value;
+        allowOverbook_ = value;
       }
     }
 
@@ -5147,7 +5147,7 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (Parent != other.Parent) return false;
       if(!names_.Equals(other.names_)) return false;
-      if (OverbookingAllowed != other.OverbookingAllowed) return false;
+      if (AllowOverbook != other.AllowOverbook) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -5157,7 +5157,7 @@ namespace Google.Ads.AdManager.V1 {
       int hash = 1;
       if (Parent.Length != 0) hash ^= Parent.GetHashCode();
       hash ^= names_.GetHashCode();
-      if (OverbookingAllowed != false) hash ^= OverbookingAllowed.GetHashCode();
+      if (AllowOverbook != false) hash ^= AllowOverbook.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -5181,9 +5181,9 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(output, _repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         output.WriteRawTag(24);
-        output.WriteBool(OverbookingAllowed);
+        output.WriteBool(AllowOverbook);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -5200,9 +5200,9 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(ref output, _repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         output.WriteRawTag(24);
-        output.WriteBool(OverbookingAllowed);
+        output.WriteBool(AllowOverbook);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -5218,7 +5218,7 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
       }
       size += names_.CalculateSize(_repeated_names_codec);
-      if (OverbookingAllowed != false) {
+      if (AllowOverbook != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -5237,8 +5237,8 @@ namespace Google.Ads.AdManager.V1 {
         Parent = other.Parent;
       }
       names_.Add(other.names_);
-      if (other.OverbookingAllowed != false) {
-        OverbookingAllowed = other.OverbookingAllowed;
+      if (other.AllowOverbook != false) {
+        AllowOverbook = other.AllowOverbook;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -5268,7 +5268,7 @@ namespace Google.Ads.AdManager.V1 {
             break;
           }
           case 24: {
-            OverbookingAllowed = input.ReadBool();
+            AllowOverbook = input.ReadBool();
             break;
           }
         }
@@ -5299,7 +5299,7 @@ namespace Google.Ads.AdManager.V1 {
             break;
           }
           case 24: {
-            OverbookingAllowed = input.ReadBool();
+            AllowOverbook = input.ReadBool();
             break;
           }
         }

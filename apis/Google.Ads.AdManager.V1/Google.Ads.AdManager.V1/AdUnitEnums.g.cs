@@ -27,19 +27,20 @@ namespace Google.Ads.AdManager.V1 {
             "Citnb29nbGUvYWRzL2FkbWFuYWdlci92MS9hZF91bml0X2VudW1zLnByb3Rv",
             "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MSJqChBBZFVuaXRTdGF0dXNFbnVt",
             "IlYKDEFkVW5pdFN0YXR1cxIeChpBRF9VTklUX1NUQVRVU19VTlNQRUNJRklF",
-            "RBAAEgoKBkFDVElWRRABEgwKCElOQUNUSVZFEAISDAoIQVJDSElWRUQQAyJz",
-            "ChFTbWFydFNpemVNb2RlRW51bSJeCg1TbWFydFNpemVNb2RlEh8KG1NNQVJU",
-            "X1NJWkVfTU9ERV9VTlNQRUNJRklFRBAAEggKBE5PTkUQARIQCgxTTUFSVF9C",
-            "QU5ORVIQAhIQCgxEWU5BTUlDX1NJWkUQAyJVChBUYXJnZXRXaW5kb3dFbnVt",
-            "IkEKDFRhcmdldFdpbmRvdxIdChlUQVJHRVRfV0lORE9XX1VOU1BFQ0lGSUVE",
-            "EAASBwoDVE9QEAESCQoFQkxBTksQAiJ8ChNSZWZyZXNoUmF0ZVR5cGVFbnVt",
-            "ImUKD1JlZnJlc2hSYXRlVHlwZRIhCh1SRUZSRVNIX1JBVEVfVFlQRV9VTlNQ",
-            "RUNJRklFRBAAEgwKCERJU0FCTEVEEAESDQoJT1BUSU1JWkVEEAISEgoORklY",
-            "RURfSU5URVJWQUwQA0LEAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
-            "QhBBZFVuaXRFbnVtc1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnBy",
-            "b3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdH",
-            "b29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2Vy",
-            "XFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
+            "RBAAEgoKBkFDVElWRRABEgwKCElOQUNUSVZFEAISDAoIQVJDSElWRUQQAyKD",
+            "AQoRU21hcnRTaXplTW9kZUVudW0ibgoNU21hcnRTaXplTW9kZRIfChtTTUFS",
+            "VF9TSVpFX01PREVfVU5TUEVDSUZJRUQQABIICgROT05FEAESEAoMU01BUlRf",
+            "QkFOTkVSEAISEAoMRFlOQU1JQ19TSVpFEAMSDgoKUkVTUE9OU0lWRRAEIlUK",
+            "EFRhcmdldFdpbmRvd0VudW0iQQoMVGFyZ2V0V2luZG93Eh0KGVRBUkdFVF9X",
+            "SU5ET1dfVU5TUEVDSUZJRUQQABIHCgNUT1AQARIJCgVCTEFOSxACInwKE1Jl",
+            "ZnJlc2hSYXRlVHlwZUVudW0iZQoPUmVmcmVzaFJhdGVUeXBlEiEKHVJFRlJF",
+            "U0hfUkFURV9UWVBFX1VOU1BFQ0lGSUVEEAASDAoIRElTQUJMRUQQARINCglP",
+            "UFRJTUlaRUQQAhISCg5GSVhFRF9JTlRFUlZBTBADQsQBChtjb20uZ29vZ2xl",
+            "LmFkcy5hZG1hbmFnZXIudjFCEEFkVW5pdEVudW1zUHJvdG9QAVpAZ29vZ2xl",
+            "LmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2Vy",
+            "L3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29v",
+            "Z2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2Vy",
+            "OjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -437,6 +438,12 @@ namespace Google.Ads.AdManager.V1 {
         /// Height and width are ranges.
         /// </summary>
         [pbr::OriginalName("DYNAMIC_SIZE")] DynamicSize = 3,
+        /// <summary>
+        /// Automatically adjusts the ad unit size to fit the space available. Called
+        /// "Auto size" in the Ad Manager UI. Once an ad unit is saved with this
+        /// mode, its smart size mode and ad unit sizes can't be changed.
+        /// </summary>
+        [pbr::OriginalName("RESPONSIVE")] Responsive = 4,
       }
 
     }

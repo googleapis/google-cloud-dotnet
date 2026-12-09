@@ -111,7 +111,8 @@ namespace Google.Ads.AdManager.V1 {
     public abstract partial class ForecastServiceBase
     {
       /// <summary>
-      /// Gets the availability forecast for a [ProposalLineItem][] or
+      /// Gets the availability forecast for a
+      /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] or
       /// [LineItem][google.ads.admanager.v1.LineItem]. An availability forecast
       /// reports the maximum number of available units that the line item can book,
       /// and the total number of units matching the line item's targeting.
@@ -184,7 +185,8 @@ namespace Google.Ads.AdManager.V1 {
       }
 
       /// <summary>
-      /// Gets the availability forecast for a [ProposalLineItem][] or
+      /// Gets the availability forecast for a
+      /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] or
       /// [LineItem][google.ads.admanager.v1.LineItem]. An availability forecast
       /// reports the maximum number of available units that the line item can book,
       /// and the total number of units matching the line item's targeting.
@@ -200,7 +202,8 @@ namespace Google.Ads.AdManager.V1 {
         return RunAvailabilityForecast(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets the availability forecast for a [ProposalLineItem][] or
+      /// Gets the availability forecast for a
+      /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] or
       /// [LineItem][google.ads.admanager.v1.LineItem]. An availability forecast
       /// reports the maximum number of available units that the line item can book,
       /// and the total number of units matching the line item's targeting.
@@ -214,7 +217,8 @@ namespace Google.Ads.AdManager.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_RunAvailabilityForecast, null, options, request);
       }
       /// <summary>
-      /// Gets the availability forecast for a [ProposalLineItem][] or
+      /// Gets the availability forecast for a
+      /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] or
       /// [LineItem][google.ads.admanager.v1.LineItem]. An availability forecast
       /// reports the maximum number of available units that the line item can book,
       /// and the total number of units matching the line item's targeting.
@@ -230,7 +234,8 @@ namespace Google.Ads.AdManager.V1 {
         return RunAvailabilityForecastAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets the availability forecast for a [ProposalLineItem][] or
+      /// Gets the availability forecast for a
+      /// [ProposalLineItem][google.ads.admanager.v1.ProposalLineItem] or
       /// [LineItem][google.ads.admanager.v1.LineItem]. An availability forecast
       /// reports the maximum number of available units that the line item can book,
       /// and the total number of units matching the line item's targeting.

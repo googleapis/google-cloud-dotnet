@@ -84,17 +84,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchApproveOrdersResponse> __Marshaller_google_ads_admanager_v1_BatchApproveOrdersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchApproveOrdersResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest> __Marshaller_google_ads_admanager_v1_BatchApproveAndOverbookOrdersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse> __Marshaller_google_ads_admanager_v1_BatchApproveAndOverbookOrdersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest> __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse> __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest> __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalAndOverbookRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse> __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalAndOverbookResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesRequest> __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalWithoutReservationChangesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -107,10 +99,6 @@ namespace Google.Ads.AdManager.V1 {
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeOrdersRequest> __Marshaller_google_ads_admanager_v1_BatchResumeOrdersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeOrdersRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeOrdersResponse> __Marshaller_google_ads_admanager_v1_BatchResumeOrdersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeOrdersResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest> __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookOrdersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse> __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookOrdersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationRequest> __Marshaller_google_ads_admanager_v1_BatchApproveOrdersWithoutReservationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -185,28 +173,12 @@ namespace Google.Ads.AdManager.V1 {
         __Marshaller_google_ads_admanager_v1_BatchApproveOrdersResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse> __Method_BatchApproveAndOverbookOrders = new grpc::Method<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "BatchApproveAndOverbookOrders",
-        __Marshaller_google_ads_admanager_v1_BatchApproveAndOverbookOrdersRequest,
-        __Marshaller_google_ads_admanager_v1_BatchApproveAndOverbookOrdersResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse> __Method_BatchSubmitOrdersForApproval = new grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
         "BatchSubmitOrdersForApproval",
         __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalRequest,
         __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse> __Method_BatchSubmitOrdersForApprovalAndOverbook = new grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "BatchSubmitOrdersForApprovalAndOverbook",
-        __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalAndOverbookRequest,
-        __Marshaller_google_ads_admanager_v1_BatchSubmitOrdersForApprovalAndOverbookResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesResponse> __Method_BatchSubmitOrdersForApprovalWithoutReservationChanges = new grpc::Method<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesResponse>(
@@ -231,14 +203,6 @@ namespace Google.Ads.AdManager.V1 {
         "BatchResumeOrders",
         __Marshaller_google_ads_admanager_v1_BatchResumeOrdersRequest,
         __Marshaller_google_ads_admanager_v1_BatchResumeOrdersResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse> __Method_BatchResumeAndOverbookOrders = new grpc::Method<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "BatchResumeAndOverbookOrders",
-        __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookOrdersRequest,
-        __Marshaller_google_ads_admanager_v1_BatchResumeAndOverbookOrdersResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationRequest, global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationResponse> __Method_BatchApproveOrdersWithoutReservation = new grpc::Method<global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationRequest, global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationResponse>(
@@ -330,7 +294,6 @@ namespace Google.Ads.AdManager.V1 {
       /// Lists `Order` objects.
       ///
       /// Fields used for literal matching in filter string:
-      /// * `order_id`
       /// * `display_name`
       /// * `external_order_id`
       /// </summary>
@@ -380,18 +343,6 @@ namespace Google.Ads.AdManager.V1 {
       }
 
       /// <summary>
-      /// Approves and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
       /// Submits a list of `Order` objects for approval.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -399,18 +350,6 @@ namespace Google.Ads.AdManager.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse> BatchSubmitOrdersForApproval(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
-      /// Submits and overbooks a list of `Order` objects for approval.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbook(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -448,18 +387,6 @@ namespace Google.Ads.AdManager.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchResumeOrdersResponse> BatchResumeOrders(global::Google.Ads.AdManager.V1.BatchResumeOrdersRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
-      /// Resumes and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -641,7 +568,6 @@ namespace Google.Ads.AdManager.V1 {
       /// Lists `Order` objects.
       ///
       /// Fields used for literal matching in filter string:
-      /// * `order_id`
       /// * `display_name`
       /// * `external_order_id`
       /// </summary>
@@ -659,7 +585,6 @@ namespace Google.Ads.AdManager.V1 {
       /// Lists `Order` objects.
       ///
       /// Fields used for literal matching in filter string:
-      /// * `order_id`
       /// * `display_name`
       /// * `external_order_id`
       /// </summary>
@@ -675,7 +600,6 @@ namespace Google.Ads.AdManager.V1 {
       /// Lists `Order` objects.
       ///
       /// Fields used for literal matching in filter string:
-      /// * `order_id`
       /// * `display_name`
       /// * `external_order_id`
       /// </summary>
@@ -693,7 +617,6 @@ namespace Google.Ads.AdManager.V1 {
       /// Lists `Order` objects.
       ///
       /// Fields used for literal matching in filter string:
-      /// * `order_id`
       /// * `display_name`
       /// * `external_order_id`
       /// </summary>
@@ -850,54 +773,6 @@ namespace Google.Ads.AdManager.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_BatchApproveOrders, null, options, request);
       }
       /// <summary>
-      /// Approves and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchApproveAndOverbookOrders(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Approves and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_BatchApproveAndOverbookOrders, null, options, request);
-      }
-      /// <summary>
-      /// Approves and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchApproveAndOverbookOrdersAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Approves and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_BatchApproveAndOverbookOrders, null, options, request);
-      }
-      /// <summary>
       /// Submits a list of `Order` objects for approval.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -944,54 +819,6 @@ namespace Google.Ads.AdManager.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse> BatchSubmitOrdersForApprovalAsync(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_BatchSubmitOrdersForApproval, null, options, request);
-      }
-      /// <summary>
-      /// Submits and overbooks a list of `Order` objects for approval.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchSubmitOrdersForApprovalAndOverbook(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Submits and overbooks a list of `Order` objects for approval.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_BatchSubmitOrdersForApprovalAndOverbook, null, options, request);
-      }
-      /// <summary>
-      /// Submits and overbooks a list of `Order` objects for approval.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchSubmitOrdersForApprovalAndOverbookAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Submits and overbooks a list of `Order` objects for approval.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_BatchSubmitOrdersForApprovalAndOverbook, null, options, request);
       }
       /// <summary>
       /// Submits a list of `Order` objects for approval without changing reservation
@@ -1140,54 +967,6 @@ namespace Google.Ads.AdManager.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchResumeOrdersResponse> BatchResumeOrdersAsync(global::Google.Ads.AdManager.V1.BatchResumeOrdersRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_BatchResumeOrders, null, options, request);
-      }
-      /// <summary>
-      /// Resumes and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchResumeAndOverbookOrders(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Resumes and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_BatchResumeAndOverbookOrders, null, options, request);
-      }
-      /// <summary>
-      /// Resumes and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return BatchResumeAndOverbookOrdersAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// Resumes and overbooks a list of `Order` objects.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_BatchResumeAndOverbookOrders, null, options, request);
       }
       /// <summary>
       /// Approves a list of `Order` objects without changing reservation status.
@@ -1592,13 +1371,10 @@ namespace Google.Ads.AdManager.V1 {
           .AddMethod(__Method_BatchCreateOrders, serviceImpl.BatchCreateOrders)
           .AddMethod(__Method_BatchUpdateOrders, serviceImpl.BatchUpdateOrders)
           .AddMethod(__Method_BatchApproveOrders, serviceImpl.BatchApproveOrders)
-          .AddMethod(__Method_BatchApproveAndOverbookOrders, serviceImpl.BatchApproveAndOverbookOrders)
           .AddMethod(__Method_BatchSubmitOrdersForApproval, serviceImpl.BatchSubmitOrdersForApproval)
-          .AddMethod(__Method_BatchSubmitOrdersForApprovalAndOverbook, serviceImpl.BatchSubmitOrdersForApprovalAndOverbook)
           .AddMethod(__Method_BatchSubmitOrdersForApprovalWithoutReservationChanges, serviceImpl.BatchSubmitOrdersForApprovalWithoutReservationChanges)
           .AddMethod(__Method_BatchPauseOrders, serviceImpl.BatchPauseOrders)
           .AddMethod(__Method_BatchResumeOrders, serviceImpl.BatchResumeOrders)
-          .AddMethod(__Method_BatchResumeAndOverbookOrders, serviceImpl.BatchResumeAndOverbookOrders)
           .AddMethod(__Method_BatchApproveOrdersWithoutReservation, serviceImpl.BatchApproveOrdersWithoutReservation)
           .AddMethod(__Method_BatchArchiveOrders, serviceImpl.BatchArchiveOrders)
           .AddMethod(__Method_BatchUnarchiveOrders, serviceImpl.BatchUnarchiveOrders)
@@ -1621,13 +1397,10 @@ namespace Google.Ads.AdManager.V1 {
       serviceBinder.AddMethod(__Method_BatchCreateOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchCreateOrdersRequest, global::Google.Ads.AdManager.V1.BatchCreateOrdersResponse>(serviceImpl.BatchCreateOrders));
       serviceBinder.AddMethod(__Method_BatchUpdateOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchUpdateOrdersRequest, global::Google.Ads.AdManager.V1.BatchUpdateOrdersResponse>(serviceImpl.BatchUpdateOrders));
       serviceBinder.AddMethod(__Method_BatchApproveOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchApproveOrdersRequest, global::Google.Ads.AdManager.V1.BatchApproveOrdersResponse>(serviceImpl.BatchApproveOrders));
-      serviceBinder.AddMethod(__Method_BatchApproveAndOverbookOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchApproveAndOverbookOrdersResponse>(serviceImpl.BatchApproveAndOverbookOrders));
       serviceBinder.AddMethod(__Method_BatchSubmitOrdersForApproval, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalResponse>(serviceImpl.BatchSubmitOrdersForApproval));
-      serviceBinder.AddMethod(__Method_BatchSubmitOrdersForApprovalAndOverbook, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalAndOverbookResponse>(serviceImpl.BatchSubmitOrdersForApprovalAndOverbook));
       serviceBinder.AddMethod(__Method_BatchSubmitOrdersForApprovalWithoutReservationChanges, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, global::Google.Ads.AdManager.V1.BatchSubmitOrdersForApprovalWithoutReservationChangesResponse>(serviceImpl.BatchSubmitOrdersForApprovalWithoutReservationChanges));
       serviceBinder.AddMethod(__Method_BatchPauseOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchPauseOrdersRequest, global::Google.Ads.AdManager.V1.BatchPauseOrdersResponse>(serviceImpl.BatchPauseOrders));
       serviceBinder.AddMethod(__Method_BatchResumeOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchResumeOrdersRequest, global::Google.Ads.AdManager.V1.BatchResumeOrdersResponse>(serviceImpl.BatchResumeOrders));
-      serviceBinder.AddMethod(__Method_BatchResumeAndOverbookOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersRequest, global::Google.Ads.AdManager.V1.BatchResumeAndOverbookOrdersResponse>(serviceImpl.BatchResumeAndOverbookOrders));
       serviceBinder.AddMethod(__Method_BatchApproveOrdersWithoutReservation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationRequest, global::Google.Ads.AdManager.V1.BatchApproveOrdersWithoutReservationResponse>(serviceImpl.BatchApproveOrdersWithoutReservation));
       serviceBinder.AddMethod(__Method_BatchArchiveOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchArchiveOrdersRequest, global::Google.Ads.AdManager.V1.BatchArchiveOrdersResponse>(serviceImpl.BatchArchiveOrders));
       serviceBinder.AddMethod(__Method_BatchUnarchiveOrders, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Ads.AdManager.V1.BatchUnarchiveOrdersRequest, global::Google.Ads.AdManager.V1.BatchUnarchiveOrdersResponse>(serviceImpl.BatchUnarchiveOrders));

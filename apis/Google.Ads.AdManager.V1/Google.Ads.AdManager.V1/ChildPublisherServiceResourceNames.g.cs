@@ -152,24 +152,4 @@ namespace Google.Ads.AdManager.V1
             get => new gax::ResourceNameList<ChildPublisherName>(Names, s => string.IsNullOrEmpty(s) ? null : ChildPublisherName.Parse(s, allowUnparsed: true));
         }
     }
-
-    public partial class BatchRejectChildPublishersRequest
-    {
-        /// <summary>
-        /// <see cref="NetworkName"/>-typed view over the <see cref="Parent"/> resource name property.
-        /// </summary>
-        public NetworkName ParentAsNetworkName
-        {
-            get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
-            set => Parent = value?.ToString() ?? "";
-        }
-
-        /// <summary>
-        /// <see cref="ChildPublisherName"/>-typed view over the <see cref="Names"/> resource name property.
-        /// </summary>
-        public gax::ResourceNameList<ChildPublisherName> ChildPublisherNames
-        {
-            get => new gax::ResourceNameList<ChildPublisherName>(Names, s => string.IsNullOrEmpty(s) ? null : ChildPublisherName.Parse(s, allowUnparsed: true));
-        }
-    }
 }

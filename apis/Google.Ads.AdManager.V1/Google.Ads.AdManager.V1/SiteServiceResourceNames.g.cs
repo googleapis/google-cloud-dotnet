@@ -16,6 +16,7 @@
 
 #pragma warning disable CS8981
 using gaav = Google.Ads.AdManager.V1;
+using gax = Google.Api.Gax;
 
 namespace Google.Ads.AdManager.V1
 {
@@ -89,6 +90,12 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
             set => Parent = value?.ToString() ?? "";
         }
+
+        /// <summary><see cref="SiteName"/>-typed view over the <see cref="Names"/> resource name property.</summary>
+        public gax::ResourceNameList<SiteName> SiteNames
+        {
+            get => new gax::ResourceNameList<SiteName>(Names, s => string.IsNullOrEmpty(s) ? null : SiteName.Parse(s, allowUnparsed: true));
+        }
     }
 
     public partial class BatchSubmitSitesForApprovalRequest
@@ -100,6 +107,12 @@ namespace Google.Ads.AdManager.V1
         {
             get => string.IsNullOrEmpty(Parent) ? null : NetworkName.Parse(Parent, allowUnparsed: true);
             set => Parent = value?.ToString() ?? "";
+        }
+
+        /// <summary><see cref="SiteName"/>-typed view over the <see cref="Names"/> resource name property.</summary>
+        public gax::ResourceNameList<SiteName> SiteNames
+        {
+            get => new gax::ResourceNameList<SiteName>(Names, s => string.IsNullOrEmpty(s) ? null : SiteName.Parse(s, allowUnparsed: true));
         }
     }
 }

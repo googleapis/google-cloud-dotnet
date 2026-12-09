@@ -267,5 +267,14 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Name) ? null : gaav::AudienceSegmentName.Parse(Name, allowUnparsed: true);
             set => Name = value?.ToString() ?? "";
         }
+
+        /// <summary>
+        /// <see cref="AudienceSegmentCategoryName"/>-typed view over the <see cref="AudienceSegmentCategories"/>
+        /// resource name property.
+        /// </summary>
+        public gax::ResourceNameList<AudienceSegmentCategoryName> AudienceSegmentCategoriesAsAudienceSegmentCategoryNames
+        {
+            get => new gax::ResourceNameList<AudienceSegmentCategoryName>(AudienceSegmentCategories, s => string.IsNullOrEmpty(s) ? null : AudienceSegmentCategoryName.Parse(s, allowUnparsed: true));
+        }
     }
 }

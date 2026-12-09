@@ -480,6 +480,7 @@ namespace Google.Ads.AdManager.V1 {
     /// **Filterable fields:**
     ///
     /// * `adUnitCode`
+    /// * `ctvApplication`
     /// * `displayName`
     /// * `effectiveAdsenseEnabled`
     /// * `explicitlyTargeted`

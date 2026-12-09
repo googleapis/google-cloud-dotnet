@@ -36,7 +36,10 @@ namespace GoogleCSharpSnippets
             SiteServiceClient siteServiceClient = SiteServiceClient.Create();
             // Initialize request argument(s)
             string parent = "networks/[NETWORK_CODE]";
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<string> names = new string[]
+            {
+                "networks/[NETWORK_CODE]/sites/[SITE]",
+            };
             // Make the request
             BatchSubmitSitesForApprovalResponse response = siteServiceClient.BatchSubmitSitesForApproval(parent, names);
         }

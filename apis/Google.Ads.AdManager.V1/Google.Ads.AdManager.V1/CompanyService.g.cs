@@ -439,7 +439,6 @@ namespace Google.Ads.AdManager.V1 {
     ///
     /// * `address`
     /// * `comment`
-    /// * `companyId`
     /// * `creditStatus`
     /// * `displayName`
     /// * `email`

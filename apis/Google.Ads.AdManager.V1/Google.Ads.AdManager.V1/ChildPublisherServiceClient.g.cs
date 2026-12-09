@@ -56,7 +56,6 @@ namespace Google.Ads.AdManager.V1
             BatchUpdateChildPublishersSettings = existing.BatchUpdateChildPublishersSettings;
             BatchResendChildPublisherInvitationEmailsSettings = existing.BatchResendChildPublisherInvitationEmailsSettings;
             BatchRenegotiateChildPublisherAgreementsSettings = existing.BatchRenegotiateChildPublisherAgreementsSettings;
-            BatchRejectChildPublishersSettings = existing.BatchRejectChildPublishersSettings;
             BatchWithdrawChildPublishersSettings = existing.BatchWithdrawChildPublishersSettings;
             OnCopy(existing);
         }
@@ -166,19 +165,6 @@ namespace Google.Ads.AdManager.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings BatchRenegotiateChildPublisherAgreementsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>ChildPublisherServiceClient.BatchRejectChildPublishers</c> and
-        /// <c>ChildPublisherServiceClient.BatchRejectChildPublishersAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>This call will not be retried.</description></item>
-        /// <item><description>No timeout is applied.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchRejectChildPublishersSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -1257,7 +1243,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1287,7 +1273,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1317,7 +1303,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1340,7 +1326,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1370,7 +1356,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1400,7 +1386,7 @@ namespace Google.Ads.AdManager.V1
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] that should be
         /// resent invitation emails. Format:
-        /// `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1607,274 +1593,6 @@ namespace Google.Ads.AdManager.V1
             BatchRenegotiateChildPublisherAgreementsAsync(parent, requests, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchRejectChildPublishersResponse BatchRejectChildPublishers(BatchRejectChildPublishersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(BatchRejectChildPublishersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(BatchRejectChildPublishersRequest request, st::CancellationToken cancellationToken) =>
-            BatchRejectChildPublishersAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchRejectChildPublishersResponse BatchRejectChildPublishers(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchRejectChildPublishers(new BatchRejectChildPublishersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchRejectChildPublishersAsync(new BatchRejectChildPublishersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchRejectChildPublishersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchRejectChildPublishersResponse BatchRejectChildPublishers(NetworkName parent, scg::IEnumerable<ChildPublisherName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchRejectChildPublishers(new BatchRejectChildPublishersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                ChildPublisherNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(NetworkName parent, scg::IEnumerable<ChildPublisherName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchRejectChildPublishersAsync(new BatchRejectChildPublishersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                ChildPublisherNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. Resource names of the
-        /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to reject.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(NetworkName parent, scg::IEnumerable<ChildPublisherName> names, st::CancellationToken cancellationToken) =>
-            BatchRejectChildPublishersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
         /// Batch withdraws [ChildPublishers][google.ads.admanager.v1.ChildPublisher].
         /// 
         /// Only expired, pending, and accepted
@@ -1930,7 +1648,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1958,7 +1676,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1986,7 +1704,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2007,7 +1725,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -2035,7 +1753,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2063,7 +1781,7 @@ namespace Google.Ads.AdManager.V1
         /// <param name="names">
         /// Required. Resource names of the
         /// [ChildPublishers][google.ads.admanager.v1.ChildPublisher] to withdraw.
-        /// Format: `networks/{network_code}/childPublisher/{child_publisher_id}`
+        /// Format: `networks/{network_code}/childPublishers/{child_publisher_id}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2093,8 +1811,6 @@ namespace Google.Ads.AdManager.V1
         private readonly gaxgrpc::ApiCall<BatchResendChildPublisherInvitationEmailsRequest, BatchResendChildPublisherInvitationEmailsResponse> _callBatchResendChildPublisherInvitationEmails;
 
         private readonly gaxgrpc::ApiCall<BatchRenegotiateChildPublisherAgreementsRequest, BatchRenegotiateChildPublisherAgreementsResponse> _callBatchRenegotiateChildPublisherAgreements;
-
-        private readonly gaxgrpc::ApiCall<BatchRejectChildPublishersRequest, BatchRejectChildPublishersResponse> _callBatchRejectChildPublishers;
 
         private readonly gaxgrpc::ApiCall<BatchWithdrawChildPublishersRequest, BatchWithdrawChildPublishersResponse> _callBatchWithdrawChildPublishers;
 
@@ -2138,9 +1854,6 @@ namespace Google.Ads.AdManager.V1
             _callBatchRenegotiateChildPublisherAgreements = clientHelper.BuildApiCall<BatchRenegotiateChildPublisherAgreementsRequest, BatchRenegotiateChildPublisherAgreementsResponse>("BatchRenegotiateChildPublisherAgreements", grpcClient.BatchRenegotiateChildPublisherAgreementsAsync, grpcClient.BatchRenegotiateChildPublisherAgreements, effectiveSettings.BatchRenegotiateChildPublisherAgreementsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchRenegotiateChildPublisherAgreements);
             Modify_BatchRenegotiateChildPublisherAgreementsApiCall(ref _callBatchRenegotiateChildPublisherAgreements);
-            _callBatchRejectChildPublishers = clientHelper.BuildApiCall<BatchRejectChildPublishersRequest, BatchRejectChildPublishersResponse>("BatchRejectChildPublishers", grpcClient.BatchRejectChildPublishersAsync, grpcClient.BatchRejectChildPublishers, effectiveSettings.BatchRejectChildPublishersSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchRejectChildPublishers);
-            Modify_BatchRejectChildPublishersApiCall(ref _callBatchRejectChildPublishers);
             _callBatchWithdrawChildPublishers = clientHelper.BuildApiCall<BatchWithdrawChildPublishersRequest, BatchWithdrawChildPublishersResponse>("BatchWithdrawChildPublishers", grpcClient.BatchWithdrawChildPublishersAsync, grpcClient.BatchWithdrawChildPublishers, effectiveSettings.BatchWithdrawChildPublishersSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchWithdrawChildPublishers);
             Modify_BatchWithdrawChildPublishersApiCall(ref _callBatchWithdrawChildPublishers);
@@ -2165,8 +1878,6 @@ namespace Google.Ads.AdManager.V1
 
         partial void Modify_BatchRenegotiateChildPublisherAgreementsApiCall(ref gaxgrpc::ApiCall<BatchRenegotiateChildPublisherAgreementsRequest, BatchRenegotiateChildPublisherAgreementsResponse> call);
 
-        partial void Modify_BatchRejectChildPublishersApiCall(ref gaxgrpc::ApiCall<BatchRejectChildPublishersRequest, BatchRejectChildPublishersResponse> call);
-
         partial void Modify_BatchWithdrawChildPublishersApiCall(ref gaxgrpc::ApiCall<BatchWithdrawChildPublishersRequest, BatchWithdrawChildPublishersResponse> call);
 
         partial void OnConstruction(ChildPublisherService.ChildPublisherServiceClient grpcClient, ChildPublisherServiceSettings effectiveSettings, gaxgrpc::ClientHelper clientHelper);
@@ -2189,8 +1900,6 @@ namespace Google.Ads.AdManager.V1
         partial void Modify_BatchResendChildPublisherInvitationEmailsRequest(ref BatchResendChildPublisherInvitationEmailsRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchRenegotiateChildPublisherAgreementsRequest(ref BatchRenegotiateChildPublisherAgreementsRequest request, ref gaxgrpc::CallSettings settings);
-
-        partial void Modify_BatchRejectChildPublishersRequest(ref BatchRejectChildPublishersRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchWithdrawChildPublishersRequest(ref BatchWithdrawChildPublishersRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -2412,56 +2121,6 @@ namespace Google.Ads.AdManager.V1
         {
             Modify_BatchRenegotiateChildPublisherAgreementsRequest(ref request, ref callSettings);
             return _callBatchRenegotiateChildPublisherAgreements.Async(request, callSettings);
-        }
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchRejectChildPublishersResponse BatchRejectChildPublishers(BatchRejectChildPublishersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchRejectChildPublishersRequest(ref request, ref callSettings);
-            return _callBatchRejectChildPublishers.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Batch rejects [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s.
-        /// 
-        /// Only pending or active
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s can be rejected.
-        /// Expired, rejected, and withdrawn
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s will be ignored.
-        /// 
-        /// This method is only intended to be called in response to a child user
-        /// rejecting an invitation and exists to support the rejection of
-        /// [ChildPublisher][google.ads.admanager.v1.ChildPublisher]s that are not yet
-        /// associated with an Ad Manager network.
-        /// 
-        /// To sever the relationship from the parent publisher's side, use
-        /// `BatchWithdrawChildPublishers`.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchRejectChildPublishersResponse> BatchRejectChildPublishersAsync(BatchRejectChildPublishersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchRejectChildPublishersRequest(ref request, ref callSettings);
-            return _callBatchRejectChildPublishers.Async(request, callSettings);
         }
 
         /// <summary>

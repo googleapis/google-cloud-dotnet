@@ -36,7 +36,10 @@ namespace GoogleCSharpSnippets
             ForecastAdjustmentServiceClient forecastAdjustmentServiceClient = ForecastAdjustmentServiceClient.Create();
             // Initialize request argument(s)
             NetworkName parent = NetworkName.FromNetworkCode("[NETWORK_CODE]");
-            IEnumerable<string> names = new string[] { "", };
+            IEnumerable<ForecastAdjustmentName> names = new ForecastAdjustmentName[]
+            {
+                ForecastAdjustmentName.FromNetworkCodeForecastAdjustment("[NETWORK_CODE]", "[FORECAST_ADJUSTMENT]"),
+            };
             // Make the request
             BatchActivateForecastAdjustmentsResponse response = forecastAdjustmentServiceClient.BatchActivateForecastAdjustments(parent, names);
         }

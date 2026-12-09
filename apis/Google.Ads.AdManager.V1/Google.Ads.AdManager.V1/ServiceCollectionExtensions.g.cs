@@ -28,7 +28,9 @@ namespace Microsoft.Extensions.DependencyInjection
     /// <summary>Static class to provide extension methods to configure API clients.</summary>
     public static partial class ServiceCollectionExtensions
     {
-        /// <summary>Adds a singleton <see cref="gaav::AdBreakServiceClient"/> to <paramref name="services"/>.</summary>
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::AdCategoryServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
         /// <param name="services">
         /// The service collection to add the client to. The services are used to configure the client when requested.
         /// </param>
@@ -36,15 +38,17 @@ namespace Microsoft.Extensions.DependencyInjection
         /// An optional action to invoke on the client builder. This is invoked before services from
         /// <paramref name="services"/> are used.
         /// </param>
-        public static IServiceCollection AddAdBreakServiceClient(this IServiceCollection services, sys::Action<gaav::AdBreakServiceClientBuilder> action = null) =>
+        public static IServiceCollection AddAdCategoryServiceClient(this IServiceCollection services, sys::Action<gaav::AdCategoryServiceClientBuilder> action = null) =>
             services.AddSingleton(provider =>
             {
-                gaav::AdBreakServiceClientBuilder builder = new gaav::AdBreakServiceClientBuilder();
+                gaav::AdCategoryServiceClientBuilder builder = new gaav::AdCategoryServiceClientBuilder();
                 action?.Invoke(builder);
                 return builder.Build(provider);
             });
 
-        /// <summary>Adds a singleton <see cref="gaav::AdBreakServiceClient"/> to <paramref name="services"/>.</summary>
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::AdCategoryServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
         /// <param name="services">
         /// The service collection to add the client to. The services are used to configure the client when requested.
         /// </param>
@@ -52,10 +56,10 @@ namespace Microsoft.Extensions.DependencyInjection
         /// An optional action to invoke on the client builder. This is invoked before services from
         /// <paramref name="services"/> are used.
         /// </param>
-        public static IServiceCollection AddAdBreakServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::AdBreakServiceClientBuilder> action) =>
+        public static IServiceCollection AddAdCategoryServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::AdCategoryServiceClientBuilder> action) =>
             services.AddSingleton(provider =>
             {
-                gaav::AdBreakServiceClientBuilder builder = new gaav::AdBreakServiceClientBuilder();
+                gaav::AdCategoryServiceClientBuilder builder = new gaav::AdCategoryServiceClientBuilder();
                 action?.Invoke(provider, builder);
                 return builder.Build(provider);
             });
@@ -332,6 +336,38 @@ namespace Microsoft.Extensions.DependencyInjection
             services.AddSingleton(provider =>
             {
                 gaav::BandwidthGroupServiceClientBuilder builder = new gaav::BandwidthGroupServiceClientBuilder();
+                action?.Invoke(provider, builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>Adds a singleton <see cref="gaav::BidderServiceClient"/> to <paramref name="services"/>.</summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddBidderServiceClient(this IServiceCollection services, sys::Action<gaav::BidderServiceClientBuilder> action = null) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::BidderServiceClientBuilder builder = new gaav::BidderServiceClientBuilder();
+                action?.Invoke(builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>Adds a singleton <see cref="gaav::BidderServiceClient"/> to <paramref name="services"/>.</summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddBidderServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::BidderServiceClientBuilder> action) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::BidderServiceClientBuilder builder = new gaav::BidderServiceClientBuilder();
                 action?.Invoke(provider, builder);
                 return builder.Build(provider);
             });
@@ -1293,6 +1329,78 @@ namespace Microsoft.Extensions.DependencyInjection
             });
 
         /// <summary>
+        /// Adds a singleton <see cref="gaav::ExchangeAdvertiserServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddExchangeAdvertiserServiceClient(this IServiceCollection services, sys::Action<gaav::ExchangeAdvertiserServiceClientBuilder> action = null) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ExchangeAdvertiserServiceClientBuilder builder = new gaav::ExchangeAdvertiserServiceClientBuilder();
+                action?.Invoke(builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::ExchangeAdvertiserServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddExchangeAdvertiserServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::ExchangeAdvertiserServiceClientBuilder> action) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ExchangeAdvertiserServiceClientBuilder builder = new gaav::ExchangeAdvertiserServiceClientBuilder();
+                action?.Invoke(provider, builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::ExchangeBrandServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddExchangeBrandServiceClient(this IServiceCollection services, sys::Action<gaav::ExchangeBrandServiceClientBuilder> action = null) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ExchangeBrandServiceClientBuilder builder = new gaav::ExchangeBrandServiceClientBuilder();
+                action?.Invoke(builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::ExchangeBrandServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddExchangeBrandServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::ExchangeBrandServiceClientBuilder> action) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ExchangeBrandServiceClientBuilder builder = new gaav::ExchangeBrandServiceClientBuilder();
+                action?.Invoke(provider, builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
         /// Adds a singleton <see cref="gaav::ForecastAdjustmentServiceClient"/> to <paramref name="services"/>.
         /// </summary>
         /// <param name="services">
@@ -1999,6 +2107,42 @@ namespace Microsoft.Extensions.DependencyInjection
             });
 
         /// <summary>
+        /// Adds a singleton <see cref="gaav::PricingRuleServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddPricingRuleServiceClient(this IServiceCollection services, sys::Action<gaav::PricingRuleServiceClientBuilder> action = null) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::PricingRuleServiceClientBuilder builder = new gaav::PricingRuleServiceClientBuilder();
+                action?.Invoke(builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::PricingRuleServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddPricingRuleServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::PricingRuleServiceClientBuilder> action) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::PricingRuleServiceClientBuilder builder = new gaav::PricingRuleServiceClientBuilder();
+                action?.Invoke(provider, builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
         /// Adds a singleton <see cref="gaav::PrivateAuctionDealServiceClient"/> to <paramref name="services"/>.
         /// </summary>
         /// <param name="services">
@@ -2102,6 +2246,42 @@ namespace Microsoft.Extensions.DependencyInjection
             services.AddSingleton(provider =>
             {
                 gaav::ProgrammaticBuyerServiceClientBuilder builder = new gaav::ProgrammaticBuyerServiceClientBuilder();
+                action?.Invoke(provider, builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::ProposalLineItemServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddProposalLineItemServiceClient(this IServiceCollection services, sys::Action<gaav::ProposalLineItemServiceClientBuilder> action = null) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ProposalLineItemServiceClientBuilder builder = new gaav::ProposalLineItemServiceClientBuilder();
+                action?.Invoke(builder);
+                return builder.Build(provider);
+            });
+
+        /// <summary>
+        /// Adds a singleton <see cref="gaav::ProposalLineItemServiceClient"/> to <paramref name="services"/>.
+        /// </summary>
+        /// <param name="services">
+        /// The service collection to add the client to. The services are used to configure the client when requested.
+        /// </param>
+        /// <param name="action">
+        /// An optional action to invoke on the client builder. This is invoked before services from
+        /// <paramref name="services"/> are used.
+        /// </param>
+        public static IServiceCollection AddProposalLineItemServiceClient(this IServiceCollection services, sys::Action<sys::IServiceProvider, gaav::ProposalLineItemServiceClientBuilder> action) =>
+            services.AddSingleton(provider =>
+            {
+                gaav::ProposalLineItemServiceClientBuilder builder = new gaav::ProposalLineItemServiceClientBuilder();
                 action?.Invoke(provider, builder);
                 return builder.Build(provider);
             });

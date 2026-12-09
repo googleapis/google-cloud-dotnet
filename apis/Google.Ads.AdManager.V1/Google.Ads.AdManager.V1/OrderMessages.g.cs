@@ -30,66 +30,64 @@ namespace Google.Ads.AdManager.V1 {
             "Z2VyL3YxL2N1c3RvbV9maWVsZF92YWx1ZS5wcm90bxopZ29vZ2xlL2Fkcy9h",
             "ZG1hbmFnZXIvdjEvb3JkZXJfZW51bXMucHJvdG8aH2dvb2dsZS9hcGkvZmll",
             "bGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8a",
-            "H2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8i3hEKBU9yZGVyEhIK",
-            "BG5hbWUYASABKAlCBOJBAQgSHQoIb3JkZXJfaWQYBCABKANCBhgB4kEBA0gA",
-            "iAEBEh8KDGRpc3BsYXlfbmFtZRgCIAEoCUIE4kEBAkgBiAEBEh8KDHByb2dy",
-            "YW1tYXRpYxgDIAEoCEIE4kEBAUgCiAEBEj8KCnRyYWZmaWNrZXIYFyABKAlC",
-            "JuJBAQL6QR8KHWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Vc2VySAOIAQES",
-            "RwoTYWR2ZXJ0aXNlcl9jb250YWN0cxgFIAMoCUIq4kECAQb6QSIKIGFkbWFu",
-            "YWdlci5nb29nbGVhcGlzLmNvbS9Db250YWN0EkIKCmFkdmVydGlzZXIYBiAB",
-            "KAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Db21wYW55",
-            "SASIAQESQgoPYWdlbmN5X2NvbnRhY3RzGAcgAygJQiniQQEB+kEiCiBhZG1h",
-            "bmFnZXIuZ29vZ2xlYXBpcy5jb20vQ29udGFjdBI+CgZhZ2VuY3kYCCABKAlC",
-            "KeJBAQH6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Db21wYW55SAWI",
-            "AQESPQoNYXBwbGllZF90ZWFtcxgJIAMoCUIm4kEBAfpBHwodYWRtYW5hZ2Vy",
-            "Lmdvb2dsZWFwaXMuY29tL1RlYW0SPwoPZWZmZWN0aXZlX3RlYW1zGBwgAygJ",
-            "QibiQQED+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vVGVhbRI8Cgdj",
-            "cmVhdG9yGAogASgJQibiQQED+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vVXNlckgGiAEBEiAKDWN1cnJlbmN5X2NvZGUYCyABKAlCBOJBAQNIB4gB",
-            "ARI5CgpzdGFydF90aW1lGBMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcEIE4kEBA0gIiAEBEjcKCGVuZF90aW1lGAwgASgLMhouZ29vZ2xlLnBy",
-            "b3RvYnVmLlRpbWVzdGFtcEIE4kEBA0gJiAEBEicKEnVubGltaXRlZF9lbmRf",
-            "dGltZRgtIAEoCEIGGAHiQQEDSAqIAQESJQoSZW5kX3RpbWVfdW5saW1pdGVk",
-            "GFIgASgIQgTiQQEDSAuIAQESJAoRZXh0ZXJuYWxfb3JkZXJfaWQYDSABKAVC",
-            "BOJBAQFIDIgBARIbCghhcmNoaXZlZBgOIAEoCEIE4kEBA0gNiAEBEicKFGxh",
-            "c3RfbW9kaWZpZWRfYnlfYXBwGA8gASgJQgTiQQEDSA6IAQESOgoLdXBkYXRl",
-            "X3RpbWUYECABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQED",
-            "SA+IAQESGAoFbm90ZXMYESABKAlCBOJBAQFIEIgBARIcCglwb19udW1iZXIY",
-            "EiABKAlCBOJBAQFIEYgBARJPCgZzdGF0dXMYFCABKA4yNC5nb29nbGUuYWRz",
-            "LmFkbWFuYWdlci52MS5PcmRlclN0YXR1c0VudW0uT3JkZXJTdGF0dXNCBOJB",
-            "AQNIEogBARJACgtzYWxlc3BlcnNvbhgVIAEoCUIm4kEBAfpBHwodYWRtYW5h",
-            "Z2VyLmdvb2dsZWFwaXMuY29tL1VzZXJIE4gBARJGChVzZWNvbmRhcnlfc2Fs",
-            "ZXNwZW9wbGUYFiADKAlCJ+JBAgEG+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBp",
-            "cy5jb20vVXNlchJGChVzZWNvbmRhcnlfdHJhZmZpY2tlcnMYGCADKAlCJ+JB",
-            "AgEG+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vVXNlchJDCg5hcHBs",
-            "aWVkX2xhYmVscxgZIAMoCzIlLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFw",
-            "cGxpZWRMYWJlbEIE4kEBARJNChhlZmZlY3RpdmVfYXBwbGllZF9sYWJlbHMY",
-            "GiADKAsyJS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BcHBsaWVkTGFiZWxC",
-            "BOJBAQMSTAoTY3VzdG9tX2ZpZWxkX3ZhbHVlcxgmIAMoCzIpLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkN1c3RvbUZpZWxkVmFsdWVCBOJBAQESKAoVaW1w",
-            "cmVzc2lvbnNfZGVsaXZlcmVkGCkgASgDQgTiQQEDSBSIAQESKQoWdG90YWxf",
-            "Y2xpY2tzX2RlbGl2ZXJlZBg1IAEoA0IE4kEBA0gViAEBEjcKJHRvdGFsX3Zp",
-            "ZXdhYmxlX2ltcHJlc3Npb25zX2RlbGl2ZXJlZBg2IAEoA0IE4kEBA0gWiAEB",
-            "OlrqQVcKHmFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9PcmRlchImbmV0d29y",
-            "a3Mve25ldHdvcmtfY29kZX0vb3JkZXJzL3tvcmRlcn0qBm9yZGVyczIFb3Jk",
-            "ZXJCCwoJX29yZGVyX2lkQg8KDV9kaXNwbGF5X25hbWVCDwoNX3Byb2dyYW1t",
-            "YXRpY0INCgtfdHJhZmZpY2tlckINCgtfYWR2ZXJ0aXNlckIJCgdfYWdlbmN5",
-            "QgoKCF9jcmVhdG9yQhAKDl9jdXJyZW5jeV9jb2RlQg0KC19zdGFydF90aW1l",
-            "QgsKCV9lbmRfdGltZUIVChNfdW5saW1pdGVkX2VuZF90aW1lQhUKE19lbmRf",
-            "dGltZV91bmxpbWl0ZWRCFAoSX2V4dGVybmFsX29yZGVyX2lkQgsKCV9hcmNo",
-            "aXZlZEIXChVfbGFzdF9tb2RpZmllZF9ieV9hcHBCDgoMX3VwZGF0ZV90aW1l",
-            "QggKBl9ub3Rlc0IMCgpfcG9fbnVtYmVyQgkKB19zdGF0dXNCDgoMX3NhbGVz",
-            "cGVyc29uQhgKFl9pbXByZXNzaW9uc19kZWxpdmVyZWRCGQoXX3RvdGFsX2Ns",
-            "aWNrc19kZWxpdmVyZWRCJwolX3RvdGFsX3ZpZXdhYmxlX2ltcHJlc3Npb25z",
-            "X2RlbGl2ZXJlZELGAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQhJP",
-            "cmRlck1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJv",
-            "dG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dv",
-            "b2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJc",
-            "VjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "H2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8i8hAKBU9yZGVyEhIK",
+            "BG5hbWUYASABKAlCBOJBAQgSHwoMZGlzcGxheV9uYW1lGAIgASgJQgTiQQEC",
+            "SACIAQESHwoMcHJvZ3JhbW1hdGljGAMgASgIQgTiQQEBSAGIAQESPwoKdHJh",
+            "ZmZpY2tlchgXIAEoCUIm4kEBAvpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
+            "Y29tL1VzZXJIAogBARJHChNhZHZlcnRpc2VyX2NvbnRhY3RzGAUgAygJQiri",
+            "QQIBBvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0NvbnRhY3QSQgoK",
+            "YWR2ZXJ0aXNlchgGIAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFw",
+            "aXMuY29tL0NvbXBhbnlIA4gBARJCCg9hZ2VuY3lfY29udGFjdHMYByADKAlC",
+            "KeJBAQH6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Db250YWN0Ej4K",
+            "BmFnZW5jeRgIIAEoCUIp4kEBAfpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
+            "Y29tL0NvbXBhbnlIBIgBARI9Cg1hcHBsaWVkX3RlYW1zGAkgAygJQibiQQEB",
+            "+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vVGVhbRI/Cg9lZmZlY3Rp",
+            "dmVfdGVhbXMYHCADKAlCJuJBAQP6QR8KHWFkbWFuYWdlci5nb29nbGVhcGlz",
+            "LmNvbS9UZWFtEjwKB2NyZWF0b3IYCiABKAlCJuJBAQP6QR8KHWFkbWFuYWdl",
+            "ci5nb29nbGVhcGlzLmNvbS9Vc2VySAWIAQESIAoNY3VycmVuY3lfY29kZRgL",
+            "IAEoCUIE4kEBA0gGiAEBEjkKCnN0YXJ0X3RpbWUYEyABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wQgTiQQEDSAeIAQESNwoIZW5kX3RpbWUYDCAB",
+            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDSAiIAQESJQoS",
+            "ZW5kX3RpbWVfdW5saW1pdGVkGFIgASgIQgTiQQEDSAmIAQESJAoRZXh0ZXJu",
+            "YWxfb3JkZXJfaWQYDSABKAVCBOJBAQFICogBARIbCghhcmNoaXZlZBgOIAEo",
+            "CEIE4kEBA0gLiAEBEicKFGxhc3RfbW9kaWZpZWRfYnlfYXBwGA8gASgJQgTi",
+            "QQEDSAyIAQESOgoLdXBkYXRlX3RpbWUYECABKAsyGi5nb29nbGUucHJvdG9i",
+            "dWYuVGltZXN0YW1wQgTiQQEDSA2IAQESGAoFbm90ZXMYESABKAlCBOJBAQFI",
+            "DogBARIcCglwb19udW1iZXIYEiABKAlCBOJBAQFID4gBARJPCgZzdGF0dXMY",
+            "FCABKA4yNC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5PcmRlclN0YXR1c0Vu",
+            "dW0uT3JkZXJTdGF0dXNCBOJBAQNIEIgBARJACgtzYWxlc3BlcnNvbhgVIAEo",
+            "CUIm4kEBAfpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1VzZXJIEYgB",
+            "ARJGChVzZWNvbmRhcnlfc2FsZXNwZW9wbGUYFiADKAlCJ+JBAgEG+kEfCh1h",
+            "ZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vVXNlchJGChVzZWNvbmRhcnlfdHJh",
+            "ZmZpY2tlcnMYGCADKAlCJ+JBAgEG+kEfCh1hZG1hbmFnZXIuZ29vZ2xlYXBp",
+            "cy5jb20vVXNlchJDCg5hcHBsaWVkX2xhYmVscxgZIAMoCzIlLmdvb2dsZS5h",
+            "ZHMuYWRtYW5hZ2VyLnYxLkFwcGxpZWRMYWJlbEIE4kEBARJNChhlZmZlY3Rp",
+            "dmVfYXBwbGllZF9sYWJlbHMYGiADKAsyJS5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5BcHBsaWVkTGFiZWxCBOJBAQMSTAoTY3VzdG9tX2ZpZWxkX3ZhbHVl",
+            "cxgmIAMoCzIpLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkN1c3RvbUZpZWxk",
+            "VmFsdWVCBOJBAQESKAoVaW1wcmVzc2lvbnNfZGVsaXZlcmVkGCkgASgDQgTi",
+            "QQEDSBKIAQESKQoWdG90YWxfY2xpY2tzX2RlbGl2ZXJlZBg1IAEoA0IE4kEB",
+            "A0gTiAEBEjcKJHRvdGFsX3ZpZXdhYmxlX2ltcHJlc3Npb25zX2RlbGl2ZXJl",
+            "ZBg2IAEoA0IE4kEBA0gUiAEBOlrqQVcKHmFkbWFuYWdlci5nb29nbGVhcGlz",
+            "LmNvbS9PcmRlchImbmV0d29ya3Mve25ldHdvcmtfY29kZX0vb3JkZXJzL3tv",
+            "cmRlcn0qBm9yZGVyczIFb3JkZXJCDwoNX2Rpc3BsYXlfbmFtZUIPCg1fcHJv",
+            "Z3JhbW1hdGljQg0KC190cmFmZmlja2VyQg0KC19hZHZlcnRpc2VyQgkKB19h",
+            "Z2VuY3lCCgoIX2NyZWF0b3JCEAoOX2N1cnJlbmN5X2NvZGVCDQoLX3N0YXJ0",
+            "X3RpbWVCCwoJX2VuZF90aW1lQhUKE19lbmRfdGltZV91bmxpbWl0ZWRCFAoS",
+            "X2V4dGVybmFsX29yZGVyX2lkQgsKCV9hcmNoaXZlZEIXChVfbGFzdF9tb2Rp",
+            "ZmllZF9ieV9hcHBCDgoMX3VwZGF0ZV90aW1lQggKBl9ub3Rlc0IMCgpfcG9f",
+            "bnVtYmVyQgkKB19zdGF0dXNCDgoMX3NhbGVzcGVyc29uQhgKFl9pbXByZXNz",
+            "aW9uc19kZWxpdmVyZWRCGQoXX3RvdGFsX2NsaWNrc19kZWxpdmVyZWRCJwol",
+            "X3RvdGFsX3ZpZXdhYmxlX2ltcHJlc3Npb25zX2RlbGl2ZXJlZELGAQobY29t",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQhJPcmRlck1lc3NhZ2VzUHJvdG9Q",
+            "AVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMv",
+            "YWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2Vy",
+            "LlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6",
+            "QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AppliedLabelReflection.Descriptor, global::Google.Ads.AdManager.V1.CustomFieldValueReflection.Descriptor, global::Google.Ads.AdManager.V1.OrderEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Order), global::Google.Ads.AdManager.V1.Order.Parser, new[]{ "Name", "OrderId", "DisplayName", "Programmatic", "Trafficker", "AdvertiserContacts", "Advertiser", "AgencyContacts", "Agency", "AppliedTeams", "EffectiveTeams", "Creator", "CurrencyCode", "StartTime", "EndTime", "UnlimitedEndTime", "EndTimeUnlimited", "ExternalOrderId", "Archived", "LastModifiedByApp", "UpdateTime", "Notes", "PoNumber", "Status", "Salesperson", "SecondarySalespeople", "SecondaryTraffickers", "AppliedLabels", "EffectiveAppliedLabels", "CustomFieldValues", "ImpressionsDelivered", "TotalClicksDelivered", "TotalViewableImpressionsDelivered" }, new[]{ "OrderId", "DisplayName", "Programmatic", "Trafficker", "Advertiser", "Agency", "Creator", "CurrencyCode", "StartTime", "EndTime", "UnlimitedEndTime", "EndTimeUnlimited", "ExternalOrderId", "Archived", "LastModifiedByApp", "UpdateTime", "Notes", "PoNumber", "Status", "Salesperson", "ImpressionsDelivered", "TotalClicksDelivered", "TotalViewableImpressionsDelivered" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Order), global::Google.Ads.AdManager.V1.Order.Parser, new[]{ "Name", "DisplayName", "Programmatic", "Trafficker", "AdvertiserContacts", "Advertiser", "AgencyContacts", "Agency", "AppliedTeams", "EffectiveTeams", "Creator", "CurrencyCode", "StartTime", "EndTime", "EndTimeUnlimited", "ExternalOrderId", "Archived", "LastModifiedByApp", "UpdateTime", "Notes", "PoNumber", "Status", "Salesperson", "SecondarySalespeople", "SecondaryTraffickers", "AppliedLabels", "EffectiveAppliedLabels", "CustomFieldValues", "ImpressionsDelivered", "TotalClicksDelivered", "TotalViewableImpressionsDelivered" }, new[]{ "DisplayName", "Programmatic", "Trafficker", "Advertiser", "Agency", "Creator", "CurrencyCode", "StartTime", "EndTime", "EndTimeUnlimited", "ExternalOrderId", "Archived", "LastModifiedByApp", "UpdateTime", "Notes", "PoNumber", "Status", "Salesperson", "ImpressionsDelivered", "TotalClicksDelivered", "TotalViewableImpressionsDelivered" }, null, null, null)
           }));
     }
     #endregion
@@ -137,7 +135,6 @@ namespace Google.Ads.AdManager.V1 {
     public Order(Order other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      orderId_ = other.orderId_;
       displayName_ = other.displayName_;
       programmatic_ = other.programmatic_;
       trafficker_ = other.trafficker_;
@@ -151,7 +148,6 @@ namespace Google.Ads.AdManager.V1 {
       currencyCode_ = other.currencyCode_;
       startTime_ = other.startTime_ != null ? other.startTime_.Clone() : null;
       endTime_ = other.endTime_ != null ? other.endTime_.Clone() : null;
-      unlimitedEndTime_ = other.unlimitedEndTime_;
       endTimeUnlimited_ = other.endTimeUnlimited_;
       externalOrderId_ = other.externalOrderId_;
       archived_ = other.archived_;
@@ -192,39 +188,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "order_id" field.</summary>
-    public const int OrderIdFieldNumber = 4;
-    private readonly static long OrderIdDefaultValue = 0L;
-
-    private long orderId_;
-    /// <summary>
-    /// Output only. Deprecated: Order ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long OrderId {
-      get { if ((_hasBits0 & 2) != 0) { return orderId_; } else { return OrderIdDefaultValue; } }
-      set {
-        _hasBits0 |= 2;
-        orderId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "order_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasOrderId {
-      get { return (_hasBits0 & 2) != 0; }
-    }
-    /// <summary>Clears the value of the "order_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearOrderId() {
-      _hasBits0 &= ~2;
     }
 
     /// <summary>Field number for the "display_name" field.</summary>
@@ -534,40 +497,6 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
 
-    /// <summary>Field number for the "unlimited_end_time" field.</summary>
-    public const int UnlimitedEndTimeFieldNumber = 45;
-    private readonly static bool UnlimitedEndTimeDefaultValue = false;
-
-    private bool unlimitedEndTime_;
-    /// <summary>
-    /// Output only. Deprecated: Indicates whether or not this Order has an end
-    /// time.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool UnlimitedEndTime {
-      get { if ((_hasBits0 & 64) != 0) { return unlimitedEndTime_; } else { return UnlimitedEndTimeDefaultValue; } }
-      set {
-        _hasBits0 |= 64;
-        unlimitedEndTime_ = value;
-      }
-    }
-    /// <summary>Gets whether the "unlimited_end_time" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasUnlimitedEndTime {
-      get { return (_hasBits0 & 64) != 0; }
-    }
-    /// <summary>Clears the value of the "unlimited_end_time" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearUnlimitedEndTime() {
-      _hasBits0 &= ~64;
-    }
-
     /// <summary>Field number for the "end_time_unlimited" field.</summary>
     public const int EndTimeUnlimitedFieldNumber = 82;
     private readonly static bool EndTimeUnlimitedDefaultValue = false;
@@ -579,9 +508,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool EndTimeUnlimited {
-      get { if ((_hasBits0 & 512) != 0) { return endTimeUnlimited_; } else { return EndTimeUnlimitedDefaultValue; } }
+      get { if ((_hasBits0 & 128) != 0) { return endTimeUnlimited_; } else { return EndTimeUnlimitedDefaultValue; } }
       set {
-        _hasBits0 |= 512;
+        _hasBits0 |= 128;
         endTimeUnlimited_ = value;
       }
     }
@@ -589,13 +518,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasEndTimeUnlimited {
-      get { return (_hasBits0 & 512) != 0; }
+      get { return (_hasBits0 & 128) != 0; }
     }
     /// <summary>Clears the value of the "end_time_unlimited" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearEndTimeUnlimited() {
-      _hasBits0 &= ~512;
+      _hasBits0 &= ~128;
     }
 
     /// <summary>Field number for the "external_order_id" field.</summary>
@@ -610,9 +539,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int ExternalOrderId {
-      get { if ((_hasBits0 & 4) != 0) { return externalOrderId_; } else { return ExternalOrderIdDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return externalOrderId_; } else { return ExternalOrderIdDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         externalOrderId_ = value;
       }
     }
@@ -620,13 +549,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasExternalOrderId {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "external_order_id" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearExternalOrderId() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
     }
 
     /// <summary>Field number for the "archived" field.</summary>
@@ -640,9 +569,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Archived {
-      get { if ((_hasBits0 & 8) != 0) { return archived_; } else { return ArchivedDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return archived_; } else { return ArchivedDefaultValue; } }
       set {
-        _hasBits0 |= 8;
+        _hasBits0 |= 4;
         archived_ = value;
       }
     }
@@ -650,13 +579,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasArchived {
-      get { return (_hasBits0 & 8) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "archived" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearArchived() {
-      _hasBits0 &= ~8;
+      _hasBits0 &= ~4;
     }
 
     /// <summary>Field number for the "last_modified_by_app" field.</summary>
@@ -774,9 +703,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.OrderStatusEnum.Types.OrderStatus Status {
-      get { if ((_hasBits0 & 16) != 0) { return status_; } else { return StatusDefaultValue; } }
+      get { if ((_hasBits0 & 8) != 0) { return status_; } else { return StatusDefaultValue; } }
       set {
-        _hasBits0 |= 16;
+        _hasBits0 |= 8;
         status_ = value;
       }
     }
@@ -784,13 +713,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasStatus {
-      get { return (_hasBits0 & 16) != 0; }
+      get { return (_hasBits0 & 8) != 0; }
     }
     /// <summary>Clears the value of the "status" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearStatus() {
-      _hasBits0 &= ~16;
+      _hasBits0 &= ~8;
     }
 
     /// <summary>Field number for the "salesperson" field.</summary>
@@ -912,9 +841,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long ImpressionsDelivered {
-      get { if ((_hasBits0 & 32) != 0) { return impressionsDelivered_; } else { return ImpressionsDeliveredDefaultValue; } }
+      get { if ((_hasBits0 & 16) != 0) { return impressionsDelivered_; } else { return ImpressionsDeliveredDefaultValue; } }
       set {
-        _hasBits0 |= 32;
+        _hasBits0 |= 16;
         impressionsDelivered_ = value;
       }
     }
@@ -922,13 +851,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasImpressionsDelivered {
-      get { return (_hasBits0 & 32) != 0; }
+      get { return (_hasBits0 & 16) != 0; }
     }
     /// <summary>Clears the value of the "impressions_delivered" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearImpressionsDelivered() {
-      _hasBits0 &= ~32;
+      _hasBits0 &= ~16;
     }
 
     /// <summary>Field number for the "total_clicks_delivered" field.</summary>
@@ -943,9 +872,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long TotalClicksDelivered {
-      get { if ((_hasBits0 & 128) != 0) { return totalClicksDelivered_; } else { return TotalClicksDeliveredDefaultValue; } }
+      get { if ((_hasBits0 & 32) != 0) { return totalClicksDelivered_; } else { return TotalClicksDeliveredDefaultValue; } }
       set {
-        _hasBits0 |= 128;
+        _hasBits0 |= 32;
         totalClicksDelivered_ = value;
       }
     }
@@ -953,13 +882,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasTotalClicksDelivered {
-      get { return (_hasBits0 & 128) != 0; }
+      get { return (_hasBits0 & 32) != 0; }
     }
     /// <summary>Clears the value of the "total_clicks_delivered" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearTotalClicksDelivered() {
-      _hasBits0 &= ~128;
+      _hasBits0 &= ~32;
     }
 
     /// <summary>Field number for the "total_viewable_impressions_delivered" field.</summary>
@@ -975,9 +904,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long TotalViewableImpressionsDelivered {
-      get { if ((_hasBits0 & 256) != 0) { return totalViewableImpressionsDelivered_; } else { return TotalViewableImpressionsDeliveredDefaultValue; } }
+      get { if ((_hasBits0 & 64) != 0) { return totalViewableImpressionsDelivered_; } else { return TotalViewableImpressionsDeliveredDefaultValue; } }
       set {
-        _hasBits0 |= 256;
+        _hasBits0 |= 64;
         totalViewableImpressionsDelivered_ = value;
       }
     }
@@ -985,13 +914,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasTotalViewableImpressionsDelivered {
-      get { return (_hasBits0 & 256) != 0; }
+      get { return (_hasBits0 & 64) != 0; }
     }
     /// <summary>Clears the value of the "total_viewable_impressions_delivered" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearTotalViewableImpressionsDelivered() {
-      _hasBits0 &= ~256;
+      _hasBits0 &= ~64;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1010,7 +939,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (OrderId != other.OrderId) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Programmatic != other.Programmatic) return false;
       if (Trafficker != other.Trafficker) return false;
@@ -1024,7 +952,6 @@ namespace Google.Ads.AdManager.V1 {
       if (CurrencyCode != other.CurrencyCode) return false;
       if (!object.Equals(StartTime, other.StartTime)) return false;
       if (!object.Equals(EndTime, other.EndTime)) return false;
-      if (UnlimitedEndTime != other.UnlimitedEndTime) return false;
       if (EndTimeUnlimited != other.EndTimeUnlimited) return false;
       if (ExternalOrderId != other.ExternalOrderId) return false;
       if (Archived != other.Archived) return false;
@@ -1050,7 +977,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasOrderId) hash ^= OrderId.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasProgrammatic) hash ^= Programmatic.GetHashCode();
       if (HasTrafficker) hash ^= Trafficker.GetHashCode();
@@ -1064,7 +990,6 @@ namespace Google.Ads.AdManager.V1 {
       if (HasCurrencyCode) hash ^= CurrencyCode.GetHashCode();
       if (startTime_ != null) hash ^= StartTime.GetHashCode();
       if (endTime_ != null) hash ^= EndTime.GetHashCode();
-      if (HasUnlimitedEndTime) hash ^= UnlimitedEndTime.GetHashCode();
       if (HasEndTimeUnlimited) hash ^= EndTimeUnlimited.GetHashCode();
       if (HasExternalOrderId) hash ^= ExternalOrderId.GetHashCode();
       if (HasArchived) hash ^= Archived.GetHashCode();
@@ -1111,10 +1036,6 @@ namespace Google.Ads.AdManager.V1 {
       if (HasProgrammatic) {
         output.WriteRawTag(24);
         output.WriteBool(Programmatic);
-      }
-      if (HasOrderId) {
-        output.WriteRawTag(32);
-        output.WriteInt64(OrderId);
       }
       advertiserContacts_.WriteTo(output, _repeated_advertiserContacts_codec);
       if (HasAdvertiser) {
@@ -1189,10 +1110,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(200, 2);
         output.WriteInt64(ImpressionsDelivered);
       }
-      if (HasUnlimitedEndTime) {
-        output.WriteRawTag(232, 2);
-        output.WriteBool(UnlimitedEndTime);
-      }
       if (HasTotalClicksDelivered) {
         output.WriteRawTag(168, 3);
         output.WriteInt64(TotalClicksDelivered);
@@ -1226,10 +1143,6 @@ namespace Google.Ads.AdManager.V1 {
       if (HasProgrammatic) {
         output.WriteRawTag(24);
         output.WriteBool(Programmatic);
-      }
-      if (HasOrderId) {
-        output.WriteRawTag(32);
-        output.WriteInt64(OrderId);
       }
       advertiserContacts_.WriteTo(ref output, _repeated_advertiserContacts_codec);
       if (HasAdvertiser) {
@@ -1304,10 +1217,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(200, 2);
         output.WriteInt64(ImpressionsDelivered);
       }
-      if (HasUnlimitedEndTime) {
-        output.WriteRawTag(232, 2);
-        output.WriteBool(UnlimitedEndTime);
-      }
       if (HasTotalClicksDelivered) {
         output.WriteRawTag(168, 3);
         output.WriteInt64(TotalClicksDelivered);
@@ -1332,9 +1241,6 @@ namespace Google.Ads.AdManager.V1 {
       int size = 0;
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
-      }
-      if (HasOrderId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(OrderId);
       }
       if (HasDisplayName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
@@ -1366,9 +1272,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (endTime_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(EndTime);
-      }
-      if (HasUnlimitedEndTime) {
-        size += 2 + 1;
       }
       if (HasEndTimeUnlimited) {
         size += 2 + 1;
@@ -1426,9 +1329,6 @@ namespace Google.Ads.AdManager.V1 {
       if (other.Name.Length != 0) {
         Name = other.Name;
       }
-      if (other.HasOrderId) {
-        OrderId = other.OrderId;
-      }
       if (other.HasDisplayName) {
         DisplayName = other.DisplayName;
       }
@@ -1465,9 +1365,6 @@ namespace Google.Ads.AdManager.V1 {
           EndTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
         }
         EndTime.MergeFrom(other.EndTime);
-      }
-      if (other.HasUnlimitedEndTime) {
-        UnlimitedEndTime = other.UnlimitedEndTime;
       }
       if (other.HasEndTimeUnlimited) {
         EndTimeUnlimited = other.EndTimeUnlimited;
@@ -1542,10 +1439,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 24: {
             Programmatic = input.ReadBool();
-            break;
-          }
-          case 32: {
-            OrderId = input.ReadInt64();
             break;
           }
           case 42: {
@@ -1657,10 +1550,6 @@ namespace Google.Ads.AdManager.V1 {
             ImpressionsDelivered = input.ReadInt64();
             break;
           }
-          case 360: {
-            UnlimitedEndTime = input.ReadBool();
-            break;
-          }
           case 424: {
             TotalClicksDelivered = input.ReadInt64();
             break;
@@ -1702,10 +1591,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 24: {
             Programmatic = input.ReadBool();
-            break;
-          }
-          case 32: {
-            OrderId = input.ReadInt64();
             break;
           }
           case 42: {
@@ -1815,10 +1700,6 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 328: {
             ImpressionsDelivered = input.ReadInt64();
-            break;
-          }
-          case 360: {
-            UnlimitedEndTime = input.ReadBool();
             break;
           }
           case 424: {

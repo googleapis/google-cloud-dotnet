@@ -28,33 +28,31 @@ namespace Google.Ads.AdManager.V1 {
             "eV9tZXNzYWdlcy5wcm90bxIXZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEaOGdv",
             "b2dsZS9hZHMvYWRtYW5hZ2VyL3YxL2N1c3RvbV90YXJnZXRpbmdfa2V5X2Vu",
             "dW1zLnByb3RvGh9nb29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhln",
-            "b29nbGUvYXBpL3Jlc291cmNlLnByb3RvIvIFChJDdXN0b21UYXJnZXRpbmdL",
-            "ZXkSEgoEbmFtZRgBIAEoCUIE4kEBCBIsChdjdXN0b21fdGFyZ2V0aW5nX2tl",
-            "eV9pZBgCIAEoA0IGGAHiQQEDSACIAQESHgoLYWRfdGFnX25hbWUYAyABKAlC",
-            "BOJBAQVIAYgBARIfCgxkaXNwbGF5X25hbWUYBCABKAlCBOJBAQFIAogBARJj",
-            "CgR0eXBlGAUgASgOMkouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3VzdG9t",
-            "VGFyZ2V0aW5nS2V5VHlwZUVudW0uQ3VzdG9tVGFyZ2V0aW5nS2V5VHlwZUIE",
-            "4kEBAkgDiAEBEmkKBnN0YXR1cxgGIAEoDjJOLmdvb2dsZS5hZHMuYWRtYW5h",
-            "Z2VyLnYxLkN1c3RvbVRhcmdldGluZ0tleVN0YXR1c0VudW0uQ3VzdG9tVGFy",
-            "Z2V0aW5nS2V5U3RhdHVzQgTiQQEDSASIAQESggEKD3JlcG9ydGFibGVfdHlw",
-            "ZRgHIAEoDjJeLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkN1c3RvbVRhcmdl",
-            "dGluZ0tleVJlcG9ydGFibGVUeXBlRW51bS5DdXN0b21UYXJnZXRpbmdLZXlS",
-            "ZXBvcnRhYmxlVHlwZUIE4kEBAkgFiAEBOp4B6kGaAQorYWRtYW5hZ2VyLmdv",
-            "b2dsZWFwaXMuY29tL0N1c3RvbVRhcmdldGluZ0tleRJCbmV0d29ya3Mve25l",
-            "dHdvcmtfY29kZX0vY3VzdG9tVGFyZ2V0aW5nS2V5cy97Y3VzdG9tX3Rhcmdl",
-            "dGluZ19rZXl9KhNjdXN0b21UYXJnZXRpbmdLZXlzMhJjdXN0b21UYXJnZXRp",
-            "bmdLZXlCGgoYX2N1c3RvbV90YXJnZXRpbmdfa2V5X2lkQg4KDF9hZF90YWdf",
-            "bmFtZUIPCg1fZGlzcGxheV9uYW1lQgcKBV90eXBlQgkKB19zdGF0dXNCEgoQ",
-            "X3JlcG9ydGFibGVfdHlwZULTAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxQh9DdXN0b21UYXJnZXRpbmdLZXlNZXNzYWdlc1Byb3RvUAFaQGdvb2ds",
-            "ZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdl",
-            "ci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dv",
-            "b2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdl",
-            "cjo6VjFiBnByb3RvMw=="));
+            "b29nbGUvYXBpL3Jlc291cmNlLnByb3RvIqgFChJDdXN0b21UYXJnZXRpbmdL",
+            "ZXkSEgoEbmFtZRgBIAEoCUIE4kEBCBIeCgthZF90YWdfbmFtZRgDIAEoCUIE",
+            "4kEBBUgAiAEBEh8KDGRpc3BsYXlfbmFtZRgEIAEoCUIE4kEBAUgBiAEBEmMK",
+            "BHR5cGUYBSABKA4ySi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DdXN0b21U",
+            "YXJnZXRpbmdLZXlUeXBlRW51bS5DdXN0b21UYXJnZXRpbmdLZXlUeXBlQgTi",
+            "QQECSAKIAQESaQoGc3RhdHVzGAYgASgOMk4uZ29vZ2xlLmFkcy5hZG1hbmFn",
+            "ZXIudjEuQ3VzdG9tVGFyZ2V0aW5nS2V5U3RhdHVzRW51bS5DdXN0b21UYXJn",
+            "ZXRpbmdLZXlTdGF0dXNCBOJBAQNIA4gBARKCAQoPcmVwb3J0YWJsZV90eXBl",
+            "GAcgASgOMl4uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3VzdG9tVGFyZ2V0",
+            "aW5nS2V5UmVwb3J0YWJsZVR5cGVFbnVtLkN1c3RvbVRhcmdldGluZ0tleVJl",
+            "cG9ydGFibGVUeXBlQgTiQQECSASIAQE6ngHqQZoBCithZG1hbmFnZXIuZ29v",
+            "Z2xlYXBpcy5jb20vQ3VzdG9tVGFyZ2V0aW5nS2V5EkJuZXR3b3Jrcy97bmV0",
+            "d29ya19jb2RlfS9jdXN0b21UYXJnZXRpbmdLZXlzL3tjdXN0b21fdGFyZ2V0",
+            "aW5nX2tleX0qE2N1c3RvbVRhcmdldGluZ0tleXMyEmN1c3RvbVRhcmdldGlu",
+            "Z0tleUIOCgxfYWRfdGFnX25hbWVCDwoNX2Rpc3BsYXlfbmFtZUIHCgVfdHlw",
+            "ZUIJCgdfc3RhdHVzQhIKEF9yZXBvcnRhYmxlX3R5cGVC0wEKG2NvbS5nb29n",
+            "bGUuYWRzLmFkbWFuYWdlci52MUIfQ3VzdG9tVGFyZ2V0aW5nS2V5TWVzc2Fn",
+            "ZXNQcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVh",
+            "cGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5B",
+            "ZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2ds",
+            "ZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.CustomTargetingKeyEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomTargetingKey), global::Google.Ads.AdManager.V1.CustomTargetingKey.Parser, new[]{ "Name", "CustomTargetingKeyId", "AdTagName", "DisplayName", "Type", "Status", "ReportableType" }, new[]{ "CustomTargetingKeyId", "AdTagName", "DisplayName", "Type", "Status", "ReportableType" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.CustomTargetingKey), global::Google.Ads.AdManager.V1.CustomTargetingKey.Parser, new[]{ "Name", "AdTagName", "DisplayName", "Type", "Status", "ReportableType" }, new[]{ "AdTagName", "DisplayName", "Type", "Status", "ReportableType" }, null, null, null)
           }));
     }
     #endregion
@@ -102,7 +100,6 @@ namespace Google.Ads.AdManager.V1 {
     public CustomTargetingKey(CustomTargetingKey other) : this() {
       _hasBits0 = other._hasBits0;
       name_ = other.name_;
-      customTargetingKeyId_ = other.customTargetingKeyId_;
       adTagName_ = other.adTagName_;
       displayName_ = other.displayName_;
       type_ = other.type_;
@@ -132,39 +129,6 @@ namespace Google.Ads.AdManager.V1 {
       set {
         name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
-    }
-
-    /// <summary>Field number for the "custom_targeting_key_id" field.</summary>
-    public const int CustomTargetingKeyIdFieldNumber = 2;
-    private readonly static long CustomTargetingKeyIdDefaultValue = 0L;
-
-    private long customTargetingKeyId_;
-    /// <summary>
-    /// Output only. Deprecated: `CustomTargetingKey` ID.
-    /// </summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public long CustomTargetingKeyId {
-      get { if ((_hasBits0 & 1) != 0) { return customTargetingKeyId_; } else { return CustomTargetingKeyIdDefaultValue; } }
-      set {
-        _hasBits0 |= 1;
-        customTargetingKeyId_ = value;
-      }
-    }
-    /// <summary>Gets whether the "custom_targeting_key_id" field is set</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasCustomTargetingKeyId {
-      get { return (_hasBits0 & 1) != 0; }
-    }
-    /// <summary>Clears the value of the "custom_targeting_key_id" field</summary>
-    [global::System.ObsoleteAttribute]
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearCustomTargetingKeyId() {
-      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "ad_tag_name" field.</summary>
@@ -240,9 +204,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomTargetingKeyTypeEnum.Types.CustomTargetingKeyType Type {
-      get { if ((_hasBits0 & 2) != 0) { return type_; } else { return TypeDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return type_; } else { return TypeDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 1;
         type_ = value;
       }
     }
@@ -250,13 +214,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasType {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 1) != 0; }
     }
     /// <summary>Clears the value of the "type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearType() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~1;
     }
 
     /// <summary>Field number for the "status" field.</summary>
@@ -270,9 +234,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomTargetingKeyStatusEnum.Types.CustomTargetingKeyStatus Status {
-      get { if ((_hasBits0 & 4) != 0) { return status_; } else { return StatusDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return status_; } else { return StatusDefaultValue; } }
       set {
-        _hasBits0 |= 4;
+        _hasBits0 |= 2;
         status_ = value;
       }
     }
@@ -280,13 +244,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasStatus {
-      get { return (_hasBits0 & 4) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "status" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearStatus() {
-      _hasBits0 &= ~4;
+      _hasBits0 &= ~2;
     }
 
     /// <summary>Field number for the "reportable_type" field.</summary>
@@ -300,9 +264,9 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Ads.AdManager.V1.CustomTargetingKeyReportableTypeEnum.Types.CustomTargetingKeyReportableType ReportableType {
-      get { if ((_hasBits0 & 8) != 0) { return reportableType_; } else { return ReportableTypeDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return reportableType_; } else { return ReportableTypeDefaultValue; } }
       set {
-        _hasBits0 |= 8;
+        _hasBits0 |= 4;
         reportableType_ = value;
       }
     }
@@ -310,13 +274,13 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasReportableType {
-      get { return (_hasBits0 & 8) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "reportable_type" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearReportableType() {
-      _hasBits0 &= ~8;
+      _hasBits0 &= ~4;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -335,7 +299,6 @@ namespace Google.Ads.AdManager.V1 {
         return true;
       }
       if (Name != other.Name) return false;
-      if (CustomTargetingKeyId != other.CustomTargetingKeyId) return false;
       if (AdTagName != other.AdTagName) return false;
       if (DisplayName != other.DisplayName) return false;
       if (Type != other.Type) return false;
@@ -349,7 +312,6 @@ namespace Google.Ads.AdManager.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
-      if (HasCustomTargetingKeyId) hash ^= CustomTargetingKeyId.GetHashCode();
       if (HasAdTagName) hash ^= AdTagName.GetHashCode();
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasType) hash ^= Type.GetHashCode();
@@ -376,10 +338,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         output.WriteRawTag(10);
         output.WriteString(Name);
-      }
-      if (HasCustomTargetingKeyId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(CustomTargetingKeyId);
       }
       if (HasAdTagName) {
         output.WriteRawTag(26);
@@ -415,10 +373,6 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(10);
         output.WriteString(Name);
       }
-      if (HasCustomTargetingKeyId) {
-        output.WriteRawTag(16);
-        output.WriteInt64(CustomTargetingKeyId);
-      }
       if (HasAdTagName) {
         output.WriteRawTag(26);
         output.WriteString(AdTagName);
@@ -452,9 +406,6 @@ namespace Google.Ads.AdManager.V1 {
       if (Name.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
       }
-      if (HasCustomTargetingKeyId) {
-        size += 1 + pb::CodedOutputStream.ComputeInt64Size(CustomTargetingKeyId);
-      }
       if (HasAdTagName) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(AdTagName);
       }
@@ -484,9 +435,6 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.Name.Length != 0) {
         Name = other.Name;
-      }
-      if (other.HasCustomTargetingKeyId) {
-        CustomTargetingKeyId = other.CustomTargetingKeyId;
       }
       if (other.HasAdTagName) {
         AdTagName = other.AdTagName;
@@ -524,10 +472,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            CustomTargetingKeyId = input.ReadInt64();
             break;
           }
           case 26: {
@@ -571,10 +515,6 @@ namespace Google.Ads.AdManager.V1 {
             break;
           case 10: {
             Name = input.ReadString();
-            break;
-          }
-          case 16: {
-            CustomTargetingKeyId = input.ReadInt64();
             break;
           }
           case 26: {

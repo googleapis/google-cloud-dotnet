@@ -927,7 +927,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -949,7 +950,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -971,7 +973,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -986,15 +989,16 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchActivateForecastAdjustmentsResponse BatchActivateForecastAdjustments(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchActivateForecastAdjustmentsResponse BatchActivateForecastAdjustments(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchActivateForecastAdjustments(new BatchActivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                ForecastAdjustmentNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1008,15 +1012,16 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchActivateForecastAdjustmentsResponse> BatchActivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchActivateForecastAdjustmentsResponse> BatchActivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchActivateForecastAdjustmentsAsync(new BatchActivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                ForecastAdjustmentNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1030,11 +1035,12 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// activate.
+        /// activate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchActivateForecastAdjustmentsResponse> BatchActivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchActivateForecastAdjustmentsResponse> BatchActivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, st::CancellationToken cancellationToken) =>
             BatchActivateForecastAdjustmentsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
@@ -1072,7 +1078,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1094,7 +1101,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1116,7 +1124,8 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1131,15 +1140,16 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
-        public virtual BatchDeactivateForecastAdjustmentsResponse BatchDeactivateForecastAdjustments(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual BatchDeactivateForecastAdjustmentsResponse BatchDeactivateForecastAdjustments(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateForecastAdjustments(new BatchDeactivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                ForecastAdjustmentNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1153,15 +1163,16 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateForecastAdjustmentsResponse> BatchDeactivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
+        public virtual stt::Task<BatchDeactivateForecastAdjustmentsResponse> BatchDeactivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, gaxgrpc::CallSettings callSettings = null) =>
             BatchDeactivateForecastAdjustmentsAsync(new BatchDeactivateForecastAdjustmentsRequest
             {
                 ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                Names =
+                ForecastAdjustmentNames =
                 {
                     gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
                 },
@@ -1175,11 +1186,12 @@ namespace Google.Ads.AdManager.V1
         /// </param>
         /// <param name="names">
         /// Required. The resource names of the `ForecastAdjustment` objects to
-        /// deactivate.
+        /// deactivate. Format:
+        /// `networks/{network_code}/forecastAdjustments/{forecastAdjustmentId}`
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchDeactivateForecastAdjustmentsResponse> BatchDeactivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
+        public virtual stt::Task<BatchDeactivateForecastAdjustmentsResponse> BatchDeactivateForecastAdjustmentsAsync(NetworkName parent, scg::IEnumerable<ForecastAdjustmentName> names, st::CancellationToken cancellationToken) =>
             BatchDeactivateForecastAdjustmentsAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>

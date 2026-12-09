@@ -65,120 +65,101 @@ namespace Google.Ads.AdManager.V1 {
             "dBI5CgZwYXJlbnQYASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVh",
             "cGlzLmNvbS9OZXR3b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1h",
             "bmFnZXIuZ29vZ2xlYXBpcy5jb20vTGluZUl0ZW0iHQobQmF0Y2hQYXVzZUxp",
-            "bmVJdGVtc1Jlc3BvbnNlIpMBChtCYXRjaFJlc3VtZUxpbmVJdGVtc1JlcXVl",
+            "bmVJdGVtc1Jlc3BvbnNlIrEBChtCYXRjaFJlc3VtZUxpbmVJdGVtc1JlcXVl",
             "c3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xl",
             "YXBpcy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwohYWRt",
-            "YW5hZ2VyLmdvb2dsZWFwaXMuY29tL0xpbmVJdGVtIh4KHEJhdGNoUmVzdW1l",
-            "TGluZUl0ZW1zUmVzcG9uc2UingEKJkJhdGNoUmVzdW1lQW5kT3ZlcmJvb2tM",
-            "aW5lSXRlbXNSZXF1ZXN0EjkKBnBhcmVudBgBIAEoCUIp4kEBAvpBIgogYWRt",
-            "YW5hZ2VyLmdvb2dsZWFwaXMuY29tL05ldHdvcmsSOQoFbmFtZXMYAiADKAlC",
-            "KuJBAQL6QSMKIWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9MaW5lSXRlbSIp",
-            "CidCYXRjaFJlc3VtZUFuZE92ZXJib29rTGluZUl0ZW1zUmVzcG9uc2UikwEK",
-            "G0JhdGNoRGVsZXRlTGluZUl0ZW1zUmVxdWVzdBI5CgZwYXJlbnQYASABKAlC",
-            "KeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEjkK",
-            "BW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vTGluZUl0ZW0ilAEKHEJhdGNoUmVzZXJ2ZUxpbmVJdGVtc1JlcXVlc3QS",
-            "OQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBp",
-            "cy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwohYWRtYW5h",
-            "Z2VyLmdvb2dsZWFwaXMuY29tL0xpbmVJdGVtIh8KHUJhdGNoUmVzZXJ2ZUxp",
-            "bmVJdGVtc1Jlc3BvbnNlIp8BCidCYXRjaFJlc2VydmVBbmRPdmVyYm9va0xp",
-            "bmVJdGVtc1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1h",
-            "bmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq",
-            "4kEBAvpBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0xpbmVJdGVtIioK",
-            "KEJhdGNoUmVzZXJ2ZUFuZE92ZXJib29rTGluZUl0ZW1zUmVzcG9uc2UilAEK",
-            "HEJhdGNoUmVsZWFzZUxpbmVJdGVtc1JlcXVlc3QSOQoGcGFyZW50GAEgASgJ",
-            "QiniQQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxI5",
-            "CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwohYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
-            "Y29tL0xpbmVJdGVtIh8KHUJhdGNoUmVsZWFzZUxpbmVJdGVtc1Jlc3BvbnNl",
-            "IpQBChxCYXRjaEFyY2hpdmVMaW5lSXRlbXNSZXF1ZXN0EjkKBnBhcmVudBgB",
-            "IAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL05ldHdv",
-            "cmsSOQoFbmFtZXMYAiADKAlCKuJBAQL6QSMKIWFkbWFuYWdlci5nb29nbGVh",
-            "cGlzLmNvbS9MaW5lSXRlbSIfCh1CYXRjaEFyY2hpdmVMaW5lSXRlbXNSZXNw",
-            "b25zZSKWAQoeQmF0Y2hVbmFyY2hpdmVMaW5lSXRlbXNSZXF1ZXN0EjkKBnBh",
+            "YW5hZ2VyLmdvb2dsZWFwaXMuY29tL0xpbmVJdGVtEhwKDmFsbG93X292ZXJi",
+            "b29rGAMgASgIQgTiQQEBIh4KHEJhdGNoUmVzdW1lTGluZUl0ZW1zUmVzcG9u",
+            "c2UikwEKG0JhdGNoRGVsZXRlTGluZUl0ZW1zUmVxdWVzdBI5CgZwYXJlbnQY",
+            "ASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3",
+            "b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFnZXIuZ29vZ2xl",
+            "YXBpcy5jb20vTGluZUl0ZW0isgEKHEJhdGNoUmVzZXJ2ZUxpbmVJdGVtc1Jl",
+            "cXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFnZXIuZ29v",
+            "Z2xlYXBpcy5jb20vTmV0d29yaxI5CgVuYW1lcxgCIAMoCUIq4kEBAvpBIwoh",
+            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0xpbmVJdGVtEhwKDmFsbG93X292",
+            "ZXJib29rGAMgASgIQgTiQQEBIh8KHUJhdGNoUmVzZXJ2ZUxpbmVJdGVtc1Jl",
+            "c3BvbnNlIpQBChxCYXRjaFJlbGVhc2VMaW5lSXRlbXNSZXF1ZXN0EjkKBnBh",
             "cmVudBgBIAEoCUIp4kEBAvpBIgogYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
             "L05ldHdvcmsSOQoFbmFtZXMYAiADKAlCKuJBAQL6QSMKIWFkbWFuYWdlci5n",
-            "b29nbGVhcGlzLmNvbS9MaW5lSXRlbSIhCh9CYXRjaFVuYXJjaGl2ZUxpbmVJ",
-            "dGVtc1Jlc3BvbnNlMsQaCg9MaW5lSXRlbVNlcnZpY2USjwEKC0dldExpbmVJ",
-            "dGVtEisuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuR2V0TGluZUl0ZW1SZXF1",
-            "ZXN0GiEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTGluZUl0ZW0iMNpBBG5h",
-            "bWWC0+STAiMSIS92MS97bmFtZT1uZXR3b3Jrcy8qL2xpbmVJdGVtcy8qfRKi",
-            "AQoNTGlzdExpbmVJdGVtcxItLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxp",
-            "c3RMaW5lSXRlbXNSZXF1ZXN0Gi4uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEu",
-            "TGlzdExpbmVJdGVtc1Jlc3BvbnNlIjLaQQZwYXJlbnSC0+STAiMSIS92MS97",
-            "cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtcxKsAQoOQ3JlYXRlTGluZUl0",
-            "ZW0SLi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DcmVhdGVMaW5lSXRlbVJl",
-            "cXVlc3QaIS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5MaW5lSXRlbSJH2kEQ",
-            "cGFyZW50LGxpbmVfaXRlbYLT5JMCLiIhL3YxL3twYXJlbnQ9bmV0d29ya3Mv",
-            "Kn0vbGluZUl0ZW1zOglsaW5lX2l0ZW0SzwEKFEJhdGNoQ3JlYXRlTGluZUl0",
-            "ZW1zEjQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hDcmVhdGVMaW5l",
-            "SXRlbXNSZXF1ZXN0GjUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hD",
-            "cmVhdGVMaW5lSXRlbXNSZXNwb25zZSJK2kEPcGFyZW50LHJlcXVlc3RzgtPk",
-            "kwIyIi0vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRlbXM6YmF0Y2hD",
-            "cmVhdGU6ASoSuwEKDlVwZGF0ZUxpbmVJdGVtEi4uZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjEuVXBkYXRlTGluZUl0ZW1SZXF1ZXN0GiEuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuTGluZUl0ZW0iVtpBFWxpbmVfaXRlbSx1cGRhdGVfbWFz",
-            "a4LT5JMCODIrL3YxL3tsaW5lX2l0ZW0ubmFtZT1uZXR3b3Jrcy8qL2xpbmVJ",
-            "dGVtcy8qfToJbGluZV9pdGVtEs8BChRCYXRjaFVwZGF0ZUxpbmVJdGVtcxI0",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoVXBkYXRlTGluZUl0ZW1z",
-            "UmVxdWVzdBo1Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoVXBkYXRl",
-            "TGluZUl0ZW1zUmVzcG9uc2UiStpBD3BhcmVudCxyZXF1ZXN0c4LT5JMCMiIt",
-            "L3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vbGluZUl0ZW1zOmJhdGNoVXBkYXRl",
-            "OgEqEtQBChZCYXRjaEFjdGl2YXRlTGluZUl0ZW1zEjYuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuQmF0Y2hBY3RpdmF0ZUxpbmVJdGVtc1JlcXVlc3QaNy5n",
-            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaEFjdGl2YXRlTGluZUl0ZW1z",
-            "UmVzcG9uc2UiSdpBDHBhcmVudCxuYW1lc4LT5JMCNCIvL3YxL3twYXJlbnQ9",
-            "bmV0d29ya3MvKn0vbGluZUl0ZW1zOmJhdGNoQWN0aXZhdGU6ASoSyAEKE0Jh",
-            "dGNoUGF1c2VMaW5lSXRlbXMSMy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5C",
-            "YXRjaFBhdXNlTGluZUl0ZW1zUmVxdWVzdBo0Lmdvb2dsZS5hZHMuYWRtYW5h",
-            "Z2VyLnYxLkJhdGNoUGF1c2VMaW5lSXRlbXNSZXNwb25zZSJG2kEMcGFyZW50",
-            "LG5hbWVzgtPkkwIxIiwvdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRl",
-            "bXM6YmF0Y2hQYXVzZToBKhLMAQoUQmF0Y2hSZXN1bWVMaW5lSXRlbXMSNC5n",
-            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFJlc3VtZUxpbmVJdGVtc1Jl",
-            "cXVlc3QaNS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFJlc3VtZUxp",
-            "bmVJdGVtc1Jlc3BvbnNlIkfaQQxwYXJlbnQsbmFtZXOC0+STAjIiLS92MS97",
-            "cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaFJlc3VtZToBKhL4",
-            "AQofQmF0Y2hSZXN1bWVBbmRPdmVyYm9va0xpbmVJdGVtcxI/Lmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVzdW1lQW5kT3ZlcmJvb2tMaW5lSXRl",
-            "bXNSZXF1ZXN0GkAuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZXN1",
-            "bWVBbmRPdmVyYm9va0xpbmVJdGVtc1Jlc3BvbnNlIlLaQQxwYXJlbnQsbmFt",
-            "ZXOC0+STAj0iOC92MS97cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpi",
-            "YXRjaFJlc3VtZUFuZE92ZXJib29rOgEqEq0BChRCYXRjaERlbGV0ZUxpbmVJ",
-            "dGVtcxI0Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoRGVsZXRlTGlu",
-            "ZUl0ZW1zUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSJH2kEMcGFy",
-            "ZW50LG5hbWVzgtPkkwIyIi0vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5l",
-            "SXRlbXM6YmF0Y2hEZWxldGU6ASoS0AEKFUJhdGNoUmVzZXJ2ZUxpbmVJdGVt",
-            "cxI1Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVzZXJ2ZUxpbmVJ",
-            "dGVtc1JlcXVlc3QaNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFJl",
-            "c2VydmVMaW5lSXRlbXNSZXNwb25zZSJI2kEMcGFyZW50LG5hbWVzgtPkkwIz",
-            "Ii4vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRlbXM6YmF0Y2hSZXNl",
-            "cnZlOgEqEvwBCiBCYXRjaFJlc2VydmVBbmRPdmVyYm9va0xpbmVJdGVtcxJA",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVzZXJ2ZUFuZE92ZXJi",
-            "b29rTGluZUl0ZW1zUmVxdWVzdBpBLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
-            "LkJhdGNoUmVzZXJ2ZUFuZE92ZXJib29rTGluZUl0ZW1zUmVzcG9uc2UiU9pB",
-            "DHBhcmVudCxuYW1lc4LT5JMCPiI5L3YxL3twYXJlbnQ9bmV0d29ya3MvKn0v",
-            "bGluZUl0ZW1zOmJhdGNoUmVzZXJ2ZUFuZE92ZXJib29rOgEqEtABChVCYXRj",
-            "aFJlbGVhc2VMaW5lSXRlbXMSNS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5C",
-            "YXRjaFJlbGVhc2VMaW5lSXRlbXNSZXF1ZXN0GjYuZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjEuQmF0Y2hSZWxlYXNlTGluZUl0ZW1zUmVzcG9uc2UiSNpBDHBh",
-            "cmVudCxuYW1lc4LT5JMCMyIuL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vbGlu",
-            "ZUl0ZW1zOmJhdGNoUmVsZWFzZToBKhLQAQoVQmF0Y2hBcmNoaXZlTGluZUl0",
-            "ZW1zEjUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hBcmNoaXZlTGlu",
-            "ZUl0ZW1zUmVxdWVzdBo2Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNo",
-            "QXJjaGl2ZUxpbmVJdGVtc1Jlc3BvbnNlIkjaQQxwYXJlbnQsbmFtZXOC0+ST",
-            "AjMiLi92MS97cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaEFy",
-            "Y2hpdmU6ASoS2AEKF0JhdGNoVW5hcmNoaXZlTGluZUl0ZW1zEjcuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hVbmFyY2hpdmVMaW5lSXRlbXNSZXF1",
-            "ZXN0GjguZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hVbmFyY2hpdmVM",
-            "aW5lSXRlbXNSZXNwb25zZSJK2kEMcGFyZW50LG5hbWVzgtPkkwI1IjAvdjEv",
-            "e3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRlbXM6YmF0Y2hVbmFyY2hpdmU6",
-            "ASoaespBGGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbdJBXGh0dHBzOi8vd3d3",
-            "Lmdvb2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLGh0dHBzOi8vd3d3Lmdv",
-            "b2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLnJlYWRvbmx5QsgBChtjb20u",
-            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCFExpbmVJdGVtU2VydmljZVByb3Rv",
-            "UAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRz",
-            "L2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdl",
-            "ci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6",
-            "OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
+            "b29nbGVhcGlzLmNvbS9MaW5lSXRlbSIfCh1CYXRjaFJlbGVhc2VMaW5lSXRl",
+            "bXNSZXNwb25zZSKUAQocQmF0Y2hBcmNoaXZlTGluZUl0ZW1zUmVxdWVzdBI5",
+            "CgZwYXJlbnQYASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29nbGVhcGlz",
+            "LmNvbS9OZXR3b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFhZG1hbmFn",
+            "ZXIuZ29vZ2xlYXBpcy5jb20vTGluZUl0ZW0iHwodQmF0Y2hBcmNoaXZlTGlu",
+            "ZUl0ZW1zUmVzcG9uc2UilgEKHkJhdGNoVW5hcmNoaXZlTGluZUl0ZW1zUmVx",
+            "dWVzdBI5CgZwYXJlbnQYASABKAlCKeJBAQL6QSIKIGFkbWFuYWdlci5nb29n",
+            "bGVhcGlzLmNvbS9OZXR3b3JrEjkKBW5hbWVzGAIgAygJQiriQQEC+kEjCiFh",
+            "ZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTGluZUl0ZW0iIQofQmF0Y2hVbmFy",
+            "Y2hpdmVMaW5lSXRlbXNSZXNwb25zZTLKFgoPTGluZUl0ZW1TZXJ2aWNlEo8B",
+            "CgtHZXRMaW5lSXRlbRIrLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkdldExp",
+            "bmVJdGVtUmVxdWVzdBohLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpbmVJ",
+            "dGVtIjDaQQRuYW1lgtPkkwIjEiEvdjEve25hbWU9bmV0d29ya3MvKi9saW5l",
+            "SXRlbXMvKn0SogEKDUxpc3RMaW5lSXRlbXMSLS5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5MaXN0TGluZUl0ZW1zUmVxdWVzdBouLmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkxpc3RMaW5lSXRlbXNSZXNwb25zZSIy2kEGcGFyZW50gtPk",
+            "kwIjEiEvdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRlbXMSrAEKDkNy",
+            "ZWF0ZUxpbmVJdGVtEi4uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3JlYXRl",
+            "TGluZUl0ZW1SZXF1ZXN0GiEuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTGlu",
+            "ZUl0ZW0iR9pBEHBhcmVudCxsaW5lX2l0ZW2C0+STAi4iIS92MS97cGFyZW50",
+            "PW5ldHdvcmtzLyp9L2xpbmVJdGVtczoJbGluZV9pdGVtEs8BChRCYXRjaENy",
+            "ZWF0ZUxpbmVJdGVtcxI0Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNo",
+            "Q3JlYXRlTGluZUl0ZW1zUmVxdWVzdBo1Lmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
+            "LnYxLkJhdGNoQ3JlYXRlTGluZUl0ZW1zUmVzcG9uc2UiStpBD3BhcmVudCxy",
+            "ZXF1ZXN0c4LT5JMCMiItL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vbGluZUl0",
+            "ZW1zOmJhdGNoQ3JlYXRlOgEqErsBCg5VcGRhdGVMaW5lSXRlbRIuLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLlVwZGF0ZUxpbmVJdGVtUmVxdWVzdBohLmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpbmVJdGVtIlbaQRVsaW5lX2l0ZW0s",
+            "dXBkYXRlX21hc2uC0+STAjgyKy92MS97bGluZV9pdGVtLm5hbWU9bmV0d29y",
+            "a3MvKi9saW5lSXRlbXMvKn06CWxpbmVfaXRlbRLPAQoUQmF0Y2hVcGRhdGVM",
+            "aW5lSXRlbXMSNC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFVwZGF0",
+            "ZUxpbmVJdGVtc1JlcXVlc3QaNS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5C",
+            "YXRjaFVwZGF0ZUxpbmVJdGVtc1Jlc3BvbnNlIkraQQ9wYXJlbnQscmVxdWVz",
+            "dHOC0+STAjIiLS92MS97cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpi",
+            "YXRjaFVwZGF0ZToBKhLUAQoWQmF0Y2hBY3RpdmF0ZUxpbmVJdGVtcxI2Lmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoQWN0aXZhdGVMaW5lSXRlbXNS",
+            "ZXF1ZXN0GjcuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hBY3RpdmF0",
+            "ZUxpbmVJdGVtc1Jlc3BvbnNlIknaQQxwYXJlbnQsbmFtZXOC0+STAjQiLy92",
+            "MS97cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaEFjdGl2YXRl",
+            "OgEqEsgBChNCYXRjaFBhdXNlTGluZUl0ZW1zEjMuZ29vZ2xlLmFkcy5hZG1h",
+            "bmFnZXIudjEuQmF0Y2hQYXVzZUxpbmVJdGVtc1JlcXVlc3QaNC5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5CYXRjaFBhdXNlTGluZUl0ZW1zUmVzcG9uc2Ui",
+            "RtpBDHBhcmVudCxuYW1lc4LT5JMCMSIsL3YxL3twYXJlbnQ9bmV0d29ya3Mv",
+            "Kn0vbGluZUl0ZW1zOmJhdGNoUGF1c2U6ASoSzAEKFEJhdGNoUmVzdW1lTGlu",
+            "ZUl0ZW1zEjQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hSZXN1bWVM",
+            "aW5lSXRlbXNSZXF1ZXN0GjUuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0",
+            "Y2hSZXN1bWVMaW5lSXRlbXNSZXNwb25zZSJH2kEMcGFyZW50LG5hbWVzgtPk",
+            "kwIyIi0vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5lSXRlbXM6YmF0Y2hS",
+            "ZXN1bWU6ASoSrQEKFEJhdGNoRGVsZXRlTGluZUl0ZW1zEjQuZ29vZ2xlLmFk",
+            "cy5hZG1hbmFnZXIudjEuQmF0Y2hEZWxldGVMaW5lSXRlbXNSZXF1ZXN0GhYu",
+            "Z29vZ2xlLnByb3RvYnVmLkVtcHR5IkfaQQxwYXJlbnQsbmFtZXOC0+STAjIi",
+            "LS92MS97cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaERlbGV0",
+            "ZToBKhLQAQoVQmF0Y2hSZXNlcnZlTGluZUl0ZW1zEjUuZ29vZ2xlLmFkcy5h",
+            "ZG1hbmFnZXIudjEuQmF0Y2hSZXNlcnZlTGluZUl0ZW1zUmVxdWVzdBo2Lmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJhdGNoUmVzZXJ2ZUxpbmVJdGVtc1Jl",
+            "c3BvbnNlIkjaQQxwYXJlbnQsbmFtZXOC0+STAjMiLi92MS97cGFyZW50PW5l",
+            "dHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaFJlc2VydmU6ASoS0AEKFUJhdGNo",
+            "UmVsZWFzZUxpbmVJdGVtcxI1Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkJh",
+            "dGNoUmVsZWFzZUxpbmVJdGVtc1JlcXVlc3QaNi5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5CYXRjaFJlbGVhc2VMaW5lSXRlbXNSZXNwb25zZSJI2kEMcGFy",
+            "ZW50LG5hbWVzgtPkkwIzIi4vdjEve3BhcmVudD1uZXR3b3Jrcy8qfS9saW5l",
+            "SXRlbXM6YmF0Y2hSZWxlYXNlOgEqEtABChVCYXRjaEFyY2hpdmVMaW5lSXRl",
+            "bXMSNS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaEFyY2hpdmVMaW5l",
+            "SXRlbXNSZXF1ZXN0GjYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hB",
+            "cmNoaXZlTGluZUl0ZW1zUmVzcG9uc2UiSNpBDHBhcmVudCxuYW1lc4LT5JMC",
+            "MyIuL3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vbGluZUl0ZW1zOmJhdGNoQXJj",
+            "aGl2ZToBKhLYAQoXQmF0Y2hVbmFyY2hpdmVMaW5lSXRlbXMSNy5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5CYXRjaFVuYXJjaGl2ZUxpbmVJdGVtc1JlcXVl",
+            "c3QaOC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFVuYXJjaGl2ZUxp",
+            "bmVJdGVtc1Jlc3BvbnNlIkraQQxwYXJlbnQsbmFtZXOC0+STAjUiMC92MS97",
+            "cGFyZW50PW5ldHdvcmtzLyp9L2xpbmVJdGVtczpiYXRjaFVuYXJjaGl2ZToB",
+            "Khp6ykEYYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t0kFcaHR0cHM6Ly93d3cu",
+            "Z29vZ2xlYXBpcy5jb20vYXV0aC9hZG1hbmFnZXIsaHR0cHM6Ly93d3cuZ29v",
+            "Z2xlYXBpcy5jb20vYXV0aC9hZG1hbmFnZXIucmVhZG9ubHlCyAEKG2NvbS5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MUIUTGluZUl0ZW1TZXJ2aWNlUHJvdG9Q",
+            "AVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMv",
+            "YWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2Vy",
+            "LlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6",
+            "QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.LineItemMessagesReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -195,15 +176,11 @@ namespace Google.Ads.AdManager.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchActivateLineItemsResponse), global::Google.Ads.AdManager.V1.BatchActivateLineItemsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchPauseLineItemsRequest), global::Google.Ads.AdManager.V1.BatchPauseLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchPauseLineItemsResponse), global::Google.Ads.AdManager.V1.BatchPauseLineItemsResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeLineItemsRequest), global::Google.Ads.AdManager.V1.BatchResumeLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeLineItemsRequest), global::Google.Ads.AdManager.V1.BatchResumeLineItemsRequest.Parser, new[]{ "Parent", "Names", "AllowOverbook" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeLineItemsResponse), global::Google.Ads.AdManager.V1.BatchResumeLineItemsResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest), global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse), global::Google.Ads.AdManager.V1.BatchResumeAndOverbookLineItemsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest), global::Google.Ads.AdManager.V1.BatchDeleteLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest), global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest), global::Google.Ads.AdManager.V1.BatchReserveLineItemsRequest.Parser, new[]{ "Parent", "Names", "AllowOverbook" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse), global::Google.Ads.AdManager.V1.BatchReserveLineItemsResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest), global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse), global::Google.Ads.AdManager.V1.BatchReserveAndOverbookLineItemsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest), global::Google.Ads.AdManager.V1.BatchReleaseLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchReleaseLineItemsResponse), global::Google.Ads.AdManager.V1.BatchReleaseLineItemsResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.BatchArchiveLineItemsRequest), global::Google.Ads.AdManager.V1.BatchArchiveLineItemsRequest.Parser, new[]{ "Parent", "Names" }, null, null, null, null),
@@ -3380,6 +3357,7 @@ namespace Google.Ads.AdManager.V1 {
     public BatchResumeLineItemsRequest(BatchResumeLineItemsRequest other) : this() {
       parent_ = other.parent_;
       names_ = other.names_.Clone();
+      allowOverbook_ = other.allowOverbook_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3420,6 +3398,21 @@ namespace Google.Ads.AdManager.V1 {
       get { return names_; }
     }
 
+    /// <summary>Field number for the "allow_overbook" field.</summary>
+    public const int AllowOverbookFieldNumber = 3;
+    private bool allowOverbook_;
+    /// <summary>
+    /// Optional. Whether to allow overbooking when resuming line items.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool AllowOverbook {
+      get { return allowOverbook_; }
+      set {
+        allowOverbook_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3437,6 +3430,7 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (Parent != other.Parent) return false;
       if(!names_.Equals(other.names_)) return false;
+      if (AllowOverbook != other.AllowOverbook) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3446,6 +3440,7 @@ namespace Google.Ads.AdManager.V1 {
       int hash = 1;
       if (Parent.Length != 0) hash ^= Parent.GetHashCode();
       hash ^= names_.GetHashCode();
+      if (AllowOverbook != false) hash ^= AllowOverbook.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3469,6 +3464,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(output, _repeated_names_codec);
+      if (AllowOverbook != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(AllowOverbook);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3484,6 +3483,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(ref output, _repeated_names_codec);
+      if (AllowOverbook != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(AllowOverbook);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3498,6 +3501,9 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
       }
       size += names_.CalculateSize(_repeated_names_codec);
+      if (AllowOverbook != false) {
+        size += 1 + 1;
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -3514,6 +3520,9 @@ namespace Google.Ads.AdManager.V1 {
         Parent = other.Parent;
       }
       names_.Add(other.names_);
+      if (other.AllowOverbook != false) {
+        AllowOverbook = other.AllowOverbook;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3541,6 +3550,10 @@ namespace Google.Ads.AdManager.V1 {
             names_.AddEntriesFrom(input, _repeated_names_codec);
             break;
           }
+          case 24: {
+            AllowOverbook = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -3566,6 +3579,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 18: {
             names_.AddEntriesFrom(ref input, _repeated_names_codec);
+            break;
+          }
+          case 24: {
+            AllowOverbook = input.ReadBool();
             break;
           }
         }
@@ -3740,405 +3757,6 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Request object for `BatchResumeAndOverbookLineItems` method.
-  /// </summary>
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class BatchResumeAndOverbookLineItemsRequest : pb::IMessage<BatchResumeAndOverbookLineItemsRequest>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<BatchResumeAndOverbookLineItemsRequest> _parser = new pb::MessageParser<BatchResumeAndOverbookLineItemsRequest>(() => new BatchResumeAndOverbookLineItemsRequest());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<BatchResumeAndOverbookLineItemsRequest> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[15]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsRequest() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsRequest(BatchResumeAndOverbookLineItemsRequest other) : this() {
-      parent_ = other.parent_;
-      names_ = other.names_.Clone();
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsRequest Clone() {
-      return new BatchResumeAndOverbookLineItemsRequest(this);
-    }
-
-    /// <summary>Field number for the "parent" field.</summary>
-    public const int ParentFieldNumber = 1;
-    private string parent_ = "";
-    /// <summary>
-    /// Required. The parent resource where `LineItems` will be updated.
-    /// Format: `networks/{network_code}`
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public string Parent {
-      get { return parent_; }
-      set {
-        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-
-    /// <summary>Field number for the "names" field.</summary>
-    public const int NamesFieldNumber = 2;
-    private static readonly pb::FieldCodec<string> _repeated_names_codec
-        = pb::FieldCodec.ForString(18);
-    private readonly pbc::RepeatedField<string> names_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Required. The names of the `LineItem` objects to resume and overbook.
-    /// Format: `networks/{network_code}/lineItems/{line_item}`
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<string> Names {
-      get { return names_; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as BatchResumeAndOverbookLineItemsRequest);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(BatchResumeAndOverbookLineItemsRequest other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (Parent != other.Parent) return false;
-      if(!names_.Equals(other.names_)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
-      hash ^= names_.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (Parent.Length != 0) {
-        output.WriteRawTag(10);
-        output.WriteString(Parent);
-      }
-      names_.WriteTo(output, _repeated_names_codec);
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (Parent.Length != 0) {
-        output.WriteRawTag(10);
-        output.WriteString(Parent);
-      }
-      names_.WriteTo(ref output, _repeated_names_codec);
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (Parent.Length != 0) {
-        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
-      }
-      size += names_.CalculateSize(_repeated_names_codec);
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(BatchResumeAndOverbookLineItemsRequest other) {
-      if (other == null) {
-        return;
-      }
-      if (other.Parent.Length != 0) {
-        Parent = other.Parent;
-      }
-      names_.Add(other.names_);
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            Parent = input.ReadString();
-            break;
-          }
-          case 18: {
-            names_.AddEntriesFrom(input, _repeated_names_codec);
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            Parent = input.ReadString();
-            break;
-          }
-          case 18: {
-            names_.AddEntriesFrom(ref input, _repeated_names_codec);
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// Response object for `BatchResumeAndOverbookLineItems` method.
-  /// </summary>
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class BatchResumeAndOverbookLineItemsResponse : pb::IMessage<BatchResumeAndOverbookLineItemsResponse>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<BatchResumeAndOverbookLineItemsResponse> _parser = new pb::MessageParser<BatchResumeAndOverbookLineItemsResponse>(() => new BatchResumeAndOverbookLineItemsResponse());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<BatchResumeAndOverbookLineItemsResponse> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[16]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsResponse() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsResponse(BatchResumeAndOverbookLineItemsResponse other) : this() {
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchResumeAndOverbookLineItemsResponse Clone() {
-      return new BatchResumeAndOverbookLineItemsResponse(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as BatchResumeAndOverbookLineItemsResponse);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(BatchResumeAndOverbookLineItemsResponse other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(BatchResumeAndOverbookLineItemsResponse other) {
-      if (other == null) {
-        return;
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
   /// Request object for `BatchDeleteLineItems` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -4156,7 +3774,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4391,7 +4009,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4413,6 +4031,7 @@ namespace Google.Ads.AdManager.V1 {
     public BatchReserveLineItemsRequest(BatchReserveLineItemsRequest other) : this() {
       parent_ = other.parent_;
       names_ = other.names_.Clone();
+      allowOverbook_ = other.allowOverbook_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4453,6 +4072,21 @@ namespace Google.Ads.AdManager.V1 {
       get { return names_; }
     }
 
+    /// <summary>Field number for the "allow_overbook" field.</summary>
+    public const int AllowOverbookFieldNumber = 3;
+    private bool allowOverbook_;
+    /// <summary>
+    /// Optional. Whether to allow overbooking when reserving inventory.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool AllowOverbook {
+      get { return allowOverbook_; }
+      set {
+        allowOverbook_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4470,6 +4104,7 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (Parent != other.Parent) return false;
       if(!names_.Equals(other.names_)) return false;
+      if (AllowOverbook != other.AllowOverbook) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4479,6 +4114,7 @@ namespace Google.Ads.AdManager.V1 {
       int hash = 1;
       if (Parent.Length != 0) hash ^= Parent.GetHashCode();
       hash ^= names_.GetHashCode();
+      if (AllowOverbook != false) hash ^= AllowOverbook.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4502,6 +4138,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(output, _repeated_names_codec);
+      if (AllowOverbook != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(AllowOverbook);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4517,6 +4157,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteString(Parent);
       }
       names_.WriteTo(ref output, _repeated_names_codec);
+      if (AllowOverbook != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(AllowOverbook);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4531,6 +4175,9 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
       }
       size += names_.CalculateSize(_repeated_names_codec);
+      if (AllowOverbook != false) {
+        size += 1 + 1;
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -4547,6 +4194,9 @@ namespace Google.Ads.AdManager.V1 {
         Parent = other.Parent;
       }
       names_.Add(other.names_);
+      if (other.AllowOverbook != false) {
+        AllowOverbook = other.AllowOverbook;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -4572,6 +4222,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 18: {
             names_.AddEntriesFrom(input, _repeated_names_codec);
+            break;
+          }
+          case 24: {
+            AllowOverbook = input.ReadBool();
             break;
           }
         }
@@ -4601,6 +4255,10 @@ namespace Google.Ads.AdManager.V1 {
             names_.AddEntriesFrom(ref input, _repeated_names_codec);
             break;
           }
+          case 24: {
+            AllowOverbook = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -4626,7 +4284,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4773,405 +4431,6 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Request object for `BatchReserveAndOverbookLineItems` method.
-  /// </summary>
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class BatchReserveAndOverbookLineItemsRequest : pb::IMessage<BatchReserveAndOverbookLineItemsRequest>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<BatchReserveAndOverbookLineItemsRequest> _parser = new pb::MessageParser<BatchReserveAndOverbookLineItemsRequest>(() => new BatchReserveAndOverbookLineItemsRequest());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<BatchReserveAndOverbookLineItemsRequest> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[20]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsRequest() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsRequest(BatchReserveAndOverbookLineItemsRequest other) : this() {
-      parent_ = other.parent_;
-      names_ = other.names_.Clone();
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsRequest Clone() {
-      return new BatchReserveAndOverbookLineItemsRequest(this);
-    }
-
-    /// <summary>Field number for the "parent" field.</summary>
-    public const int ParentFieldNumber = 1;
-    private string parent_ = "";
-    /// <summary>
-    /// Required. The parent resource where `LineItems` will be updated.
-    /// Format: `networks/{network_code}`
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public string Parent {
-      get { return parent_; }
-      set {
-        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-      }
-    }
-
-    /// <summary>Field number for the "names" field.</summary>
-    public const int NamesFieldNumber = 2;
-    private static readonly pb::FieldCodec<string> _repeated_names_codec
-        = pb::FieldCodec.ForString(18);
-    private readonly pbc::RepeatedField<string> names_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Required. The names of the `LineItem` objects to reserve and overbook.
-    /// Format: `networks/{network_code}/lineItems/{line_item}`
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<string> Names {
-      get { return names_; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as BatchReserveAndOverbookLineItemsRequest);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(BatchReserveAndOverbookLineItemsRequest other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      if (Parent != other.Parent) return false;
-      if(!names_.Equals(other.names_)) return false;
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
-      hash ^= names_.GetHashCode();
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (Parent.Length != 0) {
-        output.WriteRawTag(10);
-        output.WriteString(Parent);
-      }
-      names_.WriteTo(output, _repeated_names_codec);
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (Parent.Length != 0) {
-        output.WriteRawTag(10);
-        output.WriteString(Parent);
-      }
-      names_.WriteTo(ref output, _repeated_names_codec);
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (Parent.Length != 0) {
-        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
-      }
-      size += names_.CalculateSize(_repeated_names_codec);
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(BatchReserveAndOverbookLineItemsRequest other) {
-      if (other == null) {
-        return;
-      }
-      if (other.Parent.Length != 0) {
-        Parent = other.Parent;
-      }
-      names_.Add(other.names_);
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-          case 10: {
-            Parent = input.ReadString();
-            break;
-          }
-          case 18: {
-            names_.AddEntriesFrom(input, _repeated_names_codec);
-            break;
-          }
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-          case 10: {
-            Parent = input.ReadString();
-            break;
-          }
-          case 18: {
-            names_.AddEntriesFrom(ref input, _repeated_names_codec);
-            break;
-          }
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
-  /// Response object for `BatchReserveAndOverbookLineItems` method.
-  /// </summary>
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class BatchReserveAndOverbookLineItemsResponse : pb::IMessage<BatchReserveAndOverbookLineItemsResponse>
-  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      , pb::IBufferMessage
-  #endif
-  {
-    private static readonly pb::MessageParser<BatchReserveAndOverbookLineItemsResponse> _parser = new pb::MessageParser<BatchReserveAndOverbookLineItemsResponse>(() => new BatchReserveAndOverbookLineItemsResponse());
-    private pb::UnknownFieldSet _unknownFields;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<BatchReserveAndOverbookLineItemsResponse> Parser { get { return _parser; } }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[21]; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    pbr::MessageDescriptor pb::IMessage.Descriptor {
-      get { return Descriptor; }
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsResponse() {
-      OnConstruction();
-    }
-
-    partial void OnConstruction();
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsResponse(BatchReserveAndOverbookLineItemsResponse other) : this() {
-      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public BatchReserveAndOverbookLineItemsResponse Clone() {
-      return new BatchReserveAndOverbookLineItemsResponse(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override bool Equals(object other) {
-      return Equals(other as BatchReserveAndOverbookLineItemsResponse);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(BatchReserveAndOverbookLineItemsResponse other) {
-      if (ReferenceEquals(other, null)) {
-        return false;
-      }
-      if (ReferenceEquals(other, this)) {
-        return true;
-      }
-      return Equals(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override int GetHashCode() {
-      int hash = 1;
-      if (_unknownFields != null) {
-        hash ^= _unknownFields.GetHashCode();
-      }
-      return hash;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public override string ToString() {
-      return pb::JsonFormatter.ToDiagnosticString(this);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void WriteTo(pb::CodedOutputStream output) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      output.WriteRawMessage(this);
-    #else
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(output);
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (_unknownFields != null) {
-        _unknownFields.WriteTo(ref output);
-      }
-    }
-    #endif
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int CalculateSize() {
-      int size = 0;
-      if (_unknownFields != null) {
-        size += _unknownFields.CalculateSize();
-      }
-      return size;
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(BatchReserveAndOverbookLineItemsResponse other) {
-      if (other == null) {
-        return;
-      }
-      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
-    }
-
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(pb::CodedInputStream input) {
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-      input.ReadRawMessage(this);
-    #else
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
-            break;
-        }
-      }
-    #endif
-    }
-
-    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
-      uint tag;
-      while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
-          default:
-            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
-            break;
-        }
-      }
-    }
-    #endif
-
-  }
-
-  /// <summary>
   /// Request object for `BatchReleaseLineItems` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -5189,7 +4448,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5424,7 +4683,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5588,7 +4847,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5823,7 +5082,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5987,7 +5246,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6222,7 +5481,7 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Google.Ads.AdManager.V1.LineItemServiceReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

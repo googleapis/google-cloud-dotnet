@@ -42,6 +42,7 @@ namespace GoogleCSharpSnippets
                 {
                     LineItemName.FromNetworkCodeLineItem("[NETWORK_CODE]", "[LINE_ITEM]"),
                 },
+                AllowOverbook = false,
             };
             // Make the request
             BatchReserveLineItemsResponse response = await lineItemServiceClient.BatchReserveLineItemsAsync(request);

@@ -50,13 +50,10 @@ namespace Google.Ads.AdManager.V1
             BatchCreateOrdersSettings = existing.BatchCreateOrdersSettings;
             BatchUpdateOrdersSettings = existing.BatchUpdateOrdersSettings;
             BatchApproveOrdersSettings = existing.BatchApproveOrdersSettings;
-            BatchApproveAndOverbookOrdersSettings = existing.BatchApproveAndOverbookOrdersSettings;
             BatchSubmitOrdersForApprovalSettings = existing.BatchSubmitOrdersForApprovalSettings;
-            BatchSubmitOrdersForApprovalAndOverbookSettings = existing.BatchSubmitOrdersForApprovalAndOverbookSettings;
             BatchSubmitOrdersForApprovalWithoutReservationChangesSettings = existing.BatchSubmitOrdersForApprovalWithoutReservationChangesSettings;
             BatchPauseOrdersSettings = existing.BatchPauseOrdersSettings;
             BatchResumeOrdersSettings = existing.BatchResumeOrdersSettings;
-            BatchResumeAndOverbookOrdersSettings = existing.BatchResumeAndOverbookOrdersSettings;
             BatchApproveOrdersWithoutReservationSettings = existing.BatchApproveOrdersWithoutReservationSettings;
             BatchArchiveOrdersSettings = existing.BatchArchiveOrdersSettings;
             BatchUnarchiveOrdersSettings = existing.BatchUnarchiveOrdersSettings;
@@ -162,25 +159,6 @@ namespace Google.Ads.AdManager.V1
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>OrderServiceClient.BatchApproveAndOverbookOrders</c> and
-        /// <c>OrderServiceClient.BatchApproveAndOverbookOrdersAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
-        /// <item><description>Retry delay multiplier: 1.3</description></item>
-        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
-        /// <item><description>Maximum attempts: 5</description></item>
-        /// <item>
-        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
-        /// </item>
-        /// <item><description>Timeout: 60 seconds.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchApproveAndOverbookOrdersSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
         /// <c>OrderServiceClient.BatchSubmitOrdersForApproval</c> and
         /// <c>OrderServiceClient.BatchSubmitOrdersForApprovalAsync</c>.
         /// </summary>
@@ -197,25 +175,6 @@ namespace Google.Ads.AdManager.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings BatchSubmitOrdersForApprovalSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>OrderServiceClient.BatchSubmitOrdersForApprovalAndOverbook</c> and
-        /// <c>OrderServiceClient.BatchSubmitOrdersForApprovalAndOverbookAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
-        /// <item><description>Retry delay multiplier: 1.3</description></item>
-        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
-        /// <item><description>Maximum attempts: 5</description></item>
-        /// <item>
-        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
-        /// </item>
-        /// <item><description>Timeout: 60 seconds.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchSubmitOrdersForApprovalAndOverbookSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -271,25 +230,6 @@ namespace Google.Ads.AdManager.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings BatchResumeOrdersSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
-
-        /// <summary>
-        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
-        /// <c>OrderServiceClient.BatchResumeAndOverbookOrders</c> and
-        /// <c>OrderServiceClient.BatchResumeAndOverbookOrdersAsync</c>.
-        /// </summary>
-        /// <remarks>
-        /// <list type="bullet">
-        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
-        /// <item><description>Retry delay multiplier: 1.3</description></item>
-        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
-        /// <item><description>Maximum attempts: 5</description></item>
-        /// <item>
-        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
-        /// </item>
-        /// <item><description>Timeout: 60 seconds.</description></item>
-        /// </list>
-        /// </remarks>
-        public gaxgrpc::CallSettings BatchResumeAndOverbookOrdersSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -695,7 +635,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -709,7 +648,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -723,7 +661,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -762,7 +699,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -801,7 +737,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -840,7 +775,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -1353,157 +1287,6 @@ namespace Google.Ads.AdManager.V1
             BatchApproveOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(BatchApproveAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(BatchApproveAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(BatchApproveAndOverbookOrdersRequest request, st::CancellationToken cancellationToken) =>
-            BatchApproveAndOverbookOrdersAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchApproveAndOverbookOrders(new BatchApproveAndOverbookOrdersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchApproveAndOverbookOrdersAsync(new BatchApproveAndOverbookOrdersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchApproveAndOverbookOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchApproveAndOverbookOrders(new BatchApproveAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchApproveAndOverbookOrdersAsync(new BatchApproveAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to approve and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(NetworkName parent, scg::IEnumerable<OrderName> names, st::CancellationToken cancellationToken) =>
-            BatchApproveAndOverbookOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
         /// Submits a list of `Order` objects for approval.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -1653,151 +1436,6 @@ namespace Google.Ads.AdManager.V1
         /// <returns>A Task containing the RPC response.</returns>
         public virtual stt::Task<BatchSubmitOrdersForApprovalResponse> BatchSubmitOrdersForApprovalAsync(NetworkName parent, scg::IEnumerable<OrderName> names, st::CancellationToken cancellationToken) =>
             BatchSubmitOrdersForApprovalAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(BatchSubmitOrdersForApprovalAndOverbookRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(BatchSubmitOrdersForApprovalAndOverbookRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(BatchSubmitOrdersForApprovalAndOverbookRequest request, st::CancellationToken cancellationToken) =>
-            BatchSubmitOrdersForApprovalAndOverbookAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchSubmitOrdersForApprovalAndOverbook(new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchSubmitOrdersForApprovalAndOverbookAsync(new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchSubmitOrdersForApprovalAndOverbookAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchSubmitOrdersForApprovalAndOverbook(new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchSubmitOrdersForApprovalAndOverbookAsync(new BatchSubmitOrdersForApprovalAndOverbookRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to submit for approval and
-        /// overbook. Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(NetworkName parent, scg::IEnumerable<OrderName> names, st::CancellationToken cancellationToken) =>
-            BatchSubmitOrdersForApprovalAndOverbookAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Submits a list of `Order` objects for approval without changing reservation
@@ -2260,157 +1898,6 @@ namespace Google.Ads.AdManager.V1
         /// <returns>A Task containing the RPC response.</returns>
         public virtual stt::Task<BatchResumeOrdersResponse> BatchResumeOrdersAsync(NetworkName parent, scg::IEnumerable<OrderName> names, st::CancellationToken cancellationToken) =>
             BatchResumeOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(BatchResumeAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(BatchResumeAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null) =>
-            throw new sys::NotImplementedException();
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(BatchResumeAndOverbookOrdersRequest request, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookOrdersAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookOrders(new BatchResumeAndOverbookOrdersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(string parent, scg::IEnumerable<string> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookOrdersAsync(new BatchResumeAndOverbookOrdersRequest
-            {
-                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
-                Names =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(string parent, scg::IEnumerable<string> names, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public virtual BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookOrders(new BatchResumeAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(NetworkName parent, scg::IEnumerable<OrderName> names, gaxgrpc::CallSettings callSettings = null) =>
-            BatchResumeAndOverbookOrdersAsync(new BatchResumeAndOverbookOrdersRequest
-            {
-                ParentAsNetworkName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
-                OrderNames =
-                {
-                    gax::GaxPreconditions.CheckNotNull(names, nameof(names)),
-                },
-            }, callSettings);
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="parent">
-        /// Required. The parent, which owns this collection of Orders.
-        /// Format: `networks/{network_code}`
-        /// </param>
-        /// <param name="names">
-        /// Required. The resource names of the orders to resume and overbook.
-        /// Format: `networks/{network_code}/orders/{order_id}`
-        /// </param>
-        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public virtual stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(NetworkName parent, scg::IEnumerable<OrderName> names, st::CancellationToken cancellationToken) =>
-            BatchResumeAndOverbookOrdersAsync(parent, names, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Approves a list of `Order` objects without changing reservation status.
@@ -3637,19 +3124,13 @@ namespace Google.Ads.AdManager.V1
 
         private readonly gaxgrpc::ApiCall<BatchApproveOrdersRequest, BatchApproveOrdersResponse> _callBatchApproveOrders;
 
-        private readonly gaxgrpc::ApiCall<BatchApproveAndOverbookOrdersRequest, BatchApproveAndOverbookOrdersResponse> _callBatchApproveAndOverbookOrders;
-
         private readonly gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalRequest, BatchSubmitOrdersForApprovalResponse> _callBatchSubmitOrdersForApproval;
-
-        private readonly gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalAndOverbookRequest, BatchSubmitOrdersForApprovalAndOverbookResponse> _callBatchSubmitOrdersForApprovalAndOverbook;
 
         private readonly gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, BatchSubmitOrdersForApprovalWithoutReservationChangesResponse> _callBatchSubmitOrdersForApprovalWithoutReservationChanges;
 
         private readonly gaxgrpc::ApiCall<BatchPauseOrdersRequest, BatchPauseOrdersResponse> _callBatchPauseOrders;
 
         private readonly gaxgrpc::ApiCall<BatchResumeOrdersRequest, BatchResumeOrdersResponse> _callBatchResumeOrders;
-
-        private readonly gaxgrpc::ApiCall<BatchResumeAndOverbookOrdersRequest, BatchResumeAndOverbookOrdersResponse> _callBatchResumeAndOverbookOrders;
 
         private readonly gaxgrpc::ApiCall<BatchApproveOrdersWithoutReservationRequest, BatchApproveOrdersWithoutReservationResponse> _callBatchApproveOrdersWithoutReservation;
 
@@ -3697,15 +3178,9 @@ namespace Google.Ads.AdManager.V1
             _callBatchApproveOrders = clientHelper.BuildApiCall<BatchApproveOrdersRequest, BatchApproveOrdersResponse>("BatchApproveOrders", grpcClient.BatchApproveOrdersAsync, grpcClient.BatchApproveOrders, effectiveSettings.BatchApproveOrdersSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchApproveOrders);
             Modify_BatchApproveOrdersApiCall(ref _callBatchApproveOrders);
-            _callBatchApproveAndOverbookOrders = clientHelper.BuildApiCall<BatchApproveAndOverbookOrdersRequest, BatchApproveAndOverbookOrdersResponse>("BatchApproveAndOverbookOrders", grpcClient.BatchApproveAndOverbookOrdersAsync, grpcClient.BatchApproveAndOverbookOrders, effectiveSettings.BatchApproveAndOverbookOrdersSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchApproveAndOverbookOrders);
-            Modify_BatchApproveAndOverbookOrdersApiCall(ref _callBatchApproveAndOverbookOrders);
             _callBatchSubmitOrdersForApproval = clientHelper.BuildApiCall<BatchSubmitOrdersForApprovalRequest, BatchSubmitOrdersForApprovalResponse>("BatchSubmitOrdersForApproval", grpcClient.BatchSubmitOrdersForApprovalAsync, grpcClient.BatchSubmitOrdersForApproval, effectiveSettings.BatchSubmitOrdersForApprovalSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchSubmitOrdersForApproval);
             Modify_BatchSubmitOrdersForApprovalApiCall(ref _callBatchSubmitOrdersForApproval);
-            _callBatchSubmitOrdersForApprovalAndOverbook = clientHelper.BuildApiCall<BatchSubmitOrdersForApprovalAndOverbookRequest, BatchSubmitOrdersForApprovalAndOverbookResponse>("BatchSubmitOrdersForApprovalAndOverbook", grpcClient.BatchSubmitOrdersForApprovalAndOverbookAsync, grpcClient.BatchSubmitOrdersForApprovalAndOverbook, effectiveSettings.BatchSubmitOrdersForApprovalAndOverbookSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchSubmitOrdersForApprovalAndOverbook);
-            Modify_BatchSubmitOrdersForApprovalAndOverbookApiCall(ref _callBatchSubmitOrdersForApprovalAndOverbook);
             _callBatchSubmitOrdersForApprovalWithoutReservationChanges = clientHelper.BuildApiCall<BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, BatchSubmitOrdersForApprovalWithoutReservationChangesResponse>("BatchSubmitOrdersForApprovalWithoutReservationChanges", grpcClient.BatchSubmitOrdersForApprovalWithoutReservationChangesAsync, grpcClient.BatchSubmitOrdersForApprovalWithoutReservationChanges, effectiveSettings.BatchSubmitOrdersForApprovalWithoutReservationChangesSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchSubmitOrdersForApprovalWithoutReservationChanges);
             Modify_BatchSubmitOrdersForApprovalWithoutReservationChangesApiCall(ref _callBatchSubmitOrdersForApprovalWithoutReservationChanges);
@@ -3715,9 +3190,6 @@ namespace Google.Ads.AdManager.V1
             _callBatchResumeOrders = clientHelper.BuildApiCall<BatchResumeOrdersRequest, BatchResumeOrdersResponse>("BatchResumeOrders", grpcClient.BatchResumeOrdersAsync, grpcClient.BatchResumeOrders, effectiveSettings.BatchResumeOrdersSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchResumeOrders);
             Modify_BatchResumeOrdersApiCall(ref _callBatchResumeOrders);
-            _callBatchResumeAndOverbookOrders = clientHelper.BuildApiCall<BatchResumeAndOverbookOrdersRequest, BatchResumeAndOverbookOrdersResponse>("BatchResumeAndOverbookOrders", grpcClient.BatchResumeAndOverbookOrdersAsync, grpcClient.BatchResumeAndOverbookOrders, effectiveSettings.BatchResumeAndOverbookOrdersSettings).WithGoogleRequestParam("parent", request => request.Parent);
-            Modify_ApiCall(ref _callBatchResumeAndOverbookOrders);
-            Modify_BatchResumeAndOverbookOrdersApiCall(ref _callBatchResumeAndOverbookOrders);
             _callBatchApproveOrdersWithoutReservation = clientHelper.BuildApiCall<BatchApproveOrdersWithoutReservationRequest, BatchApproveOrdersWithoutReservationResponse>("BatchApproveOrdersWithoutReservation", grpcClient.BatchApproveOrdersWithoutReservationAsync, grpcClient.BatchApproveOrdersWithoutReservation, effectiveSettings.BatchApproveOrdersWithoutReservationSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callBatchApproveOrdersWithoutReservation);
             Modify_BatchApproveOrdersWithoutReservationApiCall(ref _callBatchApproveOrdersWithoutReservation);
@@ -3757,19 +3229,13 @@ namespace Google.Ads.AdManager.V1
 
         partial void Modify_BatchApproveOrdersApiCall(ref gaxgrpc::ApiCall<BatchApproveOrdersRequest, BatchApproveOrdersResponse> call);
 
-        partial void Modify_BatchApproveAndOverbookOrdersApiCall(ref gaxgrpc::ApiCall<BatchApproveAndOverbookOrdersRequest, BatchApproveAndOverbookOrdersResponse> call);
-
         partial void Modify_BatchSubmitOrdersForApprovalApiCall(ref gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalRequest, BatchSubmitOrdersForApprovalResponse> call);
-
-        partial void Modify_BatchSubmitOrdersForApprovalAndOverbookApiCall(ref gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalAndOverbookRequest, BatchSubmitOrdersForApprovalAndOverbookResponse> call);
 
         partial void Modify_BatchSubmitOrdersForApprovalWithoutReservationChangesApiCall(ref gaxgrpc::ApiCall<BatchSubmitOrdersForApprovalWithoutReservationChangesRequest, BatchSubmitOrdersForApprovalWithoutReservationChangesResponse> call);
 
         partial void Modify_BatchPauseOrdersApiCall(ref gaxgrpc::ApiCall<BatchPauseOrdersRequest, BatchPauseOrdersResponse> call);
 
         partial void Modify_BatchResumeOrdersApiCall(ref gaxgrpc::ApiCall<BatchResumeOrdersRequest, BatchResumeOrdersResponse> call);
-
-        partial void Modify_BatchResumeAndOverbookOrdersApiCall(ref gaxgrpc::ApiCall<BatchResumeAndOverbookOrdersRequest, BatchResumeAndOverbookOrdersResponse> call);
 
         partial void Modify_BatchApproveOrdersWithoutReservationApiCall(ref gaxgrpc::ApiCall<BatchApproveOrdersWithoutReservationRequest, BatchApproveOrdersWithoutReservationResponse> call);
 
@@ -3802,19 +3268,13 @@ namespace Google.Ads.AdManager.V1
 
         partial void Modify_BatchApproveOrdersRequest(ref BatchApproveOrdersRequest request, ref gaxgrpc::CallSettings settings);
 
-        partial void Modify_BatchApproveAndOverbookOrdersRequest(ref BatchApproveAndOverbookOrdersRequest request, ref gaxgrpc::CallSettings settings);
-
         partial void Modify_BatchSubmitOrdersForApprovalRequest(ref BatchSubmitOrdersForApprovalRequest request, ref gaxgrpc::CallSettings settings);
-
-        partial void Modify_BatchSubmitOrdersForApprovalAndOverbookRequest(ref BatchSubmitOrdersForApprovalAndOverbookRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchSubmitOrdersForApprovalWithoutReservationChangesRequest(ref BatchSubmitOrdersForApprovalWithoutReservationChangesRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchPauseOrdersRequest(ref BatchPauseOrdersRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchResumeOrdersRequest(ref BatchResumeOrdersRequest request, ref gaxgrpc::CallSettings settings);
-
-        partial void Modify_BatchResumeAndOverbookOrdersRequest(ref BatchResumeAndOverbookOrdersRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_BatchApproveOrdersWithoutReservationRequest(ref BatchApproveOrdersWithoutReservationRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -3860,7 +3320,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -3877,7 +3336,6 @@ namespace Google.Ads.AdManager.V1
         /// Lists `Order` objects.
         /// 
         /// Fields used for literal matching in filter string:
-        /// * `order_id`
         /// * `display_name`
         /// * `external_order_id`
         /// </summary>
@@ -3963,30 +3421,6 @@ namespace Google.Ads.AdManager.V1
         }
 
         /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchApproveAndOverbookOrdersResponse BatchApproveAndOverbookOrders(BatchApproveAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchApproveAndOverbookOrdersRequest(ref request, ref callSettings);
-            return _callBatchApproveAndOverbookOrders.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Approves and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchApproveAndOverbookOrdersResponse> BatchApproveAndOverbookOrdersAsync(BatchApproveAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchApproveAndOverbookOrdersRequest(ref request, ref callSettings);
-            return _callBatchApproveAndOverbookOrders.Async(request, callSettings);
-        }
-
-        /// <summary>
         /// Submits a list of `Order` objects for approval.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -4008,30 +3442,6 @@ namespace Google.Ads.AdManager.V1
         {
             Modify_BatchSubmitOrdersForApprovalRequest(ref request, ref callSettings);
             return _callBatchSubmitOrdersForApproval.Async(request, callSettings);
-        }
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchSubmitOrdersForApprovalAndOverbookResponse BatchSubmitOrdersForApprovalAndOverbook(BatchSubmitOrdersForApprovalAndOverbookRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchSubmitOrdersForApprovalAndOverbookRequest(ref request, ref callSettings);
-            return _callBatchSubmitOrdersForApprovalAndOverbook.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Submits and overbooks a list of `Order` objects for approval.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchSubmitOrdersForApprovalAndOverbookResponse> BatchSubmitOrdersForApprovalAndOverbookAsync(BatchSubmitOrdersForApprovalAndOverbookRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchSubmitOrdersForApprovalAndOverbookRequest(ref request, ref callSettings);
-            return _callBatchSubmitOrdersForApprovalAndOverbook.Async(request, callSettings);
         }
 
         /// <summary>
@@ -4106,30 +3516,6 @@ namespace Google.Ads.AdManager.V1
         {
             Modify_BatchResumeOrdersRequest(ref request, ref callSettings);
             return _callBatchResumeOrders.Async(request, callSettings);
-        }
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>The RPC response.</returns>
-        public override BatchResumeAndOverbookOrdersResponse BatchResumeAndOverbookOrders(BatchResumeAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchResumeAndOverbookOrdersRequest(ref request, ref callSettings);
-            return _callBatchResumeAndOverbookOrders.Sync(request, callSettings);
-        }
-
-        /// <summary>
-        /// Resumes and overbooks a list of `Order` objects.
-        /// </summary>
-        /// <param name="request">The request object containing all of the parameters for the API call.</param>
-        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
-        /// <returns>A Task containing the RPC response.</returns>
-        public override stt::Task<BatchResumeAndOverbookOrdersResponse> BatchResumeAndOverbookOrdersAsync(BatchResumeAndOverbookOrdersRequest request, gaxgrpc::CallSettings callSettings = null)
-        {
-            Modify_BatchResumeAndOverbookOrdersRequest(ref request, ref callSettings);
-            return _callBatchResumeAndOverbookOrders.Async(request, callSettings);
         }
 
         /// <summary>
