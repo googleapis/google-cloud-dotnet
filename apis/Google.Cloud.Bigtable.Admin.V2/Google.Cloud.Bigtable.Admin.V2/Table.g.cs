@@ -61,7 +61,7 @@ namespace Google.Cloud.Bigtable.Admin.V2 {
             "ChVVTlBMQU5ORURfTUFJTlRFTkFOQ0UQAxIJCgVSRUFEWRAEEhQKEFJFQURZ",
             "X09QVElNSVpJTkcQBRqTAgoVQXV0b21hdGVkQmFja3VwUG9saWN5EjkKEHJl",
             "dGVudGlvbl9wZXJpb2QYASABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRp",
-            "b25CBOJBAQISLAoJZnJlcXVlbmN5GAIgASgLMhkuZ29vZ2xlLnByb3RvYnVm",
+            "b25CBOJBAQESLAoJZnJlcXVlbmN5GAIgASgLMhkuZ29vZ2xlLnByb3RvYnVm",
             "LkR1cmF0aW9uEj0KCWxvY2F0aW9ucxgDIAMoCUIq4kEBAfpBIwohbG9jYXRp",
             "b25zLmdvb2dsZWFwaXMuY29tL0xvY2F0aW9uEjoKEWtlZXBfaG90X2R1cmF0",
             "aW9uGAQgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBEhYK",
@@ -1868,8 +1868,9 @@ namespace Google.Cloud.Bigtable.Admin.V2 {
         public const int RetentionPeriodFieldNumber = 1;
         private global::Google.Protobuf.WellKnownTypes.Duration retentionPeriod_;
         /// <summary>
-        /// Required. How long the automated backups should be retained. Values must
-        /// be at least 3 days and at most 90 days.
+        /// Optional. How long the automated backups should be retained. Values must
+        /// be at least 3 days and at most 90 days. Required unless automated backups
+        /// are disabled.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
