@@ -542,7 +542,8 @@ namespace Google.Cloud.StorageInsights.V1
         public virtual gcl::LocationsClient LocationsClient => throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -551,7 +552,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -560,10 +562,11 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportConfigsRequest
+        /// Required. Parent value for `ListReportConfigsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -593,10 +596,11 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportConfigsRequest
+        /// Required. Parent value for `ListReportConfigsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -626,10 +630,11 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportConfigsRequest
+        /// Required. Parent value for `ListReportConfigsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -659,10 +664,11 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportConfigsRequest
+        /// Required. Parent value for `ListReportConfigsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -692,7 +698,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -701,7 +708,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -710,7 +718,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -719,7 +728,8 @@ namespace Google.Cloud.StorageInsights.V1
             GetReportConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -733,7 +743,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -747,7 +758,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -758,7 +770,8 @@ namespace Google.Cloud.StorageInsights.V1
             GetReportConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -772,7 +785,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -786,7 +800,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -797,7 +812,8 @@ namespace Google.Cloud.StorageInsights.V1
             GetReportConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -806,7 +822,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -815,7 +832,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -824,7 +842,8 @@ namespace Google.Cloud.StorageInsights.V1
             CreateReportConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -842,7 +861,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -860,7 +880,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -874,7 +895,8 @@ namespace Google.Cloud.StorageInsights.V1
             CreateReportConfigAsync(parent, reportConfig, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -892,7 +914,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -910,7 +933,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="parent">
         /// Required. Value for parent.
@@ -924,7 +948,8 @@ namespace Google.Cloud.StorageInsights.V1
             CreateReportConfigAsync(parent, reportConfig, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -933,7 +958,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -942,7 +968,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -951,17 +978,19 @@ namespace Google.Cloud.StorageInsights.V1
             UpdateReportConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="reportConfig">
         /// Required. The resource being updated
         /// </param>
         /// <param name="updateMask">
-        /// Required. Field mask is used to specify the fields to be overwritten in the
-        /// ReportConfig resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields will be overwritten.
+        /// Required. A mask specifying a list of fields to be updated in the
+        /// [`ReportConfig`][StorageInsights.UpdateReportConfigRequest.ReportConfig]
+        /// resource.
+        /// The fields specified in the `update_mask` are relative to the resource, not
+        /// the full request. A field is overwritten if it is in the mask. The
+        /// `update_mask` is required.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -973,17 +1002,19 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="reportConfig">
         /// Required. The resource being updated
         /// </param>
         /// <param name="updateMask">
-        /// Required. Field mask is used to specify the fields to be overwritten in the
-        /// ReportConfig resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields will be overwritten.
+        /// Required. A mask specifying a list of fields to be updated in the
+        /// [`ReportConfig`][StorageInsights.UpdateReportConfigRequest.ReportConfig]
+        /// resource.
+        /// The fields specified in the `update_mask` are relative to the resource, not
+        /// the full request. A field is overwritten if it is in the mask. The
+        /// `update_mask` is required.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -995,17 +1026,19 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="reportConfig">
         /// Required. The resource being updated
         /// </param>
         /// <param name="updateMask">
-        /// Required. Field mask is used to specify the fields to be overwritten in the
-        /// ReportConfig resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields will be overwritten.
+        /// Required. A mask specifying a list of fields to be updated in the
+        /// [`ReportConfig`][StorageInsights.UpdateReportConfigRequest.ReportConfig]
+        /// resource.
+        /// The fields specified in the `update_mask` are relative to the resource, not
+        /// the full request. A field is overwritten if it is in the mask. The
+        /// `update_mask` is required.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1013,7 +1046,8 @@ namespace Google.Cloud.StorageInsights.V1
             UpdateReportConfigAsync(reportConfig, updateMask, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1022,7 +1056,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1031,7 +1066,8 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -1040,7 +1076,8 @@ namespace Google.Cloud.StorageInsights.V1
             DeleteReportConfigAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1054,7 +1091,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1068,7 +1106,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1079,7 +1118,8 @@ namespace Google.Cloud.StorageInsights.V1
             DeleteReportConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1093,7 +1133,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1107,7 +1148,8 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1118,7 +1160,7 @@ namespace Google.Cloud.StorageInsights.V1
             DeleteReportConfigAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1127,7 +1169,7 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1136,10 +1178,10 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportDetailsRequest
+        /// Required. Parent value for `ListReportDetailsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -1169,10 +1211,10 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportDetailsRequest
+        /// Required. Parent value for `ListReportDetailsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -1202,10 +1244,10 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportDetailsRequest
+        /// Required. Parent value for `ListReportDetailsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -1235,10 +1277,10 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for ListReportDetailsRequest
+        /// Required. Parent value for `ListReportDetailsRequest`
         /// </param>
         /// <param name="pageToken">
         /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
@@ -1268,7 +1310,7 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1277,7 +1319,7 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1286,7 +1328,7 @@ namespace Google.Cloud.StorageInsights.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -1295,7 +1337,7 @@ namespace Google.Cloud.StorageInsights.V1
             GetReportDetailAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1309,7 +1351,7 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1323,7 +1365,7 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1334,7 +1376,7 @@ namespace Google.Cloud.StorageInsights.V1
             GetReportDetailAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1348,7 +1390,7 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -1362,7 +1404,7 @@ namespace Google.Cloud.StorageInsights.V1
             }, callSettings);
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="name">
         /// Required. Name of the resource
@@ -2508,7 +2550,8 @@ namespace Google.Cloud.StorageInsights.V1
         partial void Modify_UnlinkDatasetRequest(ref UnlinkDatasetRequest request, ref gaxgrpc::CallSettings settings);
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2520,7 +2563,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportConfigs in a given project and location.
+        /// Lists the inventory report configurations in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2532,7 +2576,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2544,7 +2589,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportConfig.
+        /// Gets the inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2556,7 +2602,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2568,7 +2615,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Creates a new ReportConfig in a given project and location.
+        /// Creates a new inventory report configuration in a given project for a given
+        /// location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2580,7 +2628,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2592,7 +2641,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Updates the parameters of a single ReportConfig.
+        /// Updates an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2604,7 +2654,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2616,7 +2667,8 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Deletes a single ReportConfig.
+        /// Deletes an existing inventory report configuration in a given project for a
+        /// given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2628,7 +2680,7 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2640,7 +2692,7 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Lists ReportDetails in a given project and location.
+        /// Lists the inventory reports in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2652,7 +2704,7 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2664,7 +2716,7 @@ namespace Google.Cloud.StorageInsights.V1
         }
 
         /// <summary>
-        /// Gets details of a single ReportDetail.
+        /// Gets an existing inventory report in a given project for a given location.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
