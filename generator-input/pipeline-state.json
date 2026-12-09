@@ -3954,7 +3954,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T20:45:20.120233771Z",
-            "lastGeneratedCommit": "4fd96ccaf6dfa8f6d20645f7cb526570298ceaba",
+            "lastGeneratedCommit": "f13139d307b1baba871ccfec051e29d12b3116ad",
             "lastReleasedCommit": "4fd96ccaf6dfa8f6d20645f7cb526570298ceaba",
             "apiPaths": [
                 "google/cloud/dataform/v1"
