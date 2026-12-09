@@ -4,6 +4,7 @@
         {
             "id": "Google.Ads.AdManager.V1",
             "currentVersion": "1.0.0-beta15",
+            "nextVersion": "1.0.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T19:44:17.701939906Z",
