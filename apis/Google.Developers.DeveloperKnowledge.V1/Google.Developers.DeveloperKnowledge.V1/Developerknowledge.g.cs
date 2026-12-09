@@ -29,78 +29,78 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
             "HGdvb2dsZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8aF2dvb2dsZS9hcGkvY2xp",
             "ZW50LnByb3RvGh9nb29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhln",
             "b29nbGUvYXBpL3Jlc291cmNlLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGlt",
-            "ZXN0YW1wLnByb3RvIoMDCghEb2N1bWVudBIRCgRuYW1lGAEgASgJQgPgQQgS",
-            "EAoDdXJpGAIgASgJQgPgQQMSFAoHY29udGVudBgDIAEoCUID4EEDEhgKC2Rl",
-            "c2NyaXB0aW9uGAQgASgJQgPgQQMSGAoLZGF0YV9zb3VyY2UYBSABKAlCA+BB",
-            "AxISCgV0aXRsZRgGIAEoCUID4EEDEjQKC3VwZGF0ZV90aW1lGAcgASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEj8KBHZpZXcYCCABKA4y",
-            "LC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1lbnRWaWV3",
-            "QgPgQQMSIQoUY29udGVudF9sZW5ndGhfYnl0ZXMYCSABKAVCA+BBAzpa6kFX",
-            "CipkZXZlbG9wZXJrbm93bGVkZ2UuZ29vZ2xlYXBpcy5jb20vRG9jdW1lbnQS",
-            "FGRvY3VtZW50cy97ZG9jdW1lbnR9Kglkb2N1bWVudHMyCGRvY3VtZW50IncK",
-            "G1NlYXJjaERvY3VtZW50Q2h1bmtzUmVxdWVzdBISCgVxdWVyeRgBIAEoCUID",
-            "4EECEhYKCXBhZ2Vfc2l6ZRgCIAEoBUID4EEBEhcKCnBhZ2VfdG9rZW4YAyAB",
-            "KAlCA+BBARITCgZmaWx0ZXIYBCABKAlCA+BBASJ3ChxTZWFyY2hEb2N1bWVu",
-            "dENodW5rc1Jlc3BvbnNlEj4KB3Jlc3VsdHMYASADKAsyLS5nb29nbGUuZGV2",
-            "ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1lbnRDaHVuaxIXCg9uZXh0X3Bh",
-            "Z2VfdG9rZW4YAiABKAkilwEKEkdldERvY3VtZW50UmVxdWVzdBJACgRuYW1l",
-            "GAEgASgJQjLgQQL6QSwKKmRldmVsb3Blcmtub3dsZWRnZS5nb29nbGVhcGlz",
-            "LmNvbS9Eb2N1bWVudBI/CgR2aWV3GAIgASgOMiwuZ29vZ2xlLmRldmVsb3Bl",
-            "cnMua25vd2xlZGdlLnYxLkRvY3VtZW50Vmlld0ID4EEBIp4BChhCYXRjaEdl",
-            "dERvY3VtZW50c1JlcXVlc3QSQQoFbmFtZXMYASADKAlCMuBBAvpBLAoqZGV2",
-            "ZWxvcGVya25vd2xlZGdlLmdvb2dsZWFwaXMuY29tL0RvY3VtZW50Ej8KBHZp",
-            "ZXcYAiABKA4yLC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9j",
-            "dW1lbnRWaWV3QgPgQQEiWAoZQmF0Y2hHZXREb2N1bWVudHNSZXNwb25zZRI7",
-            "Cglkb2N1bWVudHMYASADKAsyKC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVk",
-            "Z2UudjEuRG9jdW1lbnQiPQoSQW5zd2VyUXVlcnlSZXF1ZXN0EhIKBXF1ZXJ5",
-            "GAEgASgJQgPgQQISEwoGZmlsdGVyGAIgASgJQgPgQQEiTQoTQW5zd2VyUXVl",
-            "cnlSZXNwb25zZRI2CgZhbnN3ZXIYASABKAsyJi5nb29nbGUuZGV2ZWxvcGVy",
-            "cy5rbm93bGVkZ2UudjEuQW5zd2VyItsECgZBbnN3ZXISEwoLYW5zd2VyX3Rl",
-            "eHQYASABKAkSTQoJY2l0YXRpb25zGAIgAygLMjUuZ29vZ2xlLmRldmVsb3Bl",
-            "cnMua25vd2xlZGdlLnYxLkFuc3dlci5BbnN3ZXJDaXRhdGlvbkID4EEDEk8K",
-            "CnJlZmVyZW5jZXMYAyADKAsyNi5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVk",
-            "Z2UudjEuQW5zd2VyLkFuc3dlclJlZmVyZW5jZUID4EEDGo8BCg5BbnN3ZXJD",
-            "aXRhdGlvbhIYCgtzdGFydF9pbmRleBgBIAEoBUID4EEDEhYKCWVuZF9pbmRl",
-            "eBgCIAEoBUID4EEDEksKB3NvdXJjZXMYAyADKAsyNS5nb29nbGUuZGV2ZWxv",
-            "cGVycy5rbm93bGVkZ2UudjEuQW5zd2VyLkNpdGF0aW9uU291cmNlQgPgQQMa",
-            "LgoOQ2l0YXRpb25Tb3VyY2USHAoPcmVmZXJlbmNlX2luZGV4GAEgASgFQgPg",
-            "QQMaeQoPQW5zd2VyUmVmZXJlbmNlElsKEmRvY3VtZW50X3JlZmVyZW5jZRgB",
-            "IAEoCzI4Lmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5BbnN3ZXIu",
-            "RG9jdW1lbnRSZWZlcmVuY2VCA+BBA0gAQgkKB2NvbnRlbnQaXwoRRG9jdW1l",
-            "bnRSZWZlcmVuY2USSgoOZG9jdW1lbnRfY2h1bmsYASABKAsyLS5nb29nbGUu",
-            "ZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1lbnRDaHVua0ID4EEDIvIB",
-            "Cg1Eb2N1bWVudENodW5rEkIKBnBhcmVudBgBIAEoCUIy4EED+kEsCipkZXZl",
-            "bG9wZXJrbm93bGVkZ2UuZ29vZ2xlYXBpcy5jb20vRG9jdW1lbnQSDwoCaWQY",
-            "AiABKAlCA+BBAxIUCgdjb250ZW50GAMgASgJQgPgQQMSPwoIZG9jdW1lbnQY",
-            "BCABKAsyKC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1l",
-            "bnRCA+BBAxIhCg9yZWxldmFuY2Vfc2NvcmUYBSABKAFCA+BBA0gAiAEBQhIK",
-            "EF9yZWxldmFuY2Vfc2NvcmUqeQoMRG9jdW1lbnRWaWV3Eh0KGURPQ1VNRU5U",
-            "X1ZJRVdfVU5TUEVDSUZJRUQQABIXChNET0NVTUVOVF9WSUVXX0JBU0lDEAES",
-            "FgoSRE9DVU1FTlRfVklFV19GVUxMEAISGQoVRE9DVU1FTlRfVklFV19DT05U",
-            "RU5UEAMygQYKEkRldmVsb3Blcktub3dsZWRnZRK9AQoUU2VhcmNoRG9jdW1l",
-            "bnRDaHVua3MSOy5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuU2Vh",
-            "cmNoRG9jdW1lbnRDaHVua3NSZXF1ZXN0GjwuZ29vZ2xlLmRldmVsb3BlcnMu",
-            "a25vd2xlZGdlLnYxLlNlYXJjaERvY3VtZW50Q2h1bmtzUmVzcG9uc2UiKoLT",
-            "5JMCJBIiL3YxL2RvY3VtZW50czpzZWFyY2hEb2N1bWVudENodW5rcxKTAQoL",
-            "R2V0RG9jdW1lbnQSMi5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEu",
-            "R2V0RG9jdW1lbnRSZXF1ZXN0GiguZ29vZ2xlLmRldmVsb3BlcnMua25vd2xl",
-            "ZGdlLnYxLkRvY3VtZW50IibaQQRuYW1lgtPkkwIZEhcvdjEve25hbWU9ZG9j",
-            "dW1lbnRzLyoqfRKoAQoRQmF0Y2hHZXREb2N1bWVudHMSOC5nb29nbGUuZGV2",
-            "ZWxvcGVycy5rbm93bGVkZ2UudjEuQmF0Y2hHZXREb2N1bWVudHNSZXF1ZXN0",
-            "GjkuZ29vZ2xlLmRldmVsb3BlcnMua25vd2xlZGdlLnYxLkJhdGNoR2V0RG9j",
-            "dW1lbnRzUmVzcG9uc2UiHoLT5JMCGBIWL3YxL2RvY3VtZW50czpiYXRjaEdl",
-            "dBKSAQoLQW5zd2VyUXVlcnkSMi5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVk",
-            "Z2UudjEuQW5zd2VyUXVlcnlSZXF1ZXN0GjMuZ29vZ2xlLmRldmVsb3BlcnMu",
-            "a25vd2xlZGdlLnYxLkFuc3dlclF1ZXJ5UmVzcG9uc2UiGoLT5JMCFCIPL3Yx",
-            "OmFuc3dlclF1ZXJ5OgEqGlXKQSFkZXZlbG9wZXJrbm93bGVkZ2UuZ29vZ2xl",
-            "YXBpcy5jb23SQS5odHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2Ns",
-            "b3VkLXBsYXRmb3JtQoMCCiJjb20uZ29vZ2xlLmRldmVsb3BlcnMua25vd2xl",
-            "ZGdlLnYxQhdEZXZlbG9wZXJLbm93bGVkZ2VQcm90b1ABWkFjbG91ZC5nb29n",
-            "bGUuY29tL2dvL2RldmVsb3Blcmtub3dsZWRnZS9hcGl2MS9kZXZlbG9wZXJr",
-            "bm93bGVkZ2VwYqoCJ0dvb2dsZS5EZXZlbG9wZXJzLkRldmVsb3Blcktub3ds",
-            "ZWRnZS5WMcoCJ0dvb2dsZVxEZXZlbG9wZXJzXERldmVsb3Blcktub3dsZWRn",
-            "ZVxWMeoCKkdvb2dsZTo6RGV2ZWxvcGVyczo6RGV2ZWxvcGVyS25vd2xlZGdl",
-            "OjpWMWIGcHJvdG8z"));
+            "ZXN0YW1wLnByb3RvIowDCghEb2N1bWVudBISCgRuYW1lGAEgASgJQgTiQQEI",
+            "EhEKA3VyaRgCIAEoCUIE4kEBAxIVCgdjb250ZW50GAMgASgJQgTiQQEDEhkK",
+            "C2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEDEhkKC2RhdGFfc291cmNlGAUgASgJ",
+            "QgTiQQEDEhMKBXRpdGxlGAYgASgJQgTiQQEDEjUKC3VwZGF0ZV90aW1lGAcg",
+            "ASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJACgR2aWV3",
+            "GAggASgOMiwuZ29vZ2xlLmRldmVsb3BlcnMua25vd2xlZGdlLnYxLkRvY3Vt",
+            "ZW50Vmlld0IE4kEBAxIiChRjb250ZW50X2xlbmd0aF9ieXRlcxgJIAEoBUIE",
+            "4kEBAzpa6kFXCipkZXZlbG9wZXJrbm93bGVkZ2UuZ29vZ2xlYXBpcy5jb20v",
+            "RG9jdW1lbnQSFGRvY3VtZW50cy97ZG9jdW1lbnR9Kglkb2N1bWVudHMyCGRv",
+            "Y3VtZW50InsKG1NlYXJjaERvY3VtZW50Q2h1bmtzUmVxdWVzdBITCgVxdWVy",
+            "eRgBIAEoCUIE4kEBAhIXCglwYWdlX3NpemUYAiABKAVCBOJBAQESGAoKcGFn",
+            "ZV90b2tlbhgDIAEoCUIE4kEBARIUCgZmaWx0ZXIYBCABKAlCBOJBAQEidwoc",
+            "U2VhcmNoRG9jdW1lbnRDaHVua3NSZXNwb25zZRI+CgdyZXN1bHRzGAEgAygL",
+            "Mi0uZ29vZ2xlLmRldmVsb3BlcnMua25vd2xlZGdlLnYxLkRvY3VtZW50Q2h1",
+            "bmsSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIpkBChJHZXREb2N1bWVudFJl",
+            "cXVlc3QSQQoEbmFtZRgBIAEoCUIz4kEBAvpBLAoqZGV2ZWxvcGVya25vd2xl",
+            "ZGdlLmdvb2dsZWFwaXMuY29tL0RvY3VtZW50EkAKBHZpZXcYAiABKA4yLC5n",
+            "b29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1lbnRWaWV3QgTi",
+            "QQEBIqABChhCYXRjaEdldERvY3VtZW50c1JlcXVlc3QSQgoFbmFtZXMYASAD",
+            "KAlCM+JBAQL6QSwKKmRldmVsb3Blcmtub3dsZWRnZS5nb29nbGVhcGlzLmNv",
+            "bS9Eb2N1bWVudBJACgR2aWV3GAIgASgOMiwuZ29vZ2xlLmRldmVsb3BlcnMu",
+            "a25vd2xlZGdlLnYxLkRvY3VtZW50Vmlld0IE4kEBASJYChlCYXRjaEdldERv",
+            "Y3VtZW50c1Jlc3BvbnNlEjsKCWRvY3VtZW50cxgBIAMoCzIoLmdvb2dsZS5k",
+            "ZXZlbG9wZXJzLmtub3dsZWRnZS52MS5Eb2N1bWVudCI/ChJBbnN3ZXJRdWVy",
+            "eVJlcXVlc3QSEwoFcXVlcnkYASABKAlCBOJBAQISFAoGZmlsdGVyGAIgASgJ",
+            "QgTiQQEBIk0KE0Fuc3dlclF1ZXJ5UmVzcG9uc2USNgoGYW5zd2VyGAEgASgL",
+            "MiYuZ29vZ2xlLmRldmVsb3BlcnMua25vd2xlZGdlLnYxLkFuc3dlciLjBAoG",
+            "QW5zd2VyEhMKC2Fuc3dlcl90ZXh0GAEgASgJEk4KCWNpdGF0aW9ucxgCIAMo",
+            "CzI1Lmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5BbnN3ZXIuQW5z",
+            "d2VyQ2l0YXRpb25CBOJBAQMSUAoKcmVmZXJlbmNlcxgDIAMoCzI2Lmdvb2ds",
+            "ZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5BbnN3ZXIuQW5zd2VyUmVmZXJl",
+            "bmNlQgTiQQEDGpIBCg5BbnN3ZXJDaXRhdGlvbhIZCgtzdGFydF9pbmRleBgB",
+            "IAEoBUIE4kEBAxIXCgllbmRfaW5kZXgYAiABKAVCBOJBAQMSTAoHc291cmNl",
+            "cxgDIAMoCzI1Lmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5BbnN3",
+            "ZXIuQ2l0YXRpb25Tb3VyY2VCBOJBAQMaLwoOQ2l0YXRpb25Tb3VyY2USHQoP",
+            "cmVmZXJlbmNlX2luZGV4GAEgASgFQgTiQQEDGnoKD0Fuc3dlclJlZmVyZW5j",
+            "ZRJcChJkb2N1bWVudF9yZWZlcmVuY2UYASABKAsyOC5nb29nbGUuZGV2ZWxv",
+            "cGVycy5rbm93bGVkZ2UudjEuQW5zd2VyLkRvY3VtZW50UmVmZXJlbmNlQgTi",
+            "QQEDSABCCQoHY29udGVudBpgChFEb2N1bWVudFJlZmVyZW5jZRJLCg5kb2N1",
+            "bWVudF9jaHVuaxgBIAEoCzItLmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRn",
+            "ZS52MS5Eb2N1bWVudENodW5rQgTiQQEDIvcBCg1Eb2N1bWVudENodW5rEkMK",
+            "BnBhcmVudBgBIAEoCUIz4kEBA/pBLAoqZGV2ZWxvcGVya25vd2xlZGdlLmdv",
+            "b2dsZWFwaXMuY29tL0RvY3VtZW50EhAKAmlkGAIgASgJQgTiQQEDEhUKB2Nv",
+            "bnRlbnQYAyABKAlCBOJBAQMSQAoIZG9jdW1lbnQYBCABKAsyKC5nb29nbGUu",
+            "ZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1lbnRCBOJBAQMSIgoPcmVs",
+            "ZXZhbmNlX3Njb3JlGAUgASgBQgTiQQEDSACIAQFCEgoQX3JlbGV2YW5jZV9z",
+            "Y29yZSp5CgxEb2N1bWVudFZpZXcSHQoZRE9DVU1FTlRfVklFV19VTlNQRUNJ",
+            "RklFRBAAEhcKE0RPQ1VNRU5UX1ZJRVdfQkFTSUMQARIWChJET0NVTUVOVF9W",
+            "SUVXX0ZVTEwQAhIZChVET0NVTUVOVF9WSUVXX0NPTlRFTlQQAzKBBgoSRGV2",
+            "ZWxvcGVyS25vd2xlZGdlEr0BChRTZWFyY2hEb2N1bWVudENodW5rcxI7Lmdv",
+            "b2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5TZWFyY2hEb2N1bWVudENo",
+            "dW5rc1JlcXVlc3QaPC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEu",
+            "U2VhcmNoRG9jdW1lbnRDaHVua3NSZXNwb25zZSIqgtPkkwIkEiIvdjEvZG9j",
+            "dW1lbnRzOnNlYXJjaERvY3VtZW50Q2h1bmtzEpMBCgtHZXREb2N1bWVudBIy",
+            "Lmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5HZXREb2N1bWVudFJl",
+            "cXVlc3QaKC5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEuRG9jdW1l",
+            "bnQiJtpBBG5hbWWC0+STAhkSFy92MS97bmFtZT1kb2N1bWVudHMvKip9EqgB",
+            "ChFCYXRjaEdldERvY3VtZW50cxI4Lmdvb2dsZS5kZXZlbG9wZXJzLmtub3ds",
+            "ZWRnZS52MS5CYXRjaEdldERvY3VtZW50c1JlcXVlc3QaOS5nb29nbGUuZGV2",
+            "ZWxvcGVycy5rbm93bGVkZ2UudjEuQmF0Y2hHZXREb2N1bWVudHNSZXNwb25z",
+            "ZSIegtPkkwIYEhYvdjEvZG9jdW1lbnRzOmJhdGNoR2V0EpIBCgtBbnN3ZXJR",
+            "dWVyeRIyLmdvb2dsZS5kZXZlbG9wZXJzLmtub3dsZWRnZS52MS5BbnN3ZXJR",
+            "dWVyeVJlcXVlc3QaMy5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjEu",
+            "QW5zd2VyUXVlcnlSZXNwb25zZSIagtPkkwIUIg8vdjE6YW5zd2VyUXVlcnk6",
+            "ASoaVcpBIWRldmVsb3Blcmtub3dsZWRnZS5nb29nbGVhcGlzLmNvbdJBLmh0",
+            "dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm1C",
+            "gwIKImNvbS5nb29nbGUuZGV2ZWxvcGVycy5rbm93bGVkZ2UudjFCF0RldmVs",
+            "b3Blcktub3dsZWRnZVByb3RvUAFaQWNsb3VkLmdvb2dsZS5jb20vZ28vZGV2",
+            "ZWxvcGVya25vd2xlZGdlL2FwaXYxL2RldmVsb3Blcmtub3dsZWRnZXBiqgIn",
+            "R29vZ2xlLkRldmVsb3BlcnMuRGV2ZWxvcGVyS25vd2xlZGdlLlYxygInR29v",
+            "Z2xlXERldmVsb3BlcnNcRGV2ZWxvcGVyS25vd2xlZGdlXFYx6gIqR29vZ2xl",
+            "OjpEZXZlbG9wZXJzOjpEZXZlbG9wZXJLbm93bGVkZ2U6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Developers.DeveloperKnowledge.V1.DocumentView), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -839,13 +839,29 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
     ///   meaningfully updated. A meaningful update is one that changes document's
     ///   markdown content or metadata.
     /// * `uri` (STRING): The document URI, e.g.
-    ///   `https://docs.cloud.google.com/bigquery/docs/tables`.
+    ///   `https://docs.cloud.google.com/bigquery/docs/tables` or
+    ///   `https://docs.cloud.google.com/bigquery/*`.
     ///
     /// INTEGER fields support `=`, `&lt;`, `&lt;=`, `>`, and `>=` operators.
     ///
     /// STRING fields support `=` (equals) and `!=` (not equals) operators for
-    /// **exact match** on the whole string. Partial match, prefix match, and
-    /// regexp match are not supported.
+    /// **exact match** on the whole string. The `uri` field also supports `*`
+    /// wildcards, as described below:
+    ///
+    /// * Each dot-separated label in the hostname can be either a literal or a
+    ///   single `*` (e.g. `uri = "https://*.google.com/bigquery/*"` or
+    ///   `uri = "https://*/bigquery/*"`), where `*` matches zero or more labels.
+    ///   Prefix wildcards are not supported for hostnames.
+    /// * Each path segment can be either a literal, a single `*`, or a prefix
+    ///   followed by a `*`, to a limit of 12 prefix characters (e.g.
+    ///   `uri = "https://docs.cloud.google.com/bigquery/*"` or
+    ///   `uri = "https://docs.cloud.google.com/*/*/reference/*"` or
+    ///   `uri = "https://docs.cloud.google.com/*/docs/release-notes"` or
+    ///   `uri = "https://docs.cloud.google.com/big*/*"`), where `/*/` matches a
+    ///   single path segment at that position and a trailing `/*` matches zero or
+    ///   more additional path segments.
+    /// * Wildcard `uri` filters support up to five path segments before a trailing
+    ///   `/*`, or four without a trailing `/*`.
     ///
     /// TIMESTAMP fields support `=`, `&lt;`, `&lt;=`, `>`, and `>=` operators.
     /// Timestamps must be in RFC-3339 format, e.g., `"2025-01-01T00:00:00Z"`.
@@ -869,6 +885,10 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
     /// * `update_time >= "2025-01-22T00:00:00Z" AND (data_source =
     ///   "developer.chrome.com" OR data_source = "web.dev")`
     /// * `uri = "https://docs.cloud.google.com/release-notes"`
+    /// * `uri = "https://docs.cloud.google.com/bigquery/*"`
+    /// * `uri != "https://docs.cloud.google.com/bigquery/*"`
+    /// * `uri = "https://docs.cloud.google.com/*/*/reference/*"`
+    /// * `uri = "https://*.google.com/big*/*"`
     ///
     /// The `filter` string must not exceed 500 characters; values longer than 500
     /// characters will result in an `INVALID_ARGUMENT` error.
@@ -2087,7 +2107,9 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
     public const int QueryFieldNumber = 1;
     private string query_ = "";
     /// <summary>
-    /// Required. The query to answer.
+    /// Required. The query to answer. The query must not exceed 2,000 Unicode
+    /// characters; values longer than 2,000 Unicode characters will result in an
+    /// `INVALID_ARGUMENT` error.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2118,13 +2140,29 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
     ///   meaningfully updated. A meaningful update is one that changes document's
     ///   markdown content or metadata.
     /// * `uri` (STRING): The document URI, e.g.
-    ///   `https://docs.cloud.google.com/bigquery/docs/tables`.
+    ///   `https://docs.cloud.google.com/bigquery/docs/tables` or
+    ///   `https://docs.cloud.google.com/bigquery/*`.
     ///
     /// INTEGER fields support `=`, `&lt;`, `&lt;=`, `>`, and `>=` operators.
     ///
     /// STRING fields support `=` (equals) and `!=` (not equals) operators for
-    /// **exact match** on the whole string. Partial match, prefix match, and
-    /// regexp match are not supported.
+    /// **exact match** on the whole string. The `uri` field also supports `*`
+    /// wildcards, as described below:
+    ///
+    /// * Each dot-separated label in the hostname can be either a literal or a
+    ///   single `*` (e.g. `uri = "https://*.google.com/bigquery/*"` or
+    ///   `uri = "https://*/bigquery/*"`), where `*` matches zero or more labels.
+    ///   Prefix wildcards are not supported for hostnames.
+    /// * Each path segment can be either a literal, a single `*`, or a prefix
+    ///   followed by a `*`, to a limit of 12 prefix characters (e.g.
+    ///   `uri = "https://docs.cloud.google.com/bigquery/*"` or
+    ///   `uri = "https://docs.cloud.google.com/*/*/reference/*"` or
+    ///   `uri = "https://docs.cloud.google.com/*/docs/release-notes"` or
+    ///   `uri = "https://docs.cloud.google.com/big*/*"`), where `/*/` matches a
+    ///   single path segment at that position and a trailing `/*` matches zero or
+    ///   more additional path segments.
+    /// * Wildcard `uri` filters support up to five path segments before a trailing
+    ///   `/*`, or four without a trailing `/*`.
     ///
     /// TIMESTAMP fields support `=`, `&lt;`, `&lt;=`, `>`, and `>=` operators.
     /// Timestamps must be in RFC-3339 format, e.g., `"2025-01-01T00:00:00Z"`.
@@ -2144,6 +2182,10 @@ namespace Google.Developers.DeveloperKnowledge.V1 {
     /// * `update_time >= "2025-01-22T00:00:00Z" AND (data_source =
     ///   "developer.chrome.com" OR data_source = "web.dev")`
     /// * `uri = "https://docs.cloud.google.com/release-notes"`
+    /// * `uri = "https://docs.cloud.google.com/bigquery/*"`
+    /// * `uri != "https://docs.cloud.google.com/bigquery/*"`
+    /// * `uri = "https://docs.cloud.google.com/*/*/reference/*"`
+    /// * `uri = "https://*.google.com/big*/*"`
     ///
     /// The `filter` string must not exceed 500 characters; values longer than 500
     /// characters will result in an `INVALID_ARGUMENT` error.
