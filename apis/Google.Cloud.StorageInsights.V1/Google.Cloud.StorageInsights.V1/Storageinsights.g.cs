@@ -33,276 +33,286 @@ namespace Google.Cloud.StorageInsights.V1 {
             "IGdvb2dsZS9wcm90b2J1Zi9maWVsZF9tYXNrLnByb3RvGh9nb29nbGUvcHJv",
             "dG9idWYvdGltZXN0YW1wLnByb3RvGhdnb29nbGUvcnBjL3N0YXR1cy5wcm90",
             "bxoWZ29vZ2xlL3R5cGUvZGF0ZS5wcm90bxoaZ29vZ2xlL3R5cGUvZGF0ZXRp",
-            "bWUucHJvdG8iqAEKGExpc3RSZXBvcnRDb25maWdzUmVxdWVzdBJDCgZwYXJl",
-            "bnQYASABKAlCM+BBAvpBLRIrc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMu",
-            "Y29tL1JlcG9ydENvbmZpZxIRCglwYWdlX3NpemUYAiABKAUSEgoKcGFnZV90",
-            "b2tlbhgDIAEoCRIOCgZmaWx0ZXIYBCABKAkSEAoIb3JkZXJfYnkYBSABKAki",
-            "kAEKGUxpc3RSZXBvcnRDb25maWdzUmVzcG9uc2USRQoOcmVwb3J0X2NvbmZp",
-            "Z3MYASADKAsyLS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlJl",
-            "cG9ydENvbmZpZxIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkSEwoLdW5yZWFj",
-            "aGFibGUYAyADKAkiWwoWR2V0UmVwb3J0Q29uZmlnUmVxdWVzdBJBCgRuYW1l",
-            "GAEgASgJQjPgQQL6QS0KK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlzLmNv",
-            "bS9SZXBvcnRDb25maWcixAEKGUNyZWF0ZVJlcG9ydENvbmZpZ1JlcXVlc3QS",
-            "QwoGcGFyZW50GAEgASgJQjPgQQL6QS0SK3N0b3JhZ2VpbnNpZ2h0cy5nb29n",
-            "bGVhcGlzLmNvbS9SZXBvcnRDb25maWcSSQoNcmVwb3J0X2NvbmZpZxgDIAEo",
-            "CzItLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVwb3J0Q29u",
-            "ZmlnQgPgQQISFwoKcmVxdWVzdF9pZBgEIAEoCUID4EEBIrUBChlVcGRhdGVS",
-            "ZXBvcnRDb25maWdSZXF1ZXN0EjQKC3VwZGF0ZV9tYXNrGAEgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLkZpZWxkTWFza0ID4EECEkkKDXJlcG9ydF9jb25maWcY",
-            "AiABKAsyLS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlJlcG9y",
-            "dENvbmZpZ0ID4EECEhcKCnJlcXVlc3RfaWQYAyABKAlCA+BBASKLAQoZRGVs",
-            "ZXRlUmVwb3J0Q29uZmlnUmVxdWVzdBJBCgRuYW1lGAEgASgJQjPgQQL6QS0K",
-            "K3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlzLmNvbS9SZXBvcnRDb25maWcS",
-            "EgoFZm9yY2UYAiABKAhCA+BBARIXCgpyZXF1ZXN0X2lkGAMgASgJQgPgQQEi",
-            "4wQKDFJlcG9ydERldGFpbBIMCgRuYW1lGAEgASgJEjEKDXNuYXBzaG90X3Rp",
-            "bWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEhoKEnJlcG9y",
-            "dF9wYXRoX3ByZWZpeBgIIAEoCRIUCgxzaGFyZHNfY291bnQYCSABKAMSIgoG",
-            "c3RhdHVzGAQgASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXMSSQoGbGFiZWxzGAUg",
-            "AygLMjkuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5SZXBvcnRE",
-            "ZXRhaWwuTGFiZWxzRW50cnkSLgoPdGFyZ2V0X2RhdGV0aW1lGAYgASgLMhUu",
-            "Z29vZ2xlLnR5cGUuRGF0ZVRpbWUSTQoOcmVwb3J0X21ldHJpY3MYByABKAsy",
-            "NS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlJlcG9ydERldGFp",
-            "bC5NZXRyaWNzGioKB01ldHJpY3MSHwoXcHJvY2Vzc2VkX3JlY29yZHNfY291",
-            "bnQYASABKAMaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVl",
-            "GAIgASgJOgI4ATqWAepBkgEKK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlz",
-            "LmNvbS9SZXBvcnREZXRhaWwSY3Byb2plY3RzL3twcm9qZWN0fS9sb2NhdGlv",
-            "bnMve2xvY2F0aW9ufS9yZXBvcnRDb25maWdzL3tyZXBvcnRfY29uZmlnfS9y",
-            "ZXBvcnREZXRhaWxzL3tyZXBvcnRfZGV0YWlsfSKoAQoYTGlzdFJlcG9ydERl",
-            "dGFpbHNSZXF1ZXN0EkMKBnBhcmVudBgBIAEoCUIz4EEC+kEtEitzdG9yYWdl",
-            "aW5zaWdodHMuZ29vZ2xlYXBpcy5jb20vUmVwb3J0RGV0YWlsEhEKCXBhZ2Vf",
-            "c2l6ZRgCIAEoBRISCgpwYWdlX3Rva2VuGAMgASgJEg4KBmZpbHRlchgEIAEo",
-            "CRIQCghvcmRlcl9ieRgFIAEoCSKQAQoZTGlzdFJlcG9ydERldGFpbHNSZXNw",
-            "b25zZRJFCg5yZXBvcnRfZGV0YWlscxgBIAMoCzItLmdvb2dsZS5jbG91ZC5z",
-            "dG9yYWdlaW5zaWdodHMudjEuUmVwb3J0RGV0YWlsEhcKD25leHRfcGFnZV90",
-            "b2tlbhgCIAEoCRITCgt1bnJlYWNoYWJsZRgDIAMoCSJbChZHZXRSZXBvcnRE",
-            "ZXRhaWxSZXF1ZXN0EkEKBG5hbWUYASABKAlCM+BBAvpBLQorc3RvcmFnZWlu",
-            "c2lnaHRzLmdvb2dsZWFwaXMuY29tL1JlcG9ydERldGFpbCKAAgoRT3BlcmF0",
-            "aW9uTWV0YWRhdGESNAoLY3JlYXRlX3RpbWUYASABKAsyGi5nb29nbGUucHJv",
-            "dG9idWYuVGltZXN0YW1wQgPgQQMSMQoIZW5kX3RpbWUYAiABKAsyGi5nb29n",
-            "bGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSEwoGdGFyZ2V0GAMgASgJQgPg",
-            "QQMSEQoEdmVyYhgEIAEoCUID4EEDEhsKDnN0YXR1c19tZXNzYWdlGAUgASgJ",
-            "QgPgQQMSIwoWcmVxdWVzdGVkX2NhbmNlbGxhdGlvbhgGIAEoCEID4EEDEhgK",
-            "C2FwaV92ZXJzaW9uGAcgASgJQgPgQQMi7QEKEEZyZXF1ZW5jeU9wdGlvbnMS",
-            "TgoJZnJlcXVlbmN5GAEgASgOMjsuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNp",
-            "Z2h0cy52MS5GcmVxdWVuY3lPcHRpb25zLkZyZXF1ZW5jeRIlCgpzdGFydF9k",
-            "YXRlGAIgASgLMhEuZ29vZ2xlLnR5cGUuRGF0ZRIjCghlbmRfZGF0ZRgDIAEo",
-            "CzIRLmdvb2dsZS50eXBlLkRhdGUiPQoJRnJlcXVlbmN5EhkKFUZSRVFVRU5D",
-            "WV9VTlNQRUNJRklFRBAAEgkKBURBSUxZEAESCgoGV0VFS0xZEAIiUgoKQ1NW",
-            "T3B0aW9ucxIYChByZWNvcmRfc2VwYXJhdG9yGAEgASgJEhEKCWRlbGltaXRl",
-            "chgCIAEoCRIXCg9oZWFkZXJfcmVxdWlyZWQYAyABKAgiEAoOUGFycXVldE9w",
-            "dGlvbnMiJQoTQ2xvdWRTdG9yYWdlRmlsdGVycxIOCgZidWNrZXQYASABKAki",
-            "SgoeQ2xvdWRTdG9yYWdlRGVzdGluYXRpb25PcHRpb25zEg4KBmJ1Y2tldBgB",
-            "IAEoCRIYChBkZXN0aW5hdGlvbl9wYXRoGAIgASgJIpACChtPYmplY3RNZXRh",
-            "ZGF0YVJlcG9ydE9wdGlvbnMSFwoPbWV0YWRhdGFfZmllbGRzGAEgAygJEk8K",
-            "D3N0b3JhZ2VfZmlsdGVycxgCIAEoCzI0Lmdvb2dsZS5jbG91ZC5zdG9yYWdl",
-            "aW5zaWdodHMudjEuQ2xvdWRTdG9yYWdlRmlsdGVyc0gAEmYKG3N0b3JhZ2Vf",
-            "ZGVzdGluYXRpb25fb3B0aW9ucxgDIAEoCzI/Lmdvb2dsZS5jbG91ZC5zdG9y",
-            "YWdlaW5zaWdodHMudjEuQ2xvdWRTdG9yYWdlRGVzdGluYXRpb25PcHRpb25z",
-            "SAFCCAoGZmlsdGVyQhUKE2Rlc3RpbmF0aW9uX29wdGlvbnMi9wUKDFJlcG9y",
-            "dENvbmZpZxIMCgRuYW1lGAEgASgJEjQKC2NyZWF0ZV90aW1lGAIgASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKC3VwZGF0ZV90aW1l",
-            "GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEkwKEWZy",
-            "ZXF1ZW5jeV9vcHRpb25zGAUgASgLMjEuZ29vZ2xlLmNsb3VkLnN0b3JhZ2Vp",
-            "bnNpZ2h0cy52MS5GcmVxdWVuY3lPcHRpb25zEkIKC2Nzdl9vcHRpb25zGAYg",
-            "ASgLMisuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5DU1ZPcHRp",
-            "b25zSAASSgoPcGFycXVldF9vcHRpb25zGAcgASgLMi8uZ29vZ2xlLmNsb3Vk",
-            "LnN0b3JhZ2VpbnNpZ2h0cy52MS5QYXJxdWV0T3B0aW9uc0gAEmYKHm9iamVj",
-            "dF9tZXRhZGF0YV9yZXBvcnRfb3B0aW9ucxgIIAEoCzI8Lmdvb2dsZS5jbG91",
-            "ZC5zdG9yYWdlaW5zaWdodHMudjEuT2JqZWN0TWV0YWRhdGFSZXBvcnRPcHRp",
-            "b25zSAESSQoGbGFiZWxzGAogAygLMjkuZ29vZ2xlLmNsb3VkLnN0b3JhZ2Vp",
-            "bnNpZ2h0cy52MS5SZXBvcnRDb25maWcuTGFiZWxzRW50cnkSFAoMZGlzcGxh",
-            "eV9uYW1lGAsgASgJGi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2",
-            "YWx1ZRgCIAEoCToCOAE6d+pBdAorc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFw",
-            "aXMuY29tL1JlcG9ydENvbmZpZxJFcHJvamVjdHMve3Byb2plY3R9L2xvY2F0",
-            "aW9ucy97bG9jYXRpb259L3JlcG9ydENvbmZpZ3Mve3JlcG9ydF9jb25maWd9",
-            "Qg8KDXJlcG9ydF9mb3JtYXRCDQoLcmVwb3J0X2tpbmQizwEKCElkZW50aXR5",
-            "EhEKBG5hbWUYASABKAlCA+BBAxJECgR0eXBlGAIgASgOMjYuZ29vZ2xlLmNs",
-            "b3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5JZGVudGl0eS5JZGVudGl0eVR5cGUi",
-            "agoMSWRlbnRpdHlUeXBlEh0KGUlERU5USVRZX1RZUEVfVU5TUEVDSUZJRUQQ",
-            "ABIcChhJREVOVElUWV9UWVBFX1BFUl9DT05GSUcQARIdChlJREVOVElUWV9U",
-            "WVBFX1BFUl9QUk9KRUNUEAIinRsKDURhdGFzZXRDb25maWcSEQoEbmFtZRgB",
-            "IAEoCUID4EEIEjQKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3Rv",
-            "YnVmLlRpbWVzdGFtcEID4EEDEjQKC3VwZGF0ZV90aW1lGAMgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEkoKBmxhYmVscxgEIAMoCzI6",
+            "bWUucHJvdG8iwQEKGExpc3RSZXBvcnRDb25maWdzUmVxdWVzdBJECgZwYXJl",
+            "bnQYASABKAlCNOJBAQL6QS0SK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlz",
+            "LmNvbS9SZXBvcnRDb25maWcSFwoJcGFnZV9zaXplGAIgASgFQgTiQQEBEhgK",
+            "CnBhZ2VfdG9rZW4YAyABKAlCBOJBAQESFAoGZmlsdGVyGAQgASgJQgTiQQEB",
+            "EhYKCG9yZGVyX2J5GAUgASgJQgTiQQEBIpABChlMaXN0UmVwb3J0Q29uZmln",
+            "c1Jlc3BvbnNlEkUKDnJlcG9ydF9jb25maWdzGAEgAygLMi0uZ29vZ2xlLmNs",
+            "b3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5SZXBvcnRDb25maWcSFwoPbmV4dF9w",
+            "YWdlX3Rva2VuGAIgASgJEhMKC3VucmVhY2hhYmxlGAMgAygJIlwKFkdldFJl",
+            "cG9ydENvbmZpZ1JlcXVlc3QSQgoEbmFtZRgBIAEoCUI04kEBAvpBLQorc3Rv",
+            "cmFnZWluc2lnaHRzLmdvb2dsZWFwaXMuY29tL1JlcG9ydENvbmZpZyLHAQoZ",
+            "Q3JlYXRlUmVwb3J0Q29uZmlnUmVxdWVzdBJECgZwYXJlbnQYASABKAlCNOJB",
+            "AQL6QS0SK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlzLmNvbS9SZXBvcnRD",
+            "b25maWcSSgoNcmVwb3J0X2NvbmZpZxgDIAEoCzItLmdvb2dsZS5jbG91ZC5z",
+            "dG9yYWdlaW5zaWdodHMudjEuUmVwb3J0Q29uZmlnQgTiQQECEhgKCnJlcXVl",
+            "c3RfaWQYBCABKAlCBOJBAQEiuAEKGVVwZGF0ZVJlcG9ydENvbmZpZ1JlcXVl",
+            "c3QSNQoLdXBkYXRlX21hc2sYASABKAsyGi5nb29nbGUucHJvdG9idWYuRmll",
+            "bGRNYXNrQgTiQQECEkoKDXJlcG9ydF9jb25maWcYAiABKAsyLS5nb29nbGUu",
+            "Y2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlJlcG9ydENvbmZpZ0IE4kEBAhIY",
+            "CgpyZXF1ZXN0X2lkGAMgASgJQgTiQQEBIo4BChlEZWxldGVSZXBvcnRDb25m",
+            "aWdSZXF1ZXN0EkIKBG5hbWUYASABKAlCNOJBAQL6QS0KK3N0b3JhZ2VpbnNp",
+            "Z2h0cy5nb29nbGVhcGlzLmNvbS9SZXBvcnRDb25maWcSEwoFZm9yY2UYAiAB",
+            "KAhCBOJBAQESGAoKcmVxdWVzdF9pZBgDIAEoCUIE4kEBASKZBQoMUmVwb3J0",
+            "RGV0YWlsEhIKBG5hbWUYASABKAlCBOJBAQgSNwoNc25hcHNob3RfdGltZRgC",
+            "IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSIAoScmVw",
+            "b3J0X3BhdGhfcHJlZml4GAggASgJQgTiQQEDEhoKDHNoYXJkc19jb3VudBgJ",
+            "IAEoA0IE4kEBAxIoCgZzdGF0dXMYBCABKAsyEi5nb29nbGUucnBjLlN0YXR1",
+            "c0IE4kEBAxJPCgZsYWJlbHMYBSADKAsyOS5nb29nbGUuY2xvdWQuc3RvcmFn",
+            "ZWluc2lnaHRzLnYxLlJlcG9ydERldGFpbC5MYWJlbHNFbnRyeUIE4kEBAxI0",
+            "Cg90YXJnZXRfZGF0ZXRpbWUYBiABKAsyFS5nb29nbGUudHlwZS5EYXRlVGlt",
+            "ZUIE4kEBAxJTCg5yZXBvcnRfbWV0cmljcxgHIAEoCzI1Lmdvb2dsZS5jbG91",
+            "ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVwb3J0RGV0YWlsLk1ldHJpY3NCBOJB",
+            "AQMaMAoHTWV0cmljcxIlChdwcm9jZXNzZWRfcmVjb3Jkc19jb3VudBgBIAEo",
+            "A0IE4kEBAxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUY",
+            "AiABKAk6AjgBOpYB6kGSAQorc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMu",
+            "Y29tL1JlcG9ydERldGFpbBJjcHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9u",
+            "cy97bG9jYXRpb259L3JlcG9ydENvbmZpZ3Mve3JlcG9ydF9jb25maWd9L3Jl",
+            "cG9ydERldGFpbHMve3JlcG9ydF9kZXRhaWx9IsEBChhMaXN0UmVwb3J0RGV0",
+            "YWlsc1JlcXVlc3QSRAoGcGFyZW50GAEgASgJQjTiQQEC+kEtEitzdG9yYWdl",
+            "aW5zaWdodHMuZ29vZ2xlYXBpcy5jb20vUmVwb3J0RGV0YWlsEhcKCXBhZ2Vf",
+            "c2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMgASgJQgTiQQEBEhQK",
+            "BmZpbHRlchgEIAEoCUIE4kEBARIWCghvcmRlcl9ieRgFIAEoCUIE4kEBASKQ",
+            "AQoZTGlzdFJlcG9ydERldGFpbHNSZXNwb25zZRJFCg5yZXBvcnRfZGV0YWls",
+            "cxgBIAMoCzItLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVw",
+            "b3J0RGV0YWlsEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRITCgt1bnJlYWNo",
+            "YWJsZRgDIAMoCSJcChZHZXRSZXBvcnREZXRhaWxSZXF1ZXN0EkIKBG5hbWUY",
+            "ASABKAlCNOJBAQL6QS0KK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlzLmNv",
+            "bS9SZXBvcnREZXRhaWwihwIKEU9wZXJhdGlvbk1ldGFkYXRhEjUKC2NyZWF0",
+            "ZV90aW1lGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEB",
+            "AxIyCghlbmRfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
+            "bXBCBOJBAQMSFAoGdGFyZ2V0GAMgASgJQgTiQQEDEhIKBHZlcmIYBCABKAlC",
+            "BOJBAQMSHAoOc3RhdHVzX21lc3NhZ2UYBSABKAlCBOJBAQMSJAoWcmVxdWVz",
+            "dGVkX2NhbmNlbGxhdGlvbhgGIAEoCEIE4kEBAxIZCgthcGlfdmVyc2lvbhgH",
+            "IAEoCUIE4kEBAyL/AQoQRnJlcXVlbmN5T3B0aW9ucxJUCglmcmVxdWVuY3kY",
+            "ASABKA4yOy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkZyZXF1",
+            "ZW5jeU9wdGlvbnMuRnJlcXVlbmN5QgTiQQEBEisKCnN0YXJ0X2RhdGUYAiAB",
+            "KAsyES5nb29nbGUudHlwZS5EYXRlQgTiQQEBEikKCGVuZF9kYXRlGAMgASgL",
+            "MhEuZ29vZ2xlLnR5cGUuRGF0ZUIE4kEBASI9CglGcmVxdWVuY3kSGQoVRlJF",
+            "UVVFTkNZX1VOU1BFQ0lGSUVEEAASCQoFREFJTFkQARIKCgZXRUVLTFkQAiJk",
+            "CgpDU1ZPcHRpb25zEh4KEHJlY29yZF9zZXBhcmF0b3IYASABKAlCBOJBAQES",
+            "FwoJZGVsaW1pdGVyGAIgASgJQgTiQQEBEh0KD2hlYWRlcl9yZXF1aXJlZBgD",
+            "IAEoCEIE4kEBASIQCg5QYXJxdWV0T3B0aW9ucyIrChNDbG91ZFN0b3JhZ2VG",
+            "aWx0ZXJzEhQKBmJ1Y2tldBgBIAEoCUIE4kEBASJWCh5DbG91ZFN0b3JhZ2VE",
+            "ZXN0aW5hdGlvbk9wdGlvbnMSFAoGYnVja2V0GAEgASgJQgTiQQEBEh4KEGRl",
+            "c3RpbmF0aW9uX3BhdGgYAiABKAlCBOJBAQEilgIKG09iamVjdE1ldGFkYXRh",
+            "UmVwb3J0T3B0aW9ucxIdCg9tZXRhZGF0YV9maWVsZHMYASADKAlCBOJBAQES",
+            "TwoPc3RvcmFnZV9maWx0ZXJzGAIgASgLMjQuZ29vZ2xlLmNsb3VkLnN0b3Jh",
+            "Z2VpbnNpZ2h0cy52MS5DbG91ZFN0b3JhZ2VGaWx0ZXJzSAASZgobc3RvcmFn",
+            "ZV9kZXN0aW5hdGlvbl9vcHRpb25zGAMgASgLMj8uZ29vZ2xlLmNsb3VkLnN0",
+            "b3JhZ2VpbnNpZ2h0cy52MS5DbG91ZFN0b3JhZ2VEZXN0aW5hdGlvbk9wdGlv",
+            "bnNIAUIICgZmaWx0ZXJCFQoTZGVzdGluYXRpb25fb3B0aW9ucyKRBgoMUmVw",
+            "b3J0Q29uZmlnEhIKBG5hbWUYASABKAlCBOJBAQgSNQoLY3JlYXRlX3RpbWUY",
+            "AiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC3Vw",
+            "ZGF0ZV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE",
+            "4kEBAxJSChFmcmVxdWVuY3lfb3B0aW9ucxgFIAEoCzIxLmdvb2dsZS5jbG91",
+            "ZC5zdG9yYWdlaW5zaWdodHMudjEuRnJlcXVlbmN5T3B0aW9uc0IE4kEBARJC",
+            "Cgtjc3Zfb3B0aW9ucxgGIAEoCzIrLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5z",
+            "aWdodHMudjEuQ1NWT3B0aW9uc0gAEkoKD3BhcnF1ZXRfb3B0aW9ucxgHIAEo",
+            "CzIvLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUGFycXVldE9w",
+            "dGlvbnNIABJmCh5vYmplY3RfbWV0YWRhdGFfcmVwb3J0X29wdGlvbnMYCCAB",
+            "KAsyPC5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLk9iamVjdE1l",
+            "dGFkYXRhUmVwb3J0T3B0aW9uc0gBEk8KBmxhYmVscxgKIAMoCzI5Lmdvb2ds",
+            "ZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVwb3J0Q29uZmlnLkxhYmVs",
+            "c0VudHJ5QgTiQQEBEhoKDGRpc3BsYXlfbmFtZRgLIAEoCUIE4kEBARotCgtM",
+            "YWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBOnfq",
+            "QXQKK3N0b3JhZ2VpbnNpZ2h0cy5nb29nbGVhcGlzLmNvbS9SZXBvcnRDb25m",
+            "aWcSRXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9y",
+            "ZXBvcnRDb25maWdzL3tyZXBvcnRfY29uZmlnfUIPCg1yZXBvcnRfZm9ybWF0",
+            "Qg0KC3JlcG9ydF9raW5kItYBCghJZGVudGl0eRISCgRuYW1lGAEgASgJQgTi",
+            "QQEDEkoKBHR5cGUYAiABKA4yNi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2ln",
+            "aHRzLnYxLklkZW50aXR5LklkZW50aXR5VHlwZUIE4kEBASJqCgxJZGVudGl0",
+            "eVR5cGUSHQoZSURFTlRJVFlfVFlQRV9VTlNQRUNJRklFRBAAEhwKGElERU5U",
+            "SVRZX1RZUEVfUEVSX0NPTkZJRxABEh0KGUlERU5USVRZX1RZUEVfUEVSX1BS",
+            "T0pFQ1QQAiLNHAoNRGF0YXNldENvbmZpZxISCgRuYW1lGAEgASgJQgTiQQEI",
+            "EjUKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90",
+            "b2J1Zi5UaW1lc3RhbXBCBOJBAQMSUAoGbGFiZWxzGAQgAygLMjouZ29vZ2xl",
+            "LmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29uZmlnLkxhYmVs",
+            "c0VudHJ5QgTiQQEBEhEKA3VpZBgFIAEoCUIE4kEBAxIhChNvcmdhbml6YXRp",
+            "b25fbnVtYmVyGBYgASgDQgTiQQEBElgKD3NvdXJjZV9wcm9qZWN0cxgHIAEo",
+            "CzI9Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuRGF0YXNldENv",
+            "bmZpZy5Tb3VyY2VQcm9qZWN0c0gAElYKDnNvdXJjZV9mb2xkZXJzGBggASgL",
+            "MjwuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29u",
+            "ZmlnLlNvdXJjZUZvbGRlcnNIABIcChJvcmdhbml6YXRpb25fc2NvcGUYGSAB",
+            "KAhIABIpChljbG91ZF9zdG9yYWdlX29iamVjdF9wYXRoGBUgASgJQgTiQQEE",
+            "SAASbwofaW5jbHVkZV9jbG91ZF9zdG9yYWdlX2xvY2F0aW9ucxgIIAEoCzJE",
             "Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuRGF0YXNldENvbmZp",
-            "Zy5MYWJlbHNFbnRyeRIQCgN1aWQYBSABKAlCA+BBAxIgChNvcmdhbml6YXRp",
-            "b25fbnVtYmVyGBYgASgDQgPgQQESWAoPc291cmNlX3Byb2plY3RzGAcgASgL",
-            "Mj0uZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29u",
-            "ZmlnLlNvdXJjZVByb2plY3RzSAASVgoOc291cmNlX2ZvbGRlcnMYGCABKAsy",
-            "PC5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRDb25m",
-            "aWcuU291cmNlRm9sZGVyc0gAEhwKEm9yZ2FuaXphdGlvbl9zY29wZRgZIAEo",
-            "CEgAEigKGWNsb3VkX3N0b3JhZ2Vfb2JqZWN0X3BhdGgYFSABKAlCA+BBBEgA",
-            "Em8KH2luY2x1ZGVfY2xvdWRfc3RvcmFnZV9sb2NhdGlvbnMYCCABKAsyRC5n",
-            "b29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRDb25maWcu",
-            "Q2xvdWRTdG9yYWdlTG9jYXRpb25zSAESbwofZXhjbHVkZV9jbG91ZF9zdG9y",
-            "YWdlX2xvY2F0aW9ucxgJIAEoCzJELmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5z",
-            "aWdodHMudjEuRGF0YXNldENvbmZpZy5DbG91ZFN0b3JhZ2VMb2NhdGlvbnNI",
-            "ARJrCh1pbmNsdWRlX2Nsb3VkX3N0b3JhZ2VfYnVja2V0cxgKIAEoCzJCLmdv",
-            "b2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuRGF0YXNldENvbmZpZy5D",
-            "bG91ZFN0b3JhZ2VCdWNrZXRzSAISawodZXhjbHVkZV9jbG91ZF9zdG9yYWdl",
-            "X2J1Y2tldHMYCyABKAsyQi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRz",
-            "LnYxLkRhdGFzZXRDb25maWcuQ2xvdWRTdG9yYWdlQnVja2V0c0gCEiUKHWlu",
-            "Y2x1ZGVfbmV3bHlfY3JlYXRlZF9idWNrZXRzGAwgASgIEisKHHNraXBfdmVy",
-            "aWZpY2F0aW9uX2FuZF9pbmdlc3QYEyABKAhCBRgB4EEBEh0KFXJldGVudGlv",
-            "bl9wZXJpb2RfZGF5cxgOIAEoBRJBCgRsaW5rGA8gASgLMjMuZ29vZ2xlLmNs",
-            "b3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29uZmlnLkxpbmsSOwoI",
-            "aWRlbnRpdHkYECABKAsyKS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRz",
-            "LnYxLklkZW50aXR5EicKBnN0YXR1cxgRIAEoCzISLmdvb2dsZS5ycGMuU3Rh",
-            "dHVzQgPgQQMSXQoUZGF0YXNldF9jb25maWdfc3RhdGUYEiABKA4yOi5nb29n",
-            "bGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRDb25maWcuQ29u",
-            "ZmlnU3RhdGVCA+BBAxIYCgtkZXNjcmlwdGlvbhgUIAEoCUID4EEBGikKDlNv",
-            "dXJjZVByb2plY3RzEhcKD3Byb2plY3RfbnVtYmVycxgBIAMoAxosCg1Tb3Vy",
-            "Y2VGb2xkZXJzEhsKDmZvbGRlcl9udW1iZXJzGAEgAygDQgPgQQEaKgoVQ2xv",
-            "dWRTdG9yYWdlTG9jYXRpb25zEhEKCWxvY2F0aW9ucxgBIAMoCRrvAQoTQ2xv",
-            "dWRTdG9yYWdlQnVja2V0cxJ0ChVjbG91ZF9zdG9yYWdlX2J1Y2tldHMYASAD",
-            "KAsyVS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRD",
-            "b25maWcuQ2xvdWRTdG9yYWdlQnVja2V0cy5DbG91ZFN0b3JhZ2VCdWNrZXQa",
-            "YgoSQ2xvdWRTdG9yYWdlQnVja2V0EhUKC2J1Y2tldF9uYW1lGAEgASgJSAAS",
-            "HQoTYnVja2V0X3ByZWZpeF9yZWdleBgCIAEoCUgAQhYKFGNsb3VkX3N0b3Jh",
-            "Z2VfYnVja2V0GjEKBExpbmsSFAoHZGF0YXNldBgBIAEoCUID4EEDEhMKBmxp",
-            "bmtlZBgCIAEoCEID4EEDGsMCCgxCdWNrZXRFcnJvcnMSHAoPdmFsaWRhdGVk",
-            "X2NvdW50GAEgASgDQgPgQQESJAoXcGVybWlzc2lvbl9kZW5pZWRfY291bnQY",
-            "AiABKANCA+BBARIpChxwZXJtaXNzaW9uX2RlbmllZF9idWNrZXRfaWRzGAMg",
-            "AygJQgPgQQESMAohbm9uX21hbmFnZW1lbnRfaHViX2VudGl0bGVkX2NvdW50",
-            "GAUgASgDQgUYAeBBARIhChRpbnRlcm5hbF9lcnJvcl9jb3VudBgEIAEoA0ID",
-            "4EEBEjQKJ25vbl9zdG9yYWdlX2ludGVsbGlnZW5jZV9lbnRpdGxlZF9jb3Vu",
-            "dBgHIAEoA0ID4EEBEjkKLG5vbl9zdG9yYWdlX2ludGVsbGlnZW5jZV9lbnRp",
-            "dGxlZF9idWNrZXRfaWRzGAggAygJQgPgQQEa3wUKDVByb2plY3RFcnJvcnMS",
-            "IQoPdmFsaWRhdGVkX2NvdW50GAEgASgDQgPgQQFIAYgBARIpChdvdXRzaWRl",
-            "X29yZ19lcnJvcl9jb3VudBgCIAEoA0ID4EEBSAKIAQESKAobb3V0c2lkZV9v",
-            "cmdfcHJvamVjdF9udW1iZXJzGAMgAygDQgPgQQESOwonbm9uX21hbmFnZW1l",
-            "bnRfaHViX2VudGl0bGVkX2Vycm9yX2NvdW50GAcgASgDQgUYAeBBAUgDiAEB",
-            "EjoKK25vbl9tYW5hZ2VtZW50X2h1Yl9lbnRpdGxlZF9wcm9qZWN0X251bWJl",
-            "cnMYCCADKANCBRgB4EEBEj8KLW5vbl9zdG9yYWdlX2ludGVsbGlnZW5jZV9l",
-            "bnRpdGxlZF9lcnJvcl9jb3VudBgJIAEoA0ID4EEBSASIAQESPgoxbm9uX3N0",
-            "b3JhZ2VfaW50ZWxsaWdlbmNlX2VudGl0bGVkX3Byb2plY3RfbnVtYmVycxgK",
-            "IAMoA0ID4EEBEiYKFGludGVybmFsX2Vycm9yX2NvdW50GAQgASgDQgPgQQFI",
-            "BYgBARIsCh1kZXN0aW5hdGlvbl9wcm9qZWN0X29yZ19lcnJvchgFIAEoCEID",
-            "4EEBSAASOwosZGVzdGluYXRpb25fcHJvamVjdF9jaGVja19oYXNfaW50ZXJu",
-            "YWxfZXJyb3IYBiABKAhCA+BBAUgAQiIKIGRlc3RpbmF0aW9uX3Byb2plY3Rf",
-            "Y2hlY2tfcmVzdWx0QhIKEF92YWxpZGF0ZWRfY291bnRCGgoYX291dHNpZGVf",
-            "b3JnX2Vycm9yX2NvdW50QioKKF9ub25fbWFuYWdlbWVudF9odWJfZW50aXRs",
-            "ZWRfZXJyb3JfY291bnRCMAouX25vbl9zdG9yYWdlX2ludGVsbGlnZW5jZV9l",
-            "bnRpdGxlZF9lcnJvcl9jb3VudEIXChVfaW50ZXJuYWxfZXJyb3JfY291bnQa",
-            "1QEKH1ZhbGlkYXRpb25FcnJvcnNCZWZvcmVJbmdlc3Rpb24SVwoNYnVja2V0",
-            "X2Vycm9ycxgBIAEoCzI7Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMu",
-            "djEuRGF0YXNldENvbmZpZy5CdWNrZXRFcnJvcnNCA+BBARJZCg5wcm9qZWN0",
-            "X2Vycm9ycxgCIAEoCzI8Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMu",
-            "djEuRGF0YXNldENvbmZpZy5Qcm9qZWN0RXJyb3JzQgPgQQEaLQoLTGFiZWxz",
-            "RW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASKmAQoLQ29u",
-            "ZmlnU3RhdGUSHAoYQ09ORklHX1NUQVRFX1VOU1BFQ0lGSUVEEAASFwoTQ09O",
-            "RklHX1NUQVRFX0FDVElWRRABEikKJUNPTkZJR19TVEFURV9WRVJJRklDQVRJ",
-            "T05fSU5fUFJPR1JFU1MQAhIYChRDT05GSUdfU1RBVEVfQ1JFQVRFRBADEhsK",
-            "F0NPTkZJR19TVEFURV9QUk9DRVNTSU5HEAQ6eupBdwosc3RvcmFnZWluc2ln",
-            "aHRzLmdvb2dsZWFwaXMuY29tL0RhdGFzZXRDb25maWcSR3Byb2plY3RzL3tw",
-            "cm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9kYXRhc2V0Q29uZmlncy97",
-            "ZGF0YXNldF9jb25maWd9QhAKDnNvdXJjZV9vcHRpb25zQhkKF2Nsb3VkX3N0",
-            "b3JhZ2VfbG9jYXRpb25zQhcKFWNsb3VkX3N0b3JhZ2VfYnVja2V0cyKqAQoZ",
-            "TGlzdERhdGFzZXRDb25maWdzUmVxdWVzdBJECgZwYXJlbnQYASABKAlCNOBB",
-            "AvpBLhIsc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMuY29tL0RhdGFzZXRD",
-            "b25maWcSEQoJcGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9rZW4YAyABKAkS",
-            "DgoGZmlsdGVyGAQgASgJEhAKCG9yZGVyX2J5GAUgASgJIpMBChpMaXN0RGF0",
-            "YXNldENvbmZpZ3NSZXNwb25zZRJHCg9kYXRhc2V0X2NvbmZpZ3MYASADKAsy",
+            "Zy5DbG91ZFN0b3JhZ2VMb2NhdGlvbnNIARJvCh9leGNsdWRlX2Nsb3VkX3N0",
+            "b3JhZ2VfbG9jYXRpb25zGAkgASgLMkQuZ29vZ2xlLmNsb3VkLnN0b3JhZ2Vp",
+            "bnNpZ2h0cy52MS5EYXRhc2V0Q29uZmlnLkNsb3VkU3RvcmFnZUxvY2F0aW9u",
+            "c0gBEmsKHWluY2x1ZGVfY2xvdWRfc3RvcmFnZV9idWNrZXRzGAogASgLMkIu",
+            "Z29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29uZmln",
+            "LkNsb3VkU3RvcmFnZUJ1Y2tldHNIAhJrCh1leGNsdWRlX2Nsb3VkX3N0b3Jh",
+            "Z2VfYnVja2V0cxgLIAEoCzJCLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdo",
+            "dHMudjEuRGF0YXNldENvbmZpZy5DbG91ZFN0b3JhZ2VCdWNrZXRzSAISKwod",
+            "aW5jbHVkZV9uZXdseV9jcmVhdGVkX2J1Y2tldHMYDCABKAhCBOJBAQESLAoc",
+            "c2tpcF92ZXJpZmljYXRpb25fYW5kX2luZ2VzdBgTIAEoCEIGGAHiQQEBEiMK",
+            "FXJldGVudGlvbl9wZXJpb2RfZGF5cxgOIAEoBUIE4kEBARI2CiNhY3Rpdml0",
+            "eV9kYXRhX3JldGVudGlvbl9wZXJpb2RfZGF5cxgbIAEoBUIE4kEBAUgDiAEB",
+            "EkcKBGxpbmsYDyABKAsyMy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRz",
+            "LnYxLkRhdGFzZXRDb25maWcuTGlua0IE4kEBAxJBCghpZGVudGl0eRgQIAEo",
+            "CzIpLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuSWRlbnRpdHlC",
+            "BOJBAQESKAoGc3RhdHVzGBEgASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXNCBOJB",
+            "AQMSXgoUZGF0YXNldF9jb25maWdfc3RhdGUYEiABKA4yOi5nb29nbGUuY2xv",
+            "dWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRDb25maWcuQ29uZmlnU3Rh",
+            "dGVCBOJBAQMSGQoLZGVzY3JpcHRpb24YFCABKAlCBOJBAQEaLwoOU291cmNl",
+            "UHJvamVjdHMSHQoPcHJvamVjdF9udW1iZXJzGAEgAygDQgTiQQEBGi0KDVNv",
+            "dXJjZUZvbGRlcnMSHAoOZm9sZGVyX251bWJlcnMYASADKANCBOJBAQEaMAoV",
+            "Q2xvdWRTdG9yYWdlTG9jYXRpb25zEhcKCWxvY2F0aW9ucxgBIAMoCUIE4kEB",
+            "ARr1AQoTQ2xvdWRTdG9yYWdlQnVja2V0cxJ6ChVjbG91ZF9zdG9yYWdlX2J1",
+            "Y2tldHMYASADKAsyVS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYx",
+            "LkRhdGFzZXRDb25maWcuQ2xvdWRTdG9yYWdlQnVja2V0cy5DbG91ZFN0b3Jh",
+            "Z2VCdWNrZXRCBOJBAQEaYgoSQ2xvdWRTdG9yYWdlQnVja2V0EhUKC2J1Y2tl",
+            "dF9uYW1lGAEgASgJSAASHQoTYnVja2V0X3ByZWZpeF9yZWdleBgCIAEoCUgA",
+            "QhYKFGNsb3VkX3N0b3JhZ2VfYnVja2V0GjMKBExpbmsSFQoHZGF0YXNldBgB",
+            "IAEoCUIE4kEBAxIUCgZsaW5rZWQYAiABKAhCBOJBAQMaygIKDEJ1Y2tldEVy",
+            "cm9ycxIdCg92YWxpZGF0ZWRfY291bnQYASABKANCBOJBAQESJQoXcGVybWlz",
+            "c2lvbl9kZW5pZWRfY291bnQYAiABKANCBOJBAQESKgoccGVybWlzc2lvbl9k",
+            "ZW5pZWRfYnVja2V0X2lkcxgDIAMoCUIE4kEBARIxCiFub25fbWFuYWdlbWVu",
+            "dF9odWJfZW50aXRsZWRfY291bnQYBSABKANCBhgB4kEBARIiChRpbnRlcm5h",
+            "bF9lcnJvcl9jb3VudBgEIAEoA0IE4kEBARI1Cidub25fc3RvcmFnZV9pbnRl",
+            "bGxpZ2VuY2VfZW50aXRsZWRfY291bnQYByABKANCBOJBAQESOgosbm9uX3N0",
+            "b3JhZ2VfaW50ZWxsaWdlbmNlX2VudGl0bGVkX2J1Y2tldF9pZHMYCCADKAlC",
+            "BOJBAQEa6QUKDVByb2plY3RFcnJvcnMSIgoPdmFsaWRhdGVkX2NvdW50GAEg",
+            "ASgDQgTiQQEBSAGIAQESKgoXb3V0c2lkZV9vcmdfZXJyb3JfY291bnQYAiAB",
+            "KANCBOJBAQFIAogBARIpChtvdXRzaWRlX29yZ19wcm9qZWN0X251bWJlcnMY",
+            "AyADKANCBOJBAQESPAonbm9uX21hbmFnZW1lbnRfaHViX2VudGl0bGVkX2Vy",
+            "cm9yX2NvdW50GAcgASgDQgYYAeJBAQFIA4gBARI7Citub25fbWFuYWdlbWVu",
+            "dF9odWJfZW50aXRsZWRfcHJvamVjdF9udW1iZXJzGAggAygDQgYYAeJBAQES",
+            "QAotbm9uX3N0b3JhZ2VfaW50ZWxsaWdlbmNlX2VudGl0bGVkX2Vycm9yX2Nv",
+            "dW50GAkgASgDQgTiQQEBSASIAQESPwoxbm9uX3N0b3JhZ2VfaW50ZWxsaWdl",
+            "bmNlX2VudGl0bGVkX3Byb2plY3RfbnVtYmVycxgKIAMoA0IE4kEBARInChRp",
+            "bnRlcm5hbF9lcnJvcl9jb3VudBgEIAEoA0IE4kEBAUgFiAEBEi0KHWRlc3Rp",
+            "bmF0aW9uX3Byb2plY3Rfb3JnX2Vycm9yGAUgASgIQgTiQQEBSAASPAosZGVz",
+            "dGluYXRpb25fcHJvamVjdF9jaGVja19oYXNfaW50ZXJuYWxfZXJyb3IYBiAB",
+            "KAhCBOJBAQFIAEIiCiBkZXN0aW5hdGlvbl9wcm9qZWN0X2NoZWNrX3Jlc3Vs",
+            "dEISChBfdmFsaWRhdGVkX2NvdW50QhoKGF9vdXRzaWRlX29yZ19lcnJvcl9j",
+            "b3VudEIqCihfbm9uX21hbmFnZW1lbnRfaHViX2VudGl0bGVkX2Vycm9yX2Nv",
+            "dW50QjAKLl9ub25fc3RvcmFnZV9pbnRlbGxpZ2VuY2VfZW50aXRsZWRfZXJy",
+            "b3JfY291bnRCFwoVX2ludGVybmFsX2Vycm9yX2NvdW50GtcBCh9WYWxpZGF0",
+            "aW9uRXJyb3JzQmVmb3JlSW5nZXN0aW9uElgKDWJ1Y2tldF9lcnJvcnMYASAB",
+            "KAsyOy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRD",
+            "b25maWcuQnVja2V0RXJyb3JzQgTiQQEBEloKDnByb2plY3RfZXJyb3JzGAIg",
+            "ASgLMjwuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0",
+            "Q29uZmlnLlByb2plY3RFcnJvcnNCBOJBAQEaLQoLTGFiZWxzRW50cnkSCwoD",
+            "a2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASKmAQoLQ29uZmlnU3RhdGUS",
+            "HAoYQ09ORklHX1NUQVRFX1VOU1BFQ0lGSUVEEAASFwoTQ09ORklHX1NUQVRF",
+            "X0FDVElWRRABEikKJUNPTkZJR19TVEFURV9WRVJJRklDQVRJT05fSU5fUFJP",
+            "R1JFU1MQAhIYChRDT05GSUdfU1RBVEVfQ1JFQVRFRBADEhsKF0NPTkZJR19T",
+            "VEFURV9QUk9DRVNTSU5HEAQ6eupBdwosc3RvcmFnZWluc2lnaHRzLmdvb2ds",
+            "ZWFwaXMuY29tL0RhdGFzZXRDb25maWcSR3Byb2plY3RzL3twcm9qZWN0fS9s",
+            "b2NhdGlvbnMve2xvY2F0aW9ufS9kYXRhc2V0Q29uZmlncy97ZGF0YXNldF9j",
+            "b25maWd9QhAKDnNvdXJjZV9vcHRpb25zQhkKF2Nsb3VkX3N0b3JhZ2VfbG9j",
+            "YXRpb25zQhcKFWNsb3VkX3N0b3JhZ2VfYnVja2V0c0ImCiRfYWN0aXZpdHlf",
+            "ZGF0YV9yZXRlbnRpb25fcGVyaW9kX2RheXMiwwEKGUxpc3REYXRhc2V0Q29u",
+            "Zmlnc1JlcXVlc3QSRQoGcGFyZW50GAEgASgJQjXiQQEC+kEuEixzdG9yYWdl",
+            "aW5zaWdodHMuZ29vZ2xlYXBpcy5jb20vRGF0YXNldENvbmZpZxIXCglwYWdl",
+            "X3NpemUYAiABKAVCBOJBAQESGAoKcGFnZV90b2tlbhgDIAEoCUIE4kEBARIU",
+            "CgZmaWx0ZXIYBCABKAlCBOJBAQESFgoIb3JkZXJfYnkYBSABKAlCBOJBAQEi",
+            "kwEKGkxpc3REYXRhc2V0Q29uZmlnc1Jlc3BvbnNlEkcKD2RhdGFzZXRfY29u",
+            "ZmlncxgBIAMoCzIuLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEu",
+            "RGF0YXNldENvbmZpZxIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkSEwoLdW5y",
+            "ZWFjaGFibGUYAyADKAkiXgoXR2V0RGF0YXNldENvbmZpZ1JlcXVlc3QSQwoE",
+            "bmFtZRgBIAEoCUI14kEBAvpBLgosc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFw",
+            "aXMuY29tL0RhdGFzZXRDb25maWci7AEKGkNyZWF0ZURhdGFzZXRDb25maWdS",
+            "ZXF1ZXN0EkUKBnBhcmVudBgBIAEoCUI14kEBAvpBLhIsc3RvcmFnZWluc2ln",
+            "aHRzLmdvb2dsZWFwaXMuY29tL0RhdGFzZXRDb25maWcSHwoRZGF0YXNldF9j",
+            "b25maWdfaWQYAiABKAlCBOJBAQISTAoOZGF0YXNldF9jb25maWcYAyABKAsy",
             "Li5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRhdGFzZXRDb25m",
-            "aWcSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEhMKC3VucmVhY2hhYmxlGAMg",
-            "AygJIl0KF0dldERhdGFzZXRDb25maWdSZXF1ZXN0EkIKBG5hbWUYASABKAlC",
-            "NOBBAvpBLgosc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMuY29tL0RhdGFz",
-            "ZXRDb25maWci6AEKGkNyZWF0ZURhdGFzZXRDb25maWdSZXF1ZXN0EkQKBnBh",
-            "cmVudBgBIAEoCUI04EEC+kEuEixzdG9yYWdlaW5zaWdodHMuZ29vZ2xlYXBp",
-            "cy5jb20vRGF0YXNldENvbmZpZxIeChFkYXRhc2V0X2NvbmZpZ19pZBgCIAEo",
-            "CUID4EECEksKDmRhdGFzZXRfY29uZmlnGAMgASgLMi4uZ29vZ2xlLmNsb3Vk",
-            "LnN0b3JhZ2VpbnNpZ2h0cy52MS5EYXRhc2V0Q29uZmlnQgPgQQISFwoKcmVx",
-            "dWVzdF9pZBgEIAEoCUID4EEBIrgBChpVcGRhdGVEYXRhc2V0Q29uZmlnUmVx",
-            "dWVzdBI0Cgt1cGRhdGVfbWFzaxgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5G",
-            "aWVsZE1hc2tCA+BBAhJLCg5kYXRhc2V0X2NvbmZpZxgCIAEoCzIuLmdvb2ds",
-            "ZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuRGF0YXNldENvbmZpZ0ID4EEC",
-            "EhcKCnJlcXVlc3RfaWQYAyABKAlCA+BBASJ5ChpEZWxldGVEYXRhc2V0Q29u",
-            "ZmlnUmVxdWVzdBJCCgRuYW1lGAEgASgJQjTgQQL6QS4KLHN0b3JhZ2VpbnNp",
-            "Z2h0cy5nb29nbGVhcGlzLmNvbS9EYXRhc2V0Q29uZmlnEhcKCnJlcXVlc3Rf",
-            "aWQYAiABKAlCA+BBASJYChJMaW5rRGF0YXNldFJlcXVlc3QSQgoEbmFtZRgB",
-            "IAEoCUI04EEC+kEuCixzdG9yYWdlaW5zaWdodHMuZ29vZ2xlYXBpcy5jb20v",
-            "RGF0YXNldENvbmZpZyIVChNMaW5rRGF0YXNldFJlc3BvbnNlIloKFFVubGlu",
-            "a0RhdGFzZXRSZXF1ZXN0EkIKBG5hbWUYASABKAlCNOBBAvpBLgosc3RvcmFn",
-            "ZWluc2lnaHRzLmdvb2dsZWFwaXMuY29tL0RhdGFzZXRDb25maWciVQoQTG9j",
-            "YXRpb25NZXRhZGF0YRIfChdyZXBvcnRfY29uZmlnX2F2YWlsYWJsZRgBIAEo",
-            "CBIgChhkYXRhc2V0X2NvbmZpZ19hdmFpbGFibGUYAiABKAgykBkKD1N0b3Jh",
-            "Z2VJbnNpZ2h0cxLOAQoRTGlzdFJlcG9ydENvbmZpZ3MSOS5nb29nbGUuY2xv",
-            "dWQuc3RvcmFnZWluc2lnaHRzLnYxLkxpc3RSZXBvcnRDb25maWdzUmVxdWVz",
-            "dBo6Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuTGlzdFJlcG9y",
-            "dENvbmZpZ3NSZXNwb25zZSJC2kEGcGFyZW50gtPkkwIzEjEvdjEve3BhcmVu",
-            "dD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9yZXBvcnRDb25maWdzErsBCg9H",
-            "ZXRSZXBvcnRDb25maWcSNy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRz",
-            "LnYxLkdldFJlcG9ydENvbmZpZ1JlcXVlc3QaLS5nb29nbGUuY2xvdWQuc3Rv",
-            "cmFnZWluc2lnaHRzLnYxLlJlcG9ydENvbmZpZyJA2kEEbmFtZYLT5JMCMxIx",
-            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovcmVwb3J0Q29uZmln",
-            "cy8qfRLgAQoSQ3JlYXRlUmVwb3J0Q29uZmlnEjouZ29vZ2xlLmNsb3VkLnN0",
-            "b3JhZ2VpbnNpZ2h0cy52MS5DcmVhdGVSZXBvcnRDb25maWdSZXF1ZXN0Gi0u",
-            "Z29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5SZXBvcnRDb25maWci",
-            "X9pBFHBhcmVudCxyZXBvcnRfY29uZmlngtPkkwJCIjEvdjEve3BhcmVudD1w",
-            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9yZXBvcnRDb25maWdzOg1yZXBvcnRf",
-            "Y29uZmlnEvMBChJVcGRhdGVSZXBvcnRDb25maWcSOi5nb29nbGUuY2xvdWQu",
-            "c3RvcmFnZWluc2lnaHRzLnYxLlVwZGF0ZVJlcG9ydENvbmZpZ1JlcXVlc3Qa",
-            "LS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlJlcG9ydENvbmZp",
-            "ZyJy2kEZcmVwb3J0X2NvbmZpZyx1cGRhdGVfbWFza4LT5JMCUDI/L3YxL3ty",
-            "ZXBvcnRfY29uZmlnLm5hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9yZXBv",
-            "cnRDb25maWdzLyp9Og1yZXBvcnRfY29uZmlnEqoBChJEZWxldGVSZXBvcnRD",
-            "b25maWcSOi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkRlbGV0",
-            "ZVJlcG9ydENvbmZpZ1JlcXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHki",
-            "QNpBBG5hbWWC0+STAjMqMS92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
-            "cy8qL3JlcG9ydENvbmZpZ3MvKn0S3gEKEUxpc3RSZXBvcnREZXRhaWxzEjku",
-            "Z29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5MaXN0UmVwb3J0RGV0",
-            "YWlsc1JlcXVlc3QaOi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYx",
-            "Lkxpc3RSZXBvcnREZXRhaWxzUmVzcG9uc2UiUtpBBnBhcmVudILT5JMCQxJB",
-            "L3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9yZXBvcnRDb25m",
-            "aWdzLyp9L3JlcG9ydERldGFpbHMSywEKD0dldFJlcG9ydERldGFpbBI3Lmdv",
-            "b2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuR2V0UmVwb3J0RGV0YWls",
-            "UmVxdWVzdBotLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVw",
-            "b3J0RGV0YWlsIlDaQQRuYW1lgtPkkwJDEkEvdjEve25hbWU9cHJvamVjdHMv",
-            "Ki9sb2NhdGlvbnMvKi9yZXBvcnRDb25maWdzLyovcmVwb3J0RGV0YWlscy8q",
-            "fRLSAQoSTGlzdERhdGFzZXRDb25maWdzEjouZ29vZ2xlLmNsb3VkLnN0b3Jh",
-            "Z2VpbnNpZ2h0cy52MS5MaXN0RGF0YXNldENvbmZpZ3NSZXF1ZXN0GjsuZ29v",
-            "Z2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5MaXN0RGF0YXNldENvbmZp",
-            "Z3NSZXNwb25zZSJD2kEGcGFyZW50gtPkkwI0EjIvdjEve3BhcmVudD1wcm9q",
-            "ZWN0cy8qL2xvY2F0aW9ucy8qfS9kYXRhc2V0Q29uZmlncxK/AQoQR2V0RGF0",
-            "YXNldENvbmZpZxI4Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEu",
-            "R2V0RGF0YXNldENvbmZpZ1JlcXVlc3QaLi5nb29nbGUuY2xvdWQuc3RvcmFn",
-            "ZWluc2lnaHRzLnYxLkRhdGFzZXRDb25maWciQdpBBG5hbWWC0+STAjQSMi92",
-            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2RhdGFzZXRDb25maWdz",
-            "Lyp9Eo0CChNDcmVhdGVEYXRhc2V0Q29uZmlnEjsuZ29vZ2xlLmNsb3VkLnN0",
-            "b3JhZ2VpbnNpZ2h0cy52MS5DcmVhdGVEYXRhc2V0Q29uZmlnUmVxdWVzdBod",
-            "Lmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24imQHKQSIKDURhdGFzZXRD",
-            "b25maWcSEU9wZXJhdGlvbk1ldGFkYXRh2kEncGFyZW50LGRhdGFzZXRfY29u",
-            "ZmlnLGRhdGFzZXRfY29uZmlnX2lkgtPkkwJEIjIvdjEve3BhcmVudD1wcm9q",
-            "ZWN0cy8qL2xvY2F0aW9ucy8qfS9kYXRhc2V0Q29uZmlnczoOZGF0YXNldF9j",
-            "b25maWcSjwIKE1VwZGF0ZURhdGFzZXRDb25maWcSOy5nb29nbGUuY2xvdWQu",
-            "c3RvcmFnZWluc2lnaHRzLnYxLlVwZGF0ZURhdGFzZXRDb25maWdSZXF1ZXN0",
-            "Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKbAcpBIgoNRGF0YXNl",
-            "dENvbmZpZxIRT3BlcmF0aW9uTWV0YWRhdGHaQRpkYXRhc2V0X2NvbmZpZyx1",
-            "cGRhdGVfbWFza4LT5JMCUzJBL3YxL3tkYXRhc2V0X2NvbmZpZy5uYW1lPXBy",
-            "b2plY3RzLyovbG9jYXRpb25zLyovZGF0YXNldENvbmZpZ3MvKn06DmRhdGFz",
-            "ZXRfY29uZmlnEuEBChNEZWxldGVEYXRhc2V0Q29uZmlnEjsuZ29vZ2xlLmNs",
-            "b3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5EZWxldGVEYXRhc2V0Q29uZmlnUmVx",
-            "dWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24ibspBKgoVZ29v",
-            "Z2xlLnByb3RvYnVmLkVtcHR5EhFPcGVyYXRpb25NZXRhZGF0YdpBBG5hbWWC",
-            "0+STAjQqMi92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2RhdGFz",
-            "ZXRDb25maWdzLyp9Et4BCgtMaW5rRGF0YXNldBIzLmdvb2dsZS5jbG91ZC5z",
-            "dG9yYWdlaW5zaWdodHMudjEuTGlua0RhdGFzZXRSZXF1ZXN0Gh0uZ29vZ2xl",
-            "LmxvbmdydW5uaW5nLk9wZXJhdGlvbiJ7ykEoChNMaW5rRGF0YXNldFJlc3Bv",
-            "bnNlEhFPcGVyYXRpb25NZXRhZGF0YdpBBG5hbWWC0+STAkMiPi92MS97bmFt",
-            "ZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2RhdGFzZXRDb25maWdzLyp9Omxp",
-            "bmtEYXRhc2V0OgEqEuYBCg1VbmxpbmtEYXRhc2V0EjUuZ29vZ2xlLmNsb3Vk",
-            "LnN0b3JhZ2VpbnNpZ2h0cy52MS5VbmxpbmtEYXRhc2V0UmVxdWVzdBodLmdv",
-            "b2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24if8pBKgoVZ29vZ2xlLnByb3Rv",
-            "YnVmLkVtcHR5EhFPcGVyYXRpb25NZXRhZGF0YdpBBG5hbWWC0+STAkUiQC92",
-            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2RhdGFzZXRDb25maWdz",
-            "Lyp9OnVubGlua0RhdGFzZXQ6ASoaUspBHnN0b3JhZ2VpbnNpZ2h0cy5nb29n",
-            "bGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgv",
-            "Y2xvdWQtcGxhdGZvcm1C6AEKI2NvbS5nb29nbGUuY2xvdWQuc3RvcmFnZWlu",
-            "c2lnaHRzLnYxQgdWMVByb3RvUAFaTWNsb3VkLmdvb2dsZS5jb20vZ28vc3Rv",
-            "cmFnZWluc2lnaHRzL2FwaXYxL3N0b3JhZ2VpbnNpZ2h0c3BiO3N0b3JhZ2Vp",
-            "bnNpZ2h0c3BiqgIfR29vZ2xlLkNsb3VkLlN0b3JhZ2VJbnNpZ2h0cy5WMcoC",
-            "H0dvb2dsZVxDbG91ZFxTdG9yYWdlSW5zaWdodHNcVjHqAiJHb29nbGU6OkNs",
-            "b3VkOjpTdG9yYWdlSW5zaWdodHM6OlYxYgZwcm90bzM="));
+            "aWdCBOJBAQISGAoKcmVxdWVzdF9pZBgEIAEoCUIE4kEBASK7AQoaVXBkYXRl",
+            "RGF0YXNldENvbmZpZ1JlcXVlc3QSNQoLdXBkYXRlX21hc2sYASABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuRmllbGRNYXNrQgTiQQECEkwKDmRhdGFzZXRfY29u",
+            "ZmlnGAIgASgLMi4uZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5E",
+            "YXRhc2V0Q29uZmlnQgTiQQECEhgKCnJlcXVlc3RfaWQYAyABKAlCBOJBAQEi",
+            "ewoaRGVsZXRlRGF0YXNldENvbmZpZ1JlcXVlc3QSQwoEbmFtZRgBIAEoCUI1",
+            "4kEBAvpBLgosc3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMuY29tL0RhdGFz",
+            "ZXRDb25maWcSGAoKcmVxdWVzdF9pZBgCIAEoCUIE4kEBASJZChJMaW5rRGF0",
+            "YXNldFJlcXVlc3QSQwoEbmFtZRgBIAEoCUI14kEBAvpBLgosc3RvcmFnZWlu",
+            "c2lnaHRzLmdvb2dsZWFwaXMuY29tL0RhdGFzZXRDb25maWciFQoTTGlua0Rh",
+            "dGFzZXRSZXNwb25zZSJbChRVbmxpbmtEYXRhc2V0UmVxdWVzdBJDCgRuYW1l",
+            "GAEgASgJQjXiQQEC+kEuCixzdG9yYWdlaW5zaWdodHMuZ29vZ2xlYXBpcy5j",
+            "b20vRGF0YXNldENvbmZpZyJVChBMb2NhdGlvbk1ldGFkYXRhEh8KF3JlcG9y",
+            "dF9jb25maWdfYXZhaWxhYmxlGAEgASgIEiAKGGRhdGFzZXRfY29uZmlnX2F2",
+            "YWlsYWJsZRgCIAEoCDKQGQoPU3RvcmFnZUluc2lnaHRzEs4BChFMaXN0UmVw",
+            "b3J0Q29uZmlncxI5Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEu",
+            "TGlzdFJlcG9ydENvbmZpZ3NSZXF1ZXN0GjouZ29vZ2xlLmNsb3VkLnN0b3Jh",
+            "Z2VpbnNpZ2h0cy52MS5MaXN0UmVwb3J0Q29uZmlnc1Jlc3BvbnNlIkLaQQZw",
+            "YXJlbnSC0+STAjMSMS92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25z",
+            "Lyp9L3JlcG9ydENvbmZpZ3MSuwEKD0dldFJlcG9ydENvbmZpZxI3Lmdvb2ds",
+            "ZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuR2V0UmVwb3J0Q29uZmlnUmVx",
+            "dWVzdBotLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuUmVwb3J0",
+            "Q29uZmlnIkDaQQRuYW1lgtPkkwIzEjEvdjEve25hbWU9cHJvamVjdHMvKi9s",
+            "b2NhdGlvbnMvKi9yZXBvcnRDb25maWdzLyp9EuABChJDcmVhdGVSZXBvcnRD",
+            "b25maWcSOi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkNyZWF0",
+            "ZVJlcG9ydENvbmZpZ1JlcXVlc3QaLS5nb29nbGUuY2xvdWQuc3RvcmFnZWlu",
+            "c2lnaHRzLnYxLlJlcG9ydENvbmZpZyJf2kEUcGFyZW50LHJlcG9ydF9jb25m",
+            "aWeC0+STAkIiMS92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9",
+            "L3JlcG9ydENvbmZpZ3M6DXJlcG9ydF9jb25maWcS8wEKElVwZGF0ZVJlcG9y",
+            "dENvbmZpZxI6Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuVXBk",
+            "YXRlUmVwb3J0Q29uZmlnUmVxdWVzdBotLmdvb2dsZS5jbG91ZC5zdG9yYWdl",
+            "aW5zaWdodHMudjEuUmVwb3J0Q29uZmlnInLaQRlyZXBvcnRfY29uZmlnLHVw",
+            "ZGF0ZV9tYXNrgtPkkwJQMj8vdjEve3JlcG9ydF9jb25maWcubmFtZT1wcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy8qL3JlcG9ydENvbmZpZ3MvKn06DXJlcG9ydF9j",
+            "b25maWcSqgEKEkRlbGV0ZVJlcG9ydENvbmZpZxI6Lmdvb2dsZS5jbG91ZC5z",
+            "dG9yYWdlaW5zaWdodHMudjEuRGVsZXRlUmVwb3J0Q29uZmlnUmVxdWVzdBoW",
+            "Lmdvb2dsZS5wcm90b2J1Zi5FbXB0eSJA2kEEbmFtZYLT5JMCMyoxL3YxL3tu",
+            "YW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovcmVwb3J0Q29uZmlncy8qfRLe",
+            "AQoRTGlzdFJlcG9ydERldGFpbHMSOS5nb29nbGUuY2xvdWQuc3RvcmFnZWlu",
+            "c2lnaHRzLnYxLkxpc3RSZXBvcnREZXRhaWxzUmVxdWVzdBo6Lmdvb2dsZS5j",
+            "bG91ZC5zdG9yYWdlaW5zaWdodHMudjEuTGlzdFJlcG9ydERldGFpbHNSZXNw",
+            "b25zZSJS2kEGcGFyZW50gtPkkwJDEkEvdjEve3BhcmVudD1wcm9qZWN0cy8q",
+            "L2xvY2F0aW9ucy8qL3JlcG9ydENvbmZpZ3MvKn0vcmVwb3J0RGV0YWlscxLL",
+            "AQoPR2V0UmVwb3J0RGV0YWlsEjcuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNp",
+            "Z2h0cy52MS5HZXRSZXBvcnREZXRhaWxSZXF1ZXN0Gi0uZ29vZ2xlLmNsb3Vk",
+            "LnN0b3JhZ2VpbnNpZ2h0cy52MS5SZXBvcnREZXRhaWwiUNpBBG5hbWWC0+ST",
+            "AkMSQS92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3JlcG9ydENv",
+            "bmZpZ3MvKi9yZXBvcnREZXRhaWxzLyp9EtIBChJMaXN0RGF0YXNldENvbmZp",
+            "Z3MSOi5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkxpc3REYXRh",
+            "c2V0Q29uZmlnc1JlcXVlc3QaOy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2ln",
+            "aHRzLnYxLkxpc3REYXRhc2V0Q29uZmlnc1Jlc3BvbnNlIkPaQQZwYXJlbnSC",
+            "0+STAjQSMi92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L2Rh",
+            "dGFzZXRDb25maWdzEr8BChBHZXREYXRhc2V0Q29uZmlnEjguZ29vZ2xlLmNs",
+            "b3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5HZXREYXRhc2V0Q29uZmlnUmVxdWVz",
+            "dBouLmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuRGF0YXNldENv",
+            "bmZpZyJB2kEEbmFtZYLT5JMCNBIyL3YxL3tuYW1lPXByb2plY3RzLyovbG9j",
+            "YXRpb25zLyovZGF0YXNldENvbmZpZ3MvKn0SjQIKE0NyZWF0ZURhdGFzZXRD",
+            "b25maWcSOy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLkNyZWF0",
+            "ZURhdGFzZXRDb25maWdSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9w",
+            "ZXJhdGlvbiKZAcpBIgoNRGF0YXNldENvbmZpZxIRT3BlcmF0aW9uTWV0YWRh",
+            "dGHaQSdwYXJlbnQsZGF0YXNldF9jb25maWcsZGF0YXNldF9jb25maWdfaWSC",
+            "0+STAkQiMi92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L2Rh",
+            "dGFzZXRDb25maWdzOg5kYXRhc2V0X2NvbmZpZxKPAgoTVXBkYXRlRGF0YXNl",
+            "dENvbmZpZxI7Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjEuVXBk",
+            "YXRlRGF0YXNldENvbmZpZ1JlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcu",
+            "T3BlcmF0aW9uIpsBykEiCg1EYXRhc2V0Q29uZmlnEhFPcGVyYXRpb25NZXRh",
+            "ZGF0YdpBGmRhdGFzZXRfY29uZmlnLHVwZGF0ZV9tYXNrgtPkkwJTMkEvdjEv",
+            "e2RhdGFzZXRfY29uZmlnLm5hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9k",
+            "YXRhc2V0Q29uZmlncy8qfToOZGF0YXNldF9jb25maWcS4QEKE0RlbGV0ZURh",
+            "dGFzZXRDb25maWcSOy5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYx",
+            "LkRlbGV0ZURhdGFzZXRDb25maWdSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5u",
+            "aW5nLk9wZXJhdGlvbiJuykEqChVnb29nbGUucHJvdG9idWYuRW1wdHkSEU9w",
+            "ZXJhdGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMCNCoyL3YxL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovZGF0YXNldENvbmZpZ3MvKn0S3gEKC0xpbmtE",
+            "YXRhc2V0EjMuZ29vZ2xlLmNsb3VkLnN0b3JhZ2VpbnNpZ2h0cy52MS5MaW5r",
+            "RGF0YXNldFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9u",
+            "InvKQSgKE0xpbmtEYXRhc2V0UmVzcG9uc2USEU9wZXJhdGlvbk1ldGFkYXRh",
+            "2kEEbmFtZYLT5JMCQyI+L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25z",
+            "LyovZGF0YXNldENvbmZpZ3MvKn06bGlua0RhdGFzZXQ6ASoS5gEKDVVubGlu",
+            "a0RhdGFzZXQSNS5nb29nbGUuY2xvdWQuc3RvcmFnZWluc2lnaHRzLnYxLlVu",
+            "bGlua0RhdGFzZXRSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJh",
+            "dGlvbiJ/ykEqChVnb29nbGUucHJvdG9idWYuRW1wdHkSEU9wZXJhdGlvbk1l",
+            "dGFkYXRh2kEEbmFtZYLT5JMCRSJAL3YxL3tuYW1lPXByb2plY3RzLyovbG9j",
+            "YXRpb25zLyovZGF0YXNldENvbmZpZ3MvKn06dW5saW5rRGF0YXNldDoBKhpS",
+            "ykEec3RvcmFnZWluc2lnaHRzLmdvb2dsZWFwaXMuY29t0kEuaHR0cHM6Ly93",
+            "d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybULoAQojY29t",
+            "Lmdvb2dsZS5jbG91ZC5zdG9yYWdlaW5zaWdodHMudjFCB1YxUHJvdG9QAVpN",
+            "Y2xvdWQuZ29vZ2xlLmNvbS9nby9zdG9yYWdlaW5zaWdodHMvYXBpdjEvc3Rv",
+            "cmFnZWluc2lnaHRzcGI7c3RvcmFnZWluc2lnaHRzcGKqAh9Hb29nbGUuQ2xv",
+            "dWQuU3RvcmFnZUluc2lnaHRzLlYxygIfR29vZ2xlXENsb3VkXFN0b3JhZ2VJ",
+            "bnNpZ2h0c1xWMeoCIkdvb2dsZTo6Q2xvdWQ6OlN0b3JhZ2VJbnNpZ2h0czo6",
+            "VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, global::Google.Type.DateReflection.Descriptor, global::Google.Type.DatetimeReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -326,7 +336,7 @@ namespace Google.Cloud.StorageInsights.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.ObjectMetadataReportOptions), global::Google.Cloud.StorageInsights.V1.ObjectMetadataReportOptions.Parser, new[]{ "MetadataFields", "StorageFilters", "StorageDestinationOptions" }, new[]{ "Filter", "DestinationOptions" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.ReportConfig), global::Google.Cloud.StorageInsights.V1.ReportConfig.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "FrequencyOptions", "CsvOptions", "ParquetOptions", "ObjectMetadataReportOptions", "Labels", "DisplayName" }, new[]{ "ReportFormat", "ReportKind" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.Identity), global::Google.Cloud.StorageInsights.V1.Identity.Parser, new[]{ "Name", "Type" }, null, new[]{ typeof(global::Google.Cloud.StorageInsights.V1.Identity.Types.IdentityType) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Labels", "Uid", "OrganizationNumber", "SourceProjects", "SourceFolders", "OrganizationScope", "CloudStorageObjectPath", "IncludeCloudStorageLocations", "ExcludeCloudStorageLocations", "IncludeCloudStorageBuckets", "ExcludeCloudStorageBuckets", "IncludeNewlyCreatedBuckets", "SkipVerificationAndIngest", "RetentionPeriodDays", "Link", "Identity", "Status", "DatasetConfigState", "Description" }, new[]{ "SourceOptions", "CloudStorageLocations", "CloudStorageBuckets" }, new[]{ typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.ConfigState) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceProjects), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceProjects.Parser, new[]{ "ProjectNumbers" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Labels", "Uid", "OrganizationNumber", "SourceProjects", "SourceFolders", "OrganizationScope", "CloudStorageObjectPath", "IncludeCloudStorageLocations", "ExcludeCloudStorageLocations", "IncludeCloudStorageBuckets", "ExcludeCloudStorageBuckets", "IncludeNewlyCreatedBuckets", "SkipVerificationAndIngest", "RetentionPeriodDays", "ActivityDataRetentionPeriodDays", "Link", "Identity", "Status", "DatasetConfigState", "Description" }, new[]{ "SourceOptions", "CloudStorageLocations", "CloudStorageBuckets", "ActivityDataRetentionPeriodDays" }, new[]{ typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.ConfigState) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceProjects), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceProjects.Parser, new[]{ "ProjectNumbers" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceFolders), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.SourceFolders.Parser, new[]{ "FolderNumbers" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageLocations), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageLocations.Parser, new[]{ "Locations" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Parser, new[]{ "CloudStorageBuckets_" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket), global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket.Parser, new[]{ "BucketName", "BucketPrefixRegex" }, new[]{ "CloudStorageBucket" }, null, null, null)}),
@@ -408,7 +418,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ParentFieldNumber = 1;
     private string parent_ = "";
     /// <summary>
-    /// Required. Parent value for ListReportConfigsRequest
+    /// Required. Parent value for `ListReportConfigsRequest`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -423,8 +433,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageSizeFieldNumber = 2;
     private int pageSize_;
     /// <summary>
-    /// Requested page size. Server may return fewer items than requested.
-    /// If unspecified, server will pick an appropriate default.
+    /// Optional. Requested page size. Server may return fewer items than
+    /// requested. If unspecified, the server picks the default value.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -439,7 +449,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageTokenFieldNumber = 3;
     private string pageToken_ = "";
     /// <summary>
-    /// A token identifying a page of results the server should return.
+    /// Optional. A token identifying a page of results the server should return.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -454,7 +464,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int FilterFieldNumber = 4;
     private string filter_ = "";
     /// <summary>
-    /// Filtering results
+    /// Optional. Filtering results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -469,7 +479,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int OrderByFieldNumber = 5;
     private string orderBy_ = "";
     /// <summary>
-    /// Hint for how to order the results
+    /// Optional. Hint for how to order the results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -718,7 +728,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for response to listing ReportConfigs
+  /// Response message for
+  /// [`ListReportConfigs`][google.cloud.storageinsights.v1.StorageInsights.ListReportConfigs]
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListReportConfigsResponse : pb::IMessage<ListReportConfigsResponse>
@@ -773,7 +784,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = pb::FieldCodec.ForMessage(10, global::Google.Cloud.StorageInsights.V1.ReportConfig.Parser);
     private readonly pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.ReportConfig> reportConfigs_ = new pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.ReportConfig>();
     /// <summary>
-    /// The list of ReportConfig
+    /// The list of `ReportConfig`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -980,7 +991,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for getting a ReportConfig
+  /// Request message for
+  /// [`GetReportConfig`][google.cloud.storageinsights.v1.StorageInsights.GetReportConfig]
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetReportConfigRequest : pb::IMessage<GetReportConfigRequest>
@@ -1184,7 +1196,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for creating a ReportConfig
+  /// Request message for
+  /// [`CreateReportConfig`][google.cloud.storageinsights.v1.StorageInsights.CreateReportConfig]
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CreateReportConfigRequest : pb::IMessage<CreateReportConfigRequest>
@@ -1267,19 +1280,17 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int RequestIdFieldNumber = 4;
     private string requestId_ = "";
     /// <summary>
-    /// Optional. An optional request ID to identify requests. Specify a unique
-    /// request ID so that if you must retry your request, the server will know to
-    /// ignore the request if it has already been completed. The server will
-    /// guarantee that for at least 60 minutes since the first request.
+    /// Optional. A unique identifier for your request.
+    /// Specify the request ID if you need to retry the request.
+    /// If you retry the request with the same ID within 60 minutes, the server
+    /// ignores the request if it has already completed the original request.
     ///
-    /// For example, consider a situation where you make an initial request and
-    /// the request times out. If you make the request again with the same request
-    /// ID, the server can check if original operation with the same request ID
-    /// was received, and if so, will ignore the second request. This prevents
-    /// clients from accidentally creating duplicate commitments.
+    /// For example, if your initial request times out and you retry the request
+    /// using the same request ID, the server recognizes the original request and
+    /// does not process the new request.
     ///
-    /// The request ID must be a valid UUID with the exception that zero UUID is
-    /// not supported (00000000-0000-0000-0000-000000000000).
+    /// The request ID must be a valid UUID and cannot be a zero UUID
+    /// (00000000-0000-0000-0000-000000000000).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1489,7 +1500,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for updating a ReportConfig
+  /// Request message for
+  /// [`UpdateReportConfig`][google.cloud.storageinsights.v1.StorageInsights.UpdateReportConfig]
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class UpdateReportConfigRequest : pb::IMessage<UpdateReportConfigRequest>
@@ -1542,11 +1554,12 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int UpdateMaskFieldNumber = 1;
     private global::Google.Protobuf.WellKnownTypes.FieldMask updateMask_;
     /// <summary>
-    /// Required. Field mask is used to specify the fields to be overwritten in the
-    /// ReportConfig resource by the update.
-    /// The fields specified in the update_mask are relative to the resource, not
-    /// the full request. A field will be overwritten if it is in the mask. If the
-    /// user does not provide a mask then all fields will be overwritten.
+    /// Required. A mask specifying a list of fields to be updated in the
+    /// [`ReportConfig`][StorageInsights.UpdateReportConfigRequest.ReportConfig]
+    /// resource.
+    /// The fields specified in the `update_mask` are relative to the resource, not
+    /// the full request. A field is overwritten if it is in the mask. The
+    /// `update_mask` is required.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1576,19 +1589,17 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int RequestIdFieldNumber = 3;
     private string requestId_ = "";
     /// <summary>
-    /// Optional. An optional request ID to identify requests. Specify a unique
-    /// request ID so that if you must retry your request, the server will know to
-    /// ignore the request if it has already been completed. The server will
-    /// guarantee that for at least 60 minutes since the first request.
+    /// Optional. A unique identifier for your request.
+    /// Specify the request ID if you need to retry the request.
+    /// If you retry the request with the same ID within 60 minutes, the server
+    /// ignores the request if it has already completed the original request.
     ///
-    /// For example, consider a situation where you make an initial request and
-    /// the request times out. If you make the request again with the same request
-    /// ID, the server can check if original operation with the same request ID
-    /// was received, and if so, will ignore the second request. This prevents
-    /// clients from accidentally creating duplicate commitments.
+    /// For example, if your initial request times out and you retry the request
+    /// using the same request ID, the server recognizes the original request and
+    /// does not process the new request.
     ///
-    /// The request ID must be a valid UUID with the exception that zero UUID is
-    /// not supported (00000000-0000-0000-0000-000000000000).
+    /// The request ID must be a valid UUID and cannot be a zero UUID
+    /// (00000000-0000-0000-0000-000000000000).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1807,7 +1818,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for deleting a ReportConfig
+  /// Request message for
+  /// [`DeleteReportConfig`][google.cloud.storageinsights.v1.StorageInsights.DeleteReportConfig]
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeleteReportConfigRequest : pb::IMessage<DeleteReportConfigRequest>
@@ -1875,7 +1887,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ForceFieldNumber = 2;
     private bool force_;
     /// <summary>
-    /// Optional. If set, all ReportDetails for this ReportConfig will be deleted.
+    /// Optional. If set, all the inventory report details associated with this
+    /// report configuration are deleted.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1890,19 +1903,17 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int RequestIdFieldNumber = 3;
     private string requestId_ = "";
     /// <summary>
-    /// Optional. An optional request ID to identify requests. Specify a unique
-    /// request ID so that if you must retry your request, the server will know to
-    /// ignore the request if it has already been completed. The server will
-    /// guarantee that for at least 60 minutes after the first request.
+    /// Optional. A unique identifier for your request.
+    /// Specify the request ID if you need to retry the request.
+    /// If you retry the request with the same ID within 60 minutes, the server
+    /// ignores the request if it has already completed the original request.
     ///
-    /// For example, consider a situation where you make an initial request and
-    /// the request times out. If you make the request again with the same request
-    /// ID, the server can check if original operation with the same request ID
-    /// was received, and if so, will ignore the second request. This prevents
-    /// clients from accidentally creating duplicate commitments.
+    /// For example, if your initial request times out and you retry the request
+    /// using the same request ID, the server recognizes the original request and
+    /// does not process the new request.
     ///
-    /// The request ID must be a valid UUID with the exception that zero UUID is
-    /// not supported (00000000-0000-0000-0000-000000000000).
+    /// The request ID must be a valid UUID and cannot be a zero UUID
+    /// (00000000-0000-0000-0000-000000000000).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2103,9 +2114,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message describing ReportDetail object. ReportDetail represents metadata of
-  /// generated reports for a ReportConfig.
-  /// Next ID: 10
+  /// Message describing the `ReportDetail` object. `ReportDetail` represents the
+  /// metadata of the generated inventory report for a report configuration.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ReportDetail : pb::IMessage<ReportDetail>
@@ -2163,8 +2173,9 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int NameFieldNumber = 1;
     private string name_ = "";
     /// <summary>
-    /// Name of resource. It will be of form
-    /// projects/&lt;project>/locations/&lt;location>/reportConfigs/&lt;report-config-id>/reportDetails/&lt;report-detail-id>.
+    /// Identifier. Name of resource.
+    /// Format:
+    /// `projects/{project_number}/locations/{location}/reportConfigs/{report-config-id}/reportDetails/{report-detail-id}`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2179,8 +2190,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int SnapshotTimeFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp snapshotTime_;
     /// <summary>
-    /// The snapshot time.
-    /// All the report data is referenced at this point of time.
+    /// Output only. The snapshot time.
+    /// All the inventory report data is referenced at this point of time.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2195,12 +2206,12 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ReportPathPrefixFieldNumber = 8;
     private string reportPathPrefix_ = "";
     /// <summary>
-    /// Prefix of the object name of each report's shard. This will have full
-    /// prefix except the "extension" and "shard_id".
-    /// For example, if the `destination_path` is
-    /// `{{report-config-id}}/dt={{datetime}}`, the shard object name would be
+    /// Output only. Prefix of the object name of each report's shard. This has the
+    /// full prefix except the `extension` and `shard_id`. For example, if the
+    /// `destination_path` is
+    /// `{report-config-id}/dt={datetime}`, then the shard object name is
     /// `gs://my-insights/1A34-F2E456-12B456-1C3D/dt=2022-05-20T06:35/1A34-F2E456-12B456-1C3D_2022-05-20T06:35_5.csv`
-    /// and the value of `report_path_prefix` field would be
+    /// and the value of `reportPathPrefix` field is
     /// `gs://my-insights/1A34-F2E456-12B456-1C3D/dt=2022-05-20T06:35/1A34-F2E456-12B456-1C3D_2022-05-20T06:35_`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2216,7 +2227,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ShardsCountFieldNumber = 9;
     private long shardsCount_;
     /// <summary>
-    /// Total shards generated for the report.
+    /// Output only. Total shards generated for the inventory report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2231,7 +2242,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int StatusFieldNumber = 4;
     private global::Google.Rpc.Status status_;
     /// <summary>
-    /// Status of the ReportDetail.
+    /// Output only. Status of the inventory report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2248,7 +2259,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 42);
     private readonly pbc::MapField<string, string> labels_ = new pbc::MapField<string, string>();
     /// <summary>
-    /// Labels as key value pairs
+    /// Output only. Labels as key value pairs
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2260,8 +2271,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int TargetDatetimeFieldNumber = 6;
     private global::Google.Type.DateTime targetDatetime_;
     /// <summary>
-    /// The date for which report is generated. The time part of target_datetime
-    /// will be zero till we support multiple reports per day.
+    /// Output only. The date and time of the inventory report generation. This
+    /// field is auto-populated. The time part of `target_datetime` is always `0`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2276,7 +2287,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ReportMetricsFieldNumber = 7;
     private global::Google.Cloud.StorageInsights.V1.ReportDetail.Types.Metrics reportMetrics_;
     /// <summary>
-    /// Metrics of the report.
+    /// Output only. Metrics of the inventory report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2626,7 +2637,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
       /// <summary>
-      /// Different metrics associated with the generated report.
+      /// Metrics associated with the generated report.
       /// </summary>
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class Metrics : pb::IMessage<Metrics>
@@ -2677,7 +2688,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         public const int ProcessedRecordsCountFieldNumber = 1;
         private long processedRecordsCount_;
         /// <summary>
-        /// Count of Cloud Storage objects which are part of the report.
+        /// Output only. Count of Cloud Storage objects that are part of the
+        /// inventory report.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2835,7 +2847,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for requesting list of ReportDetails
+  /// Request message for
+  /// [`ListReportDetails`][google.cloud.storageinsights.v1.StorageInsights.ListReportDetails].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListReportDetailsRequest : pb::IMessage<ListReportDetailsRequest>
@@ -2890,7 +2903,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int ParentFieldNumber = 1;
     private string parent_ = "";
     /// <summary>
-    /// Required. Parent value for ListReportDetailsRequest
+    /// Required. Parent value for `ListReportDetailsRequest`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2905,8 +2918,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageSizeFieldNumber = 2;
     private int pageSize_;
     /// <summary>
-    /// Requested page size. Server may return fewer items than requested.
-    /// If unspecified, server will pick an appropriate default.
+    /// Optional. Requested page size. The server might return fewer items than
+    /// requested. If unspecified, the server picks the default value.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2921,7 +2934,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageTokenFieldNumber = 3;
     private string pageToken_ = "";
     /// <summary>
-    /// A token identifying a page of results the server should return.
+    /// Optional. A token identifying a page of results the server should return.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2936,7 +2949,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int FilterFieldNumber = 4;
     private string filter_ = "";
     /// <summary>
-    /// Filtering results
+    /// Optional. Filtering results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2951,7 +2964,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int OrderByFieldNumber = 5;
     private string orderBy_ = "";
     /// <summary>
-    /// Hint for how to order the results
+    /// Optional. Hint for how to order the results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3200,7 +3213,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for response to listing ReportDetails
+  /// Response message for
+  /// [`ListReportDetails`][google.cloud.storageinsights.v1.StorageInsights.ListReportDetails].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListReportDetailsResponse : pb::IMessage<ListReportDetailsResponse>
@@ -3255,7 +3269,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = pb::FieldCodec.ForMessage(10, global::Google.Cloud.StorageInsights.V1.ReportDetail.Parser);
     private readonly pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.ReportDetail> reportDetails_ = new pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.ReportDetail>();
     /// <summary>
-    /// The list of ReportDetail
+    /// The list of `ReportDetail`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3462,7 +3476,8 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message for getting a ReportDetail
+  /// Request message for
+  /// [`GetReportDetail`][google.cloud.storageinsights.v1.StorageInsights.GetReportDetail].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetReportDetailRequest : pb::IMessage<GetReportDetailRequest>
@@ -3723,7 +3738,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int CreateTimeFieldNumber = 1;
     private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
     /// <summary>
-    /// Output only. The time the operation was created.
+    /// Output only. Operation create time.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3738,7 +3753,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int EndTimeFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp endTime_;
     /// <summary>
-    /// Output only. The time the operation finished running.
+    /// Output only. Operation end time.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3800,7 +3815,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     /// <summary>
     /// Output only. Identifies whether the user has requested cancellation
     /// of the operation. Operations that have been cancelled successfully
-    /// have [Operation.error][] value with a
+    /// have an [Operation.error][] value with a
     /// [google.rpc.Status.code][google.rpc.Status.code] of 1, corresponding to
     /// `Code.CANCELLED`.
     /// </summary>
@@ -4132,9 +4147,9 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// ReportConfig Resource:
+  /// `FrequencyOptions` resource
   ///
-  /// Options to setup frequency of report generation.
+  /// Frequency configuration for inventory report generation.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class FrequencyOptions : pb::IMessage<FrequencyOptions>
@@ -4187,7 +4202,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int FrequencyFieldNumber = 1;
     private global::Google.Cloud.StorageInsights.V1.FrequencyOptions.Types.Frequency frequency_ = global::Google.Cloud.StorageInsights.V1.FrequencyOptions.Types.Frequency.Unspecified;
     /// <summary>
-    /// Frequency of report generation.
+    /// Optional. Frequency of inventory report generation.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4202,8 +4217,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int StartDateFieldNumber = 2;
     private global::Google.Type.Date startDate_;
     /// <summary>
-    /// The date from which report generation should start.
-    /// UTC time zone.
+    /// Optional. The UTC date to start generating inventory reports. For
+    /// example,`{"day": 15, "month": 8, "year": 2022}`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4218,8 +4233,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int EndDateFieldNumber = 3;
     private global::Google.Type.Date endDate_;
     /// <summary>
-    /// The date on which report generation should stop (Inclusive).
-    /// UTC time zone.
+    /// Optional. The UTC date to stop generating inventory reports. For
+    /// example,`{"day": 15, "month": 8, "year": 2022}`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4441,7 +4456,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
       /// <summary>
-      /// This ENUM specifies possible frequencies of report generation.
+      /// The frequency at which the inventory reports are generated. Values are
+      /// `FREQUENCY_UNSPECIFIED`, `DAILY` or `WEEKLY`.
       /// </summary>
       public enum Frequency {
         /// <summary>
@@ -4449,11 +4465,11 @@ namespace Google.Cloud.StorageInsights.V1 {
         /// </summary>
         [pbr::OriginalName("FREQUENCY_UNSPECIFIED")] Unspecified = 0,
         /// <summary>
-        /// Report will be generated daily.
+        /// Inventory report is generated daily.
         /// </summary>
         [pbr::OriginalName("DAILY")] Daily = 1,
         /// <summary>
-        /// Report will be generated weekly.
+        /// Inventory report is generated weekly.
         /// </summary>
         [pbr::OriginalName("WEEKLY")] Weekly = 2,
       }
@@ -4464,7 +4480,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Options to configure CSV formatted reports.
+  /// Options to configure inventory reports in CSV format.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CSVOptions : pb::IMessage<CSVOptions>
@@ -4517,7 +4533,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int RecordSeparatorFieldNumber = 1;
     private string recordSeparator_ = "";
     /// <summary>
-    /// Record separator characters in CSV.
+    /// Optional. Record separator characters in CSV.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4532,7 +4548,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int DelimiterFieldNumber = 2;
     private string delimiter_ = "";
     /// <summary>
-    /// Delimiter characters in CSV.
+    /// Optional. Delimiter characters in CSV.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4547,7 +4563,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int HeaderRequiredFieldNumber = 3;
     private bool headerRequired_;
     /// <summary>
-    /// If set, will include a header row in the CSV report.
+    /// Optional. If set, includes a header row in the CSV report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4748,7 +4764,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Options to configure Parquet formatted reports.
+  /// Options to configure inventory reports in Parquet format.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ParquetOptions : pb::IMessage<ParquetOptions>
@@ -4912,8 +4928,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Options to filter data on storage systems.
-  /// Next ID: 2
+  /// Filters buckets to generate inventory reports for Cloud Storage.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CloudStorageFilters : pb::IMessage<CloudStorageFilters>
@@ -4964,7 +4979,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int BucketFieldNumber = 1;
     private string bucket_ = "";
     /// <summary>
-    /// Bucket for which the report will be generated.
+    /// Optional. Bucket for which the inventory report is generated.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5117,8 +5132,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Options to store reports in storage systems.
-  /// Next ID: 3
+  /// Options to store inventory reports in Cloud Storage.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CloudStorageDestinationOptions : pb::IMessage<CloudStorageDestinationOptions>
@@ -5170,7 +5184,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int BucketFieldNumber = 1;
     private string bucket_ = "";
     /// <summary>
-    /// Destination bucket.
+    /// Optional. The destination bucket for the inventory reports.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5185,8 +5199,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int DestinationPathFieldNumber = 2;
     private string destinationPath_ = "";
     /// <summary>
-    /// Destination path is the path in the bucket where the report should be
-    /// generated.
+    /// Optional. The destination path within the bucket where the inventory
+    /// reports are stored.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5363,8 +5377,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Report specification for exporting object metadata.
-  /// Next ID: 4
+  /// Options for including metadata in an inventory report.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ObjectMetadataReportOptions : pb::IMessage<ObjectMetadataReportOptions>
@@ -5429,7 +5442,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = pb::FieldCodec.ForString(10);
     private readonly pbc::RepeatedField<string> metadataFields_ = new pbc::RepeatedField<string>();
     /// <summary>
-    /// Metadata fields to be included in the report.
+    /// Optional. The metadata fields included in an inventory report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5440,7 +5453,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     /// <summary>Field number for the "storage_filters" field.</summary>
     public const int StorageFiltersFieldNumber = 2;
     /// <summary>
-    /// Cloud Storage as the storage system.
+    /// Filters buckets to generate inventory reports for Cloud Storage.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5455,7 +5468,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     /// <summary>Field number for the "storage_destination_options" field.</summary>
     public const int StorageDestinationOptionsFieldNumber = 3;
     /// <summary>
-    /// Cloud Storage as the storage system.
+    /// Options to store reports in Cloud Storage.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5723,12 +5736,10 @@ namespace Google.Cloud.StorageInsights.V1 {
   }
 
   /// <summary>
-  /// Message describing ReportConfig object. ReportConfig is the configuration to
-  /// generate reports.
-  /// See
-  /// https://cloud.google.com/storage/docs/insights/using-inventory-reports#create-config-rest
-  /// for more details on how to set various fields.
-  /// Next ID: 12
+  /// Message describing the `ReportConfig` object. `ReportConfig` is the
+  /// configuration used to generate inventory reports. For information about
+  /// how to set various fields, see [Create an inventory report
+  /// configuration](https://cloud.google.com/storage/docs/insights/using-inventory-reports#create-report-config).
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ReportConfig : pb::IMessage<ReportConfig>
@@ -5799,8 +5810,10 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int NameFieldNumber = 1;
     private string name_ = "";
     /// <summary>
-    /// name of resource. It will be of form
-    /// projects/&lt;project>/locations/&lt;location>/reportConfigs/&lt;report-config-id>.
+    /// Identifier. Name of resource.
+    ///
+    /// Format:
+    /// `projects/{project_id}/locations/{location}/reportConfigs/{report-config-id}`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5815,7 +5828,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int CreateTimeFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
     /// <summary>
-    /// Output only. [Output only] Create time stamp
+    /// Output only. The UTC time at which the inventory report configuration was
+    /// created. This is auto-populated.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5830,7 +5844,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int UpdateTimeFieldNumber = 3;
     private global::Google.Protobuf.WellKnownTypes.Timestamp updateTime_;
     /// <summary>
-    /// Output only. [Output only] Update time stamp
+    /// Output only. The UTC time at which the inventory report configuration was
+    /// updated. This is auto-populated.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5845,7 +5860,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int FrequencyOptionsFieldNumber = 5;
     private global::Google.Cloud.StorageInsights.V1.FrequencyOptions frequencyOptions_;
     /// <summary>
-    /// The frequency of report generation.
+    /// Optional. The frequency of the inventory report generation.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5889,7 +5904,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     /// <summary>Field number for the "object_metadata_report_options" field.</summary>
     public const int ObjectMetadataReportOptionsFieldNumber = 8;
     /// <summary>
-    /// Report for exporting object metadata.
+    /// Options for including object metadata in an inventory report.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5907,7 +5922,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 82);
     private readonly pbc::MapField<string, string> labels_ = new pbc::MapField<string, string>();
     /// <summary>
-    /// Labels as key value pairs
+    /// Optional. Labels as key value pairs
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5919,8 +5934,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int DisplayNameFieldNumber = 11;
     private string displayName_ = "";
     /// <summary>
-    /// User provided display name which can be empty and limited to 256 characters
-    /// that is editable.
+    /// Optional. User provided display name that can be empty and limited to 256
+    /// characters that is editable..
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -6440,7 +6455,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int TypeFieldNumber = 2;
     private global::Google.Cloud.StorageInsights.V1.Identity.Types.IdentityType type_ = global::Google.Cloud.StorageInsights.V1.Identity.Types.IdentityType.Unspecified;
     /// <summary>
-    /// Type of identity to use for the datasetConfig.
+    /// Optional. Type of identity to use for the datasetConfig.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -6655,6 +6670,7 @@ namespace Google.Cloud.StorageInsights.V1 {
   {
     private static readonly pb::MessageParser<DatasetConfig> _parser = new pb::MessageParser<DatasetConfig>(() => new DatasetConfig());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<DatasetConfig> Parser { get { return _parser; } }
@@ -6682,6 +6698,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public DatasetConfig(DatasetConfig other) : this() {
+      _hasBits0 = other._hasBits0;
       name_ = other.name_;
       createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
       updateTime_ = other.updateTime_ != null ? other.updateTime_.Clone() : null;
@@ -6691,6 +6708,7 @@ namespace Google.Cloud.StorageInsights.V1 {
       includeNewlyCreatedBuckets_ = other.includeNewlyCreatedBuckets_;
       skipVerificationAndIngest_ = other.skipVerificationAndIngest_;
       retentionPeriodDays_ = other.retentionPeriodDays_;
+      activityDataRetentionPeriodDays_ = other.activityDataRetentionPeriodDays_;
       link_ = other.link_ != null ? other.link_.Clone() : null;
       identity_ = other.identity_ != null ? other.identity_.Clone() : null;
       status_ = other.status_ != null ? other.status_.Clone() : null;
@@ -6791,7 +6809,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 34);
     private readonly pbc::MapField<string, string> labels_ = new pbc::MapField<string, string>();
     /// <summary>
-    /// Labels as key value pairs
+    /// Optional. Labels as key value pairs
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -6932,6 +6950,9 @@ namespace Google.Cloud.StorageInsights.V1 {
 
     /// <summary>Field number for the "include_cloud_storage_locations" field.</summary>
     public const int IncludeCloudStorageLocationsFieldNumber = 8;
+    /// <summary>
+    /// Cloud Storage locations to include in the dataset.
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageLocations IncludeCloudStorageLocations {
@@ -6944,6 +6965,9 @@ namespace Google.Cloud.StorageInsights.V1 {
 
     /// <summary>Field number for the "exclude_cloud_storage_locations" field.</summary>
     public const int ExcludeCloudStorageLocationsFieldNumber = 9;
+    /// <summary>
+    /// Cloud Storage locations to exclude from the dataset.
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageLocations ExcludeCloudStorageLocations {
@@ -6956,6 +6980,9 @@ namespace Google.Cloud.StorageInsights.V1 {
 
     /// <summary>Field number for the "include_cloud_storage_buckets" field.</summary>
     public const int IncludeCloudStorageBucketsFieldNumber = 10;
+    /// <summary>
+    /// Cloud Storage buckets to include in the dataset.
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets IncludeCloudStorageBuckets {
@@ -6968,6 +6995,9 @@ namespace Google.Cloud.StorageInsights.V1 {
 
     /// <summary>Field number for the "exclude_cloud_storage_buckets" field.</summary>
     public const int ExcludeCloudStorageBucketsFieldNumber = 11;
+    /// <summary>
+    /// Cloud Storage buckets to exclude from the dataset.
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets ExcludeCloudStorageBuckets {
@@ -6982,8 +7012,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int IncludeNewlyCreatedBucketsFieldNumber = 12;
     private bool includeNewlyCreatedBuckets_;
     /// <summary>
-    /// If set to `true`, the request includes all the newly created buckets in the
-    /// dataset that meet the inclusion and exclusion rules.
+    /// Optional. If set to `true`, the request includes all the newly created
+    /// buckets in the dataset that meet the inclusion and exclusion rules.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -7017,7 +7047,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int RetentionPeriodDaysFieldNumber = 14;
     private int retentionPeriodDays_;
     /// <summary>
-    /// Number of days of history that must be retained.
+    /// Optional. Number of days of history that must be retained.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -7028,11 +7058,43 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
     }
 
+    /// <summary>Field number for the "activity_data_retention_period_days" field.</summary>
+    public const int ActivityDataRetentionPeriodDaysFieldNumber = 27;
+    private readonly static int ActivityDataRetentionPeriodDaysDefaultValue = 0;
+
+    private int activityDataRetentionPeriodDays_;
+    /// <summary>
+    /// Optional. When set, overrides the retention period for activity data.
+    /// Otherwise, the `retention_period_days` value is used for activity data as
+    /// well.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int ActivityDataRetentionPeriodDays {
+      get { if ((_hasBits0 & 1) != 0) { return activityDataRetentionPeriodDays_; } else { return ActivityDataRetentionPeriodDaysDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        activityDataRetentionPeriodDays_ = value;
+      }
+    }
+    /// <summary>Gets whether the "activity_data_retention_period_days" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasActivityDataRetentionPeriodDays {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "activity_data_retention_period_days" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearActivityDataRetentionPeriodDays() {
+      _hasBits0 &= ~1;
+    }
+
     /// <summary>Field number for the "link" field.</summary>
     public const int LinkFieldNumber = 15;
     private global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.Link link_;
     /// <summary>
-    /// Details of the linked dataset.
+    /// Output only. Details of the linked dataset.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -7047,7 +7109,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int IdentityFieldNumber = 16;
     private global::Google.Cloud.StorageInsights.V1.Identity identity_;
     /// <summary>
-    /// Identity used by this `datasetConfig`.
+    /// Optional. Identity used by this `datasetConfig`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -7202,6 +7264,7 @@ namespace Google.Cloud.StorageInsights.V1 {
       if (IncludeNewlyCreatedBuckets != other.IncludeNewlyCreatedBuckets) return false;
       if (SkipVerificationAndIngest != other.SkipVerificationAndIngest) return false;
       if (RetentionPeriodDays != other.RetentionPeriodDays) return false;
+      if (ActivityDataRetentionPeriodDays != other.ActivityDataRetentionPeriodDays) return false;
       if (!object.Equals(Link, other.Link)) return false;
       if (!object.Equals(Identity, other.Identity)) return false;
       if (!object.Equals(Status, other.Status)) return false;
@@ -7234,6 +7297,7 @@ namespace Google.Cloud.StorageInsights.V1 {
       if (IncludeNewlyCreatedBuckets != false) hash ^= IncludeNewlyCreatedBuckets.GetHashCode();
       if (SkipVerificationAndIngest != false) hash ^= SkipVerificationAndIngest.GetHashCode();
       if (RetentionPeriodDays != 0) hash ^= RetentionPeriodDays.GetHashCode();
+      if (HasActivityDataRetentionPeriodDays) hash ^= ActivityDataRetentionPeriodDays.GetHashCode();
       if (link_ != null) hash ^= Link.GetHashCode();
       if (identity_ != null) hash ^= Identity.GetHashCode();
       if (status_ != null) hash ^= Status.GetHashCode();
@@ -7345,6 +7409,10 @@ namespace Google.Cloud.StorageInsights.V1 {
         output.WriteRawTag(200, 1);
         output.WriteBool(OrganizationScope);
       }
+      if (HasActivityDataRetentionPeriodDays) {
+        output.WriteRawTag(216, 1);
+        output.WriteInt32(ActivityDataRetentionPeriodDays);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -7440,6 +7508,10 @@ namespace Google.Cloud.StorageInsights.V1 {
         output.WriteRawTag(200, 1);
         output.WriteBool(OrganizationScope);
       }
+      if (HasActivityDataRetentionPeriodDays) {
+        output.WriteRawTag(216, 1);
+        output.WriteInt32(ActivityDataRetentionPeriodDays);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -7499,6 +7571,9 @@ namespace Google.Cloud.StorageInsights.V1 {
       if (RetentionPeriodDays != 0) {
         size += 1 + pb::CodedOutputStream.ComputeInt32Size(RetentionPeriodDays);
       }
+      if (HasActivityDataRetentionPeriodDays) {
+        size += 2 + pb::CodedOutputStream.ComputeInt32Size(ActivityDataRetentionPeriodDays);
+      }
       if (link_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Link);
       }
@@ -7556,6 +7631,9 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
       if (other.RetentionPeriodDays != 0) {
         RetentionPeriodDays = other.RetentionPeriodDays;
+      }
+      if (other.HasActivityDataRetentionPeriodDays) {
+        ActivityDataRetentionPeriodDays = other.ActivityDataRetentionPeriodDays;
       }
       if (other.link_ != null) {
         if (link_ == null) {
@@ -7784,6 +7862,10 @@ namespace Google.Cloud.StorageInsights.V1 {
             OrganizationScope = input.ReadBool();
             break;
           }
+          case 216: {
+            ActivityDataRetentionPeriodDays = input.ReadInt32();
+            break;
+          }
         }
       }
     #endif
@@ -7936,6 +8018,10 @@ namespace Google.Cloud.StorageInsights.V1 {
             OrganizationScope = input.ReadBool();
             break;
           }
+          case 216: {
+            ActivityDataRetentionPeriodDays = input.ReadInt32();
+            break;
+          }
         }
       }
     }
@@ -8027,6 +8113,9 @@ namespace Google.Cloud.StorageInsights.V1 {
         private static readonly pb::FieldCodec<long> _repeated_projectNumbers_codec
             = pb::FieldCodec.ForInt64(10);
         private readonly pbc::RepeatedField<long> projectNumbers_ = new pbc::RepeatedField<long>();
+        /// <summary>
+        /// Optional. The list of project numbers to include in the dataset.
+        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<long> ProjectNumbers {
@@ -8414,6 +8503,9 @@ namespace Google.Cloud.StorageInsights.V1 {
         private static readonly pb::FieldCodec<string> _repeated_locations_codec
             = pb::FieldCodec.ForString(10);
         private readonly pbc::RepeatedField<string> locations_ = new pbc::RepeatedField<string>();
+        /// <summary>
+        /// Optional. The list of Cloud Storage locations.
+        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<string> Locations {
@@ -8604,6 +8696,9 @@ namespace Google.Cloud.StorageInsights.V1 {
         private static readonly pb::FieldCodec<global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket> _repeated_cloudStorageBuckets_codec
             = pb::FieldCodec.ForMessage(10, global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket.Parser);
         private readonly pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket> cloudStorageBuckets_ = new pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket>();
+        /// <summary>
+        /// Optional. The list of Cloud Storage buckets.
+        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<global::Google.Cloud.StorageInsights.V1.DatasetConfig.Types.CloudStorageBuckets.Types.CloudStorageBucket> CloudStorageBuckets_ {
@@ -10754,8 +10849,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageSizeFieldNumber = 2;
     private int pageSize_;
     /// <summary>
-    /// Requested page size. Server might return fewer items than requested.
-    /// If unspecified, server picks an appropriate default.
+    /// Optional. Requested page size. Server might return fewer items than
+    /// requested. If unspecified, server picks an appropriate default.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -10770,7 +10865,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int PageTokenFieldNumber = 3;
     private string pageToken_ = "";
     /// <summary>
-    /// A token identifying a page of results the server should return.
+    /// Optional. A token identifying a page of results the server should return.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -10785,7 +10880,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int FilterFieldNumber = 4;
     private string filter_ = "";
     /// <summary>
-    /// Filtering results
+    /// Optional. Filtering results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -10800,7 +10895,7 @@ namespace Google.Cloud.StorageInsights.V1 {
     public const int OrderByFieldNumber = 5;
     private string orderBy_ = "";
     /// <summary>
-    /// Hint for how to order the results
+    /// Optional. Hint for how to order the results
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

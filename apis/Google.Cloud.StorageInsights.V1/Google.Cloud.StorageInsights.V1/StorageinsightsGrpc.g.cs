@@ -3,7 +3,7 @@
 //     source: google/cloud/storageinsights/v1/storageinsights.proto
 // </auto-generated>
 // Original file comments:
-// Copyright 2025 Google LLC
+// Copyright 2026 Google LLC
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -231,7 +231,8 @@ namespace Google.Cloud.StorageInsights.V1 {
     public abstract partial class StorageInsightsBase
     {
       /// <summary>
-      /// Lists ReportConfigs in a given project and location.
+      /// Lists the inventory report configurations in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -243,7 +244,8 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Gets details of a single ReportConfig.
+      /// Gets the inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -255,7 +257,8 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Creates a new ReportConfig in a given project and location.
+      /// Creates a new inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -267,7 +270,8 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Updates the parameters of a single ReportConfig.
+      /// Updates an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -279,7 +283,8 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Deletes a single ReportConfig.
+      /// Deletes an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -291,7 +296,7 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Lists ReportDetails in a given project and location.
+      /// Lists the inventory reports in a given project for a given location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -303,7 +308,7 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Gets details of a single ReportDetail.
+      /// Gets an existing inventory report in a given project for a given location.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -429,7 +434,8 @@ namespace Google.Cloud.StorageInsights.V1 {
       }
 
       /// <summary>
-      /// Lists ReportConfigs in a given project and location.
+      /// Lists the inventory report configurations in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -442,7 +448,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return ListReportConfigs(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Lists ReportConfigs in a given project and location.
+      /// Lists the inventory report configurations in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -453,7 +460,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_ListReportConfigs, null, options, request);
       }
       /// <summary>
-      /// Lists ReportConfigs in a given project and location.
+      /// Lists the inventory report configurations in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -466,7 +474,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return ListReportConfigsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Lists ReportConfigs in a given project and location.
+      /// Lists the inventory report configurations in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -477,7 +486,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListReportConfigs, null, options, request);
       }
       /// <summary>
-      /// Gets details of a single ReportConfig.
+      /// Gets the inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -490,7 +500,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return GetReportConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets details of a single ReportConfig.
+      /// Gets the inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -501,7 +512,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetReportConfig, null, options, request);
       }
       /// <summary>
-      /// Gets details of a single ReportConfig.
+      /// Gets the inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -514,7 +526,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return GetReportConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets details of a single ReportConfig.
+      /// Gets the inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -525,7 +538,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetReportConfig, null, options, request);
       }
       /// <summary>
-      /// Creates a new ReportConfig in a given project and location.
+      /// Creates a new inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -538,7 +552,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CreateReportConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Creates a new ReportConfig in a given project and location.
+      /// Creates a new inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -549,7 +564,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_CreateReportConfig, null, options, request);
       }
       /// <summary>
-      /// Creates a new ReportConfig in a given project and location.
+      /// Creates a new inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -562,7 +578,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CreateReportConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Creates a new ReportConfig in a given project and location.
+      /// Creates a new inventory report configuration in a given project for a given
+      /// location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -573,7 +590,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_CreateReportConfig, null, options, request);
       }
       /// <summary>
-      /// Updates the parameters of a single ReportConfig.
+      /// Updates an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -586,7 +604,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return UpdateReportConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Updates the parameters of a single ReportConfig.
+      /// Updates an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -597,7 +616,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_UpdateReportConfig, null, options, request);
       }
       /// <summary>
-      /// Updates the parameters of a single ReportConfig.
+      /// Updates an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -610,7 +630,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return UpdateReportConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Updates the parameters of a single ReportConfig.
+      /// Updates an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -621,7 +642,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_UpdateReportConfig, null, options, request);
       }
       /// <summary>
-      /// Deletes a single ReportConfig.
+      /// Deletes an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -634,7 +656,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return DeleteReportConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Deletes a single ReportConfig.
+      /// Deletes an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -645,7 +668,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_DeleteReportConfig, null, options, request);
       }
       /// <summary>
-      /// Deletes a single ReportConfig.
+      /// Deletes an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -658,7 +682,8 @@ namespace Google.Cloud.StorageInsights.V1 {
         return DeleteReportConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Deletes a single ReportConfig.
+      /// Deletes an existing inventory report configuration in a given project for a
+      /// given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -669,7 +694,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteReportConfig, null, options, request);
       }
       /// <summary>
-      /// Lists ReportDetails in a given project and location.
+      /// Lists the inventory reports in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -682,7 +707,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return ListReportDetails(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Lists ReportDetails in a given project and location.
+      /// Lists the inventory reports in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -693,7 +718,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_ListReportDetails, null, options, request);
       }
       /// <summary>
-      /// Lists ReportDetails in a given project and location.
+      /// Lists the inventory reports in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -706,7 +731,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return ListReportDetailsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Lists ReportDetails in a given project and location.
+      /// Lists the inventory reports in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -717,7 +742,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListReportDetails, null, options, request);
       }
       /// <summary>
-      /// Gets details of a single ReportDetail.
+      /// Gets an existing inventory report in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -730,7 +755,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return GetReportDetail(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets details of a single ReportDetail.
+      /// Gets an existing inventory report in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -741,7 +766,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetReportDetail, null, options, request);
       }
       /// <summary>
-      /// Gets details of a single ReportDetail.
+      /// Gets an existing inventory report in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -754,7 +779,7 @@ namespace Google.Cloud.StorageInsights.V1 {
         return GetReportDetailAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets details of a single ReportDetail.
+      /// Gets an existing inventory report in a given project for a given location.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
