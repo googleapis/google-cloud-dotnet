@@ -2,7 +2,6 @@
   {
     "method": "ListDeviceSessions",
     "client": "DirectAccessServiceClient",
-    "restrictedSkip": "Requires permission devicestreaming.deviceSessions.list",
     "arguments": {
       "parent": "projects/${PROJECT_ID}"
     }
