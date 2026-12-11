@@ -1597,7 +1597,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-03T03:21:33.317872616Z",
-            "lastGeneratedCommit": "4e991001965897fd1074393ed1658a1349f0230e",
+            "lastGeneratedCommit": "a710218385f478f7b1dfa138534123e92e7d657c",
             "lastReleasedCommit": "4e991001965897fd1074393ed1658a1349f0230e",
             "apiPaths": [
                 "google/cloud/gsuiteaddons/v1"
