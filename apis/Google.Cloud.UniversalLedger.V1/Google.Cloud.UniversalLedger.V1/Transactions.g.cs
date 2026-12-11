@@ -119,15 +119,17 @@ namespace Google.Cloud.UniversalLedger.V1 {
             "YXQYAyABKA4yKi5nb29nbGUuY2xvdWQudW5pdmVyc2FsbGVkZ2VyLnYxLktl",
             "eUZvcm1hdEIE4kEBAipsCg5TZXR0bGVtZW50TW9kZRIfChtTRVRUTEVNRU5U",
             "X01PREVfVU5TUEVDSUZJRUQQABIcChhTRVRUTEVNRU5UX01PREVfREVGRVJS",
-            "RUQQARIbChdTRVRUTEVNRU5UX01PREVfSU5TVEFOVBACKm8KCUtleUZvcm1h",
-            "dBIaChZLRVlfRk9STUFUX1VOU1BFQ0lGSUVEEAASIwobS0VZX0ZPUk1BVF9U",
-            "SU5LX1dJUkVfRk9STUFUEAEaAggBEiEKHUtFWV9GT1JNQVRfUEVNX0VDX1Ay",
-            "NTZfU0hBMjU2EAJC8gEKI2NvbS5nb29nbGUuY2xvdWQudW5pdmVyc2FsbGVk",
-            "Z2VyLnYxQhFUcmFuc2FjdGlvbnNQcm90b1ABWk1jbG91ZC5nb29nbGUuY29t",
-            "L2dvL3VuaXZlcnNhbGxlZGdlci9hcGl2MS91bml2ZXJzYWxsZWRnZXJwYjt1",
-            "bml2ZXJzYWxsZWRnZXJwYqoCH0dvb2dsZS5DbG91ZC5Vbml2ZXJzYWxMZWRn",
-            "ZXIuVjHKAh9Hb29nbGVcQ2xvdWRcVW5pdmVyc2FsTGVkZ2VyXFYx6gIiR29v",
-            "Z2xlOjpDbG91ZDo6VW5pdmVyc2FsTGVkZ2VyOjpWMWIGcHJvdG8z"));
+            "RUQQARIbChdTRVRUTEVNRU5UX01PREVfSU5TVEFOVBACKqkBCglLZXlGb3Jt",
+            "YXQSGgoWS0VZX0ZPUk1BVF9VTlNQRUNJRklFRBAAEiMKG0tFWV9GT1JNQVRf",
+            "VElOS19XSVJFX0ZPUk1BVBABGgIIARIhCh1LRVlfRk9STUFUX1BFTV9FQ19Q",
+            "MjU2X1NIQTI1NhACEhsKF0tFWV9GT1JNQVRfUEVNX01MX0RTQTQ0EAUSGwoX",
+            "S0VZX0ZPUk1BVF9QRU1fTUxfRFNBNjUQBkLyAQojY29tLmdvb2dsZS5jbG91",
+            "ZC51bml2ZXJzYWxsZWRnZXIudjFCEVRyYW5zYWN0aW9uc1Byb3RvUAFaTWNs",
+            "b3VkLmdvb2dsZS5jb20vZ28vdW5pdmVyc2FsbGVkZ2VyL2FwaXYxL3VuaXZl",
+            "cnNhbGxlZGdlcnBiO3VuaXZlcnNhbGxlZGdlcnBiqgIfR29vZ2xlLkNsb3Vk",
+            "LlVuaXZlcnNhbExlZGdlci5WMcoCH0dvb2dsZVxDbG91ZFxVbml2ZXJzYWxM",
+            "ZWRnZXJcVjHqAiJHb29nbGU6OkNsb3VkOjpVbml2ZXJzYWxMZWRnZXI6OlYx",
+            "YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Cloud.UniversalLedger.V1.AccountsReflection.Descriptor, global::Google.Cloud.UniversalLedger.V1.CommonReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.UniversalLedger.V1.SettlementMode), typeof(global::Google.Cloud.UniversalLedger.V1.KeyFormat), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -210,6 +212,16 @@ namespace Google.Cloud.UniversalLedger.V1 {
     /// SHA256 digest. Signatures must be provided in DER format.
     /// </summary>
     [pbr::OriginalName("KEY_FORMAT_PEM_EC_P256_SHA256")] PemEcP256Sha256 = 2,
+    /// <summary>
+    /// A PEM-encoded ML-DSA-44 signing key intended to meet NIST's level 2
+    /// security category for post-quantum cryptography.
+    /// </summary>
+    [pbr::OriginalName("KEY_FORMAT_PEM_ML_DSA44")] PemMlDsa44 = 5,
+    /// <summary>
+    /// A PEM-encoded ML-DSA-65 signing key intended to meet NIST's level 3
+    /// security category for post-quantum cryptography.
+    /// </summary>
+    [pbr::OriginalName("KEY_FORMAT_PEM_ML_DSA65")] PemMlDsa65 = 6,
   }
 
   #endregion
