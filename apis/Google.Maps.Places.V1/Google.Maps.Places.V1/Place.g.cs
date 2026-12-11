@@ -37,7 +37,7 @@ namespace Google.Maps.Places.V1 {
             "cm90b2J1Zi90aW1lc3RhbXAucHJvdG8aFmdvb2dsZS90eXBlL2RhdGUucHJv",
             "dG8aGmdvb2dsZS90eXBlL2RhdGV0aW1lLnByb3RvGhhnb29nbGUvdHlwZS9s",
             "YXRsbmcucHJvdG8aIGdvb2dsZS90eXBlL2xvY2FsaXplZF90ZXh0LnByb3Rv",
-            "GiBnb29nbGUvdHlwZS9wb3N0YWxfYWRkcmVzcy5wcm90byK7PQoFUGxhY2US",
+            "GiBnb29nbGUvdHlwZS9wb3N0YWxfYWRkcmVzcy5wcm90byLfPQoFUGxhY2US",
             "DAoEbmFtZRgBIAEoCRIKCgJpZBgCIAEoCRIwCgxkaXNwbGF5X25hbWUYHyAB",
             "KAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRUZXh0Eg0KBXR5cGVzGAUgAygJ",
             "EhQKDHByaW1hcnlfdHlwZRgyIAEoCRI9ChlwcmltYXJ5X3R5cGVfZGlzcGxh",
@@ -66,165 +66,166 @@ namespace Google.Maps.Places.V1 {
             "ZUxldmVsEj4KDGF0dHJpYnV0aW9ucxgbIAMoCzIoLmdvb2dsZS5tYXBzLnBs",
             "YWNlcy52MS5QbGFjZS5BdHRyaWJ1dGlvbhIeChF1c2VyX3JhdGluZ19jb3Vu",
             "dBgcIAEoBUgBiAEBEhoKEmljb25fbWFza19iYXNlX3VyaRgdIAEoCRIdChVp",
-            "Y29uX2JhY2tncm91bmRfY29sb3IYHiABKAkSFAoHdGFrZW91dBghIAEoCEgC",
-            "iAEBEhUKCGRlbGl2ZXJ5GCIgASgISAOIAQESFAoHZGluZV9pbhgjIAEoCEgE",
-            "iAEBEhwKD2N1cmJzaWRlX3BpY2t1cBgkIAEoCEgFiAEBEhcKCnJlc2VydmFi",
-            "bGUYJiABKAhIBogBARIdChBzZXJ2ZXNfYnJlYWtmYXN0GCcgASgISAeIAQES",
-            "GQoMc2VydmVzX2x1bmNoGCggASgISAiIAQESGgoNc2VydmVzX2Rpbm5lchgp",
-            "IAEoCEgJiAEBEhgKC3NlcnZlc19iZWVyGCogASgISAqIAQESGAoLc2VydmVz",
-            "X3dpbmUYKyABKAhIC4gBARIaCg1zZXJ2ZXNfYnJ1bmNoGCwgASgISAyIAQES",
-            "IwoWc2VydmVzX3ZlZ2V0YXJpYW5fZm9vZBgtIAEoCEgNiAEBEkgKFWN1cnJl",
-            "bnRfb3BlbmluZ19ob3VycxguIAEoCzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52",
-            "MS5QbGFjZS5PcGVuaW5nSG91cnMSUgofY3VycmVudF9zZWNvbmRhcnlfb3Bl",
-            "bmluZ19ob3VycxgvIAMoCzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFj",
-            "ZS5PcGVuaW5nSG91cnMSUgofcmVndWxhcl9zZWNvbmRhcnlfb3BlbmluZ19o",
-            "b3VycxgxIAMoCzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5PcGVu",
-            "aW5nSG91cnMSNQoRZWRpdG9yaWFsX3N1bW1hcnkYNCABKAsyGi5nb29nbGUu",
-            "dHlwZS5Mb2NhbGl6ZWRUZXh0EhwKD291dGRvb3Jfc2VhdGluZxg3IAEoCEgO",
-            "iAEBEhcKCmxpdmVfbXVzaWMYOCABKAhID4gBARIeChFtZW51X2Zvcl9jaGls",
-            "ZHJlbhg5IAEoCEgQiAEBEh0KEHNlcnZlc19jb2NrdGFpbHMYOiABKAhIEYgB",
-            "ARIbCg5zZXJ2ZXNfZGVzc2VydBg7IAEoCEgSiAEBEhoKDXNlcnZlc19jb2Zm",
-            "ZWUYPCABKAhIE4gBARIeChFnb29kX2Zvcl9jaGlsZHJlbhg+IAEoCEgUiAEB",
-            "EhgKC2FsbG93c19kb2dzGD8gASgISBWIAQESFQoIcmVzdHJvb20YQCABKAhI",
-            "FogBARIcCg9nb29kX2Zvcl9ncm91cHMYQSABKAhIF4gBARIlChhnb29kX2Zv",
-            "cl93YXRjaGluZ19zcG9ydHMYQiABKAhIGIgBARJECg9wYXltZW50X29wdGlv",
-            "bnMYQyABKAsyKy5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuUGF5bWVu",
-            "dE9wdGlvbnMSRAoPcGFya2luZ19vcHRpb25zGEYgASgLMisuZ29vZ2xlLm1h",
-            "cHMucGxhY2VzLnYxLlBsYWNlLlBhcmtpbmdPcHRpb25zEkUKEHN1Yl9kZXN0",
-            "aW5hdGlvbnMYRyADKAsyKy5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2Uu",
-            "U3ViRGVzdGluYXRpb24SVQoVYWNjZXNzaWJpbGl0eV9vcHRpb25zGEggASgL",
-            "MjEuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLkFjY2Vzc2liaWxpdHlP",
-            "cHRpb25zSBmIAQESOAoMZnVlbF9vcHRpb25zGE4gASgLMiIuZ29vZ2xlLm1h",
-            "cHMucGxhY2VzLnYxLkZ1ZWxPcHRpb25zEkEKEWV2X2NoYXJnZV9vcHRpb25z",
-            "GE8gASgLMiYuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkVWQ2hhcmdlT3B0aW9u",
-            "cxJKChJnZW5lcmF0aXZlX3N1bW1hcnkYUCABKAsyLi5nb29nbGUubWFwcy5w",
-            "bGFjZXMudjEuUGxhY2UuR2VuZXJhdGl2ZVN1bW1hcnkSRwoRY29udGFpbmlu",
-            "Z19wbGFjZXMYUiADKAsyLC5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2Uu",
-            "Q29udGFpbmluZ1BsYWNlEicKGnB1cmVfc2VydmljZV9hcmVhX2J1c2luZXNz",
-            "GFMgASgISBqIAQESRAoSYWRkcmVzc19kZXNjcmlwdG9yGFQgASgLMiguZ29v",
-            "Z2xlLm1hcHMucGxhY2VzLnYxLkFkZHJlc3NEZXNjcmlwdG9yEkcKEWdvb2ds",
-            "ZV9tYXBzX2xpbmtzGFUgASgLMiwuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBs",
-            "YWNlLkdvb2dsZU1hcHNMaW5rcxI2CgtwcmljZV9yYW5nZRhWIAEoCzIhLmdv",
-            "b2dsZS5tYXBzLnBsYWNlcy52MS5QcmljZVJhbmdlEkIKDnJldmlld19zdW1t",
-            "YXJ5GFcgASgLMiouZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLlJldmll",
-            "d1N1bW1hcnkSVgoZZXZfY2hhcmdlX2FtZW5pdHlfc3VtbWFyeRhZIAEoCzIz",
-            "Lmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5FdkNoYXJnZUFtZW5pdHlT",
-            "dW1tYXJ5Ek4KFG5laWdoYm9yaG9vZF9zdW1tYXJ5GFsgASgLMjAuZ29vZ2xl",
-            "Lm1hcHMucGxhY2VzLnYxLlBsYWNlLk5laWdoYm9yaG9vZFN1bW1hcnkSQgoO",
-            "Y29uc3VtZXJfYWxlcnQYXCABKAsyKi5nb29nbGUubWFwcy5wbGFjZXMudjEu",
-            "UGxhY2UuQ29uc3VtZXJBbGVydBI1Cgttb3ZlZF9wbGFjZRhdIAEoCUIg+kEd",
-            "ChtwbGFjZXMuZ29vZ2xlYXBpcy5jb20vUGxhY2USFgoObW92ZWRfcGxhY2Vf",
-            "aWQYXiABKAkSPgoPdHJhbnNpdF9zdGF0aW9uGGIgASgLMiUuZ29vZ2xlLm1h",
-            "cHMucGxhY2VzLnYxLlRyYW5zaXRTdGF0aW9uGl8KEEFkZHJlc3NDb21wb25l",
-            "bnQSEQoJbG9uZ190ZXh0GAEgASgJEhIKCnNob3J0X3RleHQYAiABKAkSDQoF",
-            "dHlwZXMYAyADKAkSFQoNbGFuZ3VhZ2VfY29kZRgEIAEoCRo2CghQbHVzQ29k",
-            "ZRITCgtnbG9iYWxfY29kZRgBIAEoCRIVCg1jb21wb3VuZF9jb2RlGAIgASgJ",
-            "Gv0HCgxPcGVuaW5nSG91cnMSFQoIb3Blbl9ub3cYASABKAhIAIgBARJBCgdw",
-            "ZXJpb2RzGAIgAygLMjAuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLk9w",
-            "ZW5pbmdIb3Vycy5QZXJpb2QSHAoUd2Vla2RheV9kZXNjcmlwdGlvbnMYAyAD",
-            "KAkSWgoUc2Vjb25kYXJ5X2hvdXJzX3R5cGUYBCABKA4yPC5nb29nbGUubWFw",
-            "cy5wbGFjZXMudjEuUGxhY2UuT3BlbmluZ0hvdXJzLlNlY29uZGFyeUhvdXJz",
-            "VHlwZRJKCgxzcGVjaWFsX2RheXMYBSADKAsyNC5nb29nbGUubWFwcy5wbGFj",
-            "ZXMudjEuUGxhY2UuT3BlbmluZ0hvdXJzLlNwZWNpYWxEYXkSMgoObmV4dF9v",
-            "cGVuX3RpbWUYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjMK",
-            "D25leHRfY2xvc2VfdGltZRgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
-            "c3RhbXAaqQIKBlBlcmlvZBJECgRvcGVuGAEgASgLMjYuZ29vZ2xlLm1hcHMu",
-            "cGxhY2VzLnYxLlBsYWNlLk9wZW5pbmdIb3Vycy5QZXJpb2QuUG9pbnQSRQoF",
-            "Y2xvc2UYAiABKAsyNi5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuT3Bl",
-            "bmluZ0hvdXJzLlBlcmlvZC5Qb2ludBqRAQoFUG9pbnQSEAoDZGF5GAEgASgF",
-            "SACIAQESEQoEaG91chgCIAEoBUgBiAEBEhMKBm1pbnV0ZRgDIAEoBUgCiAEB",
-            "Eh8KBGRhdGUYBiABKAsyES5nb29nbGUudHlwZS5EYXRlEhEKCXRydW5jYXRl",
-            "ZBgFIAEoCEIGCgRfZGF5QgcKBV9ob3VyQgkKB19taW51dGUaLQoKU3BlY2lh",
-            "bERheRIfCgRkYXRlGAEgASgLMhEuZ29vZ2xlLnR5cGUuRGF0ZSL7AQoSU2Vj",
-            "b25kYXJ5SG91cnNUeXBlEiQKIFNFQ09OREFSWV9IT1VSU19UWVBFX1VOU1BF",
-            "Q0lGSUVEEAASEQoNRFJJVkVfVEhST1VHSBABEg4KCkhBUFBZX0hPVVIQAhIM",
-            "CghERUxJVkVSWRADEgsKB1RBS0VPVVQQBBILCgdLSVRDSEVOEAUSDQoJQlJF",
-            "QUtGQVNUEAYSCQoFTFVOQ0gQBxIKCgZESU5ORVIQCBIKCgZCUlVOQ0gQCRIK",
-            "CgZQSUNLVVAQChIKCgZBQ0NFU1MQCxIQCgxTRU5JT1JfSE9VUlMQDBIYChRP",
-            "TkxJTkVfU0VSVklDRV9IT1VSUxANQgsKCV9vcGVuX25vdxo1CgtBdHRyaWJ1",
-            "dGlvbhIQCghwcm92aWRlchgBIAEoCRIUCgxwcm92aWRlcl91cmkYAiABKAka",
-            "5gEKDlBheW1lbnRPcHRpb25zEiEKFGFjY2VwdHNfY3JlZGl0X2NhcmRzGAEg",
-            "ASgISACIAQESIAoTYWNjZXB0c19kZWJpdF9jYXJkcxgCIAEoCEgBiAEBEh4K",
-            "EWFjY2VwdHNfY2FzaF9vbmx5GAMgASgISAKIAQESGAoLYWNjZXB0c19uZmMY",
-            "BCABKAhIA4gBAUIXChVfYWNjZXB0c19jcmVkaXRfY2FyZHNCFgoUX2FjY2Vw",
-            "dHNfZGViaXRfY2FyZHNCFAoSX2FjY2VwdHNfY2FzaF9vbmx5Qg4KDF9hY2Nl",
-            "cHRzX25mYxqOAwoOUGFya2luZ09wdGlvbnMSHQoQZnJlZV9wYXJraW5nX2xv",
-            "dBgBIAEoCEgAiAEBEh0KEHBhaWRfcGFya2luZ19sb3QYAiABKAhIAYgBARIg",
-            "ChNmcmVlX3N0cmVldF9wYXJraW5nGAMgASgISAKIAQESIAoTcGFpZF9zdHJl",
-            "ZXRfcGFya2luZxgEIAEoCEgDiAEBEhoKDXZhbGV0X3BhcmtpbmcYBSABKAhI",
-            "BIgBARIgChNmcmVlX2dhcmFnZV9wYXJraW5nGAYgASgISAWIAQESIAoTcGFp",
-            "ZF9nYXJhZ2VfcGFya2luZxgHIAEoCEgGiAEBQhMKEV9mcmVlX3Bhcmtpbmdf",
-            "bG90QhMKEV9wYWlkX3BhcmtpbmdfbG90QhYKFF9mcmVlX3N0cmVldF9wYXJr",
-            "aW5nQhYKFF9wYWlkX3N0cmVldF9wYXJraW5nQhAKDl92YWxldF9wYXJraW5n",
-            "QhYKFF9mcmVlX2dhcmFnZV9wYXJraW5nQhYKFF9wYWlkX2dhcmFnZV9wYXJr",
-            "aW5nGkwKDlN1YkRlc3RpbmF0aW9uEi4KBG5hbWUYASABKAlCIPpBHQobcGxh",
-            "Y2VzLmdvb2dsZWFwaXMuY29tL1BsYWNlEgoKAmlkGAIgASgJGtICChRBY2Nl",
-            "c3NpYmlsaXR5T3B0aW9ucxIqCh13aGVlbGNoYWlyX2FjY2Vzc2libGVfcGFy",
-            "a2luZxgBIAEoCEgAiAEBEisKHndoZWVsY2hhaXJfYWNjZXNzaWJsZV9lbnRy",
-            "YW5jZRgCIAEoCEgBiAEBEisKHndoZWVsY2hhaXJfYWNjZXNzaWJsZV9yZXN0",
-            "cm9vbRgDIAEoCEgCiAEBEioKHXdoZWVsY2hhaXJfYWNjZXNzaWJsZV9zZWF0",
-            "aW5nGAQgASgISAOIAQFCIAoeX3doZWVsY2hhaXJfYWNjZXNzaWJsZV9wYXJr",
-            "aW5nQiEKH193aGVlbGNoYWlyX2FjY2Vzc2libGVfZW50cmFuY2VCIQofX3do",
-            "ZWVsY2hhaXJfYWNjZXNzaWJsZV9yZXN0cm9vbUIgCh5fd2hlZWxjaGFpcl9h",
-            "Y2Nlc3NpYmxlX3NlYXRpbmcamQEKEUdlbmVyYXRpdmVTdW1tYXJ5EiwKCG92",
-            "ZXJ2aWV3GAEgASgLMhouZ29vZ2xlLnR5cGUuTG9jYWxpemVkVGV4dBIhChlv",
-            "dmVydmlld19mbGFnX2NvbnRlbnRfdXJpGAQgASgJEjMKD2Rpc2Nsb3N1cmVf",
-            "dGV4dBgGIAEoCzIaLmdvb2dsZS50eXBlLkxvY2FsaXplZFRleHQaTQoPQ29u",
-            "dGFpbmluZ1BsYWNlEi4KBG5hbWUYASABKAlCIPpBHQobcGxhY2VzLmdvb2ds",
-            "ZWFwaXMuY29tL1BsYWNlEgoKAmlkGAIgASgJGoEBCg9Hb29nbGVNYXBzTGlu",
-            "a3MSFgoOZGlyZWN0aW9uc191cmkYASABKAkSEQoJcGxhY2VfdXJpGAIgASgJ",
-            "EhoKEndyaXRlX2FfcmV2aWV3X3VyaRgDIAEoCRITCgtyZXZpZXdzX3VyaRgE",
-            "IAEoCRISCgpwaG90b3NfdXJpGAUgASgJGp0BCg1SZXZpZXdTdW1tYXJ5EigK",
-            "BHRleHQYASABKAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRUZXh0EhgKEGZs",
-            "YWdfY29udGVudF91cmkYAiABKAkSMwoPZGlzY2xvc3VyZV90ZXh0GAMgASgL",
-            "MhouZ29vZ2xlLnR5cGUuTG9jYWxpemVkVGV4dBITCgtyZXZpZXdzX3VyaRgE",
-            "IAEoCRrAAgoWRXZDaGFyZ2VBbWVuaXR5U3VtbWFyeRI1CghvdmVydmlldxgB",
-            "IAEoCzIjLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5Db250ZW50QmxvY2sSMwoG",
-            "Y29mZmVlGAIgASgLMiMuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkNvbnRlbnRC",
-            "bG9jaxI3CgpyZXN0YXVyYW50GAMgASgLMiMuZ29vZ2xlLm1hcHMucGxhY2Vz",
-            "LnYxLkNvbnRlbnRCbG9jaxIyCgVzdG9yZRgEIAEoCzIjLmdvb2dsZS5tYXBz",
-            "LnBsYWNlcy52MS5Db250ZW50QmxvY2sSGAoQZmxhZ19jb250ZW50X3VyaRgF",
-            "IAEoCRIzCg9kaXNjbG9zdXJlX3RleHQYBiABKAsyGi5nb29nbGUudHlwZS5M",
-            "b2NhbGl6ZWRUZXh0GtUBChNOZWlnaGJvcmhvb2RTdW1tYXJ5EjUKCG92ZXJ2",
-            "aWV3GAEgASgLMiMuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkNvbnRlbnRCbG9j",
-            "axI4CgtkZXNjcmlwdGlvbhgCIAEoCzIjLmdvb2dsZS5tYXBzLnBsYWNlcy52",
-            "MS5Db250ZW50QmxvY2sSGAoQZmxhZ19jb250ZW50X3VyaRgDIAEoCRIzCg9k",
-            "aXNjbG9zdXJlX3RleHQYBCABKAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRU",
-            "ZXh0Gp4CCg1Db25zdW1lckFsZXJ0EhAKCG92ZXJ2aWV3GAEgASgJEkMKB2Rl",
-            "dGFpbHMYAiABKAsyMi5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuQ29u",
-            "c3VtZXJBbGVydC5EZXRhaWxzEhUKDWxhbmd1YWdlX2NvZGUYAyABKAkangEK",
-            "B0RldGFpbHMSDQoFdGl0bGUYASABKAkSEwoLZGVzY3JpcHRpb24YAiABKAkS",
-            "SwoKYWJvdXRfbGluaxgDIAEoCzI3Lmdvb2dsZS5tYXBzLnBsYWNlcy52MS5Q",
-            "bGFjZS5Db25zdW1lckFsZXJ0LkRldGFpbHMuTGluaxoiCgRMaW5rEg0KBXRp",
-            "dGxlGAEgASgJEgsKA3VyaRgCIAEoCSKGAQoOQnVzaW5lc3NTdGF0dXMSHwob",
-            "QlVTSU5FU1NfU1RBVFVTX1VOU1BFQ0lGSUVEEAASDwoLT1BFUkFUSU9OQUwQ",
-            "ARIWChJDTE9TRURfVEVNUE9SQVJJTFkQAhIWChJDTE9TRURfUEVSTUFORU5U",
-            "TFkQAxISCg5GVVRVUkVfT1BFTklORxAEOkLqQT8KG3BsYWNlcy5nb29nbGVh",
-            "cGlzLmNvbS9QbGFjZRIRcGxhY2VzL3twbGFjZV9pZH0qBnBsYWNlczIFcGxh",
-            "Y2VCFQoTX3V0Y19vZmZzZXRfbWludXRlc0IUChJfdXNlcl9yYXRpbmdfY291",
-            "bnRCCgoIX3Rha2VvdXRCCwoJX2RlbGl2ZXJ5QgoKCF9kaW5lX2luQhIKEF9j",
-            "dXJic2lkZV9waWNrdXBCDQoLX3Jlc2VydmFibGVCEwoRX3NlcnZlc19icmVh",
-            "a2Zhc3RCDwoNX3NlcnZlc19sdW5jaEIQCg5fc2VydmVzX2Rpbm5lckIOCgxf",
-            "c2VydmVzX2JlZXJCDgoMX3NlcnZlc193aW5lQhAKDl9zZXJ2ZXNfYnJ1bmNo",
-            "QhkKF19zZXJ2ZXNfdmVnZXRhcmlhbl9mb29kQhIKEF9vdXRkb29yX3NlYXRp",
-            "bmdCDQoLX2xpdmVfbXVzaWNCFAoSX21lbnVfZm9yX2NoaWxkcmVuQhMKEV9z",
-            "ZXJ2ZXNfY29ja3RhaWxzQhEKD19zZXJ2ZXNfZGVzc2VydEIQCg5fc2VydmVz",
-            "X2NvZmZlZUIUChJfZ29vZF9mb3JfY2hpbGRyZW5CDgoMX2FsbG93c19kb2dz",
-            "QgsKCV9yZXN0cm9vbUISChBfZ29vZF9mb3JfZ3JvdXBzQhsKGV9nb29kX2Zv",
-            "cl93YXRjaGluZ19zcG9ydHNCGAoWX2FjY2Vzc2liaWxpdHlfb3B0aW9uc0Id",
-            "ChtfcHVyZV9zZXJ2aWNlX2FyZWFfYnVzaW5lc3MqsQEKClByaWNlTGV2ZWwS",
-            "GwoXUFJJQ0VfTEVWRUxfVU5TUEVDSUZJRUQQABIUChBQUklDRV9MRVZFTF9G",
-            "UkVFEAESGwoXUFJJQ0VfTEVWRUxfSU5FWFBFTlNJVkUQAhIYChRQUklDRV9M",
-            "RVZFTF9NT0RFUkFURRADEhkKFVBSSUNFX0xFVkVMX0VYUEVOU0lWRRAEEh4K",
-            "GlBSSUNFX0xFVkVMX1ZFUllfRVhQRU5TSVZFEAVCmwEKGWNvbS5nb29nbGUu",
-            "bWFwcy5wbGFjZXMudjFCClBsYWNlUHJvdG9QAVo3Y2xvdWQuZ29vZ2xlLmNv",
-            "bS9nby9tYXBzL3BsYWNlcy9hcGl2MS9wbGFjZXNwYjtwbGFjZXNwYqICBkdN",
-            "UFNWMaoCFUdvb2dsZS5NYXBzLlBsYWNlcy5WMcoCFUdvb2dsZVxNYXBzXFBs",
-            "YWNlc1xWMWIGcHJvdG8z"));
+            "Y29uX2JhY2tncm91bmRfY29sb3IYHiABKAkSIgoaZGFya19pY29uX2JhY2tn",
+            "cm91bmRfY29sb3IYZiABKAkSFAoHdGFrZW91dBghIAEoCEgCiAEBEhUKCGRl",
+            "bGl2ZXJ5GCIgASgISAOIAQESFAoHZGluZV9pbhgjIAEoCEgEiAEBEhwKD2N1",
+            "cmJzaWRlX3BpY2t1cBgkIAEoCEgFiAEBEhcKCnJlc2VydmFibGUYJiABKAhI",
+            "BogBARIdChBzZXJ2ZXNfYnJlYWtmYXN0GCcgASgISAeIAQESGQoMc2VydmVz",
+            "X2x1bmNoGCggASgISAiIAQESGgoNc2VydmVzX2Rpbm5lchgpIAEoCEgJiAEB",
+            "EhgKC3NlcnZlc19iZWVyGCogASgISAqIAQESGAoLc2VydmVzX3dpbmUYKyAB",
+            "KAhIC4gBARIaCg1zZXJ2ZXNfYnJ1bmNoGCwgASgISAyIAQESIwoWc2VydmVz",
+            "X3ZlZ2V0YXJpYW5fZm9vZBgtIAEoCEgNiAEBEkgKFWN1cnJlbnRfb3Blbmlu",
+            "Z19ob3VycxguIAEoCzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5P",
+            "cGVuaW5nSG91cnMSUgofY3VycmVudF9zZWNvbmRhcnlfb3BlbmluZ19ob3Vy",
+            "cxgvIAMoCzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5PcGVuaW5n",
+            "SG91cnMSUgofcmVndWxhcl9zZWNvbmRhcnlfb3BlbmluZ19ob3VycxgxIAMo",
+            "CzIpLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5PcGVuaW5nSG91cnMS",
+            "NQoRZWRpdG9yaWFsX3N1bW1hcnkYNCABKAsyGi5nb29nbGUudHlwZS5Mb2Nh",
+            "bGl6ZWRUZXh0EhwKD291dGRvb3Jfc2VhdGluZxg3IAEoCEgOiAEBEhcKCmxp",
+            "dmVfbXVzaWMYOCABKAhID4gBARIeChFtZW51X2Zvcl9jaGlsZHJlbhg5IAEo",
+            "CEgQiAEBEh0KEHNlcnZlc19jb2NrdGFpbHMYOiABKAhIEYgBARIbCg5zZXJ2",
+            "ZXNfZGVzc2VydBg7IAEoCEgSiAEBEhoKDXNlcnZlc19jb2ZmZWUYPCABKAhI",
+            "E4gBARIeChFnb29kX2Zvcl9jaGlsZHJlbhg+IAEoCEgUiAEBEhgKC2FsbG93",
+            "c19kb2dzGD8gASgISBWIAQESFQoIcmVzdHJvb20YQCABKAhIFogBARIcCg9n",
+            "b29kX2Zvcl9ncm91cHMYQSABKAhIF4gBARIlChhnb29kX2Zvcl93YXRjaGlu",
+            "Z19zcG9ydHMYQiABKAhIGIgBARJECg9wYXltZW50X29wdGlvbnMYQyABKAsy",
+            "Ky5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuUGF5bWVudE9wdGlvbnMS",
+            "RAoPcGFya2luZ19vcHRpb25zGEYgASgLMisuZ29vZ2xlLm1hcHMucGxhY2Vz",
+            "LnYxLlBsYWNlLlBhcmtpbmdPcHRpb25zEkUKEHN1Yl9kZXN0aW5hdGlvbnMY",
+            "RyADKAsyKy5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuU3ViRGVzdGlu",
+            "YXRpb24SVQoVYWNjZXNzaWJpbGl0eV9vcHRpb25zGEggASgLMjEuZ29vZ2xl",
+            "Lm1hcHMucGxhY2VzLnYxLlBsYWNlLkFjY2Vzc2liaWxpdHlPcHRpb25zSBmI",
+            "AQESOAoMZnVlbF9vcHRpb25zGE4gASgLMiIuZ29vZ2xlLm1hcHMucGxhY2Vz",
+            "LnYxLkZ1ZWxPcHRpb25zEkEKEWV2X2NoYXJnZV9vcHRpb25zGE8gASgLMiYu",
+            "Z29vZ2xlLm1hcHMucGxhY2VzLnYxLkVWQ2hhcmdlT3B0aW9ucxJKChJnZW5l",
+            "cmF0aXZlX3N1bW1hcnkYUCABKAsyLi5nb29nbGUubWFwcy5wbGFjZXMudjEu",
+            "UGxhY2UuR2VuZXJhdGl2ZVN1bW1hcnkSRwoRY29udGFpbmluZ19wbGFjZXMY",
+            "UiADKAsyLC5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuQ29udGFpbmlu",
+            "Z1BsYWNlEicKGnB1cmVfc2VydmljZV9hcmVhX2J1c2luZXNzGFMgASgISBqI",
+            "AQESRAoSYWRkcmVzc19kZXNjcmlwdG9yGFQgASgLMiguZ29vZ2xlLm1hcHMu",
+            "cGxhY2VzLnYxLkFkZHJlc3NEZXNjcmlwdG9yEkcKEWdvb2dsZV9tYXBzX2xp",
+            "bmtzGFUgASgLMiwuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLkdvb2ds",
+            "ZU1hcHNMaW5rcxI2CgtwcmljZV9yYW5nZRhWIAEoCzIhLmdvb2dsZS5tYXBz",
+            "LnBsYWNlcy52MS5QcmljZVJhbmdlEkIKDnJldmlld19zdW1tYXJ5GFcgASgL",
+            "MiouZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLlJldmlld1N1bW1hcnkS",
+            "VgoZZXZfY2hhcmdlX2FtZW5pdHlfc3VtbWFyeRhZIAEoCzIzLmdvb2dsZS5t",
+            "YXBzLnBsYWNlcy52MS5QbGFjZS5FdkNoYXJnZUFtZW5pdHlTdW1tYXJ5Ek4K",
+            "FG5laWdoYm9yaG9vZF9zdW1tYXJ5GFsgASgLMjAuZ29vZ2xlLm1hcHMucGxh",
+            "Y2VzLnYxLlBsYWNlLk5laWdoYm9yaG9vZFN1bW1hcnkSQgoOY29uc3VtZXJf",
+            "YWxlcnQYXCABKAsyKi5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuQ29u",
+            "c3VtZXJBbGVydBI1Cgttb3ZlZF9wbGFjZRhdIAEoCUIg+kEdChtwbGFjZXMu",
+            "Z29vZ2xlYXBpcy5jb20vUGxhY2USFgoObW92ZWRfcGxhY2VfaWQYXiABKAkS",
+            "PgoPdHJhbnNpdF9zdGF0aW9uGGIgASgLMiUuZ29vZ2xlLm1hcHMucGxhY2Vz",
+            "LnYxLlRyYW5zaXRTdGF0aW9uGl8KEEFkZHJlc3NDb21wb25lbnQSEQoJbG9u",
+            "Z190ZXh0GAEgASgJEhIKCnNob3J0X3RleHQYAiABKAkSDQoFdHlwZXMYAyAD",
+            "KAkSFQoNbGFuZ3VhZ2VfY29kZRgEIAEoCRo2CghQbHVzQ29kZRITCgtnbG9i",
+            "YWxfY29kZRgBIAEoCRIVCg1jb21wb3VuZF9jb2RlGAIgASgJGv0HCgxPcGVu",
+            "aW5nSG91cnMSFQoIb3Blbl9ub3cYASABKAhIAIgBARJBCgdwZXJpb2RzGAIg",
+            "AygLMjAuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLlBsYWNlLk9wZW5pbmdIb3Vy",
+            "cy5QZXJpb2QSHAoUd2Vla2RheV9kZXNjcmlwdGlvbnMYAyADKAkSWgoUc2Vj",
+            "b25kYXJ5X2hvdXJzX3R5cGUYBCABKA4yPC5nb29nbGUubWFwcy5wbGFjZXMu",
+            "djEuUGxhY2UuT3BlbmluZ0hvdXJzLlNlY29uZGFyeUhvdXJzVHlwZRJKCgxz",
+            "cGVjaWFsX2RheXMYBSADKAsyNC5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxh",
+            "Y2UuT3BlbmluZ0hvdXJzLlNwZWNpYWxEYXkSMgoObmV4dF9vcGVuX3RpbWUY",
+            "BiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjMKD25leHRfY2xv",
+            "c2VfdGltZRgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAaqQIK",
+            "BlBlcmlvZBJECgRvcGVuGAEgASgLMjYuZ29vZ2xlLm1hcHMucGxhY2VzLnYx",
+            "LlBsYWNlLk9wZW5pbmdIb3Vycy5QZXJpb2QuUG9pbnQSRQoFY2xvc2UYAiAB",
+            "KAsyNi5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuT3BlbmluZ0hvdXJz",
+            "LlBlcmlvZC5Qb2ludBqRAQoFUG9pbnQSEAoDZGF5GAEgASgFSACIAQESEQoE",
+            "aG91chgCIAEoBUgBiAEBEhMKBm1pbnV0ZRgDIAEoBUgCiAEBEh8KBGRhdGUY",
+            "BiABKAsyES5nb29nbGUudHlwZS5EYXRlEhEKCXRydW5jYXRlZBgFIAEoCEIG",
+            "CgRfZGF5QgcKBV9ob3VyQgkKB19taW51dGUaLQoKU3BlY2lhbERheRIfCgRk",
+            "YXRlGAEgASgLMhEuZ29vZ2xlLnR5cGUuRGF0ZSL7AQoSU2Vjb25kYXJ5SG91",
+            "cnNUeXBlEiQKIFNFQ09OREFSWV9IT1VSU19UWVBFX1VOU1BFQ0lGSUVEEAAS",
+            "EQoNRFJJVkVfVEhST1VHSBABEg4KCkhBUFBZX0hPVVIQAhIMCghERUxJVkVS",
+            "WRADEgsKB1RBS0VPVVQQBBILCgdLSVRDSEVOEAUSDQoJQlJFQUtGQVNUEAYS",
+            "CQoFTFVOQ0gQBxIKCgZESU5ORVIQCBIKCgZCUlVOQ0gQCRIKCgZQSUNLVVAQ",
+            "ChIKCgZBQ0NFU1MQCxIQCgxTRU5JT1JfSE9VUlMQDBIYChRPTkxJTkVfU0VS",
+            "VklDRV9IT1VSUxANQgsKCV9vcGVuX25vdxo1CgtBdHRyaWJ1dGlvbhIQCghw",
+            "cm92aWRlchgBIAEoCRIUCgxwcm92aWRlcl91cmkYAiABKAka5gEKDlBheW1l",
+            "bnRPcHRpb25zEiEKFGFjY2VwdHNfY3JlZGl0X2NhcmRzGAEgASgISACIAQES",
+            "IAoTYWNjZXB0c19kZWJpdF9jYXJkcxgCIAEoCEgBiAEBEh4KEWFjY2VwdHNf",
+            "Y2FzaF9vbmx5GAMgASgISAKIAQESGAoLYWNjZXB0c19uZmMYBCABKAhIA4gB",
+            "AUIXChVfYWNjZXB0c19jcmVkaXRfY2FyZHNCFgoUX2FjY2VwdHNfZGViaXRf",
+            "Y2FyZHNCFAoSX2FjY2VwdHNfY2FzaF9vbmx5Qg4KDF9hY2NlcHRzX25mYxqO",
+            "AwoOUGFya2luZ09wdGlvbnMSHQoQZnJlZV9wYXJraW5nX2xvdBgBIAEoCEgA",
+            "iAEBEh0KEHBhaWRfcGFya2luZ19sb3QYAiABKAhIAYgBARIgChNmcmVlX3N0",
+            "cmVldF9wYXJraW5nGAMgASgISAKIAQESIAoTcGFpZF9zdHJlZXRfcGFya2lu",
+            "ZxgEIAEoCEgDiAEBEhoKDXZhbGV0X3BhcmtpbmcYBSABKAhIBIgBARIgChNm",
+            "cmVlX2dhcmFnZV9wYXJraW5nGAYgASgISAWIAQESIAoTcGFpZF9nYXJhZ2Vf",
+            "cGFya2luZxgHIAEoCEgGiAEBQhMKEV9mcmVlX3BhcmtpbmdfbG90QhMKEV9w",
+            "YWlkX3BhcmtpbmdfbG90QhYKFF9mcmVlX3N0cmVldF9wYXJraW5nQhYKFF9w",
+            "YWlkX3N0cmVldF9wYXJraW5nQhAKDl92YWxldF9wYXJraW5nQhYKFF9mcmVl",
+            "X2dhcmFnZV9wYXJraW5nQhYKFF9wYWlkX2dhcmFnZV9wYXJraW5nGkwKDlN1",
+            "YkRlc3RpbmF0aW9uEi4KBG5hbWUYASABKAlCIPpBHQobcGxhY2VzLmdvb2ds",
+            "ZWFwaXMuY29tL1BsYWNlEgoKAmlkGAIgASgJGtICChRBY2Nlc3NpYmlsaXR5",
+            "T3B0aW9ucxIqCh13aGVlbGNoYWlyX2FjY2Vzc2libGVfcGFya2luZxgBIAEo",
+            "CEgAiAEBEisKHndoZWVsY2hhaXJfYWNjZXNzaWJsZV9lbnRyYW5jZRgCIAEo",
+            "CEgBiAEBEisKHndoZWVsY2hhaXJfYWNjZXNzaWJsZV9yZXN0cm9vbRgDIAEo",
+            "CEgCiAEBEioKHXdoZWVsY2hhaXJfYWNjZXNzaWJsZV9zZWF0aW5nGAQgASgI",
+            "SAOIAQFCIAoeX3doZWVsY2hhaXJfYWNjZXNzaWJsZV9wYXJraW5nQiEKH193",
+            "aGVlbGNoYWlyX2FjY2Vzc2libGVfZW50cmFuY2VCIQofX3doZWVsY2hhaXJf",
+            "YWNjZXNzaWJsZV9yZXN0cm9vbUIgCh5fd2hlZWxjaGFpcl9hY2Nlc3NpYmxl",
+            "X3NlYXRpbmcamQEKEUdlbmVyYXRpdmVTdW1tYXJ5EiwKCG92ZXJ2aWV3GAEg",
+            "ASgLMhouZ29vZ2xlLnR5cGUuTG9jYWxpemVkVGV4dBIhChlvdmVydmlld19m",
+            "bGFnX2NvbnRlbnRfdXJpGAQgASgJEjMKD2Rpc2Nsb3N1cmVfdGV4dBgGIAEo",
+            "CzIaLmdvb2dsZS50eXBlLkxvY2FsaXplZFRleHQaTQoPQ29udGFpbmluZ1Bs",
+            "YWNlEi4KBG5hbWUYASABKAlCIPpBHQobcGxhY2VzLmdvb2dsZWFwaXMuY29t",
+            "L1BsYWNlEgoKAmlkGAIgASgJGoEBCg9Hb29nbGVNYXBzTGlua3MSFgoOZGly",
+            "ZWN0aW9uc191cmkYASABKAkSEQoJcGxhY2VfdXJpGAIgASgJEhoKEndyaXRl",
+            "X2FfcmV2aWV3X3VyaRgDIAEoCRITCgtyZXZpZXdzX3VyaRgEIAEoCRISCgpw",
+            "aG90b3NfdXJpGAUgASgJGp0BCg1SZXZpZXdTdW1tYXJ5EigKBHRleHQYASAB",
+            "KAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRUZXh0EhgKEGZsYWdfY29udGVu",
+            "dF91cmkYAiABKAkSMwoPZGlzY2xvc3VyZV90ZXh0GAMgASgLMhouZ29vZ2xl",
+            "LnR5cGUuTG9jYWxpemVkVGV4dBITCgtyZXZpZXdzX3VyaRgEIAEoCRrAAgoW",
+            "RXZDaGFyZ2VBbWVuaXR5U3VtbWFyeRI1CghvdmVydmlldxgBIAEoCzIjLmdv",
+            "b2dsZS5tYXBzLnBsYWNlcy52MS5Db250ZW50QmxvY2sSMwoGY29mZmVlGAIg",
+            "ASgLMiMuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkNvbnRlbnRCbG9jaxI3Cgpy",
+            "ZXN0YXVyYW50GAMgASgLMiMuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkNvbnRl",
+            "bnRCbG9jaxIyCgVzdG9yZRgEIAEoCzIjLmdvb2dsZS5tYXBzLnBsYWNlcy52",
+            "MS5Db250ZW50QmxvY2sSGAoQZmxhZ19jb250ZW50X3VyaRgFIAEoCRIzCg9k",
+            "aXNjbG9zdXJlX3RleHQYBiABKAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRU",
+            "ZXh0GtUBChNOZWlnaGJvcmhvb2RTdW1tYXJ5EjUKCG92ZXJ2aWV3GAEgASgL",
+            "MiMuZ29vZ2xlLm1hcHMucGxhY2VzLnYxLkNvbnRlbnRCbG9jaxI4CgtkZXNj",
+            "cmlwdGlvbhgCIAEoCzIjLmdvb2dsZS5tYXBzLnBsYWNlcy52MS5Db250ZW50",
+            "QmxvY2sSGAoQZmxhZ19jb250ZW50X3VyaRgDIAEoCRIzCg9kaXNjbG9zdXJl",
+            "X3RleHQYBCABKAsyGi5nb29nbGUudHlwZS5Mb2NhbGl6ZWRUZXh0Gp4CCg1D",
+            "b25zdW1lckFsZXJ0EhAKCG92ZXJ2aWV3GAEgASgJEkMKB2RldGFpbHMYAiAB",
+            "KAsyMi5nb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2UuQ29uc3VtZXJBbGVy",
+            "dC5EZXRhaWxzEhUKDWxhbmd1YWdlX2NvZGUYAyABKAkangEKB0RldGFpbHMS",
+            "DQoFdGl0bGUYASABKAkSEwoLZGVzY3JpcHRpb24YAiABKAkSSwoKYWJvdXRf",
+            "bGluaxgDIAEoCzI3Lmdvb2dsZS5tYXBzLnBsYWNlcy52MS5QbGFjZS5Db25z",
+            "dW1lckFsZXJ0LkRldGFpbHMuTGluaxoiCgRMaW5rEg0KBXRpdGxlGAEgASgJ",
+            "EgsKA3VyaRgCIAEoCSKGAQoOQnVzaW5lc3NTdGF0dXMSHwobQlVTSU5FU1Nf",
+            "U1RBVFVTX1VOU1BFQ0lGSUVEEAASDwoLT1BFUkFUSU9OQUwQARIWChJDTE9T",
+            "RURfVEVNUE9SQVJJTFkQAhIWChJDTE9TRURfUEVSTUFORU5UTFkQAxISCg5G",
+            "VVRVUkVfT1BFTklORxAEOkLqQT8KG3BsYWNlcy5nb29nbGVhcGlzLmNvbS9Q",
+            "bGFjZRIRcGxhY2VzL3twbGFjZV9pZH0qBnBsYWNlczIFcGxhY2VCFQoTX3V0",
+            "Y19vZmZzZXRfbWludXRlc0IUChJfdXNlcl9yYXRpbmdfY291bnRCCgoIX3Rh",
+            "a2VvdXRCCwoJX2RlbGl2ZXJ5QgoKCF9kaW5lX2luQhIKEF9jdXJic2lkZV9w",
+            "aWNrdXBCDQoLX3Jlc2VydmFibGVCEwoRX3NlcnZlc19icmVha2Zhc3RCDwoN",
+            "X3NlcnZlc19sdW5jaEIQCg5fc2VydmVzX2Rpbm5lckIOCgxfc2VydmVzX2Jl",
+            "ZXJCDgoMX3NlcnZlc193aW5lQhAKDl9zZXJ2ZXNfYnJ1bmNoQhkKF19zZXJ2",
+            "ZXNfdmVnZXRhcmlhbl9mb29kQhIKEF9vdXRkb29yX3NlYXRpbmdCDQoLX2xp",
+            "dmVfbXVzaWNCFAoSX21lbnVfZm9yX2NoaWxkcmVuQhMKEV9zZXJ2ZXNfY29j",
+            "a3RhaWxzQhEKD19zZXJ2ZXNfZGVzc2VydEIQCg5fc2VydmVzX2NvZmZlZUIU",
+            "ChJfZ29vZF9mb3JfY2hpbGRyZW5CDgoMX2FsbG93c19kb2dzQgsKCV9yZXN0",
+            "cm9vbUISChBfZ29vZF9mb3JfZ3JvdXBzQhsKGV9nb29kX2Zvcl93YXRjaGlu",
+            "Z19zcG9ydHNCGAoWX2FjY2Vzc2liaWxpdHlfb3B0aW9uc0IdChtfcHVyZV9z",
+            "ZXJ2aWNlX2FyZWFfYnVzaW5lc3MqsQEKClByaWNlTGV2ZWwSGwoXUFJJQ0Vf",
+            "TEVWRUxfVU5TUEVDSUZJRUQQABIUChBQUklDRV9MRVZFTF9GUkVFEAESGwoX",
+            "UFJJQ0VfTEVWRUxfSU5FWFBFTlNJVkUQAhIYChRQUklDRV9MRVZFTF9NT0RF",
+            "UkFURRADEhkKFVBSSUNFX0xFVkVMX0VYUEVOU0lWRRAEEh4KGlBSSUNFX0xF",
+            "VkVMX1ZFUllfRVhQRU5TSVZFEAVCmwEKGWNvbS5nb29nbGUubWFwcy5wbGFj",
+            "ZXMudjFCClBsYWNlUHJvdG9QAVo3Y2xvdWQuZ29vZ2xlLmNvbS9nby9tYXBz",
+            "L3BsYWNlcy9hcGl2MS9wbGFjZXNwYjtwbGFjZXNwYqICBkdNUFNWMaoCFUdv",
+            "b2dsZS5NYXBzLlBsYWNlcy5WMcoCFUdvb2dsZVxNYXBzXFBsYWNlc1xWMWIG",
+            "cHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.ResourceReflection.Descriptor, global::Google.Geo.Type.ViewportReflection.Descriptor, global::Google.Maps.Places.V1.AddressDescriptorReflection.Descriptor, global::Google.Maps.Places.V1.ContentBlockReflection.Descriptor, global::Google.Maps.Places.V1.EvChargingReflection.Descriptor, global::Google.Maps.Places.V1.FuelOptionsReflection.Descriptor, global::Google.Maps.Places.V1.PhotoReflection.Descriptor, global::Google.Maps.Places.V1.PriceRangeReflection.Descriptor, global::Google.Maps.Places.V1.ReviewReflection.Descriptor, global::Google.Maps.Places.V1.TransitReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.DateReflection.Descriptor, global::Google.Type.DatetimeReflection.Descriptor, global::Google.Type.LatlngReflection.Descriptor, global::Google.Type.LocalizedTextReflection.Descriptor, global::Google.Type.PostalAddressReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Maps.Places.V1.PriceLevel), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place), global::Google.Maps.Places.V1.Place.Parser, new[]{ "Name", "Id", "DisplayName", "Types_", "PrimaryType", "PrimaryTypeDisplayName", "GoogleMapsTypeLabel", "NationalPhoneNumber", "InternationalPhoneNumber", "FormattedAddress", "ShortFormattedAddress", "PostalAddress", "AddressComponents", "PlusCode", "Location", "Viewport", "Rating", "GoogleMapsUri", "WebsiteUri", "Reviews", "RegularOpeningHours", "UtcOffsetMinutes", "TimeZone", "Photos", "AdrFormatAddress", "BusinessStatus", "OpeningDate", "PriceLevel", "Attributions", "UserRatingCount", "IconMaskBaseUri", "IconBackgroundColor", "Takeout", "Delivery", "DineIn", "CurbsidePickup", "Reservable", "ServesBreakfast", "ServesLunch", "ServesDinner", "ServesBeer", "ServesWine", "ServesBrunch", "ServesVegetarianFood", "CurrentOpeningHours", "CurrentSecondaryOpeningHours", "RegularSecondaryOpeningHours", "EditorialSummary", "OutdoorSeating", "LiveMusic", "MenuForChildren", "ServesCocktails", "ServesDessert", "ServesCoffee", "GoodForChildren", "AllowsDogs", "Restroom", "GoodForGroups", "GoodForWatchingSports", "PaymentOptions", "ParkingOptions", "SubDestinations", "AccessibilityOptions", "FuelOptions", "EvChargeOptions", "GenerativeSummary", "ContainingPlaces", "PureServiceAreaBusiness", "AddressDescriptor", "GoogleMapsLinks", "PriceRange", "ReviewSummary", "EvChargeAmenitySummary", "NeighborhoodSummary", "ConsumerAlert", "MovedPlace", "MovedPlaceId", "TransitStation" }, new[]{ "UtcOffsetMinutes", "UserRatingCount", "Takeout", "Delivery", "DineIn", "CurbsidePickup", "Reservable", "ServesBreakfast", "ServesLunch", "ServesDinner", "ServesBeer", "ServesWine", "ServesBrunch", "ServesVegetarianFood", "OutdoorSeating", "LiveMusic", "MenuForChildren", "ServesCocktails", "ServesDessert", "ServesCoffee", "GoodForChildren", "AllowsDogs", "Restroom", "GoodForGroups", "GoodForWatchingSports", "AccessibilityOptions", "PureServiceAreaBusiness" }, new[]{ typeof(global::Google.Maps.Places.V1.Place.Types.BusinessStatus) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.AddressComponent), global::Google.Maps.Places.V1.Place.Types.AddressComponent.Parser, new[]{ "LongText", "ShortText", "Types_", "LanguageCode" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place), global::Google.Maps.Places.V1.Place.Parser, new[]{ "Name", "Id", "DisplayName", "Types_", "PrimaryType", "PrimaryTypeDisplayName", "GoogleMapsTypeLabel", "NationalPhoneNumber", "InternationalPhoneNumber", "FormattedAddress", "ShortFormattedAddress", "PostalAddress", "AddressComponents", "PlusCode", "Location", "Viewport", "Rating", "GoogleMapsUri", "WebsiteUri", "Reviews", "RegularOpeningHours", "UtcOffsetMinutes", "TimeZone", "Photos", "AdrFormatAddress", "BusinessStatus", "OpeningDate", "PriceLevel", "Attributions", "UserRatingCount", "IconMaskBaseUri", "IconBackgroundColor", "DarkIconBackgroundColor", "Takeout", "Delivery", "DineIn", "CurbsidePickup", "Reservable", "ServesBreakfast", "ServesLunch", "ServesDinner", "ServesBeer", "ServesWine", "ServesBrunch", "ServesVegetarianFood", "CurrentOpeningHours", "CurrentSecondaryOpeningHours", "RegularSecondaryOpeningHours", "EditorialSummary", "OutdoorSeating", "LiveMusic", "MenuForChildren", "ServesCocktails", "ServesDessert", "ServesCoffee", "GoodForChildren", "AllowsDogs", "Restroom", "GoodForGroups", "GoodForWatchingSports", "PaymentOptions", "ParkingOptions", "SubDestinations", "AccessibilityOptions", "FuelOptions", "EvChargeOptions", "GenerativeSummary", "ContainingPlaces", "PureServiceAreaBusiness", "AddressDescriptor", "GoogleMapsLinks", "PriceRange", "ReviewSummary", "EvChargeAmenitySummary", "NeighborhoodSummary", "ConsumerAlert", "MovedPlace", "MovedPlaceId", "TransitStation" }, new[]{ "UtcOffsetMinutes", "UserRatingCount", "Takeout", "Delivery", "DineIn", "CurbsidePickup", "Reservable", "ServesBreakfast", "ServesLunch", "ServesDinner", "ServesBeer", "ServesWine", "ServesBrunch", "ServesVegetarianFood", "OutdoorSeating", "LiveMusic", "MenuForChildren", "ServesCocktails", "ServesDessert", "ServesCoffee", "GoodForChildren", "AllowsDogs", "Restroom", "GoodForGroups", "GoodForWatchingSports", "AccessibilityOptions", "PureServiceAreaBusiness" }, new[]{ typeof(global::Google.Maps.Places.V1.Place.Types.BusinessStatus) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.AddressComponent), global::Google.Maps.Places.V1.Place.Types.AddressComponent.Parser, new[]{ "LongText", "ShortText", "Types_", "LanguageCode" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.PlusCode), global::Google.Maps.Places.V1.Place.Types.PlusCode.Parser, new[]{ "GlobalCode", "CompoundCode" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.OpeningHours), global::Google.Maps.Places.V1.Place.Types.OpeningHours.Parser, new[]{ "OpenNow", "Periods", "WeekdayDescriptions", "SecondaryHoursType", "SpecialDays", "NextOpenTime", "NextCloseTime" }, new[]{ "OpenNow" }, new[]{ typeof(global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.SecondaryHoursType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.Period), global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.Period.Parser, new[]{ "Open", "Close" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.Period.Types.Point), global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.Period.Types.Point.Parser, new[]{ "Day", "Hour", "Minute", "Date", "Truncated" }, new[]{ "Day", "Hour", "Minute" }, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.SpecialDay), global::Google.Maps.Places.V1.Place.Types.OpeningHours.Types.SpecialDay.Parser, new[]{ "Date" }, null, null, null, null)}),
@@ -351,6 +352,7 @@ namespace Google.Maps.Places.V1 {
       userRatingCount_ = other.userRatingCount_;
       iconMaskBaseUri_ = other.iconMaskBaseUri_;
       iconBackgroundColor_ = other.iconBackgroundColor_;
+      darkIconBackgroundColor_ = other.darkIconBackgroundColor_;
       takeout_ = other.takeout_;
       delivery_ = other.delivery_;
       dineIn_ = other.dineIn_;
@@ -963,6 +965,21 @@ namespace Google.Maps.Places.V1 {
       get { return iconBackgroundColor_; }
       set {
         iconBackgroundColor_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "dark_icon_background_color" field.</summary>
+    public const int DarkIconBackgroundColorFieldNumber = 102;
+    private string darkIconBackgroundColor_ = "";
+    /// <summary>
+    /// Background color for icon_mask in dark mode in hex format, e.g. #F0B178.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DarkIconBackgroundColor {
+      get { return darkIconBackgroundColor_; }
+      set {
+        darkIconBackgroundColor_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
     }
 
@@ -2093,6 +2110,7 @@ namespace Google.Maps.Places.V1 {
       if (UserRatingCount != other.UserRatingCount) return false;
       if (IconMaskBaseUri != other.IconMaskBaseUri) return false;
       if (IconBackgroundColor != other.IconBackgroundColor) return false;
+      if (DarkIconBackgroundColor != other.DarkIconBackgroundColor) return false;
       if (Takeout != other.Takeout) return false;
       if (Delivery != other.Delivery) return false;
       if (DineIn != other.DineIn) return false;
@@ -2178,6 +2196,7 @@ namespace Google.Maps.Places.V1 {
       if (HasUserRatingCount) hash ^= UserRatingCount.GetHashCode();
       if (IconMaskBaseUri.Length != 0) hash ^= IconMaskBaseUri.GetHashCode();
       if (IconBackgroundColor.Length != 0) hash ^= IconBackgroundColor.GetHashCode();
+      if (DarkIconBackgroundColor.Length != 0) hash ^= DarkIconBackgroundColor.GetHashCode();
       if (HasTakeout) hash ^= Takeout.GetHashCode();
       if (HasDelivery) hash ^= Delivery.GetHashCode();
       if (HasDineIn) hash ^= DineIn.GetHashCode();
@@ -2527,6 +2546,10 @@ namespace Google.Maps.Places.V1 {
         output.WriteRawTag(146, 6);
         output.WriteMessage(TransitStation);
       }
+      if (DarkIconBackgroundColor.Length != 0) {
+        output.WriteRawTag(178, 6);
+        output.WriteString(DarkIconBackgroundColor);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2822,6 +2845,10 @@ namespace Google.Maps.Places.V1 {
         output.WriteRawTag(146, 6);
         output.WriteMessage(TransitStation);
       }
+      if (DarkIconBackgroundColor.Length != 0) {
+        output.WriteRawTag(178, 6);
+        output.WriteString(DarkIconBackgroundColor);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2917,6 +2944,9 @@ namespace Google.Maps.Places.V1 {
       }
       if (IconBackgroundColor.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(IconBackgroundColor);
+      }
+      if (DarkIconBackgroundColor.Length != 0) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(DarkIconBackgroundColor);
       }
       if (HasTakeout) {
         size += 2 + 1;
@@ -3175,6 +3205,9 @@ namespace Google.Maps.Places.V1 {
       }
       if (other.IconBackgroundColor.Length != 0) {
         IconBackgroundColor = other.IconBackgroundColor;
+      }
+      if (other.DarkIconBackgroundColor.Length != 0) {
+        DarkIconBackgroundColor = other.DarkIconBackgroundColor;
       }
       if (other.HasTakeout) {
         Takeout = other.Takeout;
@@ -3763,6 +3796,10 @@ namespace Google.Maps.Places.V1 {
             input.ReadMessage(TransitStation);
             break;
           }
+          case 818: {
+            DarkIconBackgroundColor = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -4170,6 +4207,10 @@ namespace Google.Maps.Places.V1 {
               TransitStation = new global::Google.Maps.Places.V1.TransitStation();
             }
             input.ReadMessage(TransitStation);
+            break;
+          }
+          case 818: {
+            DarkIconBackgroundColor = input.ReadString();
             break;
           }
         }

@@ -26,13 +26,13 @@ namespace Google.Maps.Places.V1 {
           string.Concat(
             "CiRnb29nbGUvbWFwcy9wbGFjZXMvdjEvZ2VvbWV0cnkucHJvdG8SFWdvb2ds",
             "ZS5tYXBzLnBsYWNlcy52MRofZ29vZ2xlL2FwaS9maWVsZF9iZWhhdmlvci5w",
-            "cm90bxoYZ29vZ2xlL3R5cGUvbGF0bG5nLnByb3RvIkcKBkNpcmNsZRIoCgZj",
-            "ZW50ZXIYASABKAsyEy5nb29nbGUudHlwZS5MYXRMbmdCA+BBAhITCgZyYWRp",
-            "dXMYAiABKAFCA+BBAkKeAQoZY29tLmdvb2dsZS5tYXBzLnBsYWNlcy52MUIN",
-            "R2VvbWV0cnlQcm90b1ABWjdjbG91ZC5nb29nbGUuY29tL2dvL21hcHMvcGxh",
-            "Y2VzL2FwaXYxL3BsYWNlc3BiO3BsYWNlc3BiogIGR01QU1YxqgIVR29vZ2xl",
-            "Lk1hcHMuUGxhY2VzLlYxygIVR29vZ2xlXE1hcHNcUGxhY2VzXFYxYgZwcm90",
-            "bzM="));
+            "cm90bxoYZ29vZ2xlL3R5cGUvbGF0bG5nLnByb3RvIkkKBkNpcmNsZRIpCgZj",
+            "ZW50ZXIYASABKAsyEy5nb29nbGUudHlwZS5MYXRMbmdCBOJBAQISFAoGcmFk",
+            "aXVzGAIgASgBQgTiQQECQp4BChljb20uZ29vZ2xlLm1hcHMucGxhY2VzLnYx",
+            "Qg1HZW9tZXRyeVByb3RvUAFaN2Nsb3VkLmdvb2dsZS5jb20vZ28vbWFwcy9w",
+            "bGFjZXMvYXBpdjEvcGxhY2VzcGI7cGxhY2VzcGKiAgZHTVBTVjGqAhVHb29n",
+            "bGUuTWFwcy5QbGFjZXMuVjHKAhVHb29nbGVcTWFwc1xQbGFjZXNcVjFiBnBy",
+            "b3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Type.LatlngReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
