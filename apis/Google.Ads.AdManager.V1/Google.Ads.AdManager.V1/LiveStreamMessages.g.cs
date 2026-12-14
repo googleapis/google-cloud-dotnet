@@ -29,7 +29,7 @@ namespace Google.Ads.AdManager.V1 {
             "YWRtYW5hZ2VyL3YxL2xpdmVfc3RyZWFtX2V2ZW50X2VudW1zLnByb3RvGh9n",
             "b29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jl",
             "c291cmNlLnByb3RvGh5nb29nbGUvcHJvdG9idWYvZHVyYXRpb24ucHJvdG8a",
-            "H2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8i1R0KCkxpdmVTdHJl",
+            "H2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8ipx4KCkxpdmVTdHJl",
             "YW0SEgoEbmFtZRgBIAEoCUIE4kEBCBIfCgxkaXNwbGF5X25hbWUYAiABKAlC",
             "BOJBAQJIAIgBARJjCgZzdGF0dXMYAyABKA4ySC5nb29nbGUuYWRzLmFkbWFu",
             "YWdlci52MS5MaXZlU3RyZWFtRXZlbnRTdGF0dXNFbnVtLkxpdmVTdHJlYW1F",
@@ -42,107 +42,109 @@ namespace Google.Ads.AdManager.V1 {
             "AUgCiAEBEhoKDGNvbnRlbnRfdXJscxgJIAMoCUIE4kEBAhIVCgdhZF90YWdz",
             "GAogAygJQgTiQQECEhwKCWFzc2V0X2tleRgLIAEoCUIE4kEBA0gDiAEBEjsK",
             "BXNsYXRlGAwgASgJQifiQQEB+kEgCh5hZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vU2xhdGVIBIgBARJBChNkdnJfd2luZG93X2R1cmF0aW9uGDsgASgLMhku",
-            "Z29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBSAWIAQESMQoeZW5hYmxl",
-            "X2RhaV9hdXRoZW50aWNhdGlvbl9rZXlzGA4gASgIQgTiQQEBSAaIAQESYwoS",
-            "YWRfYnJlYWtfZmlsbF90eXBlGA8gASgOMjwuZ29vZ2xlLmFkcy5hZG1hbmFn",
-            "ZXIudjEuQWRCcmVha0ZpbGxUeXBlRW51bS5BZEJyZWFrRmlsbFR5cGVCBOJB",
-            "AQFIB4gBARJtChx1bmRlcmZpbGxfYWRfYnJlYWtfZmlsbF90eXBlGBAgASgO",
-            "MjwuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQWRCcmVha0ZpbGxUeXBlRW51",
-            "bS5BZEJyZWFrRmlsbFR5cGVCBOJBAQFICIgBARJBChNhZF9ob2xpZGF5X2R1",
-            "cmF0aW9uGBEgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEB",
-            "SAmIAQESLQoaZW5hYmxlX21heF9maWxsZXJfZHVyYXRpb24YEiABKAhCBOJB",
-            "AQFICogBARJBChNtYXhfZmlsbGVyX2R1cmF0aW9uGBMgASgLMhkuZ29vZ2xl",
-            "LnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBSAuIAQESSgoccG9kX3NlcnZpbmdf",
-            "c2VnbWVudF9kdXJhdGlvbhgUIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJh",
-            "dGlvbkIE4kEBAUgMiAEBEjAKHWVuYWJsZV9kdXJhdGlvbmxlc3NfYWRfYnJl",
-            "YWtzGBUgASgIQgTiQQEBSA2IAQESRwoZZGVmYXVsdF9hZF9icmVha19kdXJh",
-            "dGlvbhgWIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEBAUgO",
-            "iAEBElcKF2RhaV9hdXRoZW50aWNhdGlvbl9rZXlzGBggAygJQjbiQQEB+kEv",
-            "Ci1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vRGFpQXV0aGVudGljYXRpb25L",
-            "ZXkSUgodc291cmNlX2NvbnRlbnRfY29uZmlndXJhdGlvbnMYGiADKAlCK+JB",
-            "AQH6QSQKImFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9DZG5Db25maWcSUgoY",
-            "YWRfbWVkaWFfZGVsaXZlcnlfY29uZmlnGBsgASgJQiviQQEB+kEkCiJhZG1h",
-            "bmFnZXIuZ29vZ2xlYXBpcy5jb20vQ2RuQ29uZmlnSA+IAQESSAoQcHJlcm9s",
-            "bF9zZXR0aW5ncxgcIAEoCzIoLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlBy",
-            "ZXJvbGxTZXR0aW5nc0IE4kEBARJACgxobHNfc2V0dGluZ3MYHSABKAsyJC5n",
-            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5IbHNTZXR0aW5nc0IE4kEBARIqChdh",
-            "bGxvd2xpc3RlZF9pcHNfZW5hYmxlZBgeIAEoCEIE4kEBAUgQiAEBEngKGWR5",
-            "bmFtaWNfYWRfaW5zZXJ0aW9uX3R5cGUYHyABKA4ySi5nb29nbGUuYWRzLmFk",
-            "bWFuYWdlci52MS5EeW5hbWljQWRJbnNlcnRpb25UeXBlRW51bS5EeW5hbWlj",
-            "QWRJbnNlcnRpb25UeXBlQgTiQQEFSBGIAQESNQoicmVsYXRpdmVfcGxheWxp",
-            "c3RfZGVsaXZlcnlfZW5hYmxlZBghIAEoCEIE4kEBAUgSiAEBEn8KEHN0cmVh",
-            "bWluZ19mb3JtYXQYIiABKA4yWi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5M",
-            "aXZlU3RyZWFtRXZlbnRTdHJlYW1pbmdGb3JtYXRFbnVtLkxpdmVTdHJlYW1F",
-            "dmVudFN0cmVhbWluZ0Zvcm1hdEIE4kEBBUgTiAEBEiMKEHByZWZldGNoX2Vu",
-            "YWJsZWQYIyABKAhCBOJBAQFIFIgBARJKChFwcmVmZXRjaF9zZXR0aW5ncxgk",
-            "IAEoCzIpLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlByZWZldGNoU2V0dGlu",
-            "Z3NCBOJBAQESKAoVZm9yY2VkX2N1ZV9pbl9lbmFibGVkGCUgASgIQgTiQQEB",
-            "SBWIAQESMQoec2hvcnRfc2VnbWVudF9kcm9wcGluZ19lbmFibGVkGCYgASgI",
-            "QgTiQQEBSBaIAQESIwoQY3VzdG9tX2Fzc2V0X2tleRgnIAEoCUIE4kEBBUgX",
-            "iAEBElMKFWRhaV9lbmNvZGluZ19wcm9maWxlcxgoIAMoCUI04kEBAfpBLQor",
-            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0RhaUVuY29kaW5nUHJvZmlsZRJf",
-            "Ch9zZWdtZW50X3VybF9hdXRoZW50aWNhdGlvbl9rZXlzGCkgAygJQjbiQQEB",
-            "+kEvCi1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vRGFpQXV0aGVudGljYXRp",
-            "b25LZXkSYAoQYWRfYnJlYWtfbWFya3VwcxgqIAMoDjJALmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLkFkQnJlYWtNYXJrdXBUeXBlRW51bS5BZEJyZWFrTWFy",
-            "a3VwVHlwZUIE4kEBARIwCh1hZF9icmVha19tYXJrdXBfdHlwZXNfZW5hYmxl",
-            "ZBgrIAEoCEIE4kEBAUgYiAEBElcKGGxpdmVfc3RyZWFtX2NvbmRpdGlvbmlu",
-            "ZxguIAEoCzIvLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpdmVTdHJlYW1D",
-            "b25kaXRpb25pbmdCBOJBAQESSgo3ZWFybHlfYnJlYWtfbm90aWZpY2F0aW9u",
-            "X211bHRpX2JyZWFrX3NjaGVkdWxpbmdfZW5hYmxlZBg2IAEoCEIE4kEBAUgZ",
-            "iAEBEj4KFWFkX3BvZF90cmltX3RvbGVyYW5jZRg3IAEoCzIZLmdvb2dsZS5w",
-            "cm90b2J1Zi5EdXJhdGlvbkIE4kEBARImChNlZmZlY3RpdmVfYXNzZXRfa2V5",
-            "GDggASgJQgTiQQEDSBqIAQESUQoVYXV4aWxpYXJ5X2FkX3NldHRpbmdzGDkg",
-            "ASgLMiwuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQXV4aWxpYXJ5QWRTZXR0",
-            "aW5nc0IE4kEBATp06kFxCiNhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTGl2",
-            "ZVN0cmVhbRIxbmV0d29ya3Mve25ldHdvcmtfY29kZX0vbGl2ZVN0cmVhbXMv",
-            "e2xpdmVfc3RyZWFtfSoLbGl2ZVN0cmVhbXMyCmxpdmVTdHJlYW1CDwoNX2Rp",
-            "c3BsYXlfbmFtZUIJCgdfc3RhdHVzQhUKE19lbmRfdGltZV91bmxpbWl0ZWRC",
-            "DAoKX2Fzc2V0X2tleUIICgZfc2xhdGVCFgoUX2R2cl93aW5kb3dfZHVyYXRp",
-            "b25CIQofX2VuYWJsZV9kYWlfYXV0aGVudGljYXRpb25fa2V5c0IVChNfYWRf",
-            "YnJlYWtfZmlsbF90eXBlQh8KHV91bmRlcmZpbGxfYWRfYnJlYWtfZmlsbF90",
-            "eXBlQhYKFF9hZF9ob2xpZGF5X2R1cmF0aW9uQh0KG19lbmFibGVfbWF4X2Zp",
-            "bGxlcl9kdXJhdGlvbkIWChRfbWF4X2ZpbGxlcl9kdXJhdGlvbkIfCh1fcG9k",
-            "X3NlcnZpbmdfc2VnbWVudF9kdXJhdGlvbkIgCh5fZW5hYmxlX2R1cmF0aW9u",
-            "bGVzc19hZF9icmVha3NCHAoaX2RlZmF1bHRfYWRfYnJlYWtfZHVyYXRpb25C",
-            "GwoZX2FkX21lZGlhX2RlbGl2ZXJ5X2NvbmZpZ0IaChhfYWxsb3dsaXN0ZWRf",
-            "aXBzX2VuYWJsZWRCHAoaX2R5bmFtaWNfYWRfaW5zZXJ0aW9uX3R5cGVCJQoj",
-            "X3JlbGF0aXZlX3BsYXlsaXN0X2RlbGl2ZXJ5X2VuYWJsZWRCEwoRX3N0cmVh",
-            "bWluZ19mb3JtYXRCEwoRX3ByZWZldGNoX2VuYWJsZWRCGAoWX2ZvcmNlZF9j",
-            "dWVfaW5fZW5hYmxlZEIhCh9fc2hvcnRfc2VnbWVudF9kcm9wcGluZ19lbmFi",
-            "bGVkQhMKEV9jdXN0b21fYXNzZXRfa2V5QiAKHl9hZF9icmVha19tYXJrdXBf",
-            "dHlwZXNfZW5hYmxlZEI6CjhfZWFybHlfYnJlYWtfbm90aWZpY2F0aW9uX211",
-            "bHRpX2JyZWFrX3NjaGVkdWxpbmdfZW5hYmxlZEIWChRfZWZmZWN0aXZlX2Fz",
-            "c2V0X2tleSKBAQoQUHJlZmV0Y2hTZXR0aW5ncxJLCh1zdGFnZV9vbmVfYWRf",
-            "cmVxdWVzdF9kdXJhdGlvbhgBIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJh",
-            "dGlvbkIE4kEBAUgAiAEBQiAKHl9zdGFnZV9vbmVfYWRfcmVxdWVzdF9kdXJh",
-            "dGlvbiJYChZMaXZlU3RyZWFtQ29uZGl0aW9uaW5nEj4KC2Rhc2hfYnJpZGdl",
-            "GAEgASgLMiMuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuRGFzaEJyaWRnZUIE",
-            "4kEBASLoAQoLSGxzU2V0dGluZ3MSbgoNcGxheWxpc3RfdHlwZRgBIAEoDjJM",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkhsc1NldHRpbmdzUGxheWxpc3RU",
-            "eXBlRW51bS5IbHNTZXR0aW5nc1BsYXlsaXN0VHlwZUIE4kEBBUgAiAEBElcK",
-            "GG1hc3Rlcl9wbGF5bGlzdF9zZXR0aW5ncxgCIAEoCzIvLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxLk1hc3RlclBsYXlsaXN0U2V0dGluZ3NCBOJBAQFCEAoO",
-            "X3BsYXlsaXN0X3R5cGUiNAoKRGFzaEJyaWRnZRIaCgdlbmFibGVkGAIgASgI",
-            "QgTiQQEBSACIAQFCCgoIX2VuYWJsZWQikgEKD1ByZXJvbGxTZXR0aW5ncxIZ",
-            "CgZhZF90YWcYASABKAlCBOJBAQJIAIgBARJBChNtYXhfYWRfcG9kX2R1cmF0",
-            "aW9uGAIgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQECSAGI",
-            "AQFCCQoHX2FkX3RhZ0IWChRfbWF4X2FkX3BvZF9kdXJhdGlvbiJDChNBdXhp",
-            "bGlhcnlBZFNldHRpbmdzEh0KCmFkX3RhZ191cmwYASABKAlCBOJBAQJIAIgB",
-            "AUINCgtfYWRfdGFnX3VybCKiAQoWTWFzdGVyUGxheWxpc3RTZXR0aW5ncxJ3",
-            "CgxyZWZyZXNoX3R5cGUYASABKA4yVi5nb29nbGUuYWRzLmFkbWFuYWdlci52",
-            "MS5IbHNNYXN0ZXJQbGF5bGlzdFJlZnJlc2hUeXBlRW51bS5IbHNNYXN0ZXJQ",
-            "bGF5bGlzdFJlZnJlc2hUeXBlQgTiQQEBSACIAQFCDwoNX3JlZnJlc2hfdHlw",
-            "ZULLAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQhdMaXZlU3RyZWFt",
-            "TWVzc2FnZXNQcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9n",
-            "b29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xl",
-            "LkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoC",
-            "Gkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
+            "b20vU2xhdGVIBIgBARIvChxzbGF0ZV9oZXZjX3RyYW5zY29kZV9lbmFibGVk",
+            "GDwgASgIQgTiQQEBSAWIAQESQQoTZHZyX3dpbmRvd19kdXJhdGlvbhg7IAEo",
+            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEBAUgGiAEBEjEKHmVu",
+            "YWJsZV9kYWlfYXV0aGVudGljYXRpb25fa2V5cxgOIAEoCEIE4kEBAUgHiAEB",
+            "EmMKEmFkX2JyZWFrX2ZpbGxfdHlwZRgPIAEoDjI8Lmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkFkQnJlYWtGaWxsVHlwZUVudW0uQWRCcmVha0ZpbGxUeXBl",
+            "QgTiQQEBSAiIAQESbQocdW5kZXJmaWxsX2FkX2JyZWFrX2ZpbGxfdHlwZRgQ",
+            "IAEoDjI8Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFkQnJlYWtGaWxsVHlw",
+            "ZUVudW0uQWRCcmVha0ZpbGxUeXBlQgTiQQEBSAmIAQESQQoTYWRfaG9saWRh",
+            "eV9kdXJhdGlvbhgRIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE",
+            "4kEBAUgKiAEBEi0KGmVuYWJsZV9tYXhfZmlsbGVyX2R1cmF0aW9uGBIgASgI",
+            "QgTiQQEBSAuIAQESQQoTbWF4X2ZpbGxlcl9kdXJhdGlvbhgTIAEoCzIZLmdv",
+            "b2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEBAUgMiAEBEkoKHHBvZF9zZXJ2",
+            "aW5nX3NlZ21lbnRfZHVyYXRpb24YFCABKAsyGS5nb29nbGUucHJvdG9idWYu",
+            "RHVyYXRpb25CBOJBAQFIDYgBARIwCh1lbmFibGVfZHVyYXRpb25sZXNzX2Fk",
+            "X2JyZWFrcxgVIAEoCEIE4kEBAUgOiAEBEkcKGWRlZmF1bHRfYWRfYnJlYWtf",
+            "ZHVyYXRpb24YFiABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJB",
+            "AQFID4gBARJXChdkYWlfYXV0aGVudGljYXRpb25fa2V5cxgYIAMoCUI24kEB",
+            "AfpBLwotYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0RhaUF1dGhlbnRpY2F0",
+            "aW9uS2V5ElIKHXNvdXJjZV9jb250ZW50X2NvbmZpZ3VyYXRpb25zGBogAygJ",
+            "QiviQQEB+kEkCiJhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQ2RuQ29uZmln",
+            "ElIKGGFkX21lZGlhX2RlbGl2ZXJ5X2NvbmZpZxgbIAEoCUIr4kEBAfpBJAoi",
+            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0NkbkNvbmZpZ0gQiAEBEkgKEHBy",
+            "ZXJvbGxfc2V0dGluZ3MYHCABKAsyKC5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MS5QcmVyb2xsU2V0dGluZ3NCBOJBAQESQAoMaGxzX3NldHRpbmdzGB0gASgL",
+            "MiQuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuSGxzU2V0dGluZ3NCBOJBAQES",
+            "KgoXYWxsb3dsaXN0ZWRfaXBzX2VuYWJsZWQYHiABKAhCBOJBAQFIEYgBARJ4",
+            "ChlkeW5hbWljX2FkX2luc2VydGlvbl90eXBlGB8gASgOMkouZ29vZ2xlLmFk",
+            "cy5hZG1hbmFnZXIudjEuRHluYW1pY0FkSW5zZXJ0aW9uVHlwZUVudW0uRHlu",
+            "YW1pY0FkSW5zZXJ0aW9uVHlwZUIE4kEBBUgSiAEBEjUKInJlbGF0aXZlX3Bs",
+            "YXlsaXN0X2RlbGl2ZXJ5X2VuYWJsZWQYISABKAhCBOJBAQFIE4gBARJ/ChBz",
+            "dHJlYW1pbmdfZm9ybWF0GCIgASgOMlouZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuTGl2ZVN0cmVhbUV2ZW50U3RyZWFtaW5nRm9ybWF0RW51bS5MaXZlU3Ry",
+            "ZWFtRXZlbnRTdHJlYW1pbmdGb3JtYXRCBOJBAQVIFIgBARIjChBwcmVmZXRj",
+            "aF9lbmFibGVkGCMgASgIQgTiQQEBSBWIAQESSgoRcHJlZmV0Y2hfc2V0dGlu",
+            "Z3MYJCABKAsyKS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5QcmVmZXRjaFNl",
+            "dHRpbmdzQgTiQQEBEigKFWZvcmNlZF9jdWVfaW5fZW5hYmxlZBglIAEoCEIE",
+            "4kEBAUgWiAEBEjEKHnNob3J0X3NlZ21lbnRfZHJvcHBpbmdfZW5hYmxlZBgm",
+            "IAEoCEIE4kEBAUgXiAEBEiMKEGN1c3RvbV9hc3NldF9rZXkYJyABKAlCBOJB",
+            "AQVIGIgBARJTChVkYWlfZW5jb2RpbmdfcHJvZmlsZXMYKCADKAlCNOJBAQH6",
+            "QS0KK2FkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9EYWlFbmNvZGluZ1Byb2Zp",
+            "bGUSXwofc2VnbWVudF91cmxfYXV0aGVudGljYXRpb25fa2V5cxgpIAMoCUI2",
+            "4kEBAfpBLwotYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0RhaUF1dGhlbnRp",
+            "Y2F0aW9uS2V5EmAKEGFkX2JyZWFrX21hcmt1cHMYKiADKA4yQC5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5BZEJyZWFrTWFya3VwVHlwZUVudW0uQWRCcmVh",
+            "a01hcmt1cFR5cGVCBOJBAQESMAodYWRfYnJlYWtfbWFya3VwX3R5cGVzX2Vu",
+            "YWJsZWQYKyABKAhCBOJBAQFIGYgBARJXChhsaXZlX3N0cmVhbV9jb25kaXRp",
+            "b25pbmcYLiABKAsyLy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5MaXZlU3Ry",
+            "ZWFtQ29uZGl0aW9uaW5nQgTiQQEBEkoKN2Vhcmx5X2JyZWFrX25vdGlmaWNh",
+            "dGlvbl9tdWx0aV9icmVha19zY2hlZHVsaW5nX2VuYWJsZWQYNiABKAhCBOJB",
+            "AQFIGogBARI+ChVhZF9wb2RfdHJpbV90b2xlcmFuY2UYNyABKAsyGS5nb29n",
+            "bGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQESJgoTZWZmZWN0aXZlX2Fzc2V0",
+            "X2tleRg4IAEoCUIE4kEBA0gbiAEBElEKFWF1eGlsaWFyeV9hZF9zZXR0aW5n",
+            "cxg5IAEoCzIsLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkF1eGlsaWFyeUFk",
+            "U2V0dGluZ3NCBOJBAQE6dOpBcQojYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29t",
+            "L0xpdmVTdHJlYW0SMW5ldHdvcmtzL3tuZXR3b3JrX2NvZGV9L2xpdmVTdHJl",
+            "YW1zL3tsaXZlX3N0cmVhbX0qC2xpdmVTdHJlYW1zMgpsaXZlU3RyZWFtQg8K",
+            "DV9kaXNwbGF5X25hbWVCCQoHX3N0YXR1c0IVChNfZW5kX3RpbWVfdW5saW1p",
+            "dGVkQgwKCl9hc3NldF9rZXlCCAoGX3NsYXRlQh8KHV9zbGF0ZV9oZXZjX3Ry",
+            "YW5zY29kZV9lbmFibGVkQhYKFF9kdnJfd2luZG93X2R1cmF0aW9uQiEKH19l",
+            "bmFibGVfZGFpX2F1dGhlbnRpY2F0aW9uX2tleXNCFQoTX2FkX2JyZWFrX2Zp",
+            "bGxfdHlwZUIfCh1fdW5kZXJmaWxsX2FkX2JyZWFrX2ZpbGxfdHlwZUIWChRf",
+            "YWRfaG9saWRheV9kdXJhdGlvbkIdChtfZW5hYmxlX21heF9maWxsZXJfZHVy",
+            "YXRpb25CFgoUX21heF9maWxsZXJfZHVyYXRpb25CHwodX3BvZF9zZXJ2aW5n",
+            "X3NlZ21lbnRfZHVyYXRpb25CIAoeX2VuYWJsZV9kdXJhdGlvbmxlc3NfYWRf",
+            "YnJlYWtzQhwKGl9kZWZhdWx0X2FkX2JyZWFrX2R1cmF0aW9uQhsKGV9hZF9t",
+            "ZWRpYV9kZWxpdmVyeV9jb25maWdCGgoYX2FsbG93bGlzdGVkX2lwc19lbmFi",
+            "bGVkQhwKGl9keW5hbWljX2FkX2luc2VydGlvbl90eXBlQiUKI19yZWxhdGl2",
+            "ZV9wbGF5bGlzdF9kZWxpdmVyeV9lbmFibGVkQhMKEV9zdHJlYW1pbmdfZm9y",
+            "bWF0QhMKEV9wcmVmZXRjaF9lbmFibGVkQhgKFl9mb3JjZWRfY3VlX2luX2Vu",
+            "YWJsZWRCIQofX3Nob3J0X3NlZ21lbnRfZHJvcHBpbmdfZW5hYmxlZEITChFf",
+            "Y3VzdG9tX2Fzc2V0X2tleUIgCh5fYWRfYnJlYWtfbWFya3VwX3R5cGVzX2Vu",
+            "YWJsZWRCOgo4X2Vhcmx5X2JyZWFrX25vdGlmaWNhdGlvbl9tdWx0aV9icmVh",
+            "a19zY2hlZHVsaW5nX2VuYWJsZWRCFgoUX2VmZmVjdGl2ZV9hc3NldF9rZXki",
+            "gQEKEFByZWZldGNoU2V0dGluZ3MSSwodc3RhZ2Vfb25lX2FkX3JlcXVlc3Rf",
+            "ZHVyYXRpb24YASABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJB",
+            "AQFIAIgBAUIgCh5fc3RhZ2Vfb25lX2FkX3JlcXVlc3RfZHVyYXRpb24iWAoW",
+            "TGl2ZVN0cmVhbUNvbmRpdGlvbmluZxI+CgtkYXNoX2JyaWRnZRgBIAEoCzIj",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkRhc2hCcmlkZ2VCBOJBAQEi6AEK",
+            "C0hsc1NldHRpbmdzEm4KDXBsYXlsaXN0X3R5cGUYASABKA4yTC5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5IbHNTZXR0aW5nc1BsYXlsaXN0VHlwZUVudW0u",
+            "SGxzU2V0dGluZ3NQbGF5bGlzdFR5cGVCBOJBAQVIAIgBARJXChhtYXN0ZXJf",
+            "cGxheWxpc3Rfc2V0dGluZ3MYAiABKAsyLy5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5NYXN0ZXJQbGF5bGlzdFNldHRpbmdzQgTiQQEBQhAKDl9wbGF5bGlz",
+            "dF90eXBlIjQKCkRhc2hCcmlkZ2USGgoHZW5hYmxlZBgCIAEoCEIE4kEBAUgA",
+            "iAEBQgoKCF9lbmFibGVkIpIBCg9QcmVyb2xsU2V0dGluZ3MSGQoGYWRfdGFn",
+            "GAEgASgJQgTiQQECSACIAQESQQoTbWF4X2FkX3BvZF9kdXJhdGlvbhgCIAEo",
+            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEBAkgBiAEBQgkKB19h",
+            "ZF90YWdCFgoUX21heF9hZF9wb2RfZHVyYXRpb24iQwoTQXV4aWxpYXJ5QWRT",
+            "ZXR0aW5ncxIdCgphZF90YWdfdXJsGAEgASgJQgTiQQECSACIAQFCDQoLX2Fk",
+            "X3RhZ191cmwiogEKFk1hc3RlclBsYXlsaXN0U2V0dGluZ3MSdwoMcmVmcmVz",
+            "aF90eXBlGAEgASgOMlYuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuSGxzTWFz",
+            "dGVyUGxheWxpc3RSZWZyZXNoVHlwZUVudW0uSGxzTWFzdGVyUGxheWxpc3RS",
+            "ZWZyZXNoVHlwZUIE4kEBAUgAiAEBQg8KDV9yZWZyZXNoX3R5cGVCywEKG2Nv",
+            "bS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIXTGl2ZVN0cmVhbU1lc3NhZ2Vz",
+            "UHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBp",
+            "cy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRN",
+            "YW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6",
+            "OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.LiveStreamEventEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.LiveStream), global::Google.Ads.AdManager.V1.LiveStream.Parser, new[]{ "Name", "DisplayName", "Status", "CreateTime", "UpdateTime", "StartTime", "EndTime", "EndTimeUnlimited", "ContentUrls", "AdTags", "AssetKey", "Slate", "DvrWindowDuration", "EnableDaiAuthenticationKeys", "AdBreakFillType", "UnderfillAdBreakFillType", "AdHolidayDuration", "EnableMaxFillerDuration", "MaxFillerDuration", "PodServingSegmentDuration", "EnableDurationlessAdBreaks", "DefaultAdBreakDuration", "DaiAuthenticationKeys", "SourceContentConfigurations", "AdMediaDeliveryConfig", "PrerollSettings", "HlsSettings", "AllowlistedIpsEnabled", "DynamicAdInsertionType", "RelativePlaylistDeliveryEnabled", "StreamingFormat", "PrefetchEnabled", "PrefetchSettings", "ForcedCueInEnabled", "ShortSegmentDroppingEnabled", "CustomAssetKey", "DaiEncodingProfiles", "SegmentUrlAuthenticationKeys", "AdBreakMarkups", "AdBreakMarkupTypesEnabled", "LiveStreamConditioning", "EarlyBreakNotificationMultiBreakSchedulingEnabled", "AdPodTrimTolerance", "EffectiveAssetKey", "AuxiliaryAdSettings" }, new[]{ "DisplayName", "Status", "EndTimeUnlimited", "AssetKey", "Slate", "DvrWindowDuration", "EnableDaiAuthenticationKeys", "AdBreakFillType", "UnderfillAdBreakFillType", "AdHolidayDuration", "EnableMaxFillerDuration", "MaxFillerDuration", "PodServingSegmentDuration", "EnableDurationlessAdBreaks", "DefaultAdBreakDuration", "AdMediaDeliveryConfig", "AllowlistedIpsEnabled", "DynamicAdInsertionType", "RelativePlaylistDeliveryEnabled", "StreamingFormat", "PrefetchEnabled", "ForcedCueInEnabled", "ShortSegmentDroppingEnabled", "CustomAssetKey", "AdBreakMarkupTypesEnabled", "EarlyBreakNotificationMultiBreakSchedulingEnabled", "EffectiveAssetKey" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.LiveStream), global::Google.Ads.AdManager.V1.LiveStream.Parser, new[]{ "Name", "DisplayName", "Status", "CreateTime", "UpdateTime", "StartTime", "EndTime", "EndTimeUnlimited", "ContentUrls", "AdTags", "AssetKey", "Slate", "SlateHevcTranscodeEnabled", "DvrWindowDuration", "EnableDaiAuthenticationKeys", "AdBreakFillType", "UnderfillAdBreakFillType", "AdHolidayDuration", "EnableMaxFillerDuration", "MaxFillerDuration", "PodServingSegmentDuration", "EnableDurationlessAdBreaks", "DefaultAdBreakDuration", "DaiAuthenticationKeys", "SourceContentConfigurations", "AdMediaDeliveryConfig", "PrerollSettings", "HlsSettings", "AllowlistedIpsEnabled", "DynamicAdInsertionType", "RelativePlaylistDeliveryEnabled", "StreamingFormat", "PrefetchEnabled", "PrefetchSettings", "ForcedCueInEnabled", "ShortSegmentDroppingEnabled", "CustomAssetKey", "DaiEncodingProfiles", "SegmentUrlAuthenticationKeys", "AdBreakMarkups", "AdBreakMarkupTypesEnabled", "LiveStreamConditioning", "EarlyBreakNotificationMultiBreakSchedulingEnabled", "AdPodTrimTolerance", "EffectiveAssetKey", "AuxiliaryAdSettings" }, new[]{ "DisplayName", "Status", "EndTimeUnlimited", "AssetKey", "Slate", "SlateHevcTranscodeEnabled", "DvrWindowDuration", "EnableDaiAuthenticationKeys", "AdBreakFillType", "UnderfillAdBreakFillType", "AdHolidayDuration", "EnableMaxFillerDuration", "MaxFillerDuration", "PodServingSegmentDuration", "EnableDurationlessAdBreaks", "DefaultAdBreakDuration", "AdMediaDeliveryConfig", "AllowlistedIpsEnabled", "DynamicAdInsertionType", "RelativePlaylistDeliveryEnabled", "StreamingFormat", "PrefetchEnabled", "ForcedCueInEnabled", "ShortSegmentDroppingEnabled", "CustomAssetKey", "AdBreakMarkupTypesEnabled", "EarlyBreakNotificationMultiBreakSchedulingEnabled", "EffectiveAssetKey" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.PrefetchSettings), global::Google.Ads.AdManager.V1.PrefetchSettings.Parser, new[]{ "StageOneAdRequestDuration" }, new[]{ "StageOneAdRequestDuration" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.LiveStreamConditioning), global::Google.Ads.AdManager.V1.LiveStreamConditioning.Parser, new[]{ "DashBridge" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.HlsSettings), global::Google.Ads.AdManager.V1.HlsSettings.Parser, new[]{ "PlaylistType", "MasterPlaylistSettings" }, new[]{ "PlaylistType" }, null, null, null),
@@ -212,6 +214,7 @@ namespace Google.Ads.AdManager.V1 {
       adTags_ = other.adTags_.Clone();
       assetKey_ = other.assetKey_;
       slate_ = other.slate_;
+      slateHevcTranscodeEnabled_ = other.slateHevcTranscodeEnabled_;
       dvrWindowDuration_ = other.dvrWindowDuration_ != null ? other.dvrWindowDuration_.Clone() : null;
       enableDaiAuthenticationKeys_ = other.enableDaiAuthenticationKeys_;
       adBreakFillType_ = other.adBreakFillType_;
@@ -520,6 +523,39 @@ namespace Google.Ads.AdManager.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearSlate() {
       slate_ = null;
+    }
+
+    /// <summary>Field number for the "slate_hevc_transcode_enabled" field.</summary>
+    public const int SlateHevcTranscodeEnabledFieldNumber = 60;
+    private readonly static bool SlateHevcTranscodeEnabledDefaultValue = false;
+
+    private bool slateHevcTranscodeEnabled_;
+    /// <summary>
+    /// Optional. Whether HEVC transcode readiness checks are enabled for the
+    /// slates of this live stream. When enabled, activating the live stream
+    /// verifies that its slates are transcoded for HEVC in addition to non-HEVC
+    /// formats.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool SlateHevcTranscodeEnabled {
+      get { if ((_hasBits0 & 65536) != 0) { return slateHevcTranscodeEnabled_; } else { return SlateHevcTranscodeEnabledDefaultValue; } }
+      set {
+        _hasBits0 |= 65536;
+        slateHevcTranscodeEnabled_ = value;
+      }
+    }
+    /// <summary>Gets whether the "slate_hevc_transcode_enabled" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSlateHevcTranscodeEnabled {
+      get { return (_hasBits0 & 65536) != 0; }
+    }
+    /// <summary>Clears the value of the "slate_hevc_transcode_enabled" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSlateHevcTranscodeEnabled() {
+      _hasBits0 &= ~65536;
     }
 
     /// <summary>Field number for the "dvr_window_duration" field.</summary>
@@ -1351,6 +1387,7 @@ namespace Google.Ads.AdManager.V1 {
       if(!adTags_.Equals(other.adTags_)) return false;
       if (AssetKey != other.AssetKey) return false;
       if (Slate != other.Slate) return false;
+      if (SlateHevcTranscodeEnabled != other.SlateHevcTranscodeEnabled) return false;
       if (!object.Equals(DvrWindowDuration, other.DvrWindowDuration)) return false;
       if (EnableDaiAuthenticationKeys != other.EnableDaiAuthenticationKeys) return false;
       if (AdBreakFillType != other.AdBreakFillType) return false;
@@ -1403,6 +1440,7 @@ namespace Google.Ads.AdManager.V1 {
       hash ^= adTags_.GetHashCode();
       if (HasAssetKey) hash ^= AssetKey.GetHashCode();
       if (HasSlate) hash ^= Slate.GetHashCode();
+      if (HasSlateHevcTranscodeEnabled) hash ^= SlateHevcTranscodeEnabled.GetHashCode();
       if (dvrWindowDuration_ != null) hash ^= DvrWindowDuration.GetHashCode();
       if (HasEnableDaiAuthenticationKeys) hash ^= EnableDaiAuthenticationKeys.GetHashCode();
       if (HasAdBreakFillType) hash ^= AdBreakFillType.GetHashCode();
@@ -1613,6 +1651,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(218, 3);
         output.WriteMessage(DvrWindowDuration);
       }
+      if (HasSlateHevcTranscodeEnabled) {
+        output.WriteRawTag(224, 3);
+        output.WriteBool(SlateHevcTranscodeEnabled);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1782,6 +1824,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(218, 3);
         output.WriteMessage(DvrWindowDuration);
       }
+      if (HasSlateHevcTranscodeEnabled) {
+        output.WriteRawTag(224, 3);
+        output.WriteBool(SlateHevcTranscodeEnabled);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1823,6 +1869,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (HasSlate) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Slate);
+      }
+      if (HasSlateHevcTranscodeEnabled) {
+        size += 2 + 1;
       }
       if (dvrWindowDuration_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(DvrWindowDuration);
@@ -1968,6 +2017,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.HasSlate) {
         Slate = other.Slate;
+      }
+      if (other.HasSlateHevcTranscodeEnabled) {
+        SlateHevcTranscodeEnabled = other.SlateHevcTranscodeEnabled;
       }
       if (other.dvrWindowDuration_ != null) {
         if (dvrWindowDuration_ == null) {
@@ -2336,6 +2388,10 @@ namespace Google.Ads.AdManager.V1 {
             input.ReadMessage(DvrWindowDuration);
             break;
           }
+          case 480: {
+            SlateHevcTranscodeEnabled = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -2579,6 +2635,10 @@ namespace Google.Ads.AdManager.V1 {
               DvrWindowDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
             }
             input.ReadMessage(DvrWindowDuration);
+            break;
+          }
+          case 480: {
+            SlateHevcTranscodeEnabled = input.ReadBool();
             break;
           }
         }

@@ -263,5 +263,20 @@ namespace Google.Ads.AdManager.V1
             get => string.IsNullOrEmpty(Role) ? null : RoleName.Parse(Role, allowUnparsed: true);
             set => Role = value?.ToString() ?? "";
         }
+
+        public partial class Types
+        {
+            public partial class TeamAssociation
+            {
+                /// <summary>
+                /// <see cref="TeamName"/>-typed view over the <see cref="Team"/> resource name property.
+                /// </summary>
+                public TeamName TeamAsTeamName
+                {
+                    get => string.IsNullOrEmpty(Team) ? null : TeamName.Parse(Team, allowUnparsed: true);
+                    set => Team = value?.ToString() ?? "";
+                }
+            }
+        }
     }
 }

@@ -28,7 +28,7 @@ namespace Google.Ads.AdManager.V1 {
             "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MRooZ29vZ2xlL2Fkcy9hZG1hbmFn",
             "ZXIvdjEvc2l0ZV9lbnVtcy5wcm90bxofZ29vZ2xlL2FwaS9maWVsZF9iZWhh",
             "dmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90bxofZ29vZ2xl",
-            "L3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byKGBAoEU2l0ZRISCgRuYW1lGAEg",
+            "L3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byLZBwoEU2l0ZRISCgRuYW1lGAEg",
             "ASgJQgTiQQEIEhYKA3VybBgDIAEoCUIE4kEBAkgAiAEBEiUKEmNoaWxkX25l",
             "dHdvcmtfY29kZRgEIAEoCUIE4kEBAUgBiAEBEmYKD2FwcHJvdmFsX3N0YXR1",
             "cxgFIAEoDjJCLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNpdGVBcHByb3Zh",
@@ -36,23 +36,33 @@ namespace Google.Ads.AdManager.V1 {
             "YXBwcm92YWxfc3RhdHVzX3VwZGF0ZV90aW1lGAYgASgLMhouZ29vZ2xlLnBy",
             "b3RvYnVmLlRpbWVzdGFtcEIE4kEBA0gDiAEBEk0KE2Rpc2FwcHJvdmFsX3Jl",
             "YXNvbnMYByADKAsyKi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5EaXNhcHBy",
-            "b3ZhbFJlYXNvbkIE4kEBAzpV6kFSCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5j",
-            "b20vU2l0ZRIkbmV0d29ya3Mve25ldHdvcmtfY29kZX0vc2l0ZXMve3NpdGV9",
-            "KgVzaXRlczIEc2l0ZUIGCgRfdXJsQhUKE19jaGlsZF9uZXR3b3JrX2NvZGVC",
-            "EgoQX2FwcHJvdmFsX3N0YXR1c0IeChxfYXBwcm92YWxfc3RhdHVzX3VwZGF0",
-            "ZV90aW1lIqcBChFEaXNhcHByb3ZhbFJlYXNvbhJhCgR0eXBlGAEgASgOMkgu",
-            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU2l0ZURpc2FwcHJvdmFsUmVhc29u",
-            "RW51bS5TaXRlRGlzYXBwcm92YWxSZWFzb25CBOJBAQNIAIgBARIaCgdkZXRh",
-            "aWxzGAIgASgJQgTiQQEDSAGIAQFCBwoFX3R5cGVCCgoIX2RldGFpbHNCxQEK",
-            "G2NvbS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIRU2l0ZU1lc3NhZ2VzUHJv",
-            "dG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9h",
-            "ZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5h",
-            "Z2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFk",
-            "czo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "b3ZhbFJlYXNvbkIE4kEBAxJVChRkZWFjdGl2YXRpb25fZGV0YWlscxgJIAEo",
+            "CzIxLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlNpdGUuRGVhY3RpdmF0aW9u",
+            "RGV0YWlsc0IE4kEBAxr5AgoTRGVhY3RpdmF0aW9uRGV0YWlscxJlCgZzdGF0",
+            "dXMYBCABKA4ySi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5TaXRlRGVhY3Rp",
+            "dmF0aW9uU3RhdHVzRW51bS5TaXRlRGVhY3RpdmF0aW9uU3RhdHVzQgTiQQED",
+            "SACIAQESZQoGcmVhc29uGAEgASgOMkouZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuU2l0ZURlYWN0aXZhdGlvblJlYXNvbkVudW0uU2l0ZURlYWN0aXZhdGlv",
+            "blJlYXNvbkIE4kEBA0gBiAEBEjgKDmRldGVjdGlvbl90aW1lGAIgASgLMhou",
+            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJEChpleHBlY3RlZF9k",
+            "ZWFjdGl2YXRpb25fdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXBCBOJBAQNCCQoHX3N0YXR1c0IJCgdfcmVhc29uOlXqQVIKHWFkbWFu",
+            "YWdlci5nb29nbGVhcGlzLmNvbS9TaXRlEiRuZXR3b3Jrcy97bmV0d29ya19j",
+            "b2RlfS9zaXRlcy97c2l0ZX0qBXNpdGVzMgRzaXRlQgYKBF91cmxCFQoTX2No",
+            "aWxkX25ldHdvcmtfY29kZUISChBfYXBwcm92YWxfc3RhdHVzQh4KHF9hcHBy",
+            "b3ZhbF9zdGF0dXNfdXBkYXRlX3RpbWUipwEKEURpc2FwcHJvdmFsUmVhc29u",
+            "EmEKBHR5cGUYASABKA4ySC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5TaXRl",
+            "RGlzYXBwcm92YWxSZWFzb25FbnVtLlNpdGVEaXNhcHByb3ZhbFJlYXNvbkIE",
+            "4kEBA0gAiAEBEhoKB2RldGFpbHMYAiABKAlCBOJBAQNIAYgBAUIHCgVfdHlw",
+            "ZUIKCghfZGV0YWlsc0LFAQobY29tLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
+            "QhFTaXRlTWVzc2FnZXNQcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5w",
+            "cm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIX",
+            "R29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdl",
+            "clxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.SiteEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Site), global::Google.Ads.AdManager.V1.Site.Parser, new[]{ "Name", "Url", "ChildNetworkCode", "ApprovalStatus", "ApprovalStatusUpdateTime", "DisapprovalReasons" }, new[]{ "Url", "ChildNetworkCode", "ApprovalStatus", "ApprovalStatusUpdateTime" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Site), global::Google.Ads.AdManager.V1.Site.Parser, new[]{ "Name", "Url", "ChildNetworkCode", "ApprovalStatus", "ApprovalStatusUpdateTime", "DisapprovalReasons", "DeactivationDetails" }, new[]{ "Url", "ChildNetworkCode", "ApprovalStatus", "ApprovalStatusUpdateTime" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails), global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails.Parser, new[]{ "Status", "Reason", "DetectionTime", "ExpectedDeactivationTime" }, new[]{ "Status", "Reason" }, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.DisapprovalReason), global::Google.Ads.AdManager.V1.DisapprovalReason.Parser, new[]{ "Type", "Details" }, new[]{ "Type", "Details" }, null, null, null)
           }));
     }
@@ -108,6 +118,7 @@ namespace Google.Ads.AdManager.V1 {
       approvalStatus_ = other.approvalStatus_;
       approvalStatusUpdateTime_ = other.approvalStatusUpdateTime_ != null ? other.approvalStatusUpdateTime_.Clone() : null;
       disapprovalReasons_ = other.disapprovalReasons_.Clone();
+      deactivationDetails_ = other.deactivationDetails_ != null ? other.deactivationDetails_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -252,6 +263,33 @@ namespace Google.Ads.AdManager.V1 {
       get { return disapprovalReasons_; }
     }
 
+    /// <summary>Field number for the "deactivation_details" field.</summary>
+    public const int DeactivationDetailsFieldNumber = 9;
+    private global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails deactivationDetails_;
+    /// <summary>
+    /// Output only. Information about the pending or completed deactivation of the
+    /// Site. Only set when a condition that leads to deactivation has been
+    /// detected. While deactivation is pending,
+    /// [approvalStatus][google.ads.admanager.v1.Site.approval_status] remains
+    /// [APPROVED][google.ads.admanager.v1.SiteApprovalStatusEnum.SiteApprovalStatus.APPROVED]
+    /// and [status][google.ads.admanager.v1.Site.DeactivationDetails.status] is
+    /// [WARNED][google.ads.admanager.v1.SiteDeactivationStatusEnum.SiteDeactivationStatus.WARNED];
+    /// once deactivated,
+    /// [approvalStatus][google.ads.admanager.v1.Site.approval_status] becomes
+    /// [REQUIRES_REVIEW][google.ads.admanager.v1.SiteApprovalStatusEnum.SiteApprovalStatus.REQUIRES_REVIEW],
+    /// [status][google.ads.admanager.v1.Site.DeactivationDetails.status] becomes
+    /// [DEACTIVATED][google.ads.admanager.v1.SiteDeactivationStatusEnum.SiteDeactivationStatus.DEACTIVATED],
+    /// and the Site must be resubmitted for approval.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails DeactivationDetails {
+      get { return deactivationDetails_; }
+      set {
+        deactivationDetails_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -273,6 +311,7 @@ namespace Google.Ads.AdManager.V1 {
       if (ApprovalStatus != other.ApprovalStatus) return false;
       if (!object.Equals(ApprovalStatusUpdateTime, other.ApprovalStatusUpdateTime)) return false;
       if(!disapprovalReasons_.Equals(other.disapprovalReasons_)) return false;
+      if (!object.Equals(DeactivationDetails, other.DeactivationDetails)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -286,6 +325,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasApprovalStatus) hash ^= ApprovalStatus.GetHashCode();
       if (approvalStatusUpdateTime_ != null) hash ^= ApprovalStatusUpdateTime.GetHashCode();
       hash ^= disapprovalReasons_.GetHashCode();
+      if (deactivationDetails_ != null) hash ^= DeactivationDetails.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -325,6 +365,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteMessage(ApprovalStatusUpdateTime);
       }
       disapprovalReasons_.WriteTo(output, _repeated_disapprovalReasons_codec);
+      if (deactivationDetails_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(DeactivationDetails);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -356,6 +400,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteMessage(ApprovalStatusUpdateTime);
       }
       disapprovalReasons_.WriteTo(ref output, _repeated_disapprovalReasons_codec);
+      if (deactivationDetails_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(DeactivationDetails);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -382,6 +430,9 @@ namespace Google.Ads.AdManager.V1 {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ApprovalStatusUpdateTime);
       }
       size += disapprovalReasons_.CalculateSize(_repeated_disapprovalReasons_codec);
+      if (deactivationDetails_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(DeactivationDetails);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -413,6 +464,12 @@ namespace Google.Ads.AdManager.V1 {
         ApprovalStatusUpdateTime.MergeFrom(other.ApprovalStatusUpdateTime);
       }
       disapprovalReasons_.Add(other.disapprovalReasons_);
+      if (other.deactivationDetails_ != null) {
+        if (deactivationDetails_ == null) {
+          DeactivationDetails = new global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails();
+        }
+        DeactivationDetails.MergeFrom(other.DeactivationDetails);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -457,6 +514,13 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 58: {
             disapprovalReasons_.AddEntriesFrom(input, _repeated_disapprovalReasons_codec);
+            break;
+          }
+          case 74: {
+            if (deactivationDetails_ == null) {
+              DeactivationDetails = new global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails();
+            }
+            input.ReadMessage(DeactivationDetails);
             break;
           }
         }
@@ -505,10 +569,407 @@ namespace Google.Ads.AdManager.V1 {
             disapprovalReasons_.AddEntriesFrom(ref input, _repeated_disapprovalReasons_codec);
             break;
           }
+          case 74: {
+            if (deactivationDetails_ == null) {
+              DeactivationDetails = new global::Google.Ads.AdManager.V1.Site.Types.DeactivationDetails();
+            }
+            input.ReadMessage(DeactivationDetails);
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the Site message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Details of a Site's scheduled or completed deactivation.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class DeactivationDetails : pb::IMessage<DeactivationDetails>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<DeactivationDetails> _parser = new pb::MessageParser<DeactivationDetails>(() => new DeactivationDetails());
+        private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<DeactivationDetails> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Ads.AdManager.V1.Site.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DeactivationDetails() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DeactivationDetails(DeactivationDetails other) : this() {
+          _hasBits0 = other._hasBits0;
+          status_ = other.status_;
+          reason_ = other.reason_;
+          detectionTime_ = other.detectionTime_ != null ? other.detectionTime_.Clone() : null;
+          expectedDeactivationTime_ = other.expectedDeactivationTime_ != null ? other.expectedDeactivationTime_.Clone() : null;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public DeactivationDetails Clone() {
+          return new DeactivationDetails(this);
+        }
+
+        /// <summary>Field number for the "status" field.</summary>
+        public const int StatusFieldNumber = 4;
+        private readonly static global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus StatusDefaultValue = global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus.Unspecified;
+
+        private global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus status_;
+        /// <summary>
+        /// Output only. The deactivation status of the Site.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus Status {
+          get { if ((_hasBits0 & 2) != 0) { return status_; } else { return StatusDefaultValue; } }
+          set {
+            _hasBits0 |= 2;
+            status_ = value;
+          }
+        }
+        /// <summary>Gets whether the "status" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasStatus {
+          get { return (_hasBits0 & 2) != 0; }
+        }
+        /// <summary>Clears the value of the "status" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearStatus() {
+          _hasBits0 &= ~2;
+        }
+
+        /// <summary>Field number for the "reason" field.</summary>
+        public const int ReasonFieldNumber = 1;
+        private readonly static global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason ReasonDefaultValue = global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason.Unspecified;
+
+        private global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason reason_;
+        /// <summary>
+        /// Output only. The reason the Site is scheduled for deactivation or has
+        /// been deactivated.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason Reason {
+          get { if ((_hasBits0 & 1) != 0) { return reason_; } else { return ReasonDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            reason_ = value;
+          }
+        }
+        /// <summary>Gets whether the "reason" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasReason {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "reason" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearReason() {
+          _hasBits0 &= ~1;
+        }
+
+        /// <summary>Field number for the "detection_time" field.</summary>
+        public const int DetectionTimeFieldNumber = 2;
+        private global::Google.Protobuf.WellKnownTypes.Timestamp detectionTime_;
+        /// <summary>
+        /// Output only. The time at which the condition described by
+        /// [reason][google.ads.admanager.v1.Site.DeactivationDetails.reason] was
+        /// detected.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Protobuf.WellKnownTypes.Timestamp DetectionTime {
+          get { return detectionTime_; }
+          set {
+            detectionTime_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "expected_deactivation_time" field.</summary>
+        public const int ExpectedDeactivationTimeFieldNumber = 3;
+        private global::Google.Protobuf.WellKnownTypes.Timestamp expectedDeactivationTime_;
+        /// <summary>
+        /// Output only. The time at which the Site is expected to be deactivated if
+        /// the condition described by
+        /// [reason][google.ads.admanager.v1.Site.DeactivationDetails.reason] is not
+        /// resolved. Only set when
+        /// [status][google.ads.admanager.v1.Site.DeactivationDetails.status] is
+        /// [WARNED][google.ads.admanager.v1.SiteDeactivationStatusEnum.SiteDeactivationStatus.WARNED].
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Protobuf.WellKnownTypes.Timestamp ExpectedDeactivationTime {
+          get { return expectedDeactivationTime_; }
+          set {
+            expectedDeactivationTime_ = value;
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as DeactivationDetails);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(DeactivationDetails other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Status != other.Status) return false;
+          if (Reason != other.Reason) return false;
+          if (!object.Equals(DetectionTime, other.DetectionTime)) return false;
+          if (!object.Equals(ExpectedDeactivationTime, other.ExpectedDeactivationTime)) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (HasStatus) hash ^= Status.GetHashCode();
+          if (HasReason) hash ^= Reason.GetHashCode();
+          if (detectionTime_ != null) hash ^= DetectionTime.GetHashCode();
+          if (expectedDeactivationTime_ != null) hash ^= ExpectedDeactivationTime.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (HasReason) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Reason);
+          }
+          if (detectionTime_ != null) {
+            output.WriteRawTag(18);
+            output.WriteMessage(DetectionTime);
+          }
+          if (expectedDeactivationTime_ != null) {
+            output.WriteRawTag(26);
+            output.WriteMessage(ExpectedDeactivationTime);
+          }
+          if (HasStatus) {
+            output.WriteRawTag(32);
+            output.WriteEnum((int) Status);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (HasReason) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Reason);
+          }
+          if (detectionTime_ != null) {
+            output.WriteRawTag(18);
+            output.WriteMessage(DetectionTime);
+          }
+          if (expectedDeactivationTime_ != null) {
+            output.WriteRawTag(26);
+            output.WriteMessage(ExpectedDeactivationTime);
+          }
+          if (HasStatus) {
+            output.WriteRawTag(32);
+            output.WriteEnum((int) Status);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (HasStatus) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Status);
+          }
+          if (HasReason) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Reason);
+          }
+          if (detectionTime_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(DetectionTime);
+          }
+          if (expectedDeactivationTime_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExpectedDeactivationTime);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(DeactivationDetails other) {
+          if (other == null) {
+            return;
+          }
+          if (other.HasStatus) {
+            Status = other.Status;
+          }
+          if (other.HasReason) {
+            Reason = other.Reason;
+          }
+          if (other.detectionTime_ != null) {
+            if (detectionTime_ == null) {
+              DetectionTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            DetectionTime.MergeFrom(other.DetectionTime);
+          }
+          if (other.expectedDeactivationTime_ != null) {
+            if (expectedDeactivationTime_ == null) {
+              ExpectedDeactivationTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            ExpectedDeactivationTime.MergeFrom(other.ExpectedDeactivationTime);
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                Reason = (global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                if (detectionTime_ == null) {
+                  DetectionTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+                }
+                input.ReadMessage(DetectionTime);
+                break;
+              }
+              case 26: {
+                if (expectedDeactivationTime_ == null) {
+                  ExpectedDeactivationTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+                }
+                input.ReadMessage(ExpectedDeactivationTime);
+                break;
+              }
+              case 32: {
+                Status = (global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus) input.ReadEnum();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                Reason = (global::Google.Ads.AdManager.V1.SiteDeactivationReasonEnum.Types.SiteDeactivationReason) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                if (detectionTime_ == null) {
+                  DetectionTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+                }
+                input.ReadMessage(DetectionTime);
+                break;
+              }
+              case 26: {
+                if (expectedDeactivationTime_ == null) {
+                  ExpectedDeactivationTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+                }
+                input.ReadMessage(ExpectedDeactivationTime);
+                break;
+              }
+              case 32: {
+                Status = (global::Google.Ads.AdManager.V1.SiteDeactivationStatusEnum.Types.SiteDeactivationStatus) input.ReadEnum();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
 
   }
 

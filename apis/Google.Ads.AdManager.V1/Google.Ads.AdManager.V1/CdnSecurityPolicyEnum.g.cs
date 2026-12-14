@@ -25,15 +25,15 @@ namespace Google.Ads.AdManager.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "CjZnb29nbGUvYWRzL2FkbWFuYWdlci92MS9jZG5fc2VjdXJpdHlfcG9saWN5",
-            "X2VudW0ucHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxIoUBChlDZG5T",
-            "ZWN1cml0eVBvbGljeVR5cGVFbnVtImgKFUNkblNlY3VyaXR5UG9saWN5VHlw",
+            "X2VudW0ucHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxIokBChlDZG5T",
+            "ZWN1cml0eVBvbGljeVR5cGVFbnVtImwKFUNkblNlY3VyaXR5UG9saWN5VHlw",
             "ZRIoCiRDRE5fU0VDVVJJVFlfUE9MSUNZX1RZUEVfVU5TUEVDSUZJRUQQABIK",
-            "CgZBS0FNQUkQARIPCgtDTE9VRF9NRURJQRACEggKBE5PTkUQA0LOAQobY29t",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQhpDZG5TZWN1cml0eVBvbGljeUVu",
-            "dW1Qcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVh",
-            "cGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5B",
-            "ZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2ds",
-            "ZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
+            "CgZBS0FNQUkQARITCgtDTE9VRF9NRURJQRACGgIIARIICgROT05FEANCzgEK",
+            "G2NvbS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIaQ2RuU2VjdXJpdHlQb2xp",
+            "Y3lFbnVtUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29v",
+            "Z2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5B",
+            "ZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpH",
+            "b29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -227,8 +227,10 @@ namespace Google.Ads.AdManager.V1 {
         /// </summary>
         [pbr::OriginalName("AKAMAI")] Akamai = 1,
         /// <summary>
-        /// Security policy for access content on Google Cloud Media CDN.
+        /// Deprecated: Cloud Media CDN is no longer supported; use `AKAMAI` or
+        /// `NONE` instead.
         /// </summary>
+        [global::System.ObsoleteAttribute]
         [pbr::OriginalName("CLOUD_MEDIA")] CloudMedia = 2,
         /// <summary>
         /// Indicates that no authentication is necessary.

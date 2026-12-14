@@ -46,7 +46,7 @@ namespace Google.Ads.AdManager.V1 {
             "b2dsZWFwaXMuY29tL0NkbkNvbmZpZxIvbmV0d29ya3Mve25ldHdvcmtfY29k",
             "ZX0vY2RuQ29uZmlncy97Y2RuX2NvbmZpZ30qCmNkbkNvbmZpZ3MyCWNkbkNv",
             "bmZpZ0IPCg1fZGlzcGxheV9uYW1lQhIKEF9jZG5fY29uZmlnX3R5cGVCFAoS",
-            "X2Nkbl9jb25maWdfc3RhdHVzIuIHChFDZG5TZWN1cml0eVBvbGljeRJxChRz",
+            "X2Nkbl9jb25maWdfc3RhdHVzIuYHChFDZG5TZWN1cml0eVBvbGljeRJxChRz",
             "ZWN1cml0eV9wb2xpY3lfdHlwZRgBIAEoDjJILmdvb2dsZS5hZHMuYWRtYW5h",
             "Z2VyLnYxLkNkblNlY3VyaXR5UG9saWN5VHlwZUVudW0uQ2RuU2VjdXJpdHlQ",
             "b2xpY3lUeXBlQgTiQQECSACIAQESKwoYdG9rZW5fYXV0aGVudGljYXRpb25f",
@@ -60,34 +60,34 @@ namespace Google.Ads.AdManager.V1 {
             "LmFkbWFuYWdlci52MS5DZG5TZWN1cml0eVBvbGljeU9yaWdpbkZvcndhcmRp",
             "bmdFbnVtLkNkblNlY3VyaXR5UG9saWN5T3JpZ2luRm9yd2FyZGluZ0IE4kEB",
             "AUgFiAEBEjQKIW1lZGlhX3BsYXlsaXN0X29yaWdpbl9wYXRoX3ByZWZpeBgI",
-            "IAEoCUIE4kEBAUgGiAEBEhkKBmtleXNldBgKIAEoCUIE4kEBAUgHiAEBEksK",
-            "HXNpZ25lZF9yZXF1ZXN0X2V4cGlyYXRpb25fdHRsGAsgASgLMhkuZ29vZ2xl",
-            "LnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBSAiIAQFCFwoVX3NlY3VyaXR5X3Bv",
-            "bGljeV90eXBlQhsKGV90b2tlbl9hdXRoZW50aWNhdGlvbl9rZXlCIwohX3Nl",
-            "cnZlcl9zaWRlX3VybF9zaWduaW5nX2Rpc2FibGVkQhkKF19vcmlnaW5fZm9y",
-            "d2FyZGluZ190eXBlQhUKE19vcmlnaW5fcGF0aF9wcmVmaXhCKAomX21lZGlh",
-            "X3BsYXlsaXN0X29yaWdpbl9mb3J3YXJkaW5nX3R5cGVCJAoiX21lZGlhX3Bs",
-            "YXlsaXN0X29yaWdpbl9wYXRoX3ByZWZpeEIJCgdfa2V5c2V0QiAKHl9zaWdu",
-            "ZWRfcmVxdWVzdF9leHBpcmF0aW9uX3R0bCKSAgoVQWRNZWRpYURlbGl2ZXJ5",
-            "Q29uZmlnEjUKIm92ZXJyaWRlX2RlZmF1bHRfZGVsaXZlcnlfc2V0dGluZ3MY",
-            "BCABKAhCBOJBAQFIAIgBARJHChFkZWxpdmVyeV9zZXR0aW5ncxgFIAEoCzIm",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLk1lZGlhTG9jYXRpb25CBOJBAQES",
-            "UgocYWRkaXRpb25hbF9kZWxpdmVyeV9zZXR0aW5ncxgDIAMoCzImLmdvb2ds",
-            "ZS5hZHMuYWRtYW5hZ2VyLnYxLk1lZGlhTG9jYXRpb25CBOJBAQFCJQojX292",
-            "ZXJyaWRlX2RlZmF1bHRfZGVsaXZlcnlfc2V0dGluZ3MirQEKE1NvdXJjZUNv",
-            "bnRlbnRDb25maWcSRQoPaW5nZXN0X3NldHRpbmdzGAEgASgLMiYuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuTWVkaWFMb2NhdGlvbkIE4kEBAhJPChlkZWZh",
-            "dWx0X2RlbGl2ZXJ5X3NldHRpbmdzGAIgASgLMiYuZ29vZ2xlLmFkcy5hZG1h",
-            "bmFnZXIudjEuTWVkaWFMb2NhdGlvbkIE4kEBAiK6AQoNTWVkaWFMb2NhdGlv",
-            "bhIfCgxkaXNwbGF5X25hbWUYASABKAlCBOJBAQNIAIgBARIdCgp1cmxfcHJl",
-            "Zml4GAIgASgJQgTiQQECSAGIAQESSQoPc2VjdXJpdHlfcG9saWN5GAMgASgL",
-            "MiouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ2RuU2VjdXJpdHlQb2xpY3lC",
-            "BOJBAQFCDwoNX2Rpc3BsYXlfbmFtZUINCgtfdXJsX3ByZWZpeELKAQobY29t",
-            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxQhZDZG5Db25maWdNZXNzYWdlc1By",
-            "b3RvUAFaQGdvb2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMv",
-            "YWRzL2FkbWFuYWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFu",
-            "YWdlci5WMcoCF0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpB",
-            "ZHM6OkFkTWFuYWdlcjo6VjFiBnByb3RvMw=="));
+            "IAEoCUIE4kEBAUgGiAEBEhsKBmtleXNldBgKIAEoCUIGGAHiQQEBSAeIAQES",
+            "TQodc2lnbmVkX3JlcXVlc3RfZXhwaXJhdGlvbl90dGwYCyABKAsyGS5nb29n",
+            "bGUucHJvdG9idWYuRHVyYXRpb25CBhgB4kEBAUgIiAEBQhcKFV9zZWN1cml0",
+            "eV9wb2xpY3lfdHlwZUIbChlfdG9rZW5fYXV0aGVudGljYXRpb25fa2V5QiMK",
+            "IV9zZXJ2ZXJfc2lkZV91cmxfc2lnbmluZ19kaXNhYmxlZEIZChdfb3JpZ2lu",
+            "X2ZvcndhcmRpbmdfdHlwZUIVChNfb3JpZ2luX3BhdGhfcHJlZml4QigKJl9t",
+            "ZWRpYV9wbGF5bGlzdF9vcmlnaW5fZm9yd2FyZGluZ190eXBlQiQKIl9tZWRp",
+            "YV9wbGF5bGlzdF9vcmlnaW5fcGF0aF9wcmVmaXhCCQoHX2tleXNldEIgCh5f",
+            "c2lnbmVkX3JlcXVlc3RfZXhwaXJhdGlvbl90dGwikgIKFUFkTWVkaWFEZWxp",
+            "dmVyeUNvbmZpZxI1CiJvdmVycmlkZV9kZWZhdWx0X2RlbGl2ZXJ5X3NldHRp",
+            "bmdzGAQgASgIQgTiQQEBSACIAQESRwoRZGVsaXZlcnlfc2V0dGluZ3MYBSAB",
+            "KAsyJi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5NZWRpYUxvY2F0aW9uQgTi",
+            "QQEBElIKHGFkZGl0aW9uYWxfZGVsaXZlcnlfc2V0dGluZ3MYAyADKAsyJi5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5NZWRpYUxvY2F0aW9uQgTiQQEBQiUK",
+            "I19vdmVycmlkZV9kZWZhdWx0X2RlbGl2ZXJ5X3NldHRpbmdzIq0BChNTb3Vy",
+            "Y2VDb250ZW50Q29uZmlnEkUKD2luZ2VzdF9zZXR0aW5ncxgBIAEoCzImLmdv",
+            "b2dsZS5hZHMuYWRtYW5hZ2VyLnYxLk1lZGlhTG9jYXRpb25CBOJBAQISTwoZ",
+            "ZGVmYXVsdF9kZWxpdmVyeV9zZXR0aW5ncxgCIAEoCzImLmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxLk1lZGlhTG9jYXRpb25CBOJBAQIiugEKDU1lZGlhTG9j",
+            "YXRpb24SHwoMZGlzcGxheV9uYW1lGAEgASgJQgTiQQEDSACIAQESHQoKdXJs",
+            "X3ByZWZpeBgCIAEoCUIE4kEBAkgBiAEBEkkKD3NlY3VyaXR5X3BvbGljeRgD",
+            "IAEoCzIqLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkNkblNlY3VyaXR5UG9s",
+            "aWN5QgTiQQEBQg8KDV9kaXNwbGF5X25hbWVCDQoLX3VybF9wcmVmaXhCygEK",
+            "G2NvbS5nb29nbGUuYWRzLmFkbWFuYWdlci52MUIWQ2RuQ29uZmlnTWVzc2Fn",
+            "ZXNQcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9nZW5wcm90by9nb29nbGVh",
+            "cGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5B",
+            "ZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFuYWdlclxWMeoCGkdvb2ds",
+            "ZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.CdnConfigStatusEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.CdnConfigTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.CdnSecurityPolicyEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.CdnSecurityPolicyOriginForwardingEnumReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -878,9 +878,12 @@ namespace Google.Ads.AdManager.V1 {
 
     private string keyset_;
     /// <summary>
-    /// Optional. The name of the EdgeCacheKeyset on the Media CDN config that will
-    /// be used to validate signed requests from DAI to ingest content.
+    /// Optional. Deprecated: Cloud Media CDN is no longer supported.
+    ///
+    /// The name of the EdgeCacheKeyset on the Media CDN config that will be used
+    /// to validate signed requests from DAI to ingest content.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Keyset {
@@ -890,12 +893,14 @@ namespace Google.Ads.AdManager.V1 {
       }
     }
     /// <summary>Gets whether the "keyset" field is set</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasKeyset {
       get { return keyset_ != null; }
     }
     /// <summary>Clears the value of the "keyset" field</summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearKeyset() {
@@ -906,10 +911,13 @@ namespace Google.Ads.AdManager.V1 {
     public const int SignedRequestExpirationTtlFieldNumber = 11;
     private global::Google.Protobuf.WellKnownTypes.Duration signedRequestExpirationTtl_;
     /// <summary>
-    /// Optional. The duration for which a request signed with a short token
+    /// Optional. Deprecated: Cloud Media CDN is no longer supported.
+    ///
+    /// The duration for which a request signed with a short token
     /// will be valid. Only required if `signedRequestMaximumExpirationTtl` has
     /// been set in the Media CDN config.
     /// </summary>
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Duration SignedRequestExpirationTtl {

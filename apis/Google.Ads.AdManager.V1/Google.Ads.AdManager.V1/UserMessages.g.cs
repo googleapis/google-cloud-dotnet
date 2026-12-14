@@ -25,28 +25,36 @@ namespace Google.Ads.AdManager.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Citnb29nbGUvYWRzL2FkbWFuYWdlci92MS91c2VyX21lc3NhZ2VzLnByb3Rv",
-            "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MRofZ29vZ2xlL2FwaS9maWVsZF9i",
-            "ZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byLlAwoE",
-            "VXNlchISCgRuYW1lGAEgASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgCIAEo",
-            "CUIE4kEBAkgAiAEBEhgKBWVtYWlsGAMgASgJQgTiQQECSAGIAQESOQoEcm9s",
-            "ZRgEIAEoCUIm4kEBAvpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1Jv",
-            "bGVIAogBARIZCgZhY3RpdmUYBiABKAhCBOJBAQNIA4gBARIeCgtleHRlcm5h",
-            "bF9pZBgHIAEoCUIE4kEBAUgEiAEBEiIKD3NlcnZpY2VfYWNjb3VudBgIIAEo",
-            "CEIE4kEBA0gFiAEBEiwKGW9yZGVyc191aV9sb2NhbF90aW1lX3pvbmUYCSAB",
-            "KAlCBOJBAQFIBogBATpV6kFSCh1hZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20v",
-            "VXNlchIkbmV0d29ya3Mve25ldHdvcmtfY29kZX0vdXNlcnMve3VzZXJ9KgV1",
-            "c2VyczIEdXNlckIPCg1fZGlzcGxheV9uYW1lQggKBl9lbWFpbEIHCgVfcm9s",
-            "ZUIJCgdfYWN0aXZlQg4KDF9leHRlcm5hbF9pZEISChBfc2VydmljZV9hY2Nv",
-            "dW50QhwKGl9vcmRlcnNfdWlfbG9jYWxfdGltZV96b25lQsUBChtjb20uZ29v",
-            "Z2xlLmFkcy5hZG1hbmFnZXIudjFCEVVzZXJNZXNzYWdlc1Byb3RvUAFaQGdv",
-            "b2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFu",
-            "YWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoC",
-            "F0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFu",
-            "YWdlcjo6VjFiBnByb3RvMw=="));
+            "Ehdnb29nbGUuYWRzLmFkbWFuYWdlci52MRooZ29vZ2xlL2Fkcy9hZG1hbmFn",
+            "ZXIvdjEvdGVhbV9lbnVtcy5wcm90bxofZ29vZ2xlL2FwaS9maWVsZF9iZWhh",
+            "dmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90byKZBgoEVXNl",
+            "chISCgRuYW1lGAEgASgJQgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgCIAEoCUIE",
+            "4kEBAkgAiAEBEhgKBWVtYWlsGAMgASgJQgTiQQECSAGIAQESOQoEcm9sZRgE",
+            "IAEoCUIm4kEBAvpBHwodYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1JvbGVI",
+            "AogBARIZCgZhY3RpdmUYBiABKAhCBOJBAQNIA4gBARIeCgtleHRlcm5hbF9p",
+            "ZBgHIAEoCUIE4kEBAUgEiAEBEiIKD3NlcnZpY2VfYWNjb3VudBgIIAEoCEIE",
+            "4kEBA0gFiAEBEiwKGW9yZGVyc191aV9sb2NhbF90aW1lX3pvbmUYCSABKAlC",
+            "BOJBAQFIBogBARJOChF0ZWFtX2Fzc29jaWF0aW9ucxgeIAMoCzItLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxLlVzZXIuVGVhbUFzc29jaWF0aW9uQgTiQQEB",
+            "GuEBCg9UZWFtQXNzb2NpYXRpb24SOQoEdGVhbRgBIAEoCUIm4kEBAvpBHwod",
+            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1RlYW1IAIgBARJqChtvdmVycmlk",
+            "ZGVuX3RlYW1fYWNjZXNzX3R5cGUYAiABKA4yOi5nb29nbGUuYWRzLmFkbWFu",
+            "YWdlci52MS5UZWFtQWNjZXNzVHlwZUVudW0uVGVhbUFjY2Vzc1R5cGVCBOJB",
+            "AQFIAYgBAUIHCgVfdGVhbUIeChxfb3ZlcnJpZGRlbl90ZWFtX2FjY2Vzc190",
+            "eXBlOlXqQVIKHWFkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9Vc2VyEiRuZXR3",
+            "b3Jrcy97bmV0d29ya19jb2RlfS91c2Vycy97dXNlcn0qBXVzZXJzMgR1c2Vy",
+            "Qg8KDV9kaXNwbGF5X25hbWVCCAoGX2VtYWlsQgcKBV9yb2xlQgkKB19hY3Rp",
+            "dmVCDgoMX2V4dGVybmFsX2lkQhIKEF9zZXJ2aWNlX2FjY291bnRCHAoaX29y",
+            "ZGVyc191aV9sb2NhbF90aW1lX3pvbmVCxQEKG2NvbS5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MUIRVXNlck1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFu",
+            "Zy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2Fk",
+            "bWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFk",
+            "c1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIG",
+            "cHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.TeamEnumsReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.User), global::Google.Ads.AdManager.V1.User.Parser, new[]{ "Name", "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, new[]{ "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.User), global::Google.Ads.AdManager.V1.User.Parser, new[]{ "Name", "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone", "TeamAssociations" }, new[]{ "DisplayName", "Email", "Role", "Active", "ExternalId", "ServiceAccount", "OrdersUiLocalTimeZone" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.User.Types.TeamAssociation), global::Google.Ads.AdManager.V1.User.Types.TeamAssociation.Parser, new[]{ "Team", "OverriddenTeamAccessType" }, new[]{ "Team", "OverriddenTeamAccessType" }, null, null, null)})
           }));
     }
     #endregion
@@ -101,6 +109,7 @@ namespace Google.Ads.AdManager.V1 {
       externalId_ = other.externalId_;
       serviceAccount_ = other.serviceAccount_;
       ordersUiLocalTimeZone_ = other.ordersUiLocalTimeZone_;
+      teamAssociations_ = other.teamAssociations_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -340,6 +349,20 @@ namespace Google.Ads.AdManager.V1 {
       ordersUiLocalTimeZone_ = null;
     }
 
+    /// <summary>Field number for the "team_associations" field.</summary>
+    public const int TeamAssociationsFieldNumber = 30;
+    private static readonly pb::FieldCodec<global::Google.Ads.AdManager.V1.User.Types.TeamAssociation> _repeated_teamAssociations_codec
+        = pb::FieldCodec.ForMessage(242, global::Google.Ads.AdManager.V1.User.Types.TeamAssociation.Parser);
+    private readonly pbc::RepeatedField<global::Google.Ads.AdManager.V1.User.Types.TeamAssociation> teamAssociations_ = new pbc::RepeatedField<global::Google.Ads.AdManager.V1.User.Types.TeamAssociation>();
+    /// <summary>
+    /// Optional. The teams that the User is associated with.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Ads.AdManager.V1.User.Types.TeamAssociation> TeamAssociations {
+      get { return teamAssociations_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -363,6 +386,7 @@ namespace Google.Ads.AdManager.V1 {
       if (ExternalId != other.ExternalId) return false;
       if (ServiceAccount != other.ServiceAccount) return false;
       if (OrdersUiLocalTimeZone != other.OrdersUiLocalTimeZone) return false;
+      if(!teamAssociations_.Equals(other.teamAssociations_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -378,6 +402,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasExternalId) hash ^= ExternalId.GetHashCode();
       if (HasServiceAccount) hash ^= ServiceAccount.GetHashCode();
       if (HasOrdersUiLocalTimeZone) hash ^= OrdersUiLocalTimeZone.GetHashCode();
+      hash ^= teamAssociations_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -428,6 +453,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(74);
         output.WriteString(OrdersUiLocalTimeZone);
       }
+      teamAssociations_.WriteTo(output, _repeated_teamAssociations_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -470,6 +496,7 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(74);
         output.WriteString(OrdersUiLocalTimeZone);
       }
+      teamAssociations_.WriteTo(ref output, _repeated_teamAssociations_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -504,6 +531,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasOrdersUiLocalTimeZone) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(OrdersUiLocalTimeZone);
       }
+      size += teamAssociations_.CalculateSize(_repeated_teamAssociations_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -540,6 +568,7 @@ namespace Google.Ads.AdManager.V1 {
       if (other.HasOrdersUiLocalTimeZone) {
         OrdersUiLocalTimeZone = other.OrdersUiLocalTimeZone;
       }
+      teamAssociations_.Add(other.teamAssociations_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -589,6 +618,10 @@ namespace Google.Ads.AdManager.V1 {
           }
           case 74: {
             OrdersUiLocalTimeZone = input.ReadString();
+            break;
+          }
+          case 242: {
+            teamAssociations_.AddEntriesFrom(input, _repeated_teamAssociations_codec);
             break;
           }
         }
@@ -642,10 +675,298 @@ namespace Google.Ads.AdManager.V1 {
             OrdersUiLocalTimeZone = input.ReadString();
             break;
           }
+          case 242: {
+            teamAssociations_.AddEntriesFrom(ref input, _repeated_teamAssociations_codec);
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the User message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Represents a User's association with a Team.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class TeamAssociation : pb::IMessage<TeamAssociation>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<TeamAssociation> _parser = new pb::MessageParser<TeamAssociation>(() => new TeamAssociation());
+        private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<TeamAssociation> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Ads.AdManager.V1.User.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public TeamAssociation() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public TeamAssociation(TeamAssociation other) : this() {
+          _hasBits0 = other._hasBits0;
+          team_ = other.team_;
+          overriddenTeamAccessType_ = other.overriddenTeamAccessType_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public TeamAssociation Clone() {
+          return new TeamAssociation(this);
+        }
+
+        /// <summary>Field number for the "team" field.</summary>
+        public const int TeamFieldNumber = 1;
+        private readonly static string TeamDefaultValue = "";
+
+        private string team_;
+        /// <summary>
+        /// Required. The resource name of the Team that the User is associated with.
+        /// Format: "networks/{network_code}/teams/{team}"
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Team {
+          get { return team_ ?? TeamDefaultValue; }
+          set {
+            team_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+        /// <summary>Gets whether the "team" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasTeam {
+          get { return team_ != null; }
+        }
+        /// <summary>Clears the value of the "team" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearTeam() {
+          team_ = null;
+        }
+
+        /// <summary>Field number for the "overridden_team_access_type" field.</summary>
+        public const int OverriddenTeamAccessTypeFieldNumber = 2;
+        private readonly static global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType OverriddenTeamAccessTypeDefaultValue = global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType.Unspecified;
+
+        private global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType overriddenTeamAccessType_;
+        /// <summary>
+        /// Optional. The overridden team access type for the User.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType OverriddenTeamAccessType {
+          get { if ((_hasBits0 & 1) != 0) { return overriddenTeamAccessType_; } else { return OverriddenTeamAccessTypeDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            overriddenTeamAccessType_ = value;
+          }
+        }
+        /// <summary>Gets whether the "overridden_team_access_type" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasOverriddenTeamAccessType {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "overridden_team_access_type" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearOverriddenTeamAccessType() {
+          _hasBits0 &= ~1;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as TeamAssociation);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(TeamAssociation other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Team != other.Team) return false;
+          if (OverriddenTeamAccessType != other.OverriddenTeamAccessType) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (HasTeam) hash ^= Team.GetHashCode();
+          if (HasOverriddenTeamAccessType) hash ^= OverriddenTeamAccessType.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (HasTeam) {
+            output.WriteRawTag(10);
+            output.WriteString(Team);
+          }
+          if (HasOverriddenTeamAccessType) {
+            output.WriteRawTag(16);
+            output.WriteEnum((int) OverriddenTeamAccessType);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (HasTeam) {
+            output.WriteRawTag(10);
+            output.WriteString(Team);
+          }
+          if (HasOverriddenTeamAccessType) {
+            output.WriteRawTag(16);
+            output.WriteEnum((int) OverriddenTeamAccessType);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (HasTeam) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Team);
+          }
+          if (HasOverriddenTeamAccessType) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) OverriddenTeamAccessType);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(TeamAssociation other) {
+          if (other == null) {
+            return;
+          }
+          if (other.HasTeam) {
+            Team = other.Team;
+          }
+          if (other.HasOverriddenTeamAccessType) {
+            OverriddenTeamAccessType = other.OverriddenTeamAccessType;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                Team = input.ReadString();
+                break;
+              }
+              case 16: {
+                OverriddenTeamAccessType = (global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType) input.ReadEnum();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                Team = input.ReadString();
+                break;
+              }
+              case 16: {
+                OverriddenTeamAccessType = (global::Google.Ads.AdManager.V1.TeamAccessTypeEnum.Types.TeamAccessType) input.ReadEnum();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
 
   }
 

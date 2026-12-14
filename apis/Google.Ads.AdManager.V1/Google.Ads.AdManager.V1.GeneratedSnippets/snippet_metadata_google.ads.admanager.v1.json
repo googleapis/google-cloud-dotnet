@@ -617,6 +617,2327 @@
       ]
     },
     {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_sync",
+      "title": "GetAdProductRequestObject",
+      "description": "Snippet for GetAdProduct",
+      "file": "AdProductServiceClient.GetAdProductRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.GetAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_async",
+      "title": "GetAdProductRequestObjectAsync",
+      "description": "Snippet for GetAdProductAsync",
+      "file": "AdProductServiceClient.GetAdProductRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.GetAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_sync_flattened",
+      "title": "GetAdProduct",
+      "description": "Snippet for GetAdProduct",
+      "file": "AdProductServiceClient.GetAdProductSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProduct",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_async_flattened",
+      "title": "GetAdProductAsync",
+      "description": "Snippet for GetAdProductAsync",
+      "file": "AdProductServiceClient.GetAdProductAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_sync_flattened_resourceNames",
+      "title": "GetAdProductResourceNames",
+      "description": "Snippet for GetAdProduct",
+      "file": "AdProductServiceClient.GetAdProductResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_GetAdProduct_async_flattened_resourceNames",
+      "title": "GetAdProductResourceNamesAsync",
+      "description": "Snippet for GetAdProductAsync",
+      "file": "AdProductServiceClient.GetAdProductResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.GetAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "GetAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.GetAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_sync",
+      "title": "ListAdProductsRequestObject",
+      "description": "Snippet for ListAdProducts",
+      "file": "AdProductServiceClient.ListAdProductsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.ListAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 81,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 79,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_async",
+      "title": "ListAdProductsRequestObjectAsync",
+      "description": "Snippet for ListAdProductsAsync",
+      "file": "AdProductServiceClient.ListAdProductsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.ListAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 82,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 80,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_sync_flattened",
+      "title": "ListAdProducts",
+      "description": "Snippet for ListAdProducts",
+      "file": "AdProductServiceClient.ListAdProductsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProducts",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_async_flattened",
+      "title": "ListAdProductsAsync",
+      "description": "Snippet for ListAdProductsAsync",
+      "file": "AdProductServiceClient.ListAdProductsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_sync_flattened_resourceNames",
+      "title": "ListAdProductsResourceNames",
+      "description": "Snippet for ListAdProducts",
+      "file": "AdProductServiceClient.ListAdProductsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_ListAdProducts_async_flattened_resourceNames",
+      "title": "ListAdProductsResourceNamesAsync",
+      "description": "Snippet for ListAdProductsAsync",
+      "file": "AdProductServiceClient.ListAdProductsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.ListAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Ads.AdManager.V1.ListAdProductsResponse, Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "ListAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.ListAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_sync",
+      "title": "CreateAdProductRequestObject",
+      "description": "Snippet for CreateAdProduct",
+      "file": "AdProductServiceClient.CreateAdProductRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.CreateAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_async",
+      "title": "CreateAdProductRequestObjectAsync",
+      "description": "Snippet for CreateAdProductAsync",
+      "file": "AdProductServiceClient.CreateAdProductRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.CreateAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_sync_flattened",
+      "title": "CreateAdProduct",
+      "description": "Snippet for CreateAdProduct",
+      "file": "AdProductServiceClient.CreateAdProductSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProduct",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_async_flattened",
+      "title": "CreateAdProductAsync",
+      "description": "Snippet for CreateAdProductAsync",
+      "file": "AdProductServiceClient.CreateAdProductAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_sync_flattened_resourceNames",
+      "title": "CreateAdProductResourceNames",
+      "description": "Snippet for CreateAdProduct",
+      "file": "AdProductServiceClient.CreateAdProductResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_CreateAdProduct_async_flattened_resourceNames",
+      "title": "CreateAdProductResourceNamesAsync",
+      "description": "Snippet for CreateAdProductAsync",
+      "file": "AdProductServiceClient.CreateAdProductResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.CreateAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "CreateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.CreateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_sync",
+      "title": "BatchCreateAdProductsRequestObject",
+      "description": "Snippet for BatchCreateAdProducts",
+      "file": "AdProductServiceClient.BatchCreateAdProductsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchCreateAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchCreateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_async",
+      "title": "BatchCreateAdProductsRequestObjectAsync",
+      "description": "Snippet for BatchCreateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchCreateAdProductsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchCreateAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchCreateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 49,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_sync_flattened",
+      "title": "BatchCreateAdProducts",
+      "description": "Snippet for BatchCreateAdProducts",
+      "file": "AdProductServiceClient.BatchCreateAdProductsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProducts",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.CreateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchCreateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_async_flattened",
+      "title": "BatchCreateAdProductsAsync",
+      "description": "Snippet for BatchCreateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchCreateAdProductsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.CreateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchCreateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_sync_flattened_resourceNames",
+      "title": "BatchCreateAdProductsResourceNames",
+      "description": "Snippet for BatchCreateAdProducts",
+      "file": "AdProductServiceClient.BatchCreateAdProductsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.CreateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchCreateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchCreateAdProducts_async_flattened_resourceNames",
+      "title": "BatchCreateAdProductsResourceNamesAsync",
+      "description": "Snippet for BatchCreateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchCreateAdProductsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchCreateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchCreateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.CreateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchCreateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchCreateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchCreateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_UpdateAdProduct_sync",
+      "title": "UpdateAdProductRequestObject",
+      "description": "Snippet for UpdateAdProduct",
+      "file": "AdProductServiceClient.UpdateAdProductRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.UpdateAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.UpdateAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.UpdateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_UpdateAdProduct_async",
+      "title": "UpdateAdProductRequestObjectAsync",
+      "description": "Snippet for UpdateAdProductAsync",
+      "file": "AdProductServiceClient.UpdateAdProductRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.UpdateAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.UpdateAdProductRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.UpdateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_UpdateAdProduct_sync_flattened",
+      "title": "UpdateAdProduct",
+      "description": "Snippet for UpdateAdProduct",
+      "file": "AdProductServiceClient.UpdateAdProductSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateAdProduct",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.UpdateAdProduct",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.AdProduct",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.UpdateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_UpdateAdProduct_async_flattened",
+      "title": "UpdateAdProductAsync",
+      "description": "Snippet for UpdateAdProductAsync",
+      "file": "AdProductServiceClient.UpdateAdProductAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateAdProductAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.UpdateAdProductAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.AdProduct",
+            "name": "adProduct"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.AdProduct>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateAdProduct",
+          "fullName": "google.ads.admanager.v1.AdProductService.UpdateAdProduct",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_sync",
+      "title": "BatchUpdateAdProductsRequestObject",
+      "description": "Snippet for BatchUpdateAdProducts",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchUpdateAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_async",
+      "title": "BatchUpdateAdProductsRequestObjectAsync",
+      "description": "Snippet for BatchUpdateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchUpdateAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 49,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_sync_flattened",
+      "title": "BatchUpdateAdProducts",
+      "description": "Snippet for BatchUpdateAdProducts",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProducts",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.UpdateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_async_flattened",
+      "title": "BatchUpdateAdProductsAsync",
+      "description": "Snippet for BatchUpdateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.UpdateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_sync_flattened_resourceNames",
+      "title": "BatchUpdateAdProductsResourceNames",
+      "description": "Snippet for BatchUpdateAdProducts",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.UpdateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUpdateAdProducts_async_flattened_resourceNames",
+      "title": "BatchUpdateAdProductsResourceNamesAsync",
+      "description": "Snippet for BatchUpdateAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUpdateAdProductsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUpdateAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUpdateAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable<Google.Ads.AdManager.V1.UpdateAdProductRequest>",
+            "name": "requests"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUpdateAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUpdateAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUpdateAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_sync",
+      "title": "BatchArchiveAdProductsRequestObject",
+      "description": "Snippet for BatchArchiveAdProducts",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchArchiveAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_async",
+      "title": "BatchArchiveAdProductsRequestObjectAsync",
+      "description": "Snippet for BatchArchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchArchiveAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 49,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_sync_flattened",
+      "title": "BatchArchiveAdProducts",
+      "description": "Snippet for BatchArchiveAdProducts",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProducts",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_async_flattened",
+      "title": "BatchArchiveAdProductsAsync",
+      "description": "Snippet for BatchArchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_sync_flattened_resourceNames",
+      "title": "BatchArchiveAdProductsResourceNames",
+      "description": "Snippet for BatchArchiveAdProducts",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchArchiveAdProducts_async_flattened_resourceNames",
+      "title": "BatchArchiveAdProductsResourceNamesAsync",
+      "description": "Snippet for BatchArchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchArchiveAdProductsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchArchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchArchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchArchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchArchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchArchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_sync",
+      "title": "BatchUnarchiveAdProductsRequestObject",
+      "description": "Snippet for BatchUnarchiveAdProducts",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchUnarchiveAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_async",
+      "title": "BatchUnarchiveAdProductsRequestObjectAsync",
+      "description": "Snippet for BatchUnarchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.BatchUnarchiveAdProductsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 49,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_sync_flattened",
+      "title": "BatchUnarchiveAdProducts",
+      "description": "Snippet for BatchUnarchiveAdProducts",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProducts",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_async_flattened",
+      "title": "BatchUnarchiveAdProductsAsync",
+      "description": "Snippet for BatchUnarchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.Collections.Generic.IEnumerable",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_sync_flattened_resourceNames",
+      "title": "BatchUnarchiveAdProductsResourceNames",
+      "description": "Snippet for BatchUnarchiveAdProducts",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProducts",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProducts",
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "admanager_v1_generated_AdProductService_BatchUnarchiveAdProducts_async_flattened_resourceNames",
+      "title": "BatchUnarchiveAdProductsResourceNamesAsync",
+      "description": "Snippet for BatchUnarchiveAdProductsAsync",
+      "file": "AdProductServiceClient.BatchUnarchiveAdProductsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "BatchUnarchiveAdProductsAsync",
+        "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient.BatchUnarchiveAdProductsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Ads.AdManager.V1.NetworkName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Ads.AdManager.V1.AdProductName",
+            "name": "names"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Ads.AdManager.V1.BatchUnarchiveAdProductsResponse>",
+        "client": {
+          "shortName": "AdProductServiceClient",
+          "fullName": "Google.Ads.AdManager.V1.AdProductServiceClient"
+        },
+        "method": {
+          "shortName": "BatchUnarchiveAdProducts",
+          "fullName": "google.ads.admanager.v1.AdProductService.BatchUnarchiveAdProducts",
+          "service": {
+            "shortName": "AdProductService",
+            "fullName": "google.ads.admanager.v1.AdProductService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
       "regionTag": "admanager_v1_generated_AdReviewCenterAdService_SearchAdReviewCenterAds_sync",
       "title": "SearchAdReviewCenterAdsRequestObject",
       "description": "Snippet for SearchAdReviewCenterAds",
