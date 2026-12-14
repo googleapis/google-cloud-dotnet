@@ -3,12 +3,12 @@
     "libraries": [
         {
             "id": "Google.Ads.AdManager.V1",
-            "currentVersion": "1.0.0-beta15",
+            "currentVersion": "1.0.0-beta16",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-17T19:44:17.701939906Z",
+            "releaseTimestamp": "2026-12-14T19:06:03.943667651Z",
             "lastGeneratedCommit": "6567f8c52f3efe3d02fa971c9233c2a0c7fca190",
-            "lastReleasedCommit": "5adfa535e19786ded0e87ab1c4cf2bece46741bc",
+            "lastReleasedCommit": "6567f8c52f3efe3d02fa971c9233c2a0c7fca190",
             "apiPaths": [
                 "google/ads/admanager/v1"
             ],

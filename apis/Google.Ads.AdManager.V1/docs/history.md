@@ -1,5 +1,66 @@
 # Version history
 
+## Version 1.0.0-beta16, released 2026-12-14
+
+### New features
+
+- Added `AdProductService` and `AdProduct`
+- Added `teamAssociations` and `User.TeamAssociation` to `User`
+- Added `slateHevcTranscodeEnabled` to `LiveStream`
+- Added `hevcTranscodeStatus` to `Slate`
+- Added `deactivationDetails` field to `Site`
+- Deprecated `IMPRESSION_COUNTING_METHOD` and `IMPRESSION_COUNTING_METHOD_NAME` report dimensions
+- Add `ProposalMarketplaceInfo.programmatic_buyer` resource reference field.
+- Added `ctvApplication` to `AdUnit`
+- Deprecated tracked ads metrics in enum `Metric`
+- Added `allowOverbook` field to `BatchApproveOrdersRequest`, `BatchSubmitOrdersForApprovalRequest`, `BatchResumeOrdersRequest`, `BatchReserveLineItemsRequest`, and `BatchResumeLineItemsRequest`
+- Added `audience_segment_categories` resource reference field to `AudienceSegment`
+- Add `google.api.resource_reference` annotations to `BatchActivateUsersRequest.names`, `BatchDeactivateUsersRequest.names`, `BatchDeactivateSitesRequest.names`, `BatchSubmitSitesForApprovalRequest.names`, `BatchActivateForecastAdjustmentsRequest.names`, and `BatchDeactivateForecastAdjustmentsRequest.names`
+- Added PricingRuleService
+- Added `sourceUrl` to `AudioCreativeDetails` and `VideoCreativeDetails`
+- Added `creativeTemplate`, `sslScanResult`, `sslManualOverride`, `nativeEligible`, `safeFrameCompatible`, and `creativeTemplateVariableValues` to `TemplateCreativeDetails`
+- Added `CreativeTemplateVariableValue` message
+- Added `richMediaAdsCompanies` to `ThirdPartyDataDeclaration` to `Creative`, and deprecated `ThirdPartyDataDeclaration.thirdPartyCompanies`
+- Added `ProposalLineItems` on `RunDeliveryForecast` and `RunAvailabilityForecast` in `ForecastService`
+- Added the `RESPONSIVE` value to `SmartSizeModeEnum.SmartSizeMode` for ad units that automatically adjust their size to fit the space available
+- Added new reporting dimensions to YT Consolidated Reports
+- Added `ProposalLineItemService`
+- Added several new fields to ReportDefinition for supporting more details on the performance of Ad Pod durations
+- Added `BidderService`
+- Added `AdCategoryService`
+- New required field `creative_template` in `TemplateCreativeDetails`
+
+### Bug fixes
+
+- Removed deprecated `auctionPriorityEnabled` field from `PrivateAuctionDeal` in favor of `dealPriority`
+- Remove deprecated `*AndOverbook*` methods from `OrderService` and `LineItemService`
+- Removed deprecated `thirdPartyCompanies` field from `ThirdPartyDataDeclaration`
+- Removed deprecated resource ID fields `AdUnit.adUnitId`, `Company.companyId`, `CustomField.customFieldId`, `CustomTargetingKey.customTargetingKeyId`, `EntitySignalsMapping.entitySignalsMappingId`, `Order.orderId`, `Placement.placementId`, `PrivateAuction.privateAuctionId`, `PrivateAuctionDeal.privateAuctionDealId`, `Role.roleId`, `TaxonomyCategory.taxonomyCategoryId`, and `User.userId`
+- Removed deprecated ID fields `audienceSegmentId`, `contentBundleId`, `customTargetingValueId`, and `taxonomyCategoryIds` from `EntitySignalsMapping` in favor of `audienceSegment`, `contentBundle`, `customTargetingValue`, and `taxonomyCategories`
+- Removed deprecated `Order.unlimitedEndTime` field in favor of `Order.endTimeUnlimited`
+- Removed deprecated `ReportDefinition` metric `AD_SERVER_UNFILTERED_IMPRESSIONS` and dimensions `ADVERTISER_DOMAIN_NAME`, `TOPICS_STATUS`, and `TOPICS_STATUS_NAME`
+- Renamed sponsored product metrics in enum `Metric`
+- Renamed `overbookingAllowed` to `allowOverbook` on `BatchRequestBuyerAcceptProposalsRequest`, `BatchReserveProposalsRequest`, and `BatchReserveProposalLineItemsRequest`
+- Remove deprecated `AdBreakService` and `LiveStreamEvent`
+- Removed unsupported `BatchRejectChildPublishers` method
+
+### Documentation improvements
+
+- Marked `CLOUD_MEDIA` in `CdnSecurityPolicyType` and `keyset` and `signedRequestExpirationTtl` in `CdnSecurityPolicy` as deprecated
+- Removed ID fields from filterable fields
+- Deprecate `ProposalMarketplaceInfo.buyer_account_id` in favor of `programmatic_buyer`.
+- Updated documentation URLs
+- Added `ctvApplication` to filterable fields in `ListAdUnitsRequest`
+- Fixed resource name format for ChildPublisher request messages
+- Clarify `ProposalMarketplaceInfo.draft_proposal` discard-drafts comment
+- Deprecated `AudienceSegment.category_ids` (use `audience_segment_categories` instead) and updated filterable field documentation on `ListAudienceSegmentsRequest.filter`
+- Document the resource name format for `User`, `Site`, and `ForecastAdjustment` batch action `names` fields
+- Replace legacy DFP and DART branding in `Creative` comments
+- Documented `displayName` and `status` as filterable fields in `ListPricingRules`
+- A comment for field `filter` in message `.google.ads.admanager.v1.ListCreativesRequest` is changed
+- A comment for field `third_party_companies` in message `.google.ads.admanager.v1.ThirdPartyDataDeclaration` is changed
+- Documented format of report dimension `MONTH_YEAR`
+
 ## Version 1.0.0-beta15, released 2026-11-17
 
 ### New features
