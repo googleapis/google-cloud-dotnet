@@ -4962,12 +4962,12 @@
         },
         {
             "id": "Google.Cloud.DesignCenter.V1",
-            "currentVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta02",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-10-27T17:48:56.202872538Z",
+            "releaseTimestamp": "2026-12-14T19:21:02.768252661Z",
             "lastGeneratedCommit": "fe631592a02195dc8e308f94aa5c38b289258541",
-            "lastReleasedCommit": "1e9cfa78c60620af3c66aba343d99a75a9f79057",
+            "lastReleasedCommit": "fe631592a02195dc8e308f94aa5c38b289258541",
             "apiPaths": [
                 "google/cloud/designcenter/v1"
             ],

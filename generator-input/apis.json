@@ -2310,7 +2310,7 @@
     },
     {
       "id": "Google.Cloud.DesignCenter.V1",
-      "version": "1.0.0-beta01",
+      "version": "1.0.0-beta02",
       "type": "grpc",
       "productName": "Design Center",
       "productUrl": "https://cloud.google.com/application-design-center/docs",
