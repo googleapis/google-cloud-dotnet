@@ -1593,12 +1593,12 @@
         },
         {
             "id": "Google.Cloud.GSuiteAddOns.V1",
-            "currentVersion": "2.6.0",
+            "currentVersion": "2.7.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-12-03T03:21:33.317872616Z",
+            "releaseTimestamp": "2026-12-14T19:10:20.290753065Z",
             "lastGeneratedCommit": "a710218385f478f7b1dfa138534123e92e7d657c",
-            "lastReleasedCommit": "4e991001965897fd1074393ed1658a1349f0230e",
+            "lastReleasedCommit": "a710218385f478f7b1dfa138534123e92e7d657c",
             "apiPaths": [
                 "google/cloud/gsuiteaddons/v1"
             ],
