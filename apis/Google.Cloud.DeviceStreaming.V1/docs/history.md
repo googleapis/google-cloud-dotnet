@@ -1,5 +1,13 @@
 # Version history
 
+## Version 1.2.0, released 2026-12-14
+
+### New features
+
+- A new oauth_scope `https://www.googleapis.com/auth/cloud-platform.read-only` is added to service `DirectAccessService`
+- A new oauth_scope `https://www.googleapis.com/auth/developer-device-platform` is added to service `DirectAccessService`
+- A new oauth_scope `https://www.googleapis.com/auth/developer-device-platform.readonly` is added to service `DirectAccessService`
+
 ## Version 1.1.0, released 2026-09-17
 
 ### New features
