@@ -1,5 +1,15 @@
 # Version history
 
+## Version 4.2.0, released 2026-12-14
+
+### Bug fixes
+
+- Changed field behavior for an existing field `retention_period` in message `.google.bigtable.admin.v2.Table.AutomatedBackupPolicy`
+
+### Documentation improvements
+
+- A comment for field `retention_period` in message `.google.bigtable.admin.v2.Table.AutomatedBackupPolicy` is changed
+
 ## Version 4.1.0, released 2026-12-07
 
 ### New features
