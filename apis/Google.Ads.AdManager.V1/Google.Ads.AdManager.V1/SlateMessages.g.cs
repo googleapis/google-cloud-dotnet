@@ -30,27 +30,30 @@ namespace Google.Ads.AdManager.V1 {
             "YWRzL2FkbWFuYWdlci92MS92aWRlb190cmFuc2NvZGVfc3RhdHVzX2VudW0u",
             "cHJvdG8aH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2ds",
             "ZS9hcGkvcmVzb3VyY2UucHJvdG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3Rh",
-            "bXAucHJvdG8i+AMKBVNsYXRlEhIKBG5hbWUYASABKAlCBOJBAQgSHwoMZGlz",
+            "bXAucHJvdG8ihAUKBVNsYXRlEhIKBG5hbWUYASABKAlCBOJBAQgSHwoMZGlz",
             "cGxheV9uYW1lGAIgASgJQgTiQQECSACIAQESTwoGc3RhdHVzGAMgASgOMjQu",
             "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuU2xhdGVTdGF0dXNFbnVtLlNsYXRl",
             "U3RhdHVzQgTiQQEDSAGIAQESawoQdHJhbnNjb2RlX3N0YXR1cxgEIAEoDjJG",
             "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlZpZGVvVHJhbnNjb2RlU3RhdHVz",
-            "RW51bS5WaWRlb1RyYW5zY29kZVN0YXR1c0IE4kEBA0gCiAEBEiMKEHZpZGVv",
-            "X3NvdXJjZV91cmwYBSABKAlCBOJBAQFIA4gBARI1Cgt1cGRhdGVfdGltZRgG",
-            "IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQM6WupBVwoe",
-            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1NsYXRlEiZuZXR3b3Jrcy97bmV0",
-            "d29ya19jb2RlfS9zbGF0ZXMve3NsYXRlfSoGc2xhdGVzMgVzbGF0ZUIPCg1f",
-            "ZGlzcGxheV9uYW1lQgkKB19zdGF0dXNCEwoRX3RyYW5zY29kZV9zdGF0dXNC",
-            "EwoRX3ZpZGVvX3NvdXJjZV91cmxCxgEKG2NvbS5nb29nbGUuYWRzLmFkbWFu",
-            "YWdlci52MUISU2xhdGVNZXNzYWdlc1Byb3RvUAFaQGdvb2dsZS5nb2xhbmcu",
-            "b3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1h",
-            "bmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNc",
-            "QWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnBy",
-            "b3RvMw=="));
+            "RW51bS5WaWRlb1RyYW5zY29kZVN0YXR1c0IE4kEBA0gCiAEBEnAKFWhldmNf",
+            "dHJhbnNjb2RlX3N0YXR1cxgNIAEoDjJGLmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
+            "LnYxLlZpZGVvVHJhbnNjb2RlU3RhdHVzRW51bS5WaWRlb1RyYW5zY29kZVN0",
+            "YXR1c0IE4kEBA0gDiAEBEiMKEHZpZGVvX3NvdXJjZV91cmwYBSABKAlCBOJB",
+            "AQFIBIgBARI1Cgt1cGRhdGVfdGltZRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCBOJBAQM6WupBVwoeYWRtYW5hZ2VyLmdvb2dsZWFwaXMu",
+            "Y29tL1NsYXRlEiZuZXR3b3Jrcy97bmV0d29ya19jb2RlfS9zbGF0ZXMve3Ns",
+            "YXRlfSoGc2xhdGVzMgVzbGF0ZUIPCg1fZGlzcGxheV9uYW1lQgkKB19zdGF0",
+            "dXNCEwoRX3RyYW5zY29kZV9zdGF0dXNCGAoWX2hldmNfdHJhbnNjb2RlX3N0",
+            "YXR1c0ITChFfdmlkZW9fc291cmNlX3VybELGAQobY29tLmdvb2dsZS5hZHMu",
+            "YWRtYW5hZ2VyLnYxQhJTbGF0ZU1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdv",
+            "bGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3Yx",
+            "O2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xl",
+            "XEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpW",
+            "MWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.LiveStreamEventEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnumReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Slate), global::Google.Ads.AdManager.V1.Slate.Parser, new[]{ "Name", "DisplayName", "Status", "TranscodeStatus", "VideoSourceUrl", "UpdateTime" }, new[]{ "DisplayName", "Status", "TranscodeStatus", "VideoSourceUrl" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Ads.AdManager.V1.Slate), global::Google.Ads.AdManager.V1.Slate.Parser, new[]{ "Name", "DisplayName", "Status", "TranscodeStatus", "HevcTranscodeStatus", "VideoSourceUrl", "UpdateTime" }, new[]{ "DisplayName", "Status", "TranscodeStatus", "HevcTranscodeStatus", "VideoSourceUrl" }, null, null, null)
           }));
     }
     #endregion
@@ -103,6 +106,7 @@ namespace Google.Ads.AdManager.V1 {
       displayName_ = other.displayName_;
       status_ = other.status_;
       transcodeStatus_ = other.transcodeStatus_;
+      hevcTranscodeStatus_ = other.hevcTranscodeStatus_;
       videoSourceUrl_ = other.videoSourceUrl_;
       updateTime_ = other.updateTime_ != null ? other.updateTime_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -222,6 +226,36 @@ namespace Google.Ads.AdManager.V1 {
       _hasBits0 &= ~2;
     }
 
+    /// <summary>Field number for the "hevc_transcode_status" field.</summary>
+    public const int HevcTranscodeStatusFieldNumber = 13;
+    private readonly static global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus HevcTranscodeStatusDefaultValue = global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus.Unspecified;
+
+    private global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus hevcTranscodeStatus_;
+    /// <summary>
+    /// Output only. Server side HEVC transcoding status of the current slate.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus HevcTranscodeStatus {
+      get { if ((_hasBits0 & 4) != 0) { return hevcTranscodeStatus_; } else { return HevcTranscodeStatusDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        hevcTranscodeStatus_ = value;
+      }
+    }
+    /// <summary>Gets whether the "hevc_transcode_status" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasHevcTranscodeStatus {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "hevc_transcode_status" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearHevcTranscodeStatus() {
+      _hasBits0 &= ~4;
+    }
+
     /// <summary>Field number for the "video_source_url" field.</summary>
     public const int VideoSourceUrlFieldNumber = 5;
     private readonly static string VideoSourceUrlDefaultValue = "";
@@ -286,6 +320,7 @@ namespace Google.Ads.AdManager.V1 {
       if (DisplayName != other.DisplayName) return false;
       if (Status != other.Status) return false;
       if (TranscodeStatus != other.TranscodeStatus) return false;
+      if (HevcTranscodeStatus != other.HevcTranscodeStatus) return false;
       if (VideoSourceUrl != other.VideoSourceUrl) return false;
       if (!object.Equals(UpdateTime, other.UpdateTime)) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -299,6 +334,7 @@ namespace Google.Ads.AdManager.V1 {
       if (HasDisplayName) hash ^= DisplayName.GetHashCode();
       if (HasStatus) hash ^= Status.GetHashCode();
       if (HasTranscodeStatus) hash ^= TranscodeStatus.GetHashCode();
+      if (HasHevcTranscodeStatus) hash ^= HevcTranscodeStatus.GetHashCode();
       if (HasVideoSourceUrl) hash ^= VideoSourceUrl.GetHashCode();
       if (updateTime_ != null) hash ^= UpdateTime.GetHashCode();
       if (_unknownFields != null) {
@@ -343,6 +379,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(50);
         output.WriteMessage(UpdateTime);
       }
+      if (HasHevcTranscodeStatus) {
+        output.WriteRawTag(104);
+        output.WriteEnum((int) HevcTranscodeStatus);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -377,6 +417,10 @@ namespace Google.Ads.AdManager.V1 {
         output.WriteRawTag(50);
         output.WriteMessage(UpdateTime);
       }
+      if (HasHevcTranscodeStatus) {
+        output.WriteRawTag(104);
+        output.WriteEnum((int) HevcTranscodeStatus);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -398,6 +442,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (HasTranscodeStatus) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) TranscodeStatus);
+      }
+      if (HasHevcTranscodeStatus) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) HevcTranscodeStatus);
       }
       if (HasVideoSourceUrl) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(VideoSourceUrl);
@@ -428,6 +475,9 @@ namespace Google.Ads.AdManager.V1 {
       }
       if (other.HasTranscodeStatus) {
         TranscodeStatus = other.TranscodeStatus;
+      }
+      if (other.HasHevcTranscodeStatus) {
+        HevcTranscodeStatus = other.HevcTranscodeStatus;
       }
       if (other.HasVideoSourceUrl) {
         VideoSourceUrl = other.VideoSourceUrl;
@@ -484,6 +534,10 @@ namespace Google.Ads.AdManager.V1 {
             input.ReadMessage(UpdateTime);
             break;
           }
+          case 104: {
+            HevcTranscodeStatus = (global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus) input.ReadEnum();
+            break;
+          }
         }
       }
     #endif
@@ -528,6 +582,10 @@ namespace Google.Ads.AdManager.V1 {
               UpdateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
             }
             input.ReadMessage(UpdateTime);
+            break;
+          }
+          case 104: {
+            HevcTranscodeStatus = (global::Google.Ads.AdManager.V1.VideoTranscodeStatusEnum.Types.VideoTranscodeStatus) input.ReadEnum();
             break;
           }
         }

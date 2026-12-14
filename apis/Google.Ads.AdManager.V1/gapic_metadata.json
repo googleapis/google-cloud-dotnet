@@ -26,6 +26,63 @@
         }
       }
     },
+    "AdProductService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "AdProductServiceClient",
+          "rpcs": {
+            "BatchArchiveAdProducts": {
+              "methods": [
+                "BatchArchiveAdProducts",
+                "BatchArchiveAdProductsAsync"
+              ]
+            },
+            "BatchCreateAdProducts": {
+              "methods": [
+                "BatchCreateAdProducts",
+                "BatchCreateAdProductsAsync"
+              ]
+            },
+            "BatchUnarchiveAdProducts": {
+              "methods": [
+                "BatchUnarchiveAdProducts",
+                "BatchUnarchiveAdProductsAsync"
+              ]
+            },
+            "BatchUpdateAdProducts": {
+              "methods": [
+                "BatchUpdateAdProducts",
+                "BatchUpdateAdProductsAsync"
+              ]
+            },
+            "CreateAdProduct": {
+              "methods": [
+                "CreateAdProduct",
+                "CreateAdProductAsync"
+              ]
+            },
+            "GetAdProduct": {
+              "methods": [
+                "GetAdProduct",
+                "GetAdProductAsync"
+              ]
+            },
+            "ListAdProducts": {
+              "methods": [
+                "ListAdProducts",
+                "ListAdProductsAsync"
+              ]
+            },
+            "UpdateAdProduct": {
+              "methods": [
+                "UpdateAdProduct",
+                "UpdateAdProductAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "AdReviewCenterAdService": {
       "clients": {
         "grpc": {

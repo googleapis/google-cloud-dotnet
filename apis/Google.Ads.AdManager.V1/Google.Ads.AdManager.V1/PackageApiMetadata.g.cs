@@ -49,6 +49,9 @@ namespace Google.Ads.AdManager.V1
             yield return AdCategoryEnumsReflection.Descriptor;
             yield return AdCategoryMessagesReflection.Descriptor;
             yield return AdCategoryServiceReflection.Descriptor;
+            yield return AdProductEnumsReflection.Descriptor;
+            yield return AdProductMessagesReflection.Descriptor;
+            yield return AdProductServiceReflection.Descriptor;
             yield return AdReviewCenterAdEnumsReflection.Descriptor;
             yield return AdReviewCenterAdMessagesReflection.Descriptor;
             yield return AdReviewCenterAdServiceReflection.Descriptor;
