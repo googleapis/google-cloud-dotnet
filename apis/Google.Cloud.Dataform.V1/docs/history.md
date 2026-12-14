@@ -1,5 +1,11 @@
 # Version history
 
+## Version 1.5.0, released 2026-12-14
+
+### New features
+
+- Expose `CompilationResultAction.PropertyGraph` (`property_graph`) and `InvocationConfig.LineageEmissionMode` (`lineage_emission_mode`, `effective_lineage_emission_mode`) in the public API
+
 ## Version 1.4.0, released 2026-11-17
 
 ### New features
