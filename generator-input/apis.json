@@ -6321,7 +6321,7 @@
     },
     {
       "id": "Google.Cloud.UniversalLedger.V1",
-      "version": "1.0.0-beta01",
+      "version": "1.0.0-beta02",
       "type": "grpc",
       "productName": "Universal Ledger",
       "productUrl": "https://docs.cloud.google.com/universal-ledger/overview",
