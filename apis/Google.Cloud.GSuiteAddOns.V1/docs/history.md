@@ -1,5 +1,11 @@
 # Version history
 
+## Version 2.7.0, released 2026-12-14
+
+### New features
+
+- Add AgenticConfig to InteractiveFeatureConfig
+
 ## Version 2.6.0, released 2026-12-03
 
 ### New features
