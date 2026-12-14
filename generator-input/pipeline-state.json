@@ -3675,12 +3675,12 @@
         },
         {
             "id": "Google.Maps.Places.V1",
-            "currentVersion": "1.0.0-beta21",
+            "currentVersion": "1.0.0-beta22",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-30T00:02:34.098352398Z",
+            "releaseTimestamp": "2026-12-14T19:14:22.200673661Z",
             "lastGeneratedCommit": "7d7ee2b7e041e28a3f207fd77180133f0701b9e3",
-            "lastReleasedCommit": "fd712deaa9f3bd03f3a0ffc285f86af4f318ca4e",
+            "lastReleasedCommit": "7d7ee2b7e041e28a3f207fd77180133f0701b9e3",
             "apiPaths": [
                 "google/maps/places/v1"
             ],

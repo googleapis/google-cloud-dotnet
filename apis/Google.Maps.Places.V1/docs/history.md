@@ -1,5 +1,11 @@
 # Version history
 
+## Version 1.0.0-beta22, released 2026-12-14
+
+### New features
+
+- Add dark_icon_background_color field to Place
+
 ## Version 1.0.0-beta21, released 2026-05-30
 
 ### New features
