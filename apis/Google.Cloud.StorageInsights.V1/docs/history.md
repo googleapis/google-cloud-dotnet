@@ -1,5 +1,15 @@
 # Version history
 
+## Version 1.6.0, released 2026-12-14
+
+### New features
+
+- Add optional activity_data_retention_period_days field to DatasetConfig
+
+### Documentation improvements
+
+- Add trailing period to documentation.summary and update API comments
+
 ## Version 1.5.0, released 2025-11-06
 
 ### New features
