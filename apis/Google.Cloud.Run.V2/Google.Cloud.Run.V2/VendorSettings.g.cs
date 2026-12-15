@@ -55,50 +55,60 @@ namespace Google.Cloud.Run.V2 {
             "ASgFQgTiQQEBEigKFW1hbnVhbF9pbnN0YW5jZV9jb3VudBgGIAEoBUIE4kEB",
             "AUgAiAEBIkYKC1NjYWxpbmdNb2RlEhwKGFNDQUxJTkdfTU9ERV9VTlNQRUNJ",
             "RklFRBAAEg0KCUFVVE9NQVRJQxABEgoKBk1BTlVBTBACQhgKFl9tYW51YWxf",
-            "aW5zdGFuY2VfY291bnQiVwoRV29ya2VyUG9vbFNjYWxpbmcSKAoVbWFudWFs",
-            "X2luc3RhbmNlX2NvdW50GAYgASgFQgTiQQEBSACIAQFCGAoWX21hbnVhbF9p",
-            "bnN0YW5jZV9jb3VudCIpCgxOb2RlU2VsZWN0b3ISGQoLYWNjZWxlcmF0b3IY",
-            "ASABKAlCBOJBAQIi3gMKC0J1aWxkQ29uZmlnEjYKBG5hbWUYASABKAlCKOJB",
-            "AQP6QSEKH2Nsb3VkYnVpbGQuZ29vZ2xlYXBpcy5jb20vQnVpbGQSFwoPc291",
-            "cmNlX2xvY2F0aW9uGAIgASgJEh0KD2Z1bmN0aW9uX3RhcmdldBgDIAEoCUIE",
-            "4kEBARIXCglpbWFnZV91cmkYBCABKAlCBOJBAQESGAoKYmFzZV9pbWFnZRgF",
-            "IAEoCUIE4kEBARImChhlbmFibGVfYXV0b21hdGljX3VwZGF0ZXMYBiABKAhC",
-            "BOJBAQESRwoLd29ya2VyX3Bvb2wYByABKAlCMuJBAQH6QSsKKWNsb3VkYnVp",
-            "bGQuZ29vZ2xlYXBpcy5jb20vQnVpbGRXb3JrZXJQb29sEl8KFWVudmlyb25t",
-            "ZW50X3ZhcmlhYmxlcxgIIAMoCzI6Lmdvb2dsZS5jbG91ZC5ydW4udjIuQnVp",
-            "bGRDb25maWcuRW52aXJvbm1lbnRWYXJpYWJsZXNFbnRyeUIE4kEBARIdCg9z",
-            "ZXJ2aWNlX2FjY291bnQYCSABKAlCBOJBAQEaOwoZRW52aXJvbm1lbnRWYXJp",
-            "YWJsZXNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBIsIB",
-            "ChZXb3JrbG9hZElkZW50aXR5Q29uZmlnEhYKCGlkZW50aXR5GAEgASgJQgTi",
-            "QQEBEj4KDWlkZW50aXR5X3R5cGUYAiABKA4yIS5nb29nbGUuY2xvdWQucnVu",
-            "LnYyLklkZW50aXR5VHlwZUIE4kEBARIvChxpZGVudGl0eV9jZXJ0aWZpY2F0",
-            "ZV9lbmFibGVkGAMgASgIQgTiQQEBSACIAQFCHwodX2lkZW50aXR5X2NlcnRp",
-            "ZmljYXRlX2VuYWJsZWQqYwoMQW1iaWVudFNjb3BlEh0KGUFNQklFTlRfU0NP",
-            "UEVfVU5TUEVDSUZJRUQQABIaChZBTUJJRU5UX1NDT1BFX1JFR0lPTkFMEAES",
-            "GAoUQU1CSUVOVF9TQ09QRV9HTE9CQUwQAiqzAQoOSW5ncmVzc1RyYWZmaWMS",
-            "HwobSU5HUkVTU19UUkFGRklDX1VOU1BFQ0lGSUVEEAASFwoTSU5HUkVTU19U",
-            "UkFGRklDX0FMTBABEiEKHUlOR1JFU1NfVFJBRkZJQ19JTlRFUk5BTF9PTkxZ",
-            "EAISKgomSU5HUkVTU19UUkFGRklDX0lOVEVSTkFMX0xPQURfQkFMQU5DRVIQ",
-            "AxIYChRJTkdSRVNTX1RSQUZGSUNfTk9ORRAEKn0KFEV4ZWN1dGlvbkVudmly",
-            "b25tZW50EiUKIUVYRUNVVElPTl9FTlZJUk9OTUVOVF9VTlNQRUNJRklFRBAA",
-            "Eh4KGkVYRUNVVElPTl9FTlZJUk9OTUVOVF9HRU4xEAESHgoaRVhFQ1VUSU9O",
-            "X0VOVklST05NRU5UX0dFTjIQAipwCh1FbmNyeXB0aW9uS2V5UmV2b2NhdGlv",
-            "bkFjdGlvbhIwCixFTkNSWVBUSU9OX0tFWV9SRVZPQ0FUSU9OX0FDVElPTl9V",
-            "TlNQRUNJRklFRBAAEg8KC1BSRVZFTlRfTkVXEAESDAoIU0hVVERPV04QAipy",
-            "CgxJZGVudGl0eVR5cGUSHQoZSURFTlRJVFlfVFlQRV9VTlNQRUNJRklFRBAA",
-            "EiEKHUlERU5USVRZX1RZUEVfU0VSVklDRV9BQ0NPVU5UEAESIAocSURFTlRJ",
-            "VFlfVFlQRV9BR0VOVF9JREVOVElUWRADKmwKDkZ1bmN0aW9uYWxUeXBlEh8K",
-            "G0ZVTkNUSU9OQUxfVFlQRV9VTlNQRUNJRklFRBAAEhkKFUZVTkNUSU9OQUxf",
-            "VFlQRV9BR0VOVBABEh4KGkZVTkNUSU9OQUxfVFlQRV9NQ1BfU0VSVkVSEAJC",
-            "/AIKF2NvbS5nb29nbGUuY2xvdWQucnVuLnYyQhNWZW5kb3JTZXR0aW5nc1By",
-            "b3RvUAFaKWNsb3VkLmdvb2dsZS5jb20vZ28vcnVuL2FwaXYyL3J1bnBiO3J1",
-            "bnBi6kFjCiliaW5hcnlhdXRob3JpemF0aW9uLmdvb2dsZWFwaXMuY29tL1Bv",
-            "bGljeRIZcHJvamVjdHMve3Byb2plY3R9L3BvbGljeRIbbG9jYXRpb25zL3ts",
-            "b2NhdGlvbn0vcG9saWN56kFcCiNuZXR3b3Jrc2VydmljZXMuZ29vZ2xlYXBp",
-            "cy5jb20vTWVzaBI1cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9j",
-            "YXRpb259L21lc2hlcy97bWVzaH3qQVkKH2Nsb3VkYnVpbGQuZ29vZ2xlYXBp",
-            "cy5jb20vQnVpbGQSNnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xv",
-            "Y2F0aW9ufS9idWlsZHMve2J1aWxkfWIGcHJvdG8z"));
+            "aW5zdGFuY2VfY291bnQiRAoKQ3B1U2NhbGluZxIiCg9jcHVfdXRpbGl6YXRp",
+            "b24YASABKAJCBOJBAQFIAIgBAUISChBfY3B1X3V0aWxpemF0aW9uIrwDChFX",
+            "b3JrZXJQb29sU2NhbGluZxIlChJtaW5faW5zdGFuY2VfY291bnQYASABKAVC",
+            "BOJBAQFIAIgBARIlChJtYXhfaW5zdGFuY2VfY291bnQYAiABKAVCBOJBAQFI",
+            "AYgBARJOCgxzY2FsaW5nX21vZGUYBSABKA4yMi5nb29nbGUuY2xvdWQucnVu",
+            "LnYyLldvcmtlclBvb2xTY2FsaW5nLlNjYWxpbmdNb2RlQgTiQQEBEigKFW1h",
+            "bnVhbF9pbnN0YW5jZV9jb3VudBgGIAEoBUIE4kEBAUgCiAEBEj8KC2NwdV9z",
+            "Y2FsaW5nGAggASgLMh8uZ29vZ2xlLmNsb3VkLnJ1bi52Mi5DcHVTY2FsaW5n",
+            "QgTiQQEBSAOIAQEiRgoLU2NhbGluZ01vZGUSHAoYU0NBTElOR19NT0RFX1VO",
+            "U1BFQ0lGSUVEEAASDQoJQVVUT01BVElDEAESCgoGTUFOVUFMEAJCFQoTX21p",
+            "bl9pbnN0YW5jZV9jb3VudEIVChNfbWF4X2luc3RhbmNlX2NvdW50QhgKFl9t",
+            "YW51YWxfaW5zdGFuY2VfY291bnRCDgoMX2NwdV9zY2FsaW5nIikKDE5vZGVT",
+            "ZWxlY3RvchIZCgthY2NlbGVyYXRvchgBIAEoCUIE4kEBAiLeAwoLQnVpbGRD",
+            "b25maWcSNgoEbmFtZRgBIAEoCUIo4kEBA/pBIQofY2xvdWRidWlsZC5nb29n",
+            "bGVhcGlzLmNvbS9CdWlsZBIXCg9zb3VyY2VfbG9jYXRpb24YAiABKAkSHQoP",
+            "ZnVuY3Rpb25fdGFyZ2V0GAMgASgJQgTiQQEBEhcKCWltYWdlX3VyaRgEIAEo",
+            "CUIE4kEBARIYCgpiYXNlX2ltYWdlGAUgASgJQgTiQQEBEiYKGGVuYWJsZV9h",
+            "dXRvbWF0aWNfdXBkYXRlcxgGIAEoCEIE4kEBARJHCgt3b3JrZXJfcG9vbBgH",
+            "IAEoCUIy4kEBAfpBKwopY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CdWls",
+            "ZFdvcmtlclBvb2wSXwoVZW52aXJvbm1lbnRfdmFyaWFibGVzGAggAygLMjou",
+            "Z29vZ2xlLmNsb3VkLnJ1bi52Mi5CdWlsZENvbmZpZy5FbnZpcm9ubWVudFZh",
+            "cmlhYmxlc0VudHJ5QgTiQQEBEh0KD3NlcnZpY2VfYWNjb3VudBgJIAEoCUIE",
+            "4kEBARo7ChlFbnZpcm9ubWVudFZhcmlhYmxlc0VudHJ5EgsKA2tleRgBIAEo",
+            "CRINCgV2YWx1ZRgCIAEoCToCOAEiwgEKFldvcmtsb2FkSWRlbnRpdHlDb25m",
+            "aWcSFgoIaWRlbnRpdHkYASABKAlCBOJBAQESPgoNaWRlbnRpdHlfdHlwZRgC",
+            "IAEoDjIhLmdvb2dsZS5jbG91ZC5ydW4udjIuSWRlbnRpdHlUeXBlQgTiQQEB",
+            "Ei8KHGlkZW50aXR5X2NlcnRpZmljYXRlX2VuYWJsZWQYAyABKAhCBOJBAQFI",
+            "AIgBAUIfCh1faWRlbnRpdHlfY2VydGlmaWNhdGVfZW5hYmxlZCpjCgxBbWJp",
+            "ZW50U2NvcGUSHQoZQU1CSUVOVF9TQ09QRV9VTlNQRUNJRklFRBAAEhoKFkFN",
+            "QklFTlRfU0NPUEVfUkVHSU9OQUwQARIYChRBTUJJRU5UX1NDT1BFX0dMT0JB",
+            "TBACKrMBCg5JbmdyZXNzVHJhZmZpYxIfChtJTkdSRVNTX1RSQUZGSUNfVU5T",
+            "UEVDSUZJRUQQABIXChNJTkdSRVNTX1RSQUZGSUNfQUxMEAESIQodSU5HUkVT",
+            "U19UUkFGRklDX0lOVEVSTkFMX09OTFkQAhIqCiZJTkdSRVNTX1RSQUZGSUNf",
+            "SU5URVJOQUxfTE9BRF9CQUxBTkNFUhADEhgKFElOR1JFU1NfVFJBRkZJQ19O",
+            "T05FEAQqfQoURXhlY3V0aW9uRW52aXJvbm1lbnQSJQohRVhFQ1VUSU9OX0VO",
+            "VklST05NRU5UX1VOU1BFQ0lGSUVEEAASHgoaRVhFQ1VUSU9OX0VOVklST05N",
+            "RU5UX0dFTjEQARIeChpFWEVDVVRJT05fRU5WSVJPTk1FTlRfR0VOMhACKnAK",
+            "HUVuY3J5cHRpb25LZXlSZXZvY2F0aW9uQWN0aW9uEjAKLEVOQ1JZUFRJT05f",
+            "S0VZX1JFVk9DQVRJT05fQUNUSU9OX1VOU1BFQ0lGSUVEEAASDwoLUFJFVkVO",
+            "VF9ORVcQARIMCghTSFVURE9XThACKnIKDElkZW50aXR5VHlwZRIdChlJREVO",
+            "VElUWV9UWVBFX1VOU1BFQ0lGSUVEEAASIQodSURFTlRJVFlfVFlQRV9TRVJW",
+            "SUNFX0FDQ09VTlQQARIgChxJREVOVElUWV9UWVBFX0FHRU5UX0lERU5USVRZ",
+            "EAMqbAoORnVuY3Rpb25hbFR5cGUSHwobRlVOQ1RJT05BTF9UWVBFX1VOU1BF",
+            "Q0lGSUVEEAASGQoVRlVOQ1RJT05BTF9UWVBFX0FHRU5UEAESHgoaRlVOQ1RJ",
+            "T05BTF9UWVBFX01DUF9TRVJWRVIQAkL8AgoXY29tLmdvb2dsZS5jbG91ZC5y",
+            "dW4udjJCE1ZlbmRvclNldHRpbmdzUHJvdG9QAVopY2xvdWQuZ29vZ2xlLmNv",
+            "bS9nby9ydW4vYXBpdjIvcnVucGI7cnVucGLqQWMKKWJpbmFyeWF1dGhvcml6",
+            "YXRpb24uZ29vZ2xlYXBpcy5jb20vUG9saWN5Ehlwcm9qZWN0cy97cHJvamVj",
+            "dH0vcG9saWN5Ehtsb2NhdGlvbnMve2xvY2F0aW9ufS9wb2xpY3nqQVwKI25l",
+            "dHdvcmtzZXJ2aWNlcy5nb29nbGVhcGlzLmNvbS9NZXNoEjVwcm9qZWN0cy97",
+            "cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vbWVzaGVzL3ttZXNofepB",
+            "WQofY2xvdWRidWlsZC5nb29nbGVhcGlzLmNvbS9CdWlsZBI2cHJvamVjdHMv",
+            "e3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2J1aWxkcy97YnVpbGR9",
+            "YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.Run.V2.AmbientScope), typeof(global::Google.Cloud.Run.V2.IngressTraffic), typeof(global::Google.Cloud.Run.V2.ExecutionEnvironment), typeof(global::Google.Cloud.Run.V2.EncryptionKeyRevocationAction), typeof(global::Google.Cloud.Run.V2.IdentityType), typeof(global::Google.Cloud.Run.V2.FunctionalType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -108,7 +118,8 @@ namespace Google.Cloud.Run.V2 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ServiceMesh), global::Google.Cloud.Run.V2.ServiceMesh.Parser, new[]{ "Mesh" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.AmbientNetworking), global::Google.Cloud.Run.V2.AmbientNetworking.Parser, new[]{ "Enabled", "AmbientScope" }, new[]{ "Enabled" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ServiceScaling), global::Google.Cloud.Run.V2.ServiceScaling.Parser, new[]{ "MinInstanceCount", "ScalingMode", "MaxInstanceCount", "ManualInstanceCount" }, new[]{ "ManualInstanceCount" }, new[]{ typeof(global::Google.Cloud.Run.V2.ServiceScaling.Types.ScalingMode) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.WorkerPoolScaling), global::Google.Cloud.Run.V2.WorkerPoolScaling.Parser, new[]{ "ManualInstanceCount" }, new[]{ "ManualInstanceCount" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.CpuScaling), global::Google.Cloud.Run.V2.CpuScaling.Parser, new[]{ "CpuUtilization" }, new[]{ "CpuUtilization" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.WorkerPoolScaling), global::Google.Cloud.Run.V2.WorkerPoolScaling.Parser, new[]{ "MinInstanceCount", "MaxInstanceCount", "ScalingMode", "ManualInstanceCount", "CpuScaling" }, new[]{ "MinInstanceCount", "MaxInstanceCount", "ManualInstanceCount", "CpuScaling" }, new[]{ typeof(global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.NodeSelector), global::Google.Cloud.Run.V2.NodeSelector.Parser, new[]{ "Accelerator" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.BuildConfig), global::Google.Cloud.Run.V2.BuildConfig.Parser, new[]{ "Name", "SourceLocation", "FunctionTarget", "ImageUri", "BaseImage", "EnableAutomaticUpdates", "WorkerPool", "EnvironmentVariables", "ServiceAccount" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.WorkloadIdentityConfig), global::Google.Cloud.Run.V2.WorkloadIdentityConfig.Parser, new[]{ "Identity", "IdentityType", "IdentityCertificateEnabled" }, new[]{ "IdentityCertificateEnabled" }, null, null, null)
@@ -2384,20 +2395,20 @@ namespace Google.Cloud.Run.V2 {
   }
 
   /// <summary>
-  /// Worker pool scaling settings.
+  /// Represents CPU-related scaling settings.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
-  public sealed partial class WorkerPoolScaling : pb::IMessage<WorkerPoolScaling>
+  public sealed partial class CpuScaling : pb::IMessage<CpuScaling>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
   #endif
   {
-    private static readonly pb::MessageParser<WorkerPoolScaling> _parser = new pb::MessageParser<WorkerPoolScaling>(() => new WorkerPoolScaling());
+    private static readonly pb::MessageParser<CpuScaling> _parser = new pb::MessageParser<CpuScaling>(() => new CpuScaling());
     private pb::UnknownFieldSet _unknownFields;
     private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public static pb::MessageParser<WorkerPoolScaling> Parser { get { return _parser; } }
+    public static pb::MessageParser<CpuScaling> Parser { get { return _parser; } }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2413,7 +2424,7 @@ namespace Google.Cloud.Run.V2 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public WorkerPoolScaling() {
+    public CpuScaling() {
       OnConstruction();
     }
 
@@ -2421,64 +2432,65 @@ namespace Google.Cloud.Run.V2 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public WorkerPoolScaling(WorkerPoolScaling other) : this() {
+    public CpuScaling(CpuScaling other) : this() {
       _hasBits0 = other._hasBits0;
-      manualInstanceCount_ = other.manualInstanceCount_;
+      cpuUtilization_ = other.cpuUtilization_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public WorkerPoolScaling Clone() {
-      return new WorkerPoolScaling(this);
+    public CpuScaling Clone() {
+      return new CpuScaling(this);
     }
 
-    /// <summary>Field number for the "manual_instance_count" field.</summary>
-    public const int ManualInstanceCountFieldNumber = 6;
-    private readonly static int ManualInstanceCountDefaultValue = 0;
+    /// <summary>Field number for the "cpu_utilization" field.</summary>
+    public const int CpuUtilizationFieldNumber = 1;
+    private readonly static float CpuUtilizationDefaultValue = 0F;
 
-    private int manualInstanceCount_;
+    private float cpuUtilization_;
     /// <summary>
-    /// Optional. The total number of instances in manual scaling mode.
+    /// Optional. Determines a threshold for CPU utilization before scaling begins.
+    /// Accepted values are between `0.1` and `0.90` (inclusive).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int ManualInstanceCount {
-      get { if ((_hasBits0 & 1) != 0) { return manualInstanceCount_; } else { return ManualInstanceCountDefaultValue; } }
+    public float CpuUtilization {
+      get { if ((_hasBits0 & 1) != 0) { return cpuUtilization_; } else { return CpuUtilizationDefaultValue; } }
       set {
         _hasBits0 |= 1;
-        manualInstanceCount_ = value;
+        cpuUtilization_ = value;
       }
     }
-    /// <summary>Gets whether the "manual_instance_count" field is set</summary>
+    /// <summary>Gets whether the "cpu_utilization" field is set</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasManualInstanceCount {
+    public bool HasCpuUtilization {
       get { return (_hasBits0 & 1) != 0; }
     }
-    /// <summary>Clears the value of the "manual_instance_count" field</summary>
+    /// <summary>Clears the value of the "cpu_utilization" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearManualInstanceCount() {
+    public void ClearCpuUtilization() {
       _hasBits0 &= ~1;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
-      return Equals(other as WorkerPoolScaling);
+      return Equals(other as CpuScaling);
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool Equals(WorkerPoolScaling other) {
+    public bool Equals(CpuScaling other) {
       if (ReferenceEquals(other, null)) {
         return false;
       }
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if (ManualInstanceCount != other.ManualInstanceCount) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CpuUtilization, other.CpuUtilization)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2486,7 +2498,7 @@ namespace Google.Cloud.Run.V2 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (HasManualInstanceCount) hash ^= ManualInstanceCount.GetHashCode();
+      if (HasCpuUtilization) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(CpuUtilization);
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2505,9 +2517,9 @@ namespace Google.Cloud.Run.V2 {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (HasManualInstanceCount) {
-        output.WriteRawTag(48);
-        output.WriteInt32(ManualInstanceCount);
+      if (HasCpuUtilization) {
+        output.WriteRawTag(13);
+        output.WriteFloat(CpuUtilization);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -2519,9 +2531,9 @@ namespace Google.Cloud.Run.V2 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (HasManualInstanceCount) {
-        output.WriteRawTag(48);
-        output.WriteInt32(ManualInstanceCount);
+      if (HasCpuUtilization) {
+        output.WriteRawTag(13);
+        output.WriteFloat(CpuUtilization);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -2533,8 +2545,8 @@ namespace Google.Cloud.Run.V2 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (HasManualInstanceCount) {
-        size += 1 + pb::CodedOutputStream.ComputeInt32Size(ManualInstanceCount);
+      if (HasCpuUtilization) {
+        size += 1 + 4;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2544,12 +2556,12 @@ namespace Google.Cloud.Run.V2 {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void MergeFrom(WorkerPoolScaling other) {
+    public void MergeFrom(CpuScaling other) {
       if (other == null) {
         return;
       }
-      if (other.HasManualInstanceCount) {
-        ManualInstanceCount = other.ManualInstanceCount;
+      if (other.HasCpuUtilization) {
+        CpuUtilization = other.CpuUtilization;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -2570,8 +2582,8 @@ namespace Google.Cloud.Run.V2 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
-          case 48: {
-            ManualInstanceCount = input.ReadInt32();
+          case 13: {
+            CpuUtilization = input.ReadFloat();
             break;
           }
         }
@@ -2593,14 +2605,464 @@ namespace Google.Cloud.Run.V2 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
-          case 48: {
-            ManualInstanceCount = input.ReadInt32();
+          case 13: {
+            CpuUtilization = input.ReadFloat();
             break;
           }
         }
       }
     }
     #endif
+
+  }
+
+  /// <summary>
+  /// Worker pool scaling settings.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class WorkerPoolScaling : pb::IMessage<WorkerPoolScaling>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<WorkerPoolScaling> _parser = new pb::MessageParser<WorkerPoolScaling>(() => new WorkerPoolScaling());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<WorkerPoolScaling> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WorkerPoolScaling() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WorkerPoolScaling(WorkerPoolScaling other) : this() {
+      _hasBits0 = other._hasBits0;
+      minInstanceCount_ = other.minInstanceCount_;
+      maxInstanceCount_ = other.maxInstanceCount_;
+      scalingMode_ = other.scalingMode_;
+      manualInstanceCount_ = other.manualInstanceCount_;
+      cpuScaling_ = other.cpuScaling_ != null ? other.cpuScaling_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WorkerPoolScaling Clone() {
+      return new WorkerPoolScaling(this);
+    }
+
+    /// <summary>Field number for the "min_instance_count" field.</summary>
+    public const int MinInstanceCountFieldNumber = 1;
+    private readonly static int MinInstanceCountDefaultValue = 0;
+
+    private int minInstanceCount_;
+    /// <summary>
+    /// Optional. The minimum count of instances distributed among revisions based
+    /// on the specified instance split percentages.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int MinInstanceCount {
+      get { if ((_hasBits0 & 1) != 0) { return minInstanceCount_; } else { return MinInstanceCountDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        minInstanceCount_ = value;
+      }
+    }
+    /// <summary>Gets whether the "min_instance_count" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMinInstanceCount {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "min_instance_count" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMinInstanceCount() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "max_instance_count" field.</summary>
+    public const int MaxInstanceCountFieldNumber = 2;
+    private readonly static int MaxInstanceCountDefaultValue = 0;
+
+    private int maxInstanceCount_;
+    /// <summary>
+    /// Optional. The maximum count of instances distributed among revisions based
+    /// on the specified instance split percentages.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int MaxInstanceCount {
+      get { if ((_hasBits0 & 2) != 0) { return maxInstanceCount_; } else { return MaxInstanceCountDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        maxInstanceCount_ = value;
+      }
+    }
+    /// <summary>Gets whether the "max_instance_count" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMaxInstanceCount {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "max_instance_count" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMaxInstanceCount() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "scaling_mode" field.</summary>
+    public const int ScalingModeFieldNumber = 5;
+    private global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode scalingMode_ = global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified;
+    /// <summary>
+    /// Optional. The scaling mode for the worker pool.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode ScalingMode {
+      get { return scalingMode_; }
+      set {
+        scalingMode_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "manual_instance_count" field.</summary>
+    public const int ManualInstanceCountFieldNumber = 6;
+    private readonly static int ManualInstanceCountDefaultValue = 0;
+
+    private int manualInstanceCount_;
+    /// <summary>
+    /// Optional. The total number of instances in manual scaling mode.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int ManualInstanceCount {
+      get { if ((_hasBits0 & 4) != 0) { return manualInstanceCount_; } else { return ManualInstanceCountDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        manualInstanceCount_ = value;
+      }
+    }
+    /// <summary>Gets whether the "manual_instance_count" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasManualInstanceCount {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "manual_instance_count" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearManualInstanceCount() {
+      _hasBits0 &= ~4;
+    }
+
+    /// <summary>Field number for the "cpu_scaling" field.</summary>
+    public const int CpuScalingFieldNumber = 8;
+    private global::Google.Cloud.Run.V2.CpuScaling cpuScaling_;
+    /// <summary>
+    /// Optional. The CPU scaling settings for the worker pool.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Run.V2.CpuScaling CpuScaling {
+      get { return cpuScaling_; }
+      set {
+        cpuScaling_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as WorkerPoolScaling);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(WorkerPoolScaling other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (MinInstanceCount != other.MinInstanceCount) return false;
+      if (MaxInstanceCount != other.MaxInstanceCount) return false;
+      if (ScalingMode != other.ScalingMode) return false;
+      if (ManualInstanceCount != other.ManualInstanceCount) return false;
+      if (!object.Equals(CpuScaling, other.CpuScaling)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasMinInstanceCount) hash ^= MinInstanceCount.GetHashCode();
+      if (HasMaxInstanceCount) hash ^= MaxInstanceCount.GetHashCode();
+      if (ScalingMode != global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified) hash ^= ScalingMode.GetHashCode();
+      if (HasManualInstanceCount) hash ^= ManualInstanceCount.GetHashCode();
+      if (cpuScaling_ != null) hash ^= CpuScaling.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasMinInstanceCount) {
+        output.WriteRawTag(8);
+        output.WriteInt32(MinInstanceCount);
+      }
+      if (HasMaxInstanceCount) {
+        output.WriteRawTag(16);
+        output.WriteInt32(MaxInstanceCount);
+      }
+      if (ScalingMode != global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) ScalingMode);
+      }
+      if (HasManualInstanceCount) {
+        output.WriteRawTag(48);
+        output.WriteInt32(ManualInstanceCount);
+      }
+      if (cpuScaling_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(CpuScaling);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasMinInstanceCount) {
+        output.WriteRawTag(8);
+        output.WriteInt32(MinInstanceCount);
+      }
+      if (HasMaxInstanceCount) {
+        output.WriteRawTag(16);
+        output.WriteInt32(MaxInstanceCount);
+      }
+      if (ScalingMode != global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) ScalingMode);
+      }
+      if (HasManualInstanceCount) {
+        output.WriteRawTag(48);
+        output.WriteInt32(ManualInstanceCount);
+      }
+      if (cpuScaling_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(CpuScaling);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasMinInstanceCount) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(MinInstanceCount);
+      }
+      if (HasMaxInstanceCount) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(MaxInstanceCount);
+      }
+      if (ScalingMode != global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ScalingMode);
+      }
+      if (HasManualInstanceCount) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(ManualInstanceCount);
+      }
+      if (cpuScaling_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CpuScaling);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(WorkerPoolScaling other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasMinInstanceCount) {
+        MinInstanceCount = other.MinInstanceCount;
+      }
+      if (other.HasMaxInstanceCount) {
+        MaxInstanceCount = other.MaxInstanceCount;
+      }
+      if (other.ScalingMode != global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode.Unspecified) {
+        ScalingMode = other.ScalingMode;
+      }
+      if (other.HasManualInstanceCount) {
+        ManualInstanceCount = other.ManualInstanceCount;
+      }
+      if (other.cpuScaling_ != null) {
+        if (cpuScaling_ == null) {
+          CpuScaling = new global::Google.Cloud.Run.V2.CpuScaling();
+        }
+        CpuScaling.MergeFrom(other.CpuScaling);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            MinInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            MaxInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            ScalingMode = (global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode) input.ReadEnum();
+            break;
+          }
+          case 48: {
+            ManualInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            if (cpuScaling_ == null) {
+              CpuScaling = new global::Google.Cloud.Run.V2.CpuScaling();
+            }
+            input.ReadMessage(CpuScaling);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            MinInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            MaxInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 40: {
+            ScalingMode = (global::Google.Cloud.Run.V2.WorkerPoolScaling.Types.ScalingMode) input.ReadEnum();
+            break;
+          }
+          case 48: {
+            ManualInstanceCount = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            if (cpuScaling_ == null) {
+              CpuScaling = new global::Google.Cloud.Run.V2.CpuScaling();
+            }
+            input.ReadMessage(CpuScaling);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the WorkerPoolScaling message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The scaling mode for the worker pool. If not provided, it defaults to
+      /// AUTOMATIC if `cpu_scaling` is specified, and
+      /// MANUAL otherwise.
+      /// </summary>
+      public enum ScalingMode {
+        /// <summary>
+        /// Unspecified.
+        /// </summary>
+        [pbr::OriginalName("SCALING_MODE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Automatically scale between min and max instances.
+        /// </summary>
+        [pbr::OriginalName("AUTOMATIC")] Automatic = 1,
+        /// <summary>
+        /// Scale to manual instance count.
+        /// </summary>
+        [pbr::OriginalName("MANUAL")] Manual = 2,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -2622,7 +3084,7 @@ namespace Google.Cloud.Run.V2 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2827,7 +3289,7 @@ namespace Google.Cloud.Run.V2 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3353,7 +3815,7 @@ namespace Google.Cloud.Run.V2 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
