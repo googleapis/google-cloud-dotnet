@@ -2677,7 +2677,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T20:15:23.819265531Z",
-            "lastGeneratedCommit": "bf54c1031efddde9cdfee0f89254315d0116a5f9",
+            "lastGeneratedCommit": "44ad918362bdde7f074bad6f530febda91ae6150",
             "lastReleasedCommit": "bf54c1031efddde9cdfee0f89254315d0116a5f9",
             "apiPaths": [
                 "google/cloud/run/v2"

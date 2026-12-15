@@ -26,52 +26,53 @@ namespace Google.Cloud.Run.V2 {
           string.Concat(
             "CiNnb29nbGUvY2xvdWQvcnVuL3YyL2NvbmRpdGlvbi5wcm90bxITZ29vZ2xl",
             "LmNsb3VkLnJ1bi52MhofZ29vZ2xlL2FwaS9maWVsZF9iZWhhdmlvci5wcm90",
-            "bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byL9DgoJQ29uZGl0",
-            "aW9uEgwKBHR5cGUYASABKAkSMwoFc3RhdGUYAiABKA4yJC5nb29nbGUuY2xv",
-            "dWQucnVuLnYyLkNvbmRpdGlvbi5TdGF0ZRIPCgdtZXNzYWdlGAMgASgJEjgK",
-            "FGxhc3RfdHJhbnNpdGlvbl90aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVm",
-            "LlRpbWVzdGFtcBI5CghzZXZlcml0eRgFIAEoDjInLmdvb2dsZS5jbG91ZC5y",
-            "dW4udjIuQ29uZGl0aW9uLlNldmVyaXR5EkMKBnJlYXNvbhgGIAEoDjIrLmdv",
-            "b2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uLkNvbW1vblJlYXNvbkIE4kEB",
-            "A0gAEk4KD3JldmlzaW9uX3JlYXNvbhgJIAEoDjItLmdvb2dsZS5jbG91ZC5y",
-            "dW4udjIuQ29uZGl0aW9uLlJldmlzaW9uUmVhc29uQgTiQQEDSAASUAoQZXhl",
-            "Y3V0aW9uX3JlYXNvbhgLIAEoDjIuLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29u",
-            "ZGl0aW9uLkV4ZWN1dGlvblJlYXNvbkIE4kEBA0gAEk4KD2luc3RhbmNlX3Jl",
-            "YXNvbhgMIAEoDjItLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uLklu",
-            "c3RhbmNlUmVhc29uQgTiQQEDSAAifwoFU3RhdGUSFQoRU1RBVEVfVU5TUEVD",
-            "SUZJRUQQABIVChFDT05ESVRJT05fUEVORElORxABEhkKFUNPTkRJVElPTl9S",
-            "RUNPTkNJTElORxACEhQKEENPTkRJVElPTl9GQUlMRUQQAxIXChNDT05ESVRJ",
-            "T05fU1VDQ0VFREVEEAQiRgoIU2V2ZXJpdHkSGAoUU0VWRVJJVFlfVU5TUEVD",
-            "SUZJRUQQABIJCgVFUlJPUhABEgsKB1dBUk5JTkcQAhIICgRJTkZPEAMizQMK",
-            "DENvbW1vblJlYXNvbhIbChdDT01NT05fUkVBU09OX1VOREVGSU5FRBAAEgsK",
-            "B1VOS05PV04QARITCg9SRVZJU0lPTl9GQUlMRUQQAxIeChpQUk9HUkVTU19E",
-            "RUFETElORV9FWENFRURFRBAEEhUKEUNPTlRBSU5FUl9NSVNTSU5HEAYSHwob",
-            "Q09OVEFJTkVSX1BFUk1JU1NJT05fREVOSUVEEAcSIAocQ09OVEFJTkVSX0lN",
-            "QUdFX1VOQVVUSE9SSVpFRBAIEi4KKkNPTlRBSU5FUl9JTUFHRV9BVVRIT1JJ",
-            "WkFUSU9OX0NIRUNLX0ZBSUxFRBAJEiQKIEVOQ1JZUFRJT05fS0VZX1BFUk1J",
-            "U1NJT05fREVOSUVEEAoSHwobRU5DUllQVElPTl9LRVlfQ0hFQ0tfRkFJTEVE",
-            "EAsSHwobU0VDUkVUU19BQ0NFU1NfQ0hFQ0tfRkFJTEVEEAwSGQoVV0FJVElO",
-            "R19GT1JfT1BFUkFUSU9OEA0SEwoPSU1NRURJQVRFX1JFVFJZEA4SEwoPUE9T",
-            "VFBPTkVEX1JFVFJZEA8SDAoISU5URVJOQUwQEBIZChVWUENfTkVUV09SS19O",
-            "T1RfRk9VTkQQESLKAgoOUmV2aXNpb25SZWFzb24SHQoZUkVWSVNJT05fUkVB",
-            "U09OX1VOREVGSU5FRBAAEgsKB1BFTkRJTkcQARILCgdSRVNFUlZFEAISCwoH",
-            "UkVUSVJFRBADEgwKCFJFVElSSU5HEAQSDgoKUkVDUkVBVElORxAFEiAKHEhF",
-            "QUxUSF9DSEVDS19DT05UQUlORVJfRVJST1IQBhIkCiBDVVNUT01JWkVEX1BB",
-            "VEhfUkVTUE9OU0VfUEVORElORxAHEiEKHU1JTl9JTlNUQU5DRVNfTk9UX1BS",
-            "T1ZJU0lPTkVEEAgSIQodQUNUSVZFX1JFVklTSU9OX0xJTUlUX1JFQUNIRUQQ",
-            "CRIRCg1OT19ERVBMT1lNRU5UEAoSGAoUSEVBTFRIX0NIRUNLX1NLSVBQRUQQ",
-            "CxIZChVNSU5fSU5TVEFOQ0VTX1dBUk1JTkcQDCLmAQoPRXhlY3V0aW9uUmVh",
-            "c29uEh4KGkVYRUNVVElPTl9SRUFTT05fVU5ERUZJTkVEEAASJAogSk9CX1NU",
-            "QVRVU19TRVJWSUNFX1BPTExJTkdfRVJST1IQARIWChJOT05fWkVST19FWElU",
-            "X0NPREUQAhINCglDQU5DRUxMRUQQAxIOCgpDQU5DRUxMSU5HEAQSCwoHREVM",
-            "RVRFRBAFEhkKFURFTEFZRURfU1RBUlRfUEVORElORxAGEi4KKkRFTEFZRURf",
-            "RVhFQ1VUSU9OX0VYQ0VFRElOR19EVVJBVElPTl9MSU1JVBAHIpUBCg5JbnN0",
-            "YW5jZVJlYXNvbhIfChtJTlNUQU5DRV9SRUFTT05fVU5TUEVDSUZJRUQQABIU",
-            "ChBJTlNUQU5DRV9ERUxFVEVEEAESFAoQSU5TVEFOQ0VfU1RPUFBFRBACEhUK",
-            "EUlOU1RBTkNFX1NUT1BQSU5HEAMSHwobSU5TVEFOQ0VfTk9OX1pFUk9fRVhJ",
-            "VF9DT0RFEARCCQoHcmVhc29uc0JWChdjb20uZ29vZ2xlLmNsb3VkLnJ1bi52",
-            "MkIOQ29uZGl0aW9uUHJvdG9QAVopY2xvdWQuZ29vZ2xlLmNvbS9nby9ydW4v",
-            "YXBpdjIvcnVucGI7cnVucGJiBnByb3RvMw=="));
+            "bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byKbDwoJQ29uZGl0",
+            "aW9uEhIKBHR5cGUYASABKAlCBOJBAQMSOQoFc3RhdGUYAiABKA4yJC5nb29n",
+            "bGUuY2xvdWQucnVuLnYyLkNvbmRpdGlvbi5TdGF0ZUIE4kEBAxIVCgdtZXNz",
+            "YWdlGAMgASgJQgTiQQEDEj4KFGxhc3RfdHJhbnNpdGlvbl90aW1lGAQgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI/CghzZXZlcml0",
+            "eRgFIAEoDjInLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uLlNldmVy",
+            "aXR5QgTiQQEDEkMKBnJlYXNvbhgGIAEoDjIrLmdvb2dsZS5jbG91ZC5ydW4u",
+            "djIuQ29uZGl0aW9uLkNvbW1vblJlYXNvbkIE4kEBA0gAEk4KD3JldmlzaW9u",
+            "X3JlYXNvbhgJIAEoDjItLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9u",
+            "LlJldmlzaW9uUmVhc29uQgTiQQEDSAASUAoQZXhlY3V0aW9uX3JlYXNvbhgL",
+            "IAEoDjIuLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uLkV4ZWN1dGlv",
+            "blJlYXNvbkIE4kEBA0gAEk4KD2luc3RhbmNlX3JlYXNvbhgMIAEoDjItLmdv",
+            "b2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uLkluc3RhbmNlUmVhc29uQgTi",
+            "QQEDSAAifwoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIVChFDT05E",
+            "SVRJT05fUEVORElORxABEhkKFUNPTkRJVElPTl9SRUNPTkNJTElORxACEhQK",
+            "EENPTkRJVElPTl9GQUlMRUQQAxIXChNDT05ESVRJT05fU1VDQ0VFREVEEAQi",
+            "RgoIU2V2ZXJpdHkSGAoUU0VWRVJJVFlfVU5TUEVDSUZJRUQQABIJCgVFUlJP",
+            "UhABEgsKB1dBUk5JTkcQAhIICgRJTkZPEAMizQMKDENvbW1vblJlYXNvbhIb",
+            "ChdDT01NT05fUkVBU09OX1VOREVGSU5FRBAAEgsKB1VOS05PV04QARITCg9S",
+            "RVZJU0lPTl9GQUlMRUQQAxIeChpQUk9HUkVTU19ERUFETElORV9FWENFRURF",
+            "RBAEEhUKEUNPTlRBSU5FUl9NSVNTSU5HEAYSHwobQ09OVEFJTkVSX1BFUk1J",
+            "U1NJT05fREVOSUVEEAcSIAocQ09OVEFJTkVSX0lNQUdFX1VOQVVUSE9SSVpF",
+            "RBAIEi4KKkNPTlRBSU5FUl9JTUFHRV9BVVRIT1JJWkFUSU9OX0NIRUNLX0ZB",
+            "SUxFRBAJEiQKIEVOQ1JZUFRJT05fS0VZX1BFUk1JU1NJT05fREVOSUVEEAoS",
+            "HwobRU5DUllQVElPTl9LRVlfQ0hFQ0tfRkFJTEVEEAsSHwobU0VDUkVUU19B",
+            "Q0NFU1NfQ0hFQ0tfRkFJTEVEEAwSGQoVV0FJVElOR19GT1JfT1BFUkFUSU9O",
+            "EA0SEwoPSU1NRURJQVRFX1JFVFJZEA4SEwoPUE9TVFBPTkVEX1JFVFJZEA8S",
+            "DAoISU5URVJOQUwQEBIZChVWUENfTkVUV09SS19OT1RfRk9VTkQQESLKAgoO",
+            "UmV2aXNpb25SZWFzb24SHQoZUkVWSVNJT05fUkVBU09OX1VOREVGSU5FRBAA",
+            "EgsKB1BFTkRJTkcQARILCgdSRVNFUlZFEAISCwoHUkVUSVJFRBADEgwKCFJF",
+            "VElSSU5HEAQSDgoKUkVDUkVBVElORxAFEiAKHEhFQUxUSF9DSEVDS19DT05U",
+            "QUlORVJfRVJST1IQBhIkCiBDVVNUT01JWkVEX1BBVEhfUkVTUE9OU0VfUEVO",
+            "RElORxAHEiEKHU1JTl9JTlNUQU5DRVNfTk9UX1BST1ZJU0lPTkVEEAgSIQod",
+            "QUNUSVZFX1JFVklTSU9OX0xJTUlUX1JFQUNIRUQQCRIRCg1OT19ERVBMT1lN",
+            "RU5UEAoSGAoUSEVBTFRIX0NIRUNLX1NLSVBQRUQQCxIZChVNSU5fSU5TVEFO",
+            "Q0VTX1dBUk1JTkcQDCLmAQoPRXhlY3V0aW9uUmVhc29uEh4KGkVYRUNVVElP",
+            "Tl9SRUFTT05fVU5ERUZJTkVEEAASJAogSk9CX1NUQVRVU19TRVJWSUNFX1BP",
+            "TExJTkdfRVJST1IQARIWChJOT05fWkVST19FWElUX0NPREUQAhINCglDQU5D",
+            "RUxMRUQQAxIOCgpDQU5DRUxMSU5HEAQSCwoHREVMRVRFRBAFEhkKFURFTEFZ",
+            "RURfU1RBUlRfUEVORElORxAGEi4KKkRFTEFZRURfRVhFQ1VUSU9OX0VYQ0VF",
+            "RElOR19EVVJBVElPTl9MSU1JVBAHIpUBCg5JbnN0YW5jZVJlYXNvbhIfChtJ",
+            "TlNUQU5DRV9SRUFTT05fVU5TUEVDSUZJRUQQABIUChBJTlNUQU5DRV9ERUxF",
+            "VEVEEAESFAoQSU5TVEFOQ0VfU1RPUFBFRBACEhUKEUlOU1RBTkNFX1NUT1BQ",
+            "SU5HEAMSHwobSU5TVEFOQ0VfTk9OX1pFUk9fRVhJVF9DT0RFEARCCQoHcmVh",
+            "c29uc0JWChdjb20uZ29vZ2xlLmNsb3VkLnJ1bi52MkIOQ29uZGl0aW9uUHJv",
+            "dG9QAVopY2xvdWQuZ29vZ2xlLmNvbS9nby9ydW4vYXBpdjIvcnVucGI7cnVu",
+            "cGJiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -153,8 +154,8 @@ namespace Google.Cloud.Run.V2 {
     public const int TypeFieldNumber = 1;
     private string type_ = "";
     /// <summary>
-    /// type is used to communicate the status of the reconciliation process.
-    /// See also:
+    /// Output only. type is used to communicate the status of the reconciliation
+    /// process. See also:
     /// https://github.com/knative/serving/blob/main/docs/spec/errors.md#error-conditions-and-reporting
     /// Types common to all resources include:
     /// * "Ready": True when the Resource is ready.
@@ -172,7 +173,7 @@ namespace Google.Cloud.Run.V2 {
     public const int StateFieldNumber = 2;
     private global::Google.Cloud.Run.V2.Condition.Types.State state_ = global::Google.Cloud.Run.V2.Condition.Types.State.Unspecified;
     /// <summary>
-    /// State of the condition.
+    /// Output only. State of the condition.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -187,7 +188,8 @@ namespace Google.Cloud.Run.V2 {
     public const int MessageFieldNumber = 3;
     private string message_ = "";
     /// <summary>
-    /// Human readable message indicating details about the current status.
+    /// Output only. Human readable message indicating details about the current
+    /// status.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -202,7 +204,8 @@ namespace Google.Cloud.Run.V2 {
     public const int LastTransitionTimeFieldNumber = 4;
     private global::Google.Protobuf.WellKnownTypes.Timestamp lastTransitionTime_;
     /// <summary>
-    /// Last time the condition transitioned from one status to another.
+    /// Output only. Last time the condition transitioned from one status to
+    /// another.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -217,7 +220,8 @@ namespace Google.Cloud.Run.V2 {
     public const int SeverityFieldNumber = 5;
     private global::Google.Cloud.Run.V2.Condition.Types.Severity severity_ = global::Google.Cloud.Run.V2.Condition.Types.Severity.Unspecified;
     /// <summary>
-    /// How to interpret failures of this condition, one of Error, Warning, Info
+    /// Output only. How to interpret failures of this condition, one of Error,
+    /// Warning, Info
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
