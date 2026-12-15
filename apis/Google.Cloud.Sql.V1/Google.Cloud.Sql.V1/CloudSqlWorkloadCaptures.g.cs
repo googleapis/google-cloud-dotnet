@@ -29,74 +29,76 @@ namespace Google.Cloud.Sql.V1 {
             "bm5vdGF0aW9ucy5wcm90bxoXZ29vZ2xlL2FwaS9jbGllbnQucHJvdG8aH2dv",
             "b2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aGWdvb2dsZS9hcGkvcmVz",
             "b3VyY2UucHJvdG8aLWdvb2dsZS9jbG91ZC9zcWwvdjEvY2xvdWRfc3FsX3Jl",
-            "c291cmNlcy5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90",
-            "byKtAQocV29ya2xvYWRDYXB0dXJlc1N0YXJ0UmVxdWVzdBIVCgdwcm9qZWN0",
-            "GAEgASgJQgTiQQECEhYKCGluc3RhbmNlGAIgASgJQgTiQQECEl4KHnN0YXJ0",
-            "X3dvcmtsb2FkX2NhcHR1cmVfY29udGV4dBhkIAEoCzIwLmdvb2dsZS5jbG91",
-            "ZC5zcWwudjEuU3RhcnRXb3JrbG9hZENhcHR1cmVDb250ZXh0QgTiQQEBIqoB",
-            "ChtXb3JrbG9hZENhcHR1cmVzU3RvcFJlcXVlc3QSFQoHcHJvamVjdBgBIAEo",
-            "CUIE4kEBAhIWCghpbnN0YW5jZRgCIAEoCUIE4kEBAhJcCh1zdG9wX3dvcmts",
-            "b2FkX2NhcHR1cmVfY29udGV4dBhkIAEoCzIvLmdvb2dsZS5jbG91ZC5zcWwu",
-            "djEuU3RvcFdvcmtsb2FkQ2FwdHVyZUNvbnRleHRCBOJBAQEizAEKIldvcmts",
-            "b2FkQ2FwdHVyZXNTdGFydFJlcGxheVJlcXVlc3QSFQoHcHJvamVjdBgBIAEo",
-            "CUIE4kEBAhIWCghpbnN0YW5jZRgCIAEoCUIE4kEBAhJcCh1zdGFydF93b3Jr",
-            "bG9hZF9yZXBsYXlfY29udGV4dBhkIAEoCzIvLmdvb2dsZS5jbG91ZC5zcWwu",
-            "djEuU3RhcnRXb3JrbG9hZFJlcGxheUNvbnRleHRCBOJBAQISGQoLd29ya2xv",
-            "YWRfaWQYBCABKAlCBOJBAQIirgEKIVdvcmtsb2FkQ2FwdHVyZXNTdG9wUmVw",
-            "bGF5UmVxdWVzdBIVCgdwcm9qZWN0GAEgASgJQgTiQQECEhYKCGluc3RhbmNl",
-            "GAIgASgJQgTiQQECEloKHHN0b3Bfd29ya2xvYWRfcmVwbGF5X2NvbnRleHQY",
-            "ZCABKAsyLi5nb29nbGUuY2xvdWQuc3FsLnYxLlN0b3BXb3JrbG9hZFJlcGxh",
-            "eUNvbnRleHRCBOJBAQEiTwoeU3FsV29ya2xvYWRDYXB0dXJlc0xpc3RSZXF1",
-            "ZXN0EhUKB3Byb2plY3QYASABKAlCBOJBAQISFgoIaW5zdGFuY2UYAiABKAlC",
-            "BOJBAQIibQocV29ya2xvYWRDYXB0dXJlc0xpc3RSZXNwb25zZRI/ChF3b3Jr",
-            "bG9hZF9jYXB0dXJlcxgBIAMoCzIkLmdvb2dsZS5jbG91ZC5zcWwudjEuV29y",
-            "a2xvYWRDYXB0dXJlEgwKBGtpbmQYAiABKAkihgYKD1dvcmtsb2FkQ2FwdHVy",
-            "ZRIZCgt3b3JrbG9hZF9pZBgBIAEoCUIE4kEBAxJCCg9zb3VyY2VfaW5zdGFu",
-            "Y2UYAiABKAlCKeJBAQP6QSIKIGNsb3Vkc3FsLmdvb2dsZWFwaXMuY29tL0lu",
-            "c3RhbmNlElAKFndvcmtsb2FkX2NhcHR1cmVfc3RhdGUYAyABKA4yKi5nb29n",
-            "bGUuY2xvdWQuc3FsLnYxLldvcmtsb2FkQ2FwdHVyZS5TdGF0ZUIE4kEBAxI0",
-            "CgpzdGFydF90aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
-            "cEIE4kEBAxIyCghlbmRfdGltZRgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
-            "aW1lc3RhbXBCBOJBAQMSRwoPcmVwbGF5X2luc3RhbmNlGAYgASgJQiniQQED",
-            "+kEiCiBjbG91ZHNxbC5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZUgAiAEBEiEK",
-            "DnJldGVudGlvbl9kYXlzGAcgASgFQgTiQQEDSAGIAQESHAoJYmFja3VwX2lk",
-            "GAggASgJQgTiQQEDSAKIAQESVAoMY2FwdHVyZV9tb2RlGA0gASgOMjguZ29v",
-            "Z2xlLmNsb3VkLnNxbC52MS5Xb3JrbG9hZENhcHR1cmUuV29ya2xvYWRDYXB0",
-            "dXJlTW9kZUIE4kEBAyJWCgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAA",
-            "EgsKB1JVTk5JTkcQARINCglDT01QTEVURUQQAhIKCgZGQUlMRUQQAxIOCgpU",
-            "RVJNSU5BVEVEEAQiawoTV29ya2xvYWRDYXB0dXJlTW9kZRIlCiFXT1JLTE9B",
-            "RF9DQVBUVVJFX01PREVfVU5TUEVDSUZJRUQQABIQCgxDQVBUVVJFX09OTFkQ",
-            "ARIbChdDQVBUVVJFX0FORF9MSVZFX1JFUExBWRACQhIKEF9yZXBsYXlfaW5z",
-            "dGFuY2VCEQoPX3JldGVudGlvbl9kYXlzQgwKCl9iYWNrdXBfaWQyrQgKGlNx",
-            "bFdvcmtsb2FkQ2FwdHVyZXNTZXJ2aWNlEqkBCgVTdGFydBIxLmdvb2dsZS5j",
-            "bG91ZC5zcWwudjEuV29ya2xvYWRDYXB0dXJlc1N0YXJ0UmVxdWVzdBoeLmdv",
-            "b2dsZS5jbG91ZC5zcWwudjEuT3BlcmF0aW9uIk2C0+STAkciQi92MS9wcm9q",
-            "ZWN0cy97cHJvamVjdH0vaW5zdGFuY2VzL3tpbnN0YW5jZX0vd29ya2xvYWRD",
-            "YXB0dXJlczpzdGFydDoBKhKmAQoEU3RvcBIwLmdvb2dsZS5jbG91ZC5zcWwu",
-            "djEuV29ya2xvYWRDYXB0dXJlc1N0b3BSZXF1ZXN0Gh4uZ29vZ2xlLmNsb3Vk",
-            "LnNxbC52MS5PcGVyYXRpb24iTILT5JMCRiJBL3YxL3Byb2plY3RzL3twcm9q",
-            "ZWN0fS9pbnN0YW5jZXMve2luc3RhbmNlfS93b3JrbG9hZENhcHR1cmVzOnN0",
-            "b3A6ASoSyQEKC1N0YXJ0UmVwbGF5EjcuZ29vZ2xlLmNsb3VkLnNxbC52MS5X",
-            "b3JrbG9hZENhcHR1cmVzU3RhcnRSZXBsYXlSZXF1ZXN0Gh4uZ29vZ2xlLmNs",
-            "b3VkLnNxbC52MS5PcGVyYXRpb24iYYLT5JMCWyJWL3YxL3Byb2plY3RzL3tw",
-            "cm9qZWN0fS9pbnN0YW5jZXMve2luc3RhbmNlfS93b3JrbG9hZENhcHR1cmVz",
-            "L3t3b3JrbG9hZF9pZH06c3RhcnRSZXBsYXk6ASoSuAEKClN0b3BSZXBsYXkS",
-            "Ni5nb29nbGUuY2xvdWQuc3FsLnYxLldvcmtsb2FkQ2FwdHVyZXNTdG9wUmVw",
-            "bGF5UmVxdWVzdBoeLmdvb2dsZS5jbG91ZC5zcWwudjEuT3BlcmF0aW9uIlKC",
-            "0+STAkwiRy92MS9wcm9qZWN0cy97cHJvamVjdH0vaW5zdGFuY2VzL3tpbnN0",
-            "YW5jZX0vd29ya2xvYWRDYXB0dXJlczpzdG9wUmVwbGF5OgEqErQBCgRMaXN0",
-            "EjMuZ29vZ2xlLmNsb3VkLnNxbC52MS5TcWxXb3JrbG9hZENhcHR1cmVzTGlz",
-            "dFJlcXVlc3QaMS5nb29nbGUuY2xvdWQuc3FsLnYxLldvcmtsb2FkQ2FwdHVy",
-            "ZXNMaXN0UmVzcG9uc2UiRILT5JMCPhI8L3YxL3Byb2plY3RzL3twcm9qZWN0",
-            "fS9pbnN0YW5jZXMve2luc3RhbmNlfS93b3JrbG9hZENhcHR1cmVzGnzKQRdz",
-            "cWxhZG1pbi5nb29nbGVhcGlzLmNvbdJBX2h0dHBzOi8vd3d3Lmdvb2dsZWFw",
-            "aXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm0saHR0cHM6Ly93d3cuZ29vZ2xl",
-            "YXBpcy5jb20vYXV0aC9zcWxzZXJ2aWNlLmFkbWluQmUKF2NvbS5nb29nbGUu",
-            "Y2xvdWQuc3FsLnYxQh1DbG91ZFNxbFdvcmtsb2FkQ2FwdHVyZXNQcm90b1AB",
-            "WiljbG91ZC5nb29nbGUuY29tL2dvL3NxbC9hcGl2MS9zcWxwYjtzcWxwYmIG",
-            "cHJvdG8z"));
+            "c291cmNlcy5wcm90bxoeZ29vZ2xlL3Byb3RvYnVmL2R1cmF0aW9uLnByb3Rv",
+            "Gh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIq0BChxXb3JrbG9h",
+            "ZENhcHR1cmVzU3RhcnRSZXF1ZXN0EhUKB3Byb2plY3QYASABKAlCBOJBAQIS",
+            "FgoIaW5zdGFuY2UYAiABKAlCBOJBAQISXgoec3RhcnRfd29ya2xvYWRfY2Fw",
+            "dHVyZV9jb250ZXh0GGQgASgLMjAuZ29vZ2xlLmNsb3VkLnNxbC52MS5TdGFy",
+            "dFdvcmtsb2FkQ2FwdHVyZUNvbnRleHRCBOJBAQEiqgEKG1dvcmtsb2FkQ2Fw",
+            "dHVyZXNTdG9wUmVxdWVzdBIVCgdwcm9qZWN0GAEgASgJQgTiQQECEhYKCGlu",
+            "c3RhbmNlGAIgASgJQgTiQQECElwKHXN0b3Bfd29ya2xvYWRfY2FwdHVyZV9j",
+            "b250ZXh0GGQgASgLMi8uZ29vZ2xlLmNsb3VkLnNxbC52MS5TdG9wV29ya2xv",
+            "YWRDYXB0dXJlQ29udGV4dEIE4kEBASLMAQoiV29ya2xvYWRDYXB0dXJlc1N0",
+            "YXJ0UmVwbGF5UmVxdWVzdBIVCgdwcm9qZWN0GAEgASgJQgTiQQECEhYKCGlu",
+            "c3RhbmNlGAIgASgJQgTiQQECElwKHXN0YXJ0X3dvcmtsb2FkX3JlcGxheV9j",
+            "b250ZXh0GGQgASgLMi8uZ29vZ2xlLmNsb3VkLnNxbC52MS5TdGFydFdvcmts",
+            "b2FkUmVwbGF5Q29udGV4dEIE4kEBAhIZCgt3b3JrbG9hZF9pZBgEIAEoCUIE",
+            "4kEBAiKuAQohV29ya2xvYWRDYXB0dXJlc1N0b3BSZXBsYXlSZXF1ZXN0EhUK",
+            "B3Byb2plY3QYASABKAlCBOJBAQISFgoIaW5zdGFuY2UYAiABKAlCBOJBAQIS",
+            "Wgocc3RvcF93b3JrbG9hZF9yZXBsYXlfY29udGV4dBhkIAEoCzIuLmdvb2ds",
+            "ZS5jbG91ZC5zcWwudjEuU3RvcFdvcmtsb2FkUmVwbGF5Q29udGV4dEIE4kEB",
+            "ASJPCh5TcWxXb3JrbG9hZENhcHR1cmVzTGlzdFJlcXVlc3QSFQoHcHJvamVj",
+            "dBgBIAEoCUIE4kEBAhIWCghpbnN0YW5jZRgCIAEoCUIE4kEBAiJtChxXb3Jr",
+            "bG9hZENhcHR1cmVzTGlzdFJlc3BvbnNlEj8KEXdvcmtsb2FkX2NhcHR1cmVz",
+            "GAEgAygLMiQuZ29vZ2xlLmNsb3VkLnNxbC52MS5Xb3JrbG9hZENhcHR1cmUS",
+            "DAoEa2luZBgCIAEoCSLFBgoPV29ya2xvYWRDYXB0dXJlEhkKC3dvcmtsb2Fk",
+            "X2lkGAEgASgJQgTiQQEDEkIKD3NvdXJjZV9pbnN0YW5jZRgCIAEoCUIp4kEB",
+            "A/pBIgogY2xvdWRzcWwuZ29vZ2xlYXBpcy5jb20vSW5zdGFuY2USUAoWd29y",
+            "a2xvYWRfY2FwdHVyZV9zdGF0ZRgDIAEoDjIqLmdvb2dsZS5jbG91ZC5zcWwu",
+            "djEuV29ya2xvYWRDYXB0dXJlLlN0YXRlQgTiQQEDEjQKCnN0YXJ0X3RpbWUY",
+            "BCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjIKCGVu",
+            "ZF90aW1lGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEB",
+            "AxJHCg9yZXBsYXlfaW5zdGFuY2UYBiABKAlCKeJBAQP6QSIKIGNsb3Vkc3Fs",
+            "Lmdvb2dsZWFwaXMuY29tL0luc3RhbmNlSACIAQESIQoOcmV0ZW50aW9uX2Rh",
+            "eXMYByABKAVCBOJBAQNIAYgBARIcCgliYWNrdXBfaWQYCCABKAlCBOJBAQNI",
+            "AogBARI9ChRtYXhfY2FwdHVyZV9kdXJhdGlvbhgMIAEoCzIZLmdvb2dsZS5w",
+            "cm90b2J1Zi5EdXJhdGlvbkIE4kEBAxJUCgxjYXB0dXJlX21vZGUYDSABKA4y",
+            "OC5nb29nbGUuY2xvdWQuc3FsLnYxLldvcmtsb2FkQ2FwdHVyZS5Xb3JrbG9h",
+            "ZENhcHR1cmVNb2RlQgTiQQEDIlYKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lG",
+            "SUVEEAASCwoHUlVOTklORxABEg0KCUNPTVBMRVRFRBACEgoKBkZBSUxFRBAD",
+            "Eg4KClRFUk1JTkFURUQQBCJrChNXb3JrbG9hZENhcHR1cmVNb2RlEiUKIVdP",
+            "UktMT0FEX0NBUFRVUkVfTU9ERV9VTlNQRUNJRklFRBAAEhAKDENBUFRVUkVf",
+            "T05MWRABEhsKF0NBUFRVUkVfQU5EX0xJVkVfUkVQTEFZEAJCEgoQX3JlcGxh",
+            "eV9pbnN0YW5jZUIRCg9fcmV0ZW50aW9uX2RheXNCDAoKX2JhY2t1cF9pZDKt",
+            "CAoaU3FsV29ya2xvYWRDYXB0dXJlc1NlcnZpY2USqQEKBVN0YXJ0EjEuZ29v",
+            "Z2xlLmNsb3VkLnNxbC52MS5Xb3JrbG9hZENhcHR1cmVzU3RhcnRSZXF1ZXN0",
+            "Gh4uZ29vZ2xlLmNsb3VkLnNxbC52MS5PcGVyYXRpb24iTYLT5JMCRyJCL3Yx",
+            "L3Byb2plY3RzL3twcm9qZWN0fS9pbnN0YW5jZXMve2luc3RhbmNlfS93b3Jr",
+            "bG9hZENhcHR1cmVzOnN0YXJ0OgEqEqYBCgRTdG9wEjAuZ29vZ2xlLmNsb3Vk",
+            "LnNxbC52MS5Xb3JrbG9hZENhcHR1cmVzU3RvcFJlcXVlc3QaHi5nb29nbGUu",
+            "Y2xvdWQuc3FsLnYxLk9wZXJhdGlvbiJMgtPkkwJGIkEvdjEvcHJvamVjdHMv",
+            "e3Byb2plY3R9L2luc3RhbmNlcy97aW5zdGFuY2V9L3dvcmtsb2FkQ2FwdHVy",
+            "ZXM6c3RvcDoBKhLJAQoLU3RhcnRSZXBsYXkSNy5nb29nbGUuY2xvdWQuc3Fs",
+            "LnYxLldvcmtsb2FkQ2FwdHVyZXNTdGFydFJlcGxheVJlcXVlc3QaHi5nb29n",
+            "bGUuY2xvdWQuc3FsLnYxLk9wZXJhdGlvbiJhgtPkkwJbIlYvdjEvcHJvamVj",
+            "dHMve3Byb2plY3R9L2luc3RhbmNlcy97aW5zdGFuY2V9L3dvcmtsb2FkQ2Fw",
+            "dHVyZXMve3dvcmtsb2FkX2lkfTpzdGFydFJlcGxheToBKhK4AQoKU3RvcFJl",
+            "cGxheRI2Lmdvb2dsZS5jbG91ZC5zcWwudjEuV29ya2xvYWRDYXB0dXJlc1N0",
+            "b3BSZXBsYXlSZXF1ZXN0Gh4uZ29vZ2xlLmNsb3VkLnNxbC52MS5PcGVyYXRp",
+            "b24iUoLT5JMCTCJHL3YxL3Byb2plY3RzL3twcm9qZWN0fS9pbnN0YW5jZXMv",
+            "e2luc3RhbmNlfS93b3JrbG9hZENhcHR1cmVzOnN0b3BSZXBsYXk6ASoStAEK",
+            "BExpc3QSMy5nb29nbGUuY2xvdWQuc3FsLnYxLlNxbFdvcmtsb2FkQ2FwdHVy",
+            "ZXNMaXN0UmVxdWVzdBoxLmdvb2dsZS5jbG91ZC5zcWwudjEuV29ya2xvYWRD",
+            "YXB0dXJlc0xpc3RSZXNwb25zZSJEgtPkkwI+EjwvdjEvcHJvamVjdHMve3By",
+            "b2plY3R9L2luc3RhbmNlcy97aW5zdGFuY2V9L3dvcmtsb2FkQ2FwdHVyZXMa",
+            "fMpBF3NxbGFkbWluLmdvb2dsZWFwaXMuY29t0kFfaHR0cHM6Ly93d3cuZ29v",
+            "Z2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5n",
+            "b29nbGVhcGlzLmNvbS9hdXRoL3NxbHNlcnZpY2UuYWRtaW5CZQoXY29tLmdv",
+            "b2dsZS5jbG91ZC5zcWwudjFCHUNsb3VkU3FsV29ya2xvYWRDYXB0dXJlc1By",
+            "b3RvUAFaKWNsb3VkLmdvb2dsZS5jb20vZ28vc3FsL2FwaXYxL3NxbHBiO3Nx",
+            "bHBiYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Sql.V1.CloudSqlResourcesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Sql.V1.CloudSqlResourcesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapturesStartRequest), global::Google.Cloud.Sql.V1.WorkloadCapturesStartRequest.Parser, new[]{ "Project", "Instance", "StartWorkloadCaptureContext" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapturesStopRequest), global::Google.Cloud.Sql.V1.WorkloadCapturesStopRequest.Parser, new[]{ "Project", "Instance", "StopWorkloadCaptureContext" }, null, null, null, null),
@@ -104,7 +106,7 @@ namespace Google.Cloud.Sql.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapturesStopReplayRequest), global::Google.Cloud.Sql.V1.WorkloadCapturesStopReplayRequest.Parser, new[]{ "Project", "Instance", "StopWorkloadReplayContext" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.SqlWorkloadCapturesListRequest), global::Google.Cloud.Sql.V1.SqlWorkloadCapturesListRequest.Parser, new[]{ "Project", "Instance" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapturesListResponse), global::Google.Cloud.Sql.V1.WorkloadCapturesListResponse.Parser, new[]{ "WorkloadCaptures", "Kind" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapture), global::Google.Cloud.Sql.V1.WorkloadCapture.Parser, new[]{ "WorkloadId", "SourceInstance", "WorkloadCaptureState", "StartTime", "EndTime", "ReplayInstance", "RetentionDays", "BackupId", "CaptureMode" }, new[]{ "ReplayInstance", "RetentionDays", "BackupId" }, new[]{ typeof(global::Google.Cloud.Sql.V1.WorkloadCapture.Types.State), typeof(global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode) }, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.WorkloadCapture), global::Google.Cloud.Sql.V1.WorkloadCapture.Parser, new[]{ "WorkloadId", "SourceInstance", "WorkloadCaptureState", "StartTime", "EndTime", "ReplayInstance", "RetentionDays", "BackupId", "MaxCaptureDuration", "CaptureMode" }, new[]{ "ReplayInstance", "RetentionDays", "BackupId" }, new[]{ typeof(global::Google.Cloud.Sql.V1.WorkloadCapture.Types.State), typeof(global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode) }, null, null)
           }));
     }
     #endregion
@@ -1854,6 +1856,7 @@ namespace Google.Cloud.Sql.V1 {
       replayInstance_ = other.replayInstance_;
       retentionDays_ = other.retentionDays_;
       backupId_ = other.backupId_;
+      maxCaptureDuration_ = other.maxCaptureDuration_ != null ? other.maxCaptureDuration_.Clone() : null;
       captureMode_ = other.captureMode_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -2027,6 +2030,21 @@ namespace Google.Cloud.Sql.V1 {
       backupId_ = null;
     }
 
+    /// <summary>Field number for the "max_capture_duration" field.</summary>
+    public const int MaxCaptureDurationFieldNumber = 12;
+    private global::Google.Protobuf.WellKnownTypes.Duration maxCaptureDuration_;
+    /// <summary>
+    /// Output only. The maximum duration for this workload capture.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration MaxCaptureDuration {
+      get { return maxCaptureDuration_; }
+      set {
+        maxCaptureDuration_ = value;
+      }
+    }
+
     /// <summary>Field number for the "capture_mode" field.</summary>
     public const int CaptureModeFieldNumber = 13;
     private global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode captureMode_ = global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified;
@@ -2065,6 +2083,7 @@ namespace Google.Cloud.Sql.V1 {
       if (ReplayInstance != other.ReplayInstance) return false;
       if (RetentionDays != other.RetentionDays) return false;
       if (BackupId != other.BackupId) return false;
+      if (!object.Equals(MaxCaptureDuration, other.MaxCaptureDuration)) return false;
       if (CaptureMode != other.CaptureMode) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -2081,6 +2100,7 @@ namespace Google.Cloud.Sql.V1 {
       if (HasReplayInstance) hash ^= ReplayInstance.GetHashCode();
       if (HasRetentionDays) hash ^= RetentionDays.GetHashCode();
       if (HasBackupId) hash ^= BackupId.GetHashCode();
+      if (maxCaptureDuration_ != null) hash ^= MaxCaptureDuration.GetHashCode();
       if (CaptureMode != global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified) hash ^= CaptureMode.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -2132,6 +2152,10 @@ namespace Google.Cloud.Sql.V1 {
         output.WriteRawTag(66);
         output.WriteString(BackupId);
       }
+      if (maxCaptureDuration_ != null) {
+        output.WriteRawTag(98);
+        output.WriteMessage(MaxCaptureDuration);
+      }
       if (CaptureMode != global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified) {
         output.WriteRawTag(104);
         output.WriteEnum((int) CaptureMode);
@@ -2178,6 +2202,10 @@ namespace Google.Cloud.Sql.V1 {
         output.WriteRawTag(66);
         output.WriteString(BackupId);
       }
+      if (maxCaptureDuration_ != null) {
+        output.WriteRawTag(98);
+        output.WriteMessage(MaxCaptureDuration);
+      }
       if (CaptureMode != global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified) {
         output.WriteRawTag(104);
         output.WriteEnum((int) CaptureMode);
@@ -2215,6 +2243,9 @@ namespace Google.Cloud.Sql.V1 {
       }
       if (HasBackupId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(BackupId);
+      }
+      if (maxCaptureDuration_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(MaxCaptureDuration);
       }
       if (CaptureMode != global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) CaptureMode);
@@ -2260,6 +2291,12 @@ namespace Google.Cloud.Sql.V1 {
       }
       if (other.HasBackupId) {
         BackupId = other.BackupId;
+      }
+      if (other.maxCaptureDuration_ != null) {
+        if (maxCaptureDuration_ == null) {
+          MaxCaptureDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        MaxCaptureDuration.MergeFrom(other.MaxCaptureDuration);
       }
       if (other.CaptureMode != global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode.Unspecified) {
         CaptureMode = other.CaptureMode;
@@ -2321,6 +2358,13 @@ namespace Google.Cloud.Sql.V1 {
             BackupId = input.ReadString();
             break;
           }
+          case 98: {
+            if (maxCaptureDuration_ == null) {
+              MaxCaptureDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(MaxCaptureDuration);
+            break;
+          }
           case 104: {
             CaptureMode = (global::Google.Cloud.Sql.V1.WorkloadCapture.Types.WorkloadCaptureMode) input.ReadEnum();
             break;
@@ -2380,6 +2424,13 @@ namespace Google.Cloud.Sql.V1 {
           }
           case 66: {
             BackupId = input.ReadString();
+            break;
+          }
+          case 98: {
+            if (maxCaptureDuration_ == null) {
+              MaxCaptureDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(MaxCaptureDuration);
             break;
           }
           case 104: {

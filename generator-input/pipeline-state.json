@@ -4980,7 +4980,7 @@
             "nextVersion": "1.0.0-beta01",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
-            "lastGeneratedCommit": "b7ee64375aa4341ae9906acad7f5e7b4a848d696",
+            "lastGeneratedCommit": "b3520728e7fe07c70c489edcafc3d93d3a2fc18a",
             "apiPaths": [
                 "google/cloud/sql/v1"
             ],
