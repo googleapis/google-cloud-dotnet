@@ -79,33 +79,37 @@ namespace Google.Cloud.Sql.V1 {
             "TF9QQVNTV09SRBACEhEKDURVQUxfUEFTU1dPUkQQAyJBCglJYW1TdGF0dXMS",
             "GgoWSUFNX1NUQVRVU19VTlNQRUNJRklFRBAAEgwKCElOQUNUSVZFEAESCgoG",
             "QUNUSVZFEAJCDgoMdXNlcl9kZXRhaWxzQhUKE19kdWFsX3Bhc3N3b3JkX3R5",
-            "cGVCDQoLX2lhbV9zdGF0dXMiPgoUU3FsU2VydmVyVXNlckRldGFpbHMSEAoI",
-            "ZGlzYWJsZWQYASABKAgSFAoMc2VydmVyX3JvbGVzGAIgAygJImgKEVVzZXJz",
-            "TGlzdFJlc3BvbnNlEgwKBGtpbmQYASABKAkSKAoFaXRlbXMYAiADKAsyGS5n",
-            "b29nbGUuY2xvdWQuc3FsLnYxLlVzZXISGwoPbmV4dF9wYWdlX3Rva2VuGAMg",
-            "ASgJQgIYATL1BgoPU3FsVXNlcnNTZXJ2aWNlEo8BCgZEZWxldGUSKi5nb29n",
-            "bGUuY2xvdWQuc3FsLnYxLlNxbFVzZXJzRGVsZXRlUmVxdWVzdBoeLmdvb2ds",
-            "ZS5jbG91ZC5zcWwudjEuT3BlcmF0aW9uIjmC0+STAjMqMS92MS9wcm9qZWN0",
-            "cy97cHJvamVjdH0vaW5zdGFuY2VzL3tpbnN0YW5jZX0vdXNlcnMSiwEKA0dl",
-            "dBInLmdvb2dsZS5jbG91ZC5zcWwudjEuU3FsVXNlcnNHZXRSZXF1ZXN0Ghku",
-            "Z29vZ2xlLmNsb3VkLnNxbC52MS5Vc2VyIkCC0+STAjoSOC92MS9wcm9qZWN0",
-            "cy97cHJvamVjdH0vaW5zdGFuY2VzL3tpbnN0YW5jZX0vdXNlcnMve25hbWV9",
-            "EpUBCgZJbnNlcnQSKi5nb29nbGUuY2xvdWQuc3FsLnYxLlNxbFVzZXJzSW5z",
-            "ZXJ0UmVxdWVzdBoeLmdvb2dsZS5jbG91ZC5zcWwudjEuT3BlcmF0aW9uIj+C",
-            "0+STAjkiMS92MS9wcm9qZWN0cy97cHJvamVjdH0vaW5zdGFuY2VzL3tpbnN0",
-            "YW5jZX0vdXNlcnM6BGJvZHkSkwEKBExpc3QSKC5nb29nbGUuY2xvdWQuc3Fs",
-            "LnYxLlNxbFVzZXJzTGlzdFJlcXVlc3QaJi5nb29nbGUuY2xvdWQuc3FsLnYx",
-            "LlVzZXJzTGlzdFJlc3BvbnNlIjmC0+STAjMSMS92MS9wcm9qZWN0cy97cHJv",
-            "amVjdH0vaW5zdGFuY2VzL3tpbnN0YW5jZX0vdXNlcnMSlQEKBlVwZGF0ZRIq",
-            "Lmdvb2dsZS5jbG91ZC5zcWwudjEuU3FsVXNlcnNVcGRhdGVSZXF1ZXN0Gh4u",
-            "Z29vZ2xlLmNsb3VkLnNxbC52MS5PcGVyYXRpb24iP4LT5JMCORoxL3YxL3By",
-            "b2plY3RzL3twcm9qZWN0fS9pbnN0YW5jZXMve2luc3RhbmNlfS91c2VyczoE",
-            "Ym9keRp8ykEXc3FsYWRtaW4uZ29vZ2xlYXBpcy5jb23SQV9odHRwczovL3d3",
-            "dy5nb29nbGVhcGlzLmNvbS9hdXRoL2Nsb3VkLXBsYXRmb3JtLGh0dHBzOi8v",
-            "d3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvc3Fsc2VydmljZS5hZG1pbkJaChdj",
-            "b20uZ29vZ2xlLmNsb3VkLnNxbC52MUISQ2xvdWRTcWxVc2Vyc1Byb3RvUAFa",
-            "KWNsb3VkLmdvb2dsZS5jb20vZ28vc3FsL2FwaXYxL3NxbHBiO3NxbHBiYgZw",
-            "cm90bzM="));
+            "cGVCDQoLX2lhbV9zdGF0dXMijwEKFFNxbFNlcnZlclVzZXJEZXRhaWxzEhAK",
+            "CGRpc2FibGVkGAEgASgIEhQKDHNlcnZlcl9yb2xlcxgCIAMoCRJPCg9wYXNz",
+            "d29yZF9wb2xpY3kYAyABKAsyMC5nb29nbGUuY2xvdWQuc3FsLnYxLlNxbFNl",
+            "cnZlclVzZXJQYXNzd29yZFBvbGljeUIE4kEBASKBAQobU3FsU2VydmVyVXNl",
+            "clBhc3N3b3JkUG9saWN5Eh8KDGNoZWNrX3BvbGljeRgBIAEoCEIE4kEBAUgA",
+            "iAEBEh8KDGNoZWNrX2V4cGlyeRgCIAEoCEIE4kEBAUgBiAEBQg8KDV9jaGVj",
+            "a19wb2xpY3lCDwoNX2NoZWNrX2V4cGlyeSJoChFVc2Vyc0xpc3RSZXNwb25z",
+            "ZRIMCgRraW5kGAEgASgJEigKBWl0ZW1zGAIgAygLMhkuZ29vZ2xlLmNsb3Vk",
+            "LnNxbC52MS5Vc2VyEhsKD25leHRfcGFnZV90b2tlbhgDIAEoCUICGAEy9QYK",
+            "D1NxbFVzZXJzU2VydmljZRKPAQoGRGVsZXRlEiouZ29vZ2xlLmNsb3VkLnNx",
+            "bC52MS5TcWxVc2Vyc0RlbGV0ZVJlcXVlc3QaHi5nb29nbGUuY2xvdWQuc3Fs",
+            "LnYxLk9wZXJhdGlvbiI5gtPkkwIzKjEvdjEvcHJvamVjdHMve3Byb2plY3R9",
+            "L2luc3RhbmNlcy97aW5zdGFuY2V9L3VzZXJzEosBCgNHZXQSJy5nb29nbGUu",
+            "Y2xvdWQuc3FsLnYxLlNxbFVzZXJzR2V0UmVxdWVzdBoZLmdvb2dsZS5jbG91",
+            "ZC5zcWwudjEuVXNlciJAgtPkkwI6EjgvdjEvcHJvamVjdHMve3Byb2plY3R9",
+            "L2luc3RhbmNlcy97aW5zdGFuY2V9L3VzZXJzL3tuYW1lfRKVAQoGSW5zZXJ0",
+            "EiouZ29vZ2xlLmNsb3VkLnNxbC52MS5TcWxVc2Vyc0luc2VydFJlcXVlc3Qa",
+            "Hi5nb29nbGUuY2xvdWQuc3FsLnYxLk9wZXJhdGlvbiI/gtPkkwI5IjEvdjEv",
+            "cHJvamVjdHMve3Byb2plY3R9L2luc3RhbmNlcy97aW5zdGFuY2V9L3VzZXJz",
+            "OgRib2R5EpMBCgRMaXN0EiguZ29vZ2xlLmNsb3VkLnNxbC52MS5TcWxVc2Vy",
+            "c0xpc3RSZXF1ZXN0GiYuZ29vZ2xlLmNsb3VkLnNxbC52MS5Vc2Vyc0xpc3RS",
+            "ZXNwb25zZSI5gtPkkwIzEjEvdjEvcHJvamVjdHMve3Byb2plY3R9L2luc3Rh",
+            "bmNlcy97aW5zdGFuY2V9L3VzZXJzEpUBCgZVcGRhdGUSKi5nb29nbGUuY2xv",
+            "dWQuc3FsLnYxLlNxbFVzZXJzVXBkYXRlUmVxdWVzdBoeLmdvb2dsZS5jbG91",
+            "ZC5zcWwudjEuT3BlcmF0aW9uIj+C0+STAjkaMS92MS9wcm9qZWN0cy97cHJv",
+            "amVjdH0vaW5zdGFuY2VzL3tpbnN0YW5jZX0vdXNlcnM6BGJvZHkafMpBF3Nx",
+            "bGFkbWluLmdvb2dsZWFwaXMuY29t0kFfaHR0cHM6Ly93d3cuZ29vZ2xlYXBp",
+            "cy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5nb29nbGVh",
+            "cGlzLmNvbS9hdXRoL3NxbHNlcnZpY2UuYWRtaW5CWgoXY29tLmdvb2dsZS5j",
+            "bG91ZC5zcWwudjFCEkNsb3VkU3FsVXNlcnNQcm90b1ABWiljbG91ZC5nb29n",
+            "bGUuY29tL2dvL3NxbC9hcGl2MS9zcWxwYjtzcWxwYmIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Sql.V1.CloudSqlResourcesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -117,7 +121,8 @@ namespace Google.Cloud.Sql.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.UserPasswordValidationPolicy), global::Google.Cloud.Sql.V1.UserPasswordValidationPolicy.Parser, new[]{ "AllowedFailedAttempts", "PasswordExpirationDuration", "EnableFailedAttemptsCheck", "Status", "EnablePasswordVerification" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.PasswordStatus), global::Google.Cloud.Sql.V1.PasswordStatus.Parser, new[]{ "Locked", "PasswordExpirationTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.User), global::Google.Cloud.Sql.V1.User.Parser, new[]{ "Kind", "Password", "Etag", "Name", "Host", "Instance", "Project", "Type", "SqlserverUserDetails", "IamEmail", "PasswordPolicy", "DualPasswordType", "IamStatus", "DatabaseRoles", "ServerRoles" }, new[]{ "UserDetails", "DualPasswordType", "IamStatus" }, new[]{ typeof(global::Google.Cloud.Sql.V1.User.Types.SqlUserType), typeof(global::Google.Cloud.Sql.V1.User.Types.DualPasswordType), typeof(global::Google.Cloud.Sql.V1.User.Types.IamStatus) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.SqlServerUserDetails), global::Google.Cloud.Sql.V1.SqlServerUserDetails.Parser, new[]{ "Disabled", "ServerRoles" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.SqlServerUserDetails), global::Google.Cloud.Sql.V1.SqlServerUserDetails.Parser, new[]{ "Disabled", "ServerRoles", "PasswordPolicy" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy), global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy.Parser, new[]{ "CheckPolicy", "CheckExpiry" }, new[]{ "CheckPolicy", "CheckExpiry" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Sql.V1.UsersListResponse), global::Google.Cloud.Sql.V1.UsersListResponse.Parser, new[]{ "Kind", "Items", "NextPageToken" }, null, null, null, null)
           }));
     }
@@ -3650,6 +3655,7 @@ namespace Google.Cloud.Sql.V1 {
     public SqlServerUserDetails(SqlServerUserDetails other) : this() {
       disabled_ = other.disabled_;
       serverRoles_ = other.serverRoles_.Clone();
+      passwordPolicy_ = other.passwordPolicy_ != null ? other.passwordPolicy_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3688,6 +3694,23 @@ namespace Google.Cloud.Sql.V1 {
       get { return serverRoles_; }
     }
 
+    /// <summary>Field number for the "password_policy" field.</summary>
+    public const int PasswordPolicyFieldNumber = 3;
+    private global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy passwordPolicy_;
+    /// <summary>
+    /// Optional. Lists the password policy boolean flags for this user. This
+    /// includes flags to enable or disable password policy and password expiration
+    /// rules configured on the Cloud SQL for SQL Server instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy PasswordPolicy {
+      get { return passwordPolicy_; }
+      set {
+        passwordPolicy_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3705,6 +3728,7 @@ namespace Google.Cloud.Sql.V1 {
       }
       if (Disabled != other.Disabled) return false;
       if(!serverRoles_.Equals(other.serverRoles_)) return false;
+      if (!object.Equals(PasswordPolicy, other.PasswordPolicy)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3714,6 +3738,7 @@ namespace Google.Cloud.Sql.V1 {
       int hash = 1;
       if (Disabled != false) hash ^= Disabled.GetHashCode();
       hash ^= serverRoles_.GetHashCode();
+      if (passwordPolicy_ != null) hash ^= PasswordPolicy.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3737,6 +3762,10 @@ namespace Google.Cloud.Sql.V1 {
         output.WriteBool(Disabled);
       }
       serverRoles_.WriteTo(output, _repeated_serverRoles_codec);
+      if (passwordPolicy_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PasswordPolicy);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3752,6 +3781,10 @@ namespace Google.Cloud.Sql.V1 {
         output.WriteBool(Disabled);
       }
       serverRoles_.WriteTo(ref output, _repeated_serverRoles_codec);
+      if (passwordPolicy_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PasswordPolicy);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3766,6 +3799,9 @@ namespace Google.Cloud.Sql.V1 {
         size += 1 + 1;
       }
       size += serverRoles_.CalculateSize(_repeated_serverRoles_codec);
+      if (passwordPolicy_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PasswordPolicy);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -3782,6 +3818,12 @@ namespace Google.Cloud.Sql.V1 {
         Disabled = other.Disabled;
       }
       serverRoles_.Add(other.serverRoles_);
+      if (other.passwordPolicy_ != null) {
+        if (passwordPolicy_ == null) {
+          PasswordPolicy = new global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy();
+        }
+        PasswordPolicy.MergeFrom(other.PasswordPolicy);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3807,6 +3849,13 @@ namespace Google.Cloud.Sql.V1 {
           }
           case 18: {
             serverRoles_.AddEntriesFrom(input, _repeated_serverRoles_codec);
+            break;
+          }
+          case 26: {
+            if (passwordPolicy_ == null) {
+              PasswordPolicy = new global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy();
+            }
+            input.ReadMessage(PasswordPolicy);
             break;
           }
         }
@@ -3836,6 +3885,299 @@ namespace Google.Cloud.Sql.V1 {
             serverRoles_.AddEntriesFrom(ref input, _repeated_serverRoles_codec);
             break;
           }
+          case 26: {
+            if (passwordPolicy_ == null) {
+              PasswordPolicy = new global::Google.Cloud.Sql.V1.SqlServerUserPasswordPolicy();
+            }
+            input.ReadMessage(PasswordPolicy);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Represents password policy boolean flags for a SQL Server login that control
+  /// whether instance-level password policy and expiration rules apply to this
+  /// user.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SqlServerUserPasswordPolicy : pb::IMessage<SqlServerUserPasswordPolicy>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SqlServerUserPasswordPolicy> _parser = new pb::MessageParser<SqlServerUserPasswordPolicy>(() => new SqlServerUserPasswordPolicy());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SqlServerUserPasswordPolicy> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Sql.V1.CloudSqlUsersReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SqlServerUserPasswordPolicy() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SqlServerUserPasswordPolicy(SqlServerUserPasswordPolicy other) : this() {
+      _hasBits0 = other._hasBits0;
+      checkPolicy_ = other.checkPolicy_;
+      checkExpiry_ = other.checkExpiry_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SqlServerUserPasswordPolicy Clone() {
+      return new SqlServerUserPasswordPolicy(this);
+    }
+
+    /// <summary>Field number for the "check_policy" field.</summary>
+    public const int CheckPolicyFieldNumber = 1;
+    private readonly static bool CheckPolicyDefaultValue = false;
+
+    private bool checkPolicy_;
+    /// <summary>
+    /// Optional. Indicates whether the SQL Server `CHECK_POLICY` policy is
+    /// enforced for this login. If set to `true`, the login follows the custom
+    /// password policy configured on the instance (or the default policy if no
+    /// custom policy is configured). If set to `false`, password policy rules are
+    /// ignored for this login.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool CheckPolicy {
+      get { if ((_hasBits0 & 1) != 0) { return checkPolicy_; } else { return CheckPolicyDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        checkPolicy_ = value;
+      }
+    }
+    /// <summary>Gets whether the "check_policy" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCheckPolicy {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "check_policy" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCheckPolicy() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "check_expiry" field.</summary>
+    public const int CheckExpiryFieldNumber = 2;
+    private readonly static bool CheckExpiryDefaultValue = false;
+
+    private bool checkExpiry_;
+    /// <summary>
+    /// Optional. Indicates whether the SQL Server `CHECK_EXPIRATION` policy is
+    /// enforced for this login. If set to `true`, the login follows the password
+    /// expiration rules configured on the instance, and the password periodically
+    /// expires, requiring the user to change it to maintain access. If set to
+    /// `false`, expiration rules are ignored for this login.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool CheckExpiry {
+      get { if ((_hasBits0 & 2) != 0) { return checkExpiry_; } else { return CheckExpiryDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        checkExpiry_ = value;
+      }
+    }
+    /// <summary>Gets whether the "check_expiry" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCheckExpiry {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "check_expiry" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCheckExpiry() {
+      _hasBits0 &= ~2;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SqlServerUserPasswordPolicy);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SqlServerUserPasswordPolicy other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (CheckPolicy != other.CheckPolicy) return false;
+      if (CheckExpiry != other.CheckExpiry) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasCheckPolicy) hash ^= CheckPolicy.GetHashCode();
+      if (HasCheckExpiry) hash ^= CheckExpiry.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasCheckPolicy) {
+        output.WriteRawTag(8);
+        output.WriteBool(CheckPolicy);
+      }
+      if (HasCheckExpiry) {
+        output.WriteRawTag(16);
+        output.WriteBool(CheckExpiry);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasCheckPolicy) {
+        output.WriteRawTag(8);
+        output.WriteBool(CheckPolicy);
+      }
+      if (HasCheckExpiry) {
+        output.WriteRawTag(16);
+        output.WriteBool(CheckExpiry);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasCheckPolicy) {
+        size += 1 + 1;
+      }
+      if (HasCheckExpiry) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SqlServerUserPasswordPolicy other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasCheckPolicy) {
+        CheckPolicy = other.CheckPolicy;
+      }
+      if (other.HasCheckExpiry) {
+        CheckExpiry = other.CheckExpiry;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            CheckPolicy = input.ReadBool();
+            break;
+          }
+          case 16: {
+            CheckExpiry = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            CheckPolicy = input.ReadBool();
+            break;
+          }
+          case 16: {
+            CheckExpiry = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -3861,7 +4203,7 @@ namespace Google.Cloud.Sql.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Sql.V1.CloudSqlUsersReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.Sql.V1.CloudSqlUsersReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

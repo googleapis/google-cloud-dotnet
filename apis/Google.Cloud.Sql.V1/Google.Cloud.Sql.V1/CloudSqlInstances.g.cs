@@ -21691,9 +21691,9 @@ namespace Google.Cloud.Sql.V1 {
 
     private string privateNetwork_;
     /// <summary>
-    /// Optional. The resource link for the VPC network from which the Cloud SQL
-    /// instance is accessible for private IP. For example,
-    /// `/projects/myProject/global/networks/default`.
+    /// Optional. The resource name for the VPC network that your Cloud SQL
+    /// instance uses for private IP connectivity. For example:
+    /// `projects/myProject/global/networks/default`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
