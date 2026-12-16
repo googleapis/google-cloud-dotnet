@@ -26,6 +26,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support [business
   /// identity](https://support.google.com/merchants/answer/12564247) API.
+  ///
+  /// For information about managing Merchant Center account business identity,
+  /// see [Manage business
+  /// identity](https://developers.google.com/merchant/api/guides/accounts/business-identity).
   /// </summary>
   public static partial class BusinessIdentityService
   {

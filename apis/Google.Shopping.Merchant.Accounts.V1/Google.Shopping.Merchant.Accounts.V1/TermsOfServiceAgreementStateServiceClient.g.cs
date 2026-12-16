@@ -154,6 +154,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>TermsOfServiceAgreementStateService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support `TermsOfServiceAgreementState` API.
+    /// 
+    /// For more information, see
+    /// [Manage Terms of
+    /// Service](https://developers.google.com/merchant/api/guides/accounts/manage-tos-agreements).
     /// </remarks>
     public abstract partial class TermsOfServiceAgreementStateServiceClient
     {
@@ -507,6 +511,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>TermsOfServiceAgreementStateService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support `TermsOfServiceAgreementState` API.
+    /// 
+    /// For more information, see
+    /// [Manage Terms of
+    /// Service](https://developers.google.com/merchant/api/guides/accounts/manage-tos-agreements).
     /// </remarks>
     public sealed partial class TermsOfServiceAgreementStateServiceClientImpl : TermsOfServiceAgreementStateServiceClient
     {

@@ -151,6 +151,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// Profile (GBP) account settings. This API defines the following resource
     /// model:
     /// - [GbpAccount][google.shopping.merchant.accounts.v1.GbpAccount]
+    /// 
+    /// For more information, see
+    /// [Link a Google business
+    /// profile](https://developers.google.com/merchant/api/guides/accounts/link-business-profile).
     /// </remarks>
     public abstract partial class GbpAccountsServiceClient
     {
@@ -541,6 +545,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// Profile (GBP) account settings. This API defines the following resource
     /// model:
     /// - [GbpAccount][google.shopping.merchant.accounts.v1.GbpAccount]
+    /// 
+    /// For more information, see
+    /// [Link a Google business
+    /// profile](https://developers.google.com/merchant/api/guides/accounts/link-business-profile).
     /// </remarks>
     public sealed partial class GbpAccountsServiceClientImpl : GbpAccountsServiceClient
     {

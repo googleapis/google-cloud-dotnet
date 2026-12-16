@@ -29,6 +29,12 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// This API defines the following resource model:
   ///
   /// - [Region][google.shopping.merchant.accounts.v1.Region]
+  ///
+  /// For more information, see
+  /// [Create and update
+  /// regions](https://developers.google.com/merchant/api/guides/accounts/regions)
+  /// and [Manage region
+  /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
   /// </summary>
   public static partial class RegionsService
   {
@@ -196,6 +202,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Creates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -222,6 +232,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Updates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -248,6 +262,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Deletes multiple regions by name from your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -402,6 +420,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Creates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -416,6 +438,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Creates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -428,6 +454,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Creates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -442,6 +472,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Creates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -506,6 +540,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Updates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -520,6 +558,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Updates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -532,6 +574,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Updates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -546,6 +592,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Updates one or more regions in your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -610,6 +660,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Deletes multiple regions by name from your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -624,6 +678,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Deletes multiple regions by name from your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -636,6 +694,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Deletes multiple regions by name from your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -650,6 +712,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       /// <summary>
       /// Deletes multiple regions by name from your Merchant Center account.
       /// Executing this method requires admin access.
+      ///
+      /// For more information, see
+      /// [Manage region
+      /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>

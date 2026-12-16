@@ -26,6 +26,11 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service for supporting [checkout
   /// settings](https://support.google.com/merchants/answer/13945960).
+  ///
+  /// For more information, see [Add a checkout link for your
+  /// products](https://support.google.com/merchants/answer/13945960) and [Manage
+  /// checkout
+  /// settings](https://developers.google.com/merchant/api/guides/products/checkout-settings).
   /// </summary>
   public static partial class CheckoutSettingsService
   {

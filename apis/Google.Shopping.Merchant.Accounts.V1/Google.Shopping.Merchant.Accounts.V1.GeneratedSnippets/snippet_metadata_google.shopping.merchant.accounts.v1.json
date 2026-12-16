@@ -10198,6 +10198,1415 @@
       ]
     },
     {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_sync",
+      "title": "CreateLoyaltyProgramRequestObject",
+      "description": "Snippet for CreateLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.CreateLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_async",
+      "title": "CreateLoyaltyProgramRequestObjectAsync",
+      "description": "Snippet for CreateLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.CreateLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_sync_flattened",
+      "title": "CreateLoyaltyProgram",
+      "description": "Snippet for CreateLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "System.String",
+            "name": "programLabel"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_async_flattened",
+      "title": "CreateLoyaltyProgramAsync",
+      "description": "Snippet for CreateLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "System.String",
+            "name": "programLabel"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_sync_flattened_resourceNames",
+      "title": "CreateLoyaltyProgramResourceNames",
+      "description": "Snippet for CreateLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ProgramName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "System.String",
+            "name": "programLabel"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_CreateLoyaltyProgram_async_flattened_resourceNames",
+      "title": "CreateLoyaltyProgramResourceNamesAsync",
+      "description": "Snippet for CreateLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.CreateLoyaltyProgramResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.CreateLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ProgramName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "System.String",
+            "name": "programLabel"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "CreateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.CreateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_sync",
+      "title": "GetLoyaltyProgramRequestObject",
+      "description": "Snippet for GetLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.GetLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_async",
+      "title": "GetLoyaltyProgramRequestObjectAsync",
+      "description": "Snippet for GetLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.GetLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_sync_flattened",
+      "title": "GetLoyaltyProgram",
+      "description": "Snippet for GetLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_async_flattened",
+      "title": "GetLoyaltyProgramAsync",
+      "description": "Snippet for GetLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_sync_flattened_resourceNames",
+      "title": "GetLoyaltyProgramResourceNames",
+      "description": "Snippet for GetLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_GetLoyaltyProgram_async_flattened_resourceNames",
+      "title": "GetLoyaltyProgramResourceNamesAsync",
+      "description": "Snippet for GetLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.GetLoyaltyProgramResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.GetLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "GetLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.GetLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_sync",
+      "title": "ListLoyaltyProgramsRequestObject",
+      "description": "Snippet for ListLoyaltyPrograms",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyPrograms",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyPrograms",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 78,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 76,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_async",
+      "title": "ListLoyaltyProgramsRequestObjectAsync",
+      "description": "Snippet for ListLoyaltyProgramsAsync",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyProgramsAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyProgramsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 79,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 77,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_sync_flattened",
+      "title": "ListLoyaltyPrograms",
+      "description": "Snippet for ListLoyaltyPrograms",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyPrograms",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyPrograms",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_async_flattened",
+      "title": "ListLoyaltyProgramsAsync",
+      "description": "Snippet for ListLoyaltyProgramsAsync",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyProgramsAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyProgramsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_sync_flattened_resourceNames",
+      "title": "ListLoyaltyProgramsResourceNames",
+      "description": "Snippet for ListLoyaltyPrograms",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyPrograms",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyPrograms",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ProgramName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_ListLoyaltyPrograms_async_flattened_resourceNames",
+      "title": "ListLoyaltyProgramsResourceNamesAsync",
+      "description": "Snippet for ListLoyaltyProgramsAsync",
+      "file": "LoyaltyProgramServiceClient.ListLoyaltyProgramsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListLoyaltyProgramsAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.ListLoyaltyProgramsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.ProgramName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Shopping.Merchant.Accounts.V1.ListLoyaltyProgramsResponse, Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "ListLoyaltyPrograms",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.ListLoyaltyPrograms",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_UpdateLoyaltyProgram_sync",
+      "title": "UpdateLoyaltyProgramRequestObject",
+      "description": "Snippet for UpdateLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.UpdateLoyaltyProgramRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.UpdateLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.UpdateLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.UpdateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_UpdateLoyaltyProgram_async",
+      "title": "UpdateLoyaltyProgramRequestObjectAsync",
+      "description": "Snippet for UpdateLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.UpdateLoyaltyProgramRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.UpdateLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.UpdateLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.UpdateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_UpdateLoyaltyProgram_sync_flattened",
+      "title": "UpdateLoyaltyProgram",
+      "description": "Snippet for UpdateLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.UpdateLoyaltyProgramSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.UpdateLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.UpdateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_UpdateLoyaltyProgram_async_flattened",
+      "title": "UpdateLoyaltyProgramAsync",
+      "description": "Snippet for UpdateLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.UpdateLoyaltyProgramAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.UpdateLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram",
+            "name": "loyaltyProgram"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Shopping.Merchant.Accounts.V1.LoyaltyProgram>",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.UpdateLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_sync",
+      "title": "DeleteLoyaltyProgramRequestObject",
+      "description": "Snippet for DeleteLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.DeleteLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_async",
+      "title": "DeleteLoyaltyProgramRequestObjectAsync",
+      "description": "Snippet for DeleteLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.DeleteLoyaltyProgramRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_sync_flattened",
+      "title": "DeleteLoyaltyProgram",
+      "description": "Snippet for DeleteLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_async_flattened",
+      "title": "DeleteLoyaltyProgramAsync",
+      "description": "Snippet for DeleteLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_sync_flattened_resourceNames",
+      "title": "DeleteLoyaltyProgramResourceNames",
+      "description": "Snippet for DeleteLoyaltyProgram",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgram",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgram",
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "merchantapi_v1_generated_LoyaltyProgramService_DeleteLoyaltyProgram_async_flattened_resourceNames",
+      "title": "DeleteLoyaltyProgramResourceNamesAsync",
+      "description": "Snippet for DeleteLoyaltyProgramAsync",
+      "file": "LoyaltyProgramServiceClient.DeleteLoyaltyProgramResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteLoyaltyProgramAsync",
+        "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient.DeleteLoyaltyProgramAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "LoyaltyProgramServiceClient",
+          "fullName": "Google.Shopping.Merchant.Accounts.V1.LoyaltyProgramServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteLoyaltyProgram",
+          "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService.DeleteLoyaltyProgram",
+          "service": {
+            "shortName": "LoyaltyProgramService",
+            "fullName": "google.shopping.merchant.accounts.v1.LoyaltyProgramService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
       "regionTag": "merchantapi_v1_generated_OmnichannelSettingsService_GetOmnichannelSetting_sync",
       "title": "GetOmnichannelSettingRequestObject",
       "description": "Snippet for GetOmnichannelSetting",

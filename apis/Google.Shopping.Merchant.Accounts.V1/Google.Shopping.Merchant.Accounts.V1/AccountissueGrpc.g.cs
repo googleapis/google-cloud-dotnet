@@ -25,6 +25,11 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support `AccountIssueService` API.
+  ///
+  /// For more information, see [Account-level issues in Merchant
+  /// Center](https://support.google.com/merchants/answer/12153802#account) and
+  /// [View account
+  /// issues](https://developers.google.com/merchant/api/guides/accounts/view-issues).
   /// </summary>
   public static partial class AccountIssueService
   {

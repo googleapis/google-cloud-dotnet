@@ -29,45 +29,46 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
             "MRocZ29vZ2xlL2FwaS9hbm5vdGF0aW9ucy5wcm90bxoXZ29vZ2xlL2FwaS9j",
             "bGllbnQucHJvdG8aH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8a",
             "GWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8aIGdvb2dsZS9wcm90b2J1Zi9m",
-            "aWVsZF9tYXNrLnByb3RvIq4BCghIb21lcGFnZRIRCgRuYW1lGAEgASgJQgPg",
-            "QQgSFQoDdXJpGAIgASgJQgPgQQJIAIgBARIUCgdjbGFpbWVkGAMgASgIQgPg",
-            "QQM6WupBVwojbWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb20vSG9tZXBhZ2US",
-            "G2FjY291bnRzL3thY2NvdW50fS9ob21lcGFnZSoJaG9tZXBhZ2VzMghob21l",
-            "cGFnZUIGCgRfdXJpIk8KEkdldEhvbWVwYWdlUmVxdWVzdBI5CgRuYW1lGAEg",
-            "ASgJQivgQQL6QSUKI21lcmNoYW50YXBpLmdvb2dsZWFwaXMuY29tL0hvbWVw",
-            "YWdlIpQBChVVcGRhdGVIb21lcGFnZVJlcXVlc3QSRQoIaG9tZXBhZ2UYASAB",
-            "KAsyLi5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuSG9t",
-            "ZXBhZ2VCA+BBAhI0Cgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5GaWVsZE1hc2tCA+BBASJpChRDbGFpbUhvbWVwYWdlUmVxdWVzdBI5",
-            "CgRuYW1lGAEgASgJQivgQQL6QSUKI21lcmNoYW50YXBpLmdvb2dsZWFwaXMu",
-            "Y29tL0hvbWVwYWdlEhYKCW92ZXJ3cml0ZRgCIAEoCEID4EEBIlMKFlVuY2xh",
-            "aW1Ib21lcGFnZVJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr4EEC+kElCiNtZXJj",
-            "aGFudGFwaS5nb29nbGVhcGlzLmNvbS9Ib21lcGFnZTLdBgoPSG9tZXBhZ2VT",
-            "ZXJ2aWNlEq8BCgtHZXRIb21lcGFnZRI4Lmdvb2dsZS5zaG9wcGluZy5tZXJj",
-            "aGFudC5hY2NvdW50cy52MS5HZXRIb21lcGFnZVJlcXVlc3QaLi5nb29nbGUu",
-            "c2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuSG9tZXBhZ2UiNtpBBG5h",
-            "bWWC0+STAikSJy9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8qL2hvbWVw",
-            "YWdlfRLYAQoOVXBkYXRlSG9tZXBhZ2USOy5nb29nbGUuc2hvcHBpbmcubWVy",
-            "Y2hhbnQuYWNjb3VudHMudjEuVXBkYXRlSG9tZXBhZ2VSZXF1ZXN0Gi4uZ29v",
-            "Z2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkhvbWVwYWdlIlna",
-            "QRRob21lcGFnZSx1cGRhdGVfbWFza4LT5JMCPDIwL2FjY291bnRzL3YxL3to",
-            "b21lcGFnZS5uYW1lPWFjY291bnRzLyovaG9tZXBhZ2V9Oghob21lcGFnZRK1",
-            "AQoNQ2xhaW1Ib21lcGFnZRI6Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5h",
-            "Y2NvdW50cy52MS5DbGFpbUhvbWVwYWdlUmVxdWVzdBouLmdvb2dsZS5zaG9w",
-            "cGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5Ib21lcGFnZSI4gtPkkwIyIi0v",
-            "YWNjb3VudHMvdjEve25hbWU9YWNjb3VudHMvKi9ob21lcGFnZX06Y2xhaW06",
-            "ASoSuwEKD1VuY2xhaW1Ib21lcGFnZRI8Lmdvb2dsZS5zaG9wcGluZy5tZXJj",
-            "aGFudC5hY2NvdW50cy52MS5VbmNsYWltSG9tZXBhZ2VSZXF1ZXN0Gi4uZ29v",
-            "Z2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkhvbWVwYWdlIjqC",
-            "0+STAjQiLy9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8qL2hvbWVwYWdl",
-            "fTp1bmNsYWltOgEqGkfKQRptZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbdJB",
-            "J2h0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvY29udGVudEKAAgoo",
-            "Y29tLmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MUINSG9t",
-            "ZXBhZ2VQcm90b1ABWkpjbG91ZC5nb29nbGUuY29tL2dvL3Nob3BwaW5nL21l",
-            "cmNoYW50L2FjY291bnRzL2FwaXYxL2FjY291bnRzcGI7YWNjb3VudHNwYqoC",
-            "JEdvb2dsZS5TaG9wcGluZy5NZXJjaGFudC5BY2NvdW50cy5WMcoCJEdvb2ds",
-            "ZVxTaG9wcGluZ1xNZXJjaGFudFxBY2NvdW50c1xWMeoCKEdvb2dsZTo6U2hv",
-            "cHBpbmc6Ok1lcmNoYW50OjpBY2NvdW50czo6VjFiBnByb3RvMw=="));
+            "aWVsZF9tYXNrLnByb3RvIrEBCghIb21lcGFnZRISCgRuYW1lGAEgASgJQgTi",
+            "QQEIEhYKA3VyaRgCIAEoCUIE4kEBAkgAiAEBEhUKB2NsYWltZWQYAyABKAhC",
+            "BOJBAQM6WupBVwojbWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb20vSG9tZXBh",
+            "Z2USG2FjY291bnRzL3thY2NvdW50fS9ob21lcGFnZSoJaG9tZXBhZ2VzMgho",
+            "b21lcGFnZUIGCgRfdXJpIlAKEkdldEhvbWVwYWdlUmVxdWVzdBI6CgRuYW1l",
+            "GAEgASgJQiziQQEC+kElCiNtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9I",
+            "b21lcGFnZSKWAQoVVXBkYXRlSG9tZXBhZ2VSZXF1ZXN0EkYKCGhvbWVwYWdl",
+            "GAEgASgLMi4uZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYx",
+            "LkhvbWVwYWdlQgTiQQECEjUKC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLkZpZWxkTWFza0IE4kEBASJrChRDbGFpbUhvbWVwYWdlUmVx",
+            "dWVzdBI6CgRuYW1lGAEgASgJQiziQQEC+kElCiNtZXJjaGFudGFwaS5nb29n",
+            "bGVhcGlzLmNvbS9Ib21lcGFnZRIXCglvdmVyd3JpdGUYAiABKAhCBOJBAQEi",
+            "VAoWVW5jbGFpbUhvbWVwYWdlUmVxdWVzdBI6CgRuYW1lGAEgASgJQiziQQEC",
+            "+kElCiNtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9Ib21lcGFnZTLdBgoP",
+            "SG9tZXBhZ2VTZXJ2aWNlEq8BCgtHZXRIb21lcGFnZRI4Lmdvb2dsZS5zaG9w",
+            "cGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5HZXRIb21lcGFnZVJlcXVlc3Qa",
+            "Li5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuSG9tZXBh",
+            "Z2UiNtpBBG5hbWWC0+STAikSJy9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50",
+            "cy8qL2hvbWVwYWdlfRLYAQoOVXBkYXRlSG9tZXBhZ2USOy5nb29nbGUuc2hv",
+            "cHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuVXBkYXRlSG9tZXBhZ2VSZXF1",
+            "ZXN0Gi4uZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkhv",
+            "bWVwYWdlIlnaQRRob21lcGFnZSx1cGRhdGVfbWFza4LT5JMCPDIwL2FjY291",
+            "bnRzL3YxL3tob21lcGFnZS5uYW1lPWFjY291bnRzLyovaG9tZXBhZ2V9Ogho",
+            "b21lcGFnZRK1AQoNQ2xhaW1Ib21lcGFnZRI6Lmdvb2dsZS5zaG9wcGluZy5t",
+            "ZXJjaGFudC5hY2NvdW50cy52MS5DbGFpbUhvbWVwYWdlUmVxdWVzdBouLmdv",
+            "b2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5Ib21lcGFnZSI4",
+            "gtPkkwIyIi0vYWNjb3VudHMvdjEve25hbWU9YWNjb3VudHMvKi9ob21lcGFn",
+            "ZX06Y2xhaW06ASoSuwEKD1VuY2xhaW1Ib21lcGFnZRI8Lmdvb2dsZS5zaG9w",
+            "cGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5VbmNsYWltSG9tZXBhZ2VSZXF1",
+            "ZXN0Gi4uZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkhv",
+            "bWVwYWdlIjqC0+STAjQiLy9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8q",
+            "L2hvbWVwYWdlfTp1bmNsYWltOgEqGkfKQRptZXJjaGFudGFwaS5nb29nbGVh",
+            "cGlzLmNvbdJBJ2h0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvY29u",
+            "dGVudEKAAgooY29tLmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50",
+            "cy52MUINSG9tZXBhZ2VQcm90b1ABWkpjbG91ZC5nb29nbGUuY29tL2dvL3No",
+            "b3BwaW5nL21lcmNoYW50L2FjY291bnRzL2FwaXYxL2FjY291bnRzcGI7YWNj",
+            "b3VudHNwYqoCJEdvb2dsZS5TaG9wcGluZy5NZXJjaGFudC5BY2NvdW50cy5W",
+            "McoCJEdvb2dsZVxTaG9wcGluZ1xNZXJjaGFudFxBY2NvdW50c1xWMeoCKEdv",
+            "b2dsZTo6U2hvcHBpbmc6Ok1lcmNoYW50OjpBY2NvdW50czo6VjFiBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -93,6 +94,10 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// the business to unlock features that require a verified website. For more
   /// information, see [Understanding online store URL
   /// verification](//support.google.com/merchants/answer/176793).
+  ///
+  /// For step-by-step instructions, see
+  /// [Manage homepage
+  /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-homepage-settings).
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Homepage : pb::IMessage<Homepage>
@@ -191,7 +196,12 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
     private bool claimed_;
     /// <summary>
     /// Output only. Whether the homepage is claimed. See
-    /// https://support.google.com/merchants/answer/176793.
+    /// [About online store URL
+    /// verification](https://support.google.com/merchants/answer/176793).
+    ///
+    /// This field is also `true` if the account inherits the claim from its
+    /// advanced account, or if the account is exempted from claiming, even when
+    /// the homepage isn't claimed directly on the account.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

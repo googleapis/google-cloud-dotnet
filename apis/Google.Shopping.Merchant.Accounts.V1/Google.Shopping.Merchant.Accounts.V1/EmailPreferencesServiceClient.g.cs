@@ -152,6 +152,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>EmailPreferencesService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support the `EmailPreferences` API.
+    /// 
+    /// For more information, see [Change your Merchant Center email
+    /// preferences](https://support.google.com/merchants/answer/9370919) and [Manage
+    /// Merchant Center email
+    /// preferences](https://developers.google.com/merchant/api/guides/accounts/email-notifications).
     /// </remarks>
     public abstract partial class EmailPreferencesServiceClient
     {
@@ -543,6 +548,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>EmailPreferencesService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support the `EmailPreferences` API.
+    /// 
+    /// For more information, see [Change your Merchant Center email
+    /// preferences](https://support.google.com/merchants/answer/9370919) and [Manage
+    /// Merchant Center email
+    /// preferences](https://developers.google.com/merchant/api/guides/accounts/email-notifications).
     /// </remarks>
     public sealed partial class EmailPreferencesServiceClientImpl : EmailPreferencesServiceClient
     {

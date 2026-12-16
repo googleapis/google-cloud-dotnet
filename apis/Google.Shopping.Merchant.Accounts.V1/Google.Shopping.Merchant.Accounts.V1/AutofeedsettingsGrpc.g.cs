@@ -26,6 +26,9 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support
   /// [autofeed](https://support.google.com/merchants/answer/7538732) setting.
+  ///
+  /// For more information, see [Configure Autofeed
+  /// settings](https://developers.google.com/merchant/api/guides/data-sources/manage-various-data-sources#autofeed-settings).
   /// </summary>
   public static partial class AutofeedSettingsService
   {

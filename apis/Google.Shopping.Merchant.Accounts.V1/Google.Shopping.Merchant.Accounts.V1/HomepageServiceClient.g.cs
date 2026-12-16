@@ -186,6 +186,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>HomepageService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support an API for a store's homepage.
+    /// 
+    /// For step-by-step instructions, see
+    /// [Manage homepage
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-homepage-settings).
     /// </remarks>
     public abstract partial class HomepageServiceClient
     {
@@ -557,6 +561,13 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Unclaims a store's homepage. Executing this method requires admin access.
+        /// 
+        /// This method only removes a claim made directly on the account. If the
+        /// account inherits the claim from its advanced account (for example, from an
+        /// advanced account that is exempted from claiming), the homepage stays
+        /// claimed: the method returns a successful response and `claimed` remains
+        /// `true`. If the account itself is exempted from claiming, the method returns
+        /// a `FAILED_PRECONDITION` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -566,6 +577,13 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Unclaims a store's homepage. Executing this method requires admin access.
+        /// 
+        /// This method only removes a claim made directly on the account. If the
+        /// account inherits the claim from its advanced account (for example, from an
+        /// advanced account that is exempted from claiming), the homepage stays
+        /// claimed: the method returns a successful response and `claimed` remains
+        /// `true`. If the account itself is exempted from claiming, the method returns
+        /// a `FAILED_PRECONDITION` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -575,6 +593,13 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Unclaims a store's homepage. Executing this method requires admin access.
+        /// 
+        /// This method only removes a claim made directly on the account. If the
+        /// account inherits the claim from its advanced account (for example, from an
+        /// advanced account that is exempted from claiming), the homepage stays
+        /// claimed: the method returns a successful response and `claimed` remains
+        /// `true`. If the account itself is exempted from claiming, the method returns
+        /// a `FAILED_PRECONDITION` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -586,6 +611,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>HomepageService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support an API for a store's homepage.
+    /// 
+    /// For step-by-step instructions, see
+    /// [Manage homepage
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-homepage-settings).
     /// </remarks>
     public sealed partial class HomepageServiceClientImpl : HomepageServiceClient
     {
@@ -764,6 +793,13 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Unclaims a store's homepage. Executing this method requires admin access.
+        /// 
+        /// This method only removes a claim made directly on the account. If the
+        /// account inherits the claim from its advanced account (for example, from an
+        /// advanced account that is exempted from claiming), the homepage stays
+        /// claimed: the method returns a successful response and `claimed` remains
+        /// `true`. If the account itself is exempted from claiming, the method returns
+        /// a `FAILED_PRECONDITION` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -776,6 +812,13 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Unclaims a store's homepage. Executing this method requires admin access.
+        /// 
+        /// This method only removes a claim made directly on the account. If the
+        /// account inherits the claim from its advanced account (for example, from an
+        /// advanced account that is exempted from claiming), the homepage stays
+        /// claimed: the method returns a successful response and `claimed` remains
+        /// `true`. If the account itself is exempted from claiming, the method returns
+        /// a `FAILED_PRECONDITION` error.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

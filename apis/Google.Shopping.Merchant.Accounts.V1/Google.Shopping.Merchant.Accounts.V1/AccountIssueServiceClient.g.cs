@@ -130,6 +130,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>AccountIssueService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support `AccountIssueService` API.
+    /// 
+    /// For more information, see [Account-level issues in Merchant
+    /// Center](https://support.google.com/merchants/answer/12153802#account) and
+    /// [View account
+    /// issues](https://developers.google.com/merchant/api/guides/accounts/view-issues).
     /// </remarks>
     public abstract partial class AccountIssueServiceClient
     {
@@ -412,6 +417,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>AccountIssueService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support `AccountIssueService` API.
+    /// 
+    /// For more information, see [Account-level issues in Merchant
+    /// Center](https://support.google.com/merchants/answer/12153802#account) and
+    /// [View account
+    /// issues](https://developers.google.com/merchant/api/guides/accounts/view-issues).
     /// </remarks>
     public sealed partial class AccountIssueServiceClientImpl : AccountIssueServiceClient
     {

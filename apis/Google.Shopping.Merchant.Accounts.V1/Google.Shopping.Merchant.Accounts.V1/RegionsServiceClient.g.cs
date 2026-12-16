@@ -267,6 +267,12 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// This API defines the following resource model:
     /// 
     /// - [Region][google.shopping.merchant.accounts.v1.Region]
+    /// 
+    /// For more information, see
+    /// [Create and update
+    /// regions](https://developers.google.com/merchant/api/guides/accounts/regions)
+    /// and [Manage region
+    /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
     /// </remarks>
     public abstract partial class RegionsServiceClient
     {
@@ -630,6 +636,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Creates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -640,6 +650,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Creates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -650,6 +664,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Creates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -749,6 +767,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Updates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -759,6 +781,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Updates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -769,6 +795,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Updates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -899,6 +929,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Deletes multiple regions by name from your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -909,6 +943,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Deletes multiple regions by name from your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -919,6 +957,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Deletes multiple regions by name from your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -1088,6 +1130,12 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// This API defines the following resource model:
     /// 
     /// - [Region][google.shopping.merchant.accounts.v1.Region]
+    /// 
+    /// For more information, see
+    /// [Create and update
+    /// regions](https://developers.google.com/merchant/api/guides/accounts/regions)
+    /// and [Manage region
+    /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
     /// </remarks>
     public sealed partial class RegionsServiceClientImpl : RegionsServiceClient
     {
@@ -1241,6 +1289,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Creates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1254,6 +1306,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Creates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1293,6 +1349,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Updates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1306,6 +1366,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Updates one or more regions in your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1345,6 +1409,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Deletes multiple regions by name from your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -1358,6 +1426,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
         /// <summary>
         /// Deletes multiple regions by name from your Merchant Center account.
         /// Executing this method requires admin access.
+        /// 
+        /// For more information, see
+        /// [Manage region
+        /// batching](https://developers.google.com/merchant/api/guides/accounts/manage-region-batching).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

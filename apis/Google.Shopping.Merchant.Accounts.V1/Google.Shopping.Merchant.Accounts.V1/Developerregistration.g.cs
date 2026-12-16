@@ -29,47 +29,47 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
             "bnQuYWNjb3VudHMudjEaHGdvb2dsZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8a",
             "F2dvb2dsZS9hcGkvY2xpZW50LnByb3RvGh9nb29nbGUvYXBpL2ZpZWxkX2Jl",
             "aGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jlc291cmNlLnByb3RvGhtnb29n",
-            "bGUvcHJvdG9idWYvZW1wdHkucHJvdG8i0QEKFURldmVsb3BlclJlZ2lzdHJh",
-            "dGlvbhIRCgRuYW1lGAEgASgJQgPgQQgSFAoHZ2NwX2lkcxgCIAMoCUID4EED",
-            "Oo4B6kGKAQowbWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb20vRGV2ZWxvcGVy",
-            "UmVnaXN0cmF0aW9uEihhY2NvdW50cy97YWNjb3VudH0vZGV2ZWxvcGVyUmVn",
-            "aXN0cmF0aW9uKhVkZXZlbG9wZXJSZWdpc3RyYXRpb24yFWRldmVsb3BlclJl",
-            "Z2lzdHJhdGlvbiJ6ChJSZWdpc3RlckdjcFJlcXVlc3QSRgoEbmFtZRgBIAEo",
-            "CUI44EEC+kEyCjBtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9EZXZlbG9w",
-            "ZXJSZWdpc3RyYXRpb24SHAoPZGV2ZWxvcGVyX2VtYWlsGAIgASgJQgPgQQUi",
-            "XgoUVW5yZWdpc3RlckdjcFJlcXVlc3QSRgoEbmFtZRgBIAEoCUI44EEC+kEy",
-            "CjBtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9EZXZlbG9wZXJSZWdpc3Ry",
-            "YXRpb24iaQofR2V0RGV2ZWxvcGVyUmVnaXN0cmF0aW9uUmVxdWVzdBJGCgRu",
-            "YW1lGAEgASgJQjjgQQL6QTIKMG1lcmNoYW50YXBpLmdvb2dsZWFwaXMuY29t",
-            "L0RldmVsb3BlclJlZ2lzdHJhdGlvbiI0CiRHZXRBY2NvdW50Rm9yR2NwUmVn",
-            "aXN0cmF0aW9uUmVzcG9uc2USDAoEbmFtZRgBIAEoCTKXBwocRGV2ZWxvcGVy",
-            "UmVnaXN0cmF0aW9uU2VydmljZRLRAQoLUmVnaXN0ZXJHY3ASOC5nb29nbGUu",
-            "c2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuUmVnaXN0ZXJHY3BSZXF1",
-            "ZXN0GjsuZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkRl",
-            "dmVsb3BlclJlZ2lzdHJhdGlvbiJLgtPkkwJFIkAvYWNjb3VudHMvdjEve25h",
-            "bWU9YWNjb3VudHMvKi9kZXZlbG9wZXJSZWdpc3RyYXRpb259OnJlZ2lzdGVy",
-            "R2NwOgEqEuMBChhHZXREZXZlbG9wZXJSZWdpc3RyYXRpb24SRS5nb29nbGUu",
-            "c2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuR2V0RGV2ZWxvcGVyUmVn",
-            "aXN0cmF0aW9uUmVxdWVzdBo7Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5h",
-            "Y2NvdW50cy52MS5EZXZlbG9wZXJSZWdpc3RyYXRpb24iQ9pBBG5hbWWC0+ST",
-            "AjYSNC9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8qL2RldmVsb3BlclJl",
-            "Z2lzdHJhdGlvbn0SsgEKDVVucmVnaXN0ZXJHY3ASOi5nb29nbGUuc2hvcHBp",
-            "bmcubWVyY2hhbnQuYWNjb3VudHMudjEuVW5yZWdpc3RlckdjcFJlcXVlc3Qa",
-            "Fi5nb29nbGUucHJvdG9idWYuRW1wdHkiTYLT5JMCRyJCL2FjY291bnRzL3Yx",
-            "L3tuYW1lPWFjY291bnRzLyovZGV2ZWxvcGVyUmVnaXN0cmF0aW9ufTp1bnJl",
-            "Z2lzdGVyR2NwOgEqEr4BChxHZXRBY2NvdW50Rm9yR2NwUmVnaXN0cmF0aW9u",
-            "EhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5GkouZ29vZ2xlLnNob3BwaW5nLm1l",
-            "cmNoYW50LmFjY291bnRzLnYxLkdldEFjY291bnRGb3JHY3BSZWdpc3RyYXRp",
-            "b25SZXNwb25zZSI6gtPkkwI0EjIvYWNjb3VudHMvdjEvYWNjb3VudHM6Z2V0",
-            "QWNjb3VudEZvckdjcFJlZ2lzdHJhdGlvbhpHykEabWVyY2hhbnRhcGkuZ29v",
-            "Z2xlYXBpcy5jb23SQSdodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRo",
-            "L2NvbnRlbnRCjQIKKGNvbS5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNj",
-            "b3VudHMudjFCGkRldmVsb3BlclJlZ2lzdHJhdGlvblByb3RvUAFaSmNsb3Vk",
-            "Lmdvb2dsZS5jb20vZ28vc2hvcHBpbmcvbWVyY2hhbnQvYWNjb3VudHMvYXBp",
-            "djEvYWNjb3VudHNwYjthY2NvdW50c3BiqgIkR29vZ2xlLlNob3BwaW5nLk1l",
-            "cmNoYW50LkFjY291bnRzLlYxygIkR29vZ2xlXFNob3BwaW5nXE1lcmNoYW50",
-            "XEFjY291bnRzXFYx6gIoR29vZ2xlOjpTaG9wcGluZzo6TWVyY2hhbnQ6OkFj",
-            "Y291bnRzOjpWMWIGcHJvdG8z"));
+            "bGUvcHJvdG9idWYvZW1wdHkucHJvdG8i0wEKFURldmVsb3BlclJlZ2lzdHJh",
+            "dGlvbhISCgRuYW1lGAEgASgJQgTiQQEIEhUKB2djcF9pZHMYAiADKAlCBOJB",
+            "AQM6jgHqQYoBCjBtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9EZXZlbG9w",
+            "ZXJSZWdpc3RyYXRpb24SKGFjY291bnRzL3thY2NvdW50fS9kZXZlbG9wZXJS",
+            "ZWdpc3RyYXRpb24qFWRldmVsb3BlclJlZ2lzdHJhdGlvbjIVZGV2ZWxvcGVy",
+            "UmVnaXN0cmF0aW9uInwKElJlZ2lzdGVyR2NwUmVxdWVzdBJHCgRuYW1lGAEg",
+            "ASgJQjniQQEC+kEyCjBtZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbS9EZXZl",
+            "bG9wZXJSZWdpc3RyYXRpb24SHQoPZGV2ZWxvcGVyX2VtYWlsGAIgASgJQgTi",
+            "QQEFIl8KFFVucmVnaXN0ZXJHY3BSZXF1ZXN0EkcKBG5hbWUYASABKAlCOeJB",
+            "AQL6QTIKMG1lcmNoYW50YXBpLmdvb2dsZWFwaXMuY29tL0RldmVsb3BlclJl",
+            "Z2lzdHJhdGlvbiJqCh9HZXREZXZlbG9wZXJSZWdpc3RyYXRpb25SZXF1ZXN0",
+            "EkcKBG5hbWUYASABKAlCOeJBAQL6QTIKMG1lcmNoYW50YXBpLmdvb2dsZWFw",
+            "aXMuY29tL0RldmVsb3BlclJlZ2lzdHJhdGlvbiI0CiRHZXRBY2NvdW50Rm9y",
+            "R2NwUmVnaXN0cmF0aW9uUmVzcG9uc2USDAoEbmFtZRgBIAEoCTKXBwocRGV2",
+            "ZWxvcGVyUmVnaXN0cmF0aW9uU2VydmljZRLRAQoLUmVnaXN0ZXJHY3ASOC5n",
+            "b29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuUmVnaXN0ZXJH",
+            "Y3BSZXF1ZXN0GjsuZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRz",
+            "LnYxLkRldmVsb3BlclJlZ2lzdHJhdGlvbiJLgtPkkwJFIkAvYWNjb3VudHMv",
+            "djEve25hbWU9YWNjb3VudHMvKi9kZXZlbG9wZXJSZWdpc3RyYXRpb259OnJl",
+            "Z2lzdGVyR2NwOgEqEuMBChhHZXREZXZlbG9wZXJSZWdpc3RyYXRpb24SRS5n",
+            "b29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuR2V0RGV2ZWxv",
+            "cGVyUmVnaXN0cmF0aW9uUmVxdWVzdBo7Lmdvb2dsZS5zaG9wcGluZy5tZXJj",
+            "aGFudC5hY2NvdW50cy52MS5EZXZlbG9wZXJSZWdpc3RyYXRpb24iQ9pBBG5h",
+            "bWWC0+STAjYSNC9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8qL2RldmVs",
+            "b3BlclJlZ2lzdHJhdGlvbn0SsgEKDVVucmVnaXN0ZXJHY3ASOi5nb29nbGUu",
+            "c2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuVW5yZWdpc3RlckdjcFJl",
+            "cXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHkiTYLT5JMCRyJCL2FjY291",
+            "bnRzL3YxL3tuYW1lPWFjY291bnRzLyovZGV2ZWxvcGVyUmVnaXN0cmF0aW9u",
+            "fTp1bnJlZ2lzdGVyR2NwOgEqEr4BChxHZXRBY2NvdW50Rm9yR2NwUmVnaXN0",
+            "cmF0aW9uEhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5GkouZ29vZ2xlLnNob3Bw",
+            "aW5nLm1lcmNoYW50LmFjY291bnRzLnYxLkdldEFjY291bnRGb3JHY3BSZWdp",
+            "c3RyYXRpb25SZXNwb25zZSI6gtPkkwI0EjIvYWNjb3VudHMvdjEvYWNjb3Vu",
+            "dHM6Z2V0QWNjb3VudEZvckdjcFJlZ2lzdHJhdGlvbhpHykEabWVyY2hhbnRh",
+            "cGkuZ29vZ2xlYXBpcy5jb23SQSdodHRwczovL3d3dy5nb29nbGVhcGlzLmNv",
+            "bS9hdXRoL2NvbnRlbnRCjQIKKGNvbS5nb29nbGUuc2hvcHBpbmcubWVyY2hh",
+            "bnQuYWNjb3VudHMudjFCGkRldmVsb3BlclJlZ2lzdHJhdGlvblByb3RvUAFa",
+            "SmNsb3VkLmdvb2dsZS5jb20vZ28vc2hvcHBpbmcvbWVyY2hhbnQvYWNjb3Vu",
+            "dHMvYXBpdjEvYWNjb3VudHNwYjthY2NvdW50c3BiqgIkR29vZ2xlLlNob3Bw",
+            "aW5nLk1lcmNoYW50LkFjY291bnRzLlYxygIkR29vZ2xlXFNob3BwaW5nXE1l",
+            "cmNoYW50XEFjY291bnRzXFYx6gIoR29vZ2xlOjpTaG9wcGluZzo6TWVyY2hh",
+            "bnQ6OkFjY291bnRzOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -86,6 +86,12 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   #region Messages
   /// <summary>
   /// Represents a developer registration owned by a Merchant account.
+  ///
+  /// For more information, see
+  /// [Register as a
+  /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration)
+  /// and [Manage and transition Google Cloud
+  /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects).
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeveloperRegistration : pb::IMessage<DeveloperRegistration>
@@ -137,9 +143,9 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
     public const int NameFieldNumber = 1;
     private string name_ = "";
     /// <summary>
-    /// Identifier. The `name` (ID) of the developer registration. Generated by the
-    /// Content API upon creation of a new `DeveloperRegistration`. The `account`
-    /// represents the merchant ID of the merchant that owns the registration.
+    /// Identifier. The `name` (ID) of the developer registration. Generated upon
+    /// creation of a new `DeveloperRegistration`. The `account` represents the
+    /// merchant ID of the merchant that owns the registration.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -375,6 +381,15 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
     /// Required. The name of the developer registration to be created for the
     /// merchant account that the GCP will be registered with. Format:
     /// `accounts/{account}/developerRegistration`
+    /// The {account} used must be the same account where user calling this API
+    /// method is directly added to.
+    ///
+    /// Note: The account used must be a production account (can't be a
+    /// [test
+    /// account](https://developers.google.com/merchant/api/guides/accounts/test-accounts))
+    /// and must have a [verified
+    /// website](https://support.google.com/merchants/answer/11586344) in Merchant
+    /// Center.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

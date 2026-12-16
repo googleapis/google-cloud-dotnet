@@ -46,6 +46,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
             yield return GbpaccountsReflection.Descriptor;
             yield return HomepageReflection.Descriptor;
             yield return LfpprovidersReflection.Descriptor;
+            yield return LoyaltyprogramReflection.Descriptor;
             yield return OmnichannelsettingsReflection.Descriptor;
             yield return OnlineReturnPolicyReflection.Descriptor;
             yield return PhoneverificationstateReflection.Descriptor;

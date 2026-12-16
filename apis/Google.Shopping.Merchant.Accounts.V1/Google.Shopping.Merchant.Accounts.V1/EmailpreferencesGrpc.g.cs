@@ -25,6 +25,11 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support the `EmailPreferences` API.
+  ///
+  /// For more information, see [Change your Merchant Center email
+  /// preferences](https://support.google.com/merchants/answer/9370919) and [Manage
+  /// Merchant Center email
+  /// preferences](https://developers.google.com/merchant/api/guides/accounts/email-notifications).
   /// </summary>
   public static partial class EmailPreferencesService
   {

@@ -25,6 +25,11 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support business info API.
+  ///
+  /// For more information, see [Add your business
+  /// information](https://support.google.com/merchants/answer/14286818#add_bus_info)
+  /// and [Update your business
+  /// information](https://developers.google.com/merchant/api/guides/accounts/create-accounts#update_your_business_information).
   /// </summary>
   public static partial class BusinessInfoService
   {
