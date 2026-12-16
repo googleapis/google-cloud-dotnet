@@ -173,6 +173,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>AccountRelationshipsService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support AccountRelationship API.
+    /// 
+    /// For more information, see [Account
+    /// relationships](https://developers.google.com/merchant/api/guides/accounts/relationships).
     /// </remarks>
     public abstract partial class AccountRelationshipsServiceClient
     {
@@ -628,6 +631,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>AccountRelationshipsService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support AccountRelationship API.
+    /// 
+    /// For more information, see [Account
+    /// relationships](https://developers.google.com/merchant/api/guides/accounts/relationships).
     /// </remarks>
     public sealed partial class AccountRelationshipsServiceClientImpl : AccountRelationshipsServiceClient
     {

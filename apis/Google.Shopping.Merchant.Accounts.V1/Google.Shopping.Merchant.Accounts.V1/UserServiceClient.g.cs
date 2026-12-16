@@ -224,6 +224,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>UserService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to support user API.
+    /// 
+    /// For more information, see [Control access to your
+    /// account](https://developers.google.com/merchant/api/guides/accounts/control-access).
     /// </remarks>
     public abstract partial class UserServiceClient
     {
@@ -1140,6 +1143,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>UserService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to support user API.
+    /// 
+    /// For more information, see [Control access to your
+    /// account](https://developers.google.com/merchant/api/guides/accounts/control-access).
     /// </remarks>
     public sealed partial class UserServiceClientImpl : UserServiceClient
     {

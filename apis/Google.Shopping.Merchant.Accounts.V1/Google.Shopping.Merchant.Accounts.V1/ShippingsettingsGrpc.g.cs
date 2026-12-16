@@ -26,6 +26,9 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to get method call shipping setting information per Merchant API
   /// method.
+  ///
+  /// For more information, see [Manage shipping
+  /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-shipping-settings).
   /// </summary>
   public static partial class ShippingSettingsService
   {
@@ -111,7 +114,7 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
 
       /// <summary>
       /// Replace the shipping setting of a business with the request shipping
-      /// setting. Executing this method requires admin access.
+      /// setting.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -201,7 +204,7 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Replace the shipping setting of a business with the request shipping
-      /// setting. Executing this method requires admin access.
+      /// setting.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -215,7 +218,7 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Replace the shipping setting of a business with the request shipping
-      /// setting. Executing this method requires admin access.
+      /// setting.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -227,7 +230,7 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Replace the shipping setting of a business with the request shipping
-      /// setting. Executing this method requires admin access.
+      /// setting.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -241,7 +244,7 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Replace the shipping setting of a business with the request shipping
-      /// setting. Executing this method requires admin access.
+      /// setting.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>

@@ -151,6 +151,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// The service facilitates the management of a merchant's LFP provider settings.
     /// This API defines the following resource model:
     /// - [LfpProvider][google.shopping.merchant.accounts.v1.LfpProvider]
+    /// 
+    /// For more information, see [Manage Local Feeds Partnership (LFP)
+    /// providers](https://developers.google.com/merchant/api/guides/accounts/manage-lfp-providers)
+    /// and [Manage local feeds
+    /// partnership](https://developers.google.com/merchant/api/guides/local-feeds-partnership/overview).
     /// </remarks>
     public abstract partial class LfpProvidersServiceClient
     {
@@ -520,6 +525,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// The service facilitates the management of a merchant's LFP provider settings.
     /// This API defines the following resource model:
     /// - [LfpProvider][google.shopping.merchant.accounts.v1.LfpProvider]
+    /// 
+    /// For more information, see [Manage Local Feeds Partnership (LFP)
+    /// providers](https://developers.google.com/merchant/api/guides/accounts/manage-lfp-providers)
+    /// and [Manage local feeds
+    /// partnership](https://developers.google.com/merchant/api/guides/local-feeds-partnership/overview).
     /// </remarks>
     public sealed partial class LfpProvidersServiceClientImpl : LfpProvidersServiceClient
     {

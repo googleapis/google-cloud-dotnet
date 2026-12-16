@@ -192,6 +192,14 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>DeveloperRegistrationService client wrapper, for convenient use.</summary>
     /// <remarks>
     /// Service to access Developer Registration.
+    /// 
+    /// For more information, see
+    /// [Register as a
+    /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration),
+    /// [Verify your account's connection to Merchant
+    /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access),
+    /// and [Manage and transition Google Cloud
+    /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects).
     /// </remarks>
     public abstract partial class DeveloperRegistrationServiceClient
     {
@@ -275,10 +283,33 @@ namespace Google.Shopping.Merchant.Accounts.V1
         public virtual DeveloperRegistrationService.DeveloperRegistrationServiceClient GrpcClient => throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Registers the GCP used for the API call to the shopping account passed in
-        /// the request. Will create a user with an "API developer" and add the
-        /// "developer_email" as a contact with "API notifications" email preference
-        /// on.
+        /// Registers the GCP used for the API call to the Merchant Center account
+        /// passed in the request. Will create a user with an "API developer" and add
+        /// the "developer_email" as a contact with "API notifications" email
+        /// preference on. Executing this method requires admin (`ADMIN`) access to the
+        /// Merchant Center account. For more information, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
+        /// 
+        /// Restrictions:
+        /// 
+        /// *  The caller account must be authenticated and must not impersonate
+        /// another
+        /// account at registration time. Registering for subaccounts is not
+        /// supported if the caller account is authenticated with the parent or the
+        /// managing advanced account.
+        /// 
+        /// *  The caller account must have a
+        /// [verified website](https://support.google.com/merchants/answer/11586344)
+        /// in Merchant Center.
+        /// 
+        /// *  [Test
+        /// accounts](https://developers.google.com/merchant/api/guides/accounts/test-accounts)
+        /// are not eligible for registration.
+        /// 
+        /// For step-by-step instructions, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -287,10 +318,33 @@ namespace Google.Shopping.Merchant.Accounts.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Registers the GCP used for the API call to the shopping account passed in
-        /// the request. Will create a user with an "API developer" and add the
-        /// "developer_email" as a contact with "API notifications" email preference
-        /// on.
+        /// Registers the GCP used for the API call to the Merchant Center account
+        /// passed in the request. Will create a user with an "API developer" and add
+        /// the "developer_email" as a contact with "API notifications" email
+        /// preference on. Executing this method requires admin (`ADMIN`) access to the
+        /// Merchant Center account. For more information, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
+        /// 
+        /// Restrictions:
+        /// 
+        /// *  The caller account must be authenticated and must not impersonate
+        /// another
+        /// account at registration time. Registering for subaccounts is not
+        /// supported if the caller account is authenticated with the parent or the
+        /// managing advanced account.
+        /// 
+        /// *  The caller account must have a
+        /// [verified website](https://support.google.com/merchants/answer/11586344)
+        /// in Merchant Center.
+        /// 
+        /// *  [Test
+        /// accounts](https://developers.google.com/merchant/api/guides/accounts/test-accounts)
+        /// are not eligible for registration.
+        /// 
+        /// For step-by-step instructions, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -299,10 +353,33 @@ namespace Google.Shopping.Merchant.Accounts.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Registers the GCP used for the API call to the shopping account passed in
-        /// the request. Will create a user with an "API developer" and add the
-        /// "developer_email" as a contact with "API notifications" email preference
-        /// on.
+        /// Registers the GCP used for the API call to the Merchant Center account
+        /// passed in the request. Will create a user with an "API developer" and add
+        /// the "developer_email" as a contact with "API notifications" email
+        /// preference on. Executing this method requires admin (`ADMIN`) access to the
+        /// Merchant Center account. For more information, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
+        /// 
+        /// Restrictions:
+        /// 
+        /// *  The caller account must be authenticated and must not impersonate
+        /// another
+        /// account at registration time. Registering for subaccounts is not
+        /// supported if the caller account is authenticated with the parent or the
+        /// managing advanced account.
+        /// 
+        /// *  The caller account must have a
+        /// [verified website](https://support.google.com/merchants/answer/11586344)
+        /// in Merchant Center.
+        /// 
+        /// *  [Test
+        /// accounts](https://developers.google.com/merchant/api/guides/accounts/test-accounts)
+        /// are not eligible for registration.
+        /// 
+        /// For step-by-step instructions, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -416,9 +493,17 @@ namespace Google.Shopping.Merchant.Accounts.V1
             GetDeveloperRegistrationAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Unregister the calling GCP from the calling shopping account. Note that the
-        /// GCP will still be able to access the API for at most 1 day from the
-        /// unregister succussful call.
+        /// Unregister the calling GCP from the calling Merchant Center account. Note
+        /// that the GCP will still be able to access the API for at most 1 day from
+        /// the successful unregistration call. Executing this method requires admin
+        /// (`ADMIN`) access to the Merchant Center account.
+        /// 
+        /// For more information, see [Manage and transition Google Cloud
+        /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects),
+        /// [Set up authentication for Merchant
+        /// API](https://developers.google.com/merchant/api/guides/quickstart/authentication),
+        /// and [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -427,9 +512,17 @@ namespace Google.Shopping.Merchant.Accounts.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Unregister the calling GCP from the calling shopping account. Note that the
-        /// GCP will still be able to access the API for at most 1 day from the
-        /// unregister succussful call.
+        /// Unregister the calling GCP from the calling Merchant Center account. Note
+        /// that the GCP will still be able to access the API for at most 1 day from
+        /// the successful unregistration call. Executing this method requires admin
+        /// (`ADMIN`) access to the Merchant Center account.
+        /// 
+        /// For more information, see [Manage and transition Google Cloud
+        /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects),
+        /// [Set up authentication for Merchant
+        /// API](https://developers.google.com/merchant/api/guides/quickstart/authentication),
+        /// and [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -438,9 +531,17 @@ namespace Google.Shopping.Merchant.Accounts.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Unregister the calling GCP from the calling shopping account. Note that the
-        /// GCP will still be able to access the API for at most 1 day from the
-        /// unregister succussful call.
+        /// Unregister the calling GCP from the calling Merchant Center account. Note
+        /// that the GCP will still be able to access the API for at most 1 day from
+        /// the successful unregistration call. Executing this method requires admin
+        /// (`ADMIN`) access to the Merchant Center account.
+        /// 
+        /// For more information, see [Manage and transition Google Cloud
+        /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects),
+        /// [Set up authentication for Merchant
+        /// API](https://developers.google.com/merchant/api/guides/quickstart/authentication),
+        /// and [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -450,6 +551,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Retrieves the merchant account that the calling GCP is registered with.
+        /// 
+        /// For more information, see [Verify your account's connection to Merchant
+        /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -459,6 +563,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Retrieves the merchant account that the calling GCP is registered with.
+        /// 
+        /// For more information, see [Verify your account's connection to Merchant
+        /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -468,6 +575,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Retrieves the merchant account that the calling GCP is registered with.
+        /// 
+        /// For more information, see [Verify your account's connection to Merchant
+        /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -479,6 +589,14 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <summary>DeveloperRegistrationService client wrapper implementation, for convenient use.</summary>
     /// <remarks>
     /// Service to access Developer Registration.
+    /// 
+    /// For more information, see
+    /// [Register as a
+    /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration),
+    /// [Verify your account's connection to Merchant
+    /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access),
+    /// and [Manage and transition Google Cloud
+    /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects).
     /// </remarks>
     public sealed partial class DeveloperRegistrationServiceClientImpl : DeveloperRegistrationServiceClient
     {
@@ -547,10 +665,33 @@ namespace Google.Shopping.Merchant.Accounts.V1
         partial void Modify_Empty(ref wkt::Empty request, ref gaxgrpc::CallSettings settings);
 
         /// <summary>
-        /// Registers the GCP used for the API call to the shopping account passed in
-        /// the request. Will create a user with an "API developer" and add the
-        /// "developer_email" as a contact with "API notifications" email preference
-        /// on.
+        /// Registers the GCP used for the API call to the Merchant Center account
+        /// passed in the request. Will create a user with an "API developer" and add
+        /// the "developer_email" as a contact with "API notifications" email
+        /// preference on. Executing this method requires admin (`ADMIN`) access to the
+        /// Merchant Center account. For more information, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
+        /// 
+        /// Restrictions:
+        /// 
+        /// *  The caller account must be authenticated and must not impersonate
+        /// another
+        /// account at registration time. Registering for subaccounts is not
+        /// supported if the caller account is authenticated with the parent or the
+        /// managing advanced account.
+        /// 
+        /// *  The caller account must have a
+        /// [verified website](https://support.google.com/merchants/answer/11586344)
+        /// in Merchant Center.
+        /// 
+        /// *  [Test
+        /// accounts](https://developers.google.com/merchant/api/guides/accounts/test-accounts)
+        /// are not eligible for registration.
+        /// 
+        /// For step-by-step instructions, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -562,10 +703,33 @@ namespace Google.Shopping.Merchant.Accounts.V1
         }
 
         /// <summary>
-        /// Registers the GCP used for the API call to the shopping account passed in
-        /// the request. Will create a user with an "API developer" and add the
-        /// "developer_email" as a contact with "API notifications" email preference
-        /// on.
+        /// Registers the GCP used for the API call to the Merchant Center account
+        /// passed in the request. Will create a user with an "API developer" and add
+        /// the "developer_email" as a contact with "API notifications" email
+        /// preference on. Executing this method requires admin (`ADMIN`) access to the
+        /// Merchant Center account. For more information, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
+        /// 
+        /// Restrictions:
+        /// 
+        /// *  The caller account must be authenticated and must not impersonate
+        /// another
+        /// account at registration time. Registering for subaccounts is not
+        /// supported if the caller account is authenticated with the parent or the
+        /// managing advanced account.
+        /// 
+        /// *  The caller account must have a
+        /// [verified website](https://support.google.com/merchants/answer/11586344)
+        /// in Merchant Center.
+        /// 
+        /// *  [Test
+        /// accounts](https://developers.google.com/merchant/api/guides/accounts/test-accounts)
+        /// are not eligible for registration.
+        /// 
+        /// For step-by-step instructions, see
+        /// [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -601,9 +765,17 @@ namespace Google.Shopping.Merchant.Accounts.V1
         }
 
         /// <summary>
-        /// Unregister the calling GCP from the calling shopping account. Note that the
-        /// GCP will still be able to access the API for at most 1 day from the
-        /// unregister succussful call.
+        /// Unregister the calling GCP from the calling Merchant Center account. Note
+        /// that the GCP will still be able to access the API for at most 1 day from
+        /// the successful unregistration call. Executing this method requires admin
+        /// (`ADMIN`) access to the Merchant Center account.
+        /// 
+        /// For more information, see [Manage and transition Google Cloud
+        /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects),
+        /// [Set up authentication for Merchant
+        /// API](https://developers.google.com/merchant/api/guides/quickstart/authentication),
+        /// and [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -615,9 +787,17 @@ namespace Google.Shopping.Merchant.Accounts.V1
         }
 
         /// <summary>
-        /// Unregister the calling GCP from the calling shopping account. Note that the
-        /// GCP will still be able to access the API for at most 1 day from the
-        /// unregister succussful call.
+        /// Unregister the calling GCP from the calling Merchant Center account. Note
+        /// that the GCP will still be able to access the API for at most 1 day from
+        /// the successful unregistration call. Executing this method requires admin
+        /// (`ADMIN`) access to the Merchant Center account.
+        /// 
+        /// For more information, see [Manage and transition Google Cloud
+        /// projects](https://developers.google.com/merchant/api/guides/accounts/manage-transition-gcp-projects),
+        /// [Set up authentication for Merchant
+        /// API](https://developers.google.com/merchant/api/guides/quickstart/authentication),
+        /// and [Register as a
+        /// developer](https://developers.google.com/merchant/api/guides/quickstart/registration#prerequisites).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -630,6 +810,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Retrieves the merchant account that the calling GCP is registered with.
+        /// 
+        /// For more information, see [Verify your account's connection to Merchant
+        /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -642,6 +825,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Retrieves the merchant account that the calling GCP is registered with.
+        /// 
+        /// For more information, see [Verify your account's connection to Merchant
+        /// API](https://developers.google.com/merchant/api/guides/accounts/verify-api-access).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

@@ -154,6 +154,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// Service to manage the automatic improvements of an account. The automatic
     /// improvements of the account can be used to automatically update products,
     /// improve images and shipping.
+    /// 
+    /// For more information, see [Automatic
+    /// improvements](https://support.google.com/merchants/answer/12157888) and
+    /// [Enable automatic
+    /// improvements](https://developers.google.com/merchant/api/guides/automatic-improvements/overview).
     /// </remarks>
     public abstract partial class AutomaticImprovementsServiceClient
     {
@@ -457,6 +462,11 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// Service to manage the automatic improvements of an account. The automatic
     /// improvements of the account can be used to automatically update products,
     /// improve images and shipping.
+    /// 
+    /// For more information, see [Automatic
+    /// improvements](https://support.google.com/merchants/answer/12157888) and
+    /// [Enable automatic
+    /// improvements](https://developers.google.com/merchant/api/guides/automatic-improvements/overview).
     /// </remarks>
     public sealed partial class AutomaticImprovementsServiceClientImpl : AutomaticImprovementsServiceClient
     {

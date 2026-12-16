@@ -196,6 +196,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// This service exposes methods to retrieve a business's
     /// participation in all available programs, in addition to methods for
     /// explicitly enabling or disabling participation in each program.
+    /// 
+    /// For more information, see
+    /// [Manage
+    /// programs](https://developers.google.com/merchant/api/guides/programs/overview).
     /// </remarks>
     public abstract partial class ProgramsServiceClient
     {
@@ -548,6 +552,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -557,6 +577,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -566,6 +602,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -575,6 +627,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -591,6 +659,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -607,6 +691,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -620,6 +720,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -636,6 +752,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -652,6 +784,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="name">
         /// Required. The name of the program for which to enable participation for the
@@ -794,6 +942,10 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// This service exposes methods to retrieve a business's
     /// participation in all available programs, in addition to methods for
     /// explicitly enabling or disabling participation in each program.
+    /// 
+    /// For more information, see
+    /// [Manage
+    /// programs](https://developers.google.com/merchant/api/guides/programs/overview).
     /// </remarks>
     public sealed partial class ProgramsServiceClientImpl : ProgramsServiceClient
     {
@@ -908,6 +1060,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -920,6 +1088,22 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Enable participation in the specified program for the account.
+        /// 
+        /// Executing this method requires administrator access. If the program is
+        /// already enabled, this method returns the current
+        /// [Program][google.shopping.merchant.accounts.v1.Program]
+        /// without making changes.
+        /// 
+        /// Before calling this method, check eligibility with
+        /// [GetProgram][google.shopping.merchant.accounts.v1.ProgramsService.GetProgram].
+        /// If the account isn't eligible to participate in the program (for example,
+        /// [state][google.shopping.merchant.accounts.v1.Program.state]
+        /// is `NOT_ELIGIBLE`), this method returns a `FAILED_PRECONDITION` error.
+        /// For more information about error response formats and error reasons, see
+        /// [Handle error
+        /// responses](https://developers.google.com/merchant/api/guides/error-handling)
+        /// and [Error
+        /// messages](https://developers.google.com/merchant/api/guides/error-messages).
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

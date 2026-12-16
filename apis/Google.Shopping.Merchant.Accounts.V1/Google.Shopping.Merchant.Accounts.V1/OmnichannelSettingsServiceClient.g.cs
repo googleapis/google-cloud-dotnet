@@ -216,6 +216,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// ## This API defines the following resource model:
     /// 
     /// [OmnichannelSetting][google.shopping.merchant.accounts.v1.OmnichannelSetting]
+    /// 
+    /// For more information, see [Manage omnichannel
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-omnichannel-settings).
     /// </remarks>
     public abstract partial class OmnichannelSettingsServiceClient
     {
@@ -939,6 +942,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// ## This API defines the following resource model:
     /// 
     /// [OmnichannelSetting][google.shopping.merchant.accounts.v1.OmnichannelSetting]
+    /// 
+    /// For more information, see [Manage omnichannel
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-omnichannel-settings).
     /// </remarks>
     public sealed partial class OmnichannelSettingsServiceClientImpl : OmnichannelSettingsServiceClient
     {

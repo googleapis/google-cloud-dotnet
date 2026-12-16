@@ -152,6 +152,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <remarks>
     /// Service to get method call shipping setting information per Merchant API
     /// method.
+    /// 
+    /// For more information, see [Manage shipping
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-shipping-settings).
     /// </remarks>
     public abstract partial class ShippingSettingsServiceClient
     {
@@ -347,7 +350,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Replace the shipping setting of a business with the request shipping
-        /// setting. Executing this method requires admin access.
+        /// setting.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -357,7 +360,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Replace the shipping setting of a business with the request shipping
-        /// setting. Executing this method requires admin access.
+        /// setting.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -367,7 +370,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Replace the shipping setting of a business with the request shipping
-        /// setting. Executing this method requires admin access.
+        /// setting.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -380,6 +383,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <remarks>
     /// Service to get method call shipping setting information per Merchant API
     /// method.
+    /// 
+    /// For more information, see [Manage shipping
+    /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-shipping-settings).
     /// </remarks>
     public sealed partial class ShippingSettingsServiceClientImpl : ShippingSettingsServiceClient
     {
@@ -455,7 +461,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Replace the shipping setting of a business with the request shipping
-        /// setting. Executing this method requires admin access.
+        /// setting.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -468,7 +474,7 @@ namespace Google.Shopping.Merchant.Accounts.V1
 
         /// <summary>
         /// Replace the shipping setting of a business with the request shipping
-        /// setting. Executing this method requires admin access.
+        /// setting.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

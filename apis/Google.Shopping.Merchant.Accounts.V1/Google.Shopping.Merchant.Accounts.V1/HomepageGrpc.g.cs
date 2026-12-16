@@ -25,6 +25,10 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support an API for a store's homepage.
+  ///
+  /// For step-by-step instructions, see
+  /// [Manage homepage
+  /// settings](https://developers.google.com/merchant/api/guides/accounts/manage-homepage-settings).
   /// </summary>
   public static partial class HomepageService
   {
@@ -174,6 +178,13 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
 
       /// <summary>
       /// Unclaims a store's homepage. Executing this method requires admin access.
+      ///
+      /// This method only removes a claim made directly on the account. If the
+      /// account inherits the claim from its advanced account (for example, from an
+      /// advanced account that is exempted from claiming), the homepage stays
+      /// claimed: the method returns a successful response and `claimed` remains
+      /// `true`. If the account itself is exempted from claiming, the method returns
+      /// a `FAILED_PRECONDITION` error.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -439,6 +450,13 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Unclaims a store's homepage. Executing this method requires admin access.
+      ///
+      /// This method only removes a claim made directly on the account. If the
+      /// account inherits the claim from its advanced account (for example, from an
+      /// advanced account that is exempted from claiming), the homepage stays
+      /// claimed: the method returns a successful response and `claimed` remains
+      /// `true`. If the account itself is exempted from claiming, the method returns
+      /// a `FAILED_PRECONDITION` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -452,6 +470,13 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Unclaims a store's homepage. Executing this method requires admin access.
+      ///
+      /// This method only removes a claim made directly on the account. If the
+      /// account inherits the claim from its advanced account (for example, from an
+      /// advanced account that is exempted from claiming), the homepage stays
+      /// claimed: the method returns a successful response and `claimed` remains
+      /// `true`. If the account itself is exempted from claiming, the method returns
+      /// a `FAILED_PRECONDITION` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -463,6 +488,13 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Unclaims a store's homepage. Executing this method requires admin access.
+      ///
+      /// This method only removes a claim made directly on the account. If the
+      /// account inherits the claim from its advanced account (for example, from an
+      /// advanced account that is exempted from claiming), the homepage stays
+      /// claimed: the method returns a successful response and `claimed` remains
+      /// `true`. If the account itself is exempted from claiming, the method returns
+      /// a `FAILED_PRECONDITION` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -476,6 +508,13 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
       }
       /// <summary>
       /// Unclaims a store's homepage. Executing this method requires admin access.
+      ///
+      /// This method only removes a claim made directly on the account. If the
+      /// account inherits the claim from its advanced account (for example, from an
+      /// advanced account that is exempted from claiming), the homepage stays
+      /// claimed: the method returns a successful response and `claimed` remains
+      /// `true`. If the account itself is exempted from claiming, the method returns
+      /// a `FAILED_PRECONDITION` error.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>

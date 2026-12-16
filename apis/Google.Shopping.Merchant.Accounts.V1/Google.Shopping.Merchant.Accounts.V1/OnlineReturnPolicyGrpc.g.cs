@@ -29,6 +29,9 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// ## programs. This API defines the following resource model:
   ///
   /// [OnlineReturnPolicy][google.shopping.merchant.accounts.v1.OnlineReturnPolicy]
+  ///
+  /// For more information, see [Manage your online return
+  /// policies](https://developers.google.com/merchant/api/guides/online-return-policies/overview).
   /// </summary>
   public static partial class OnlineReturnPolicyService
   {

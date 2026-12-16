@@ -4266,7 +4266,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-03-23T14:46:22.784426610Z",
-            "lastGeneratedCommit": "e68f10a40c8ab80216795391cfaa8e78ffbe8fdb",
+            "lastGeneratedCommit": "33303189ec9ea268e54e0bf1cf86fa933ebfc394",
             "lastReleasedCommit": "e68f10a40c8ab80216795391cfaa8e78ffbe8fdb",
             "apiPaths": [
                 "google/shopping/merchant/accounts/v1"

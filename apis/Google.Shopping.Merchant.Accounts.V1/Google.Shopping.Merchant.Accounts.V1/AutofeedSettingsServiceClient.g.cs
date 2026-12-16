@@ -153,6 +153,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <remarks>
     /// Service to support
     /// [autofeed](https://support.google.com/merchants/answer/7538732) setting.
+    /// 
+    /// For more information, see [Configure Autofeed
+    /// settings](https://developers.google.com/merchant/api/guides/data-sources/manage-various-data-sources#autofeed-settings).
     /// </remarks>
     public abstract partial class AutofeedSettingsServiceClient
     {
@@ -428,6 +431,9 @@ namespace Google.Shopping.Merchant.Accounts.V1
     /// <remarks>
     /// Service to support
     /// [autofeed](https://support.google.com/merchants/answer/7538732) setting.
+    /// 
+    /// For more information, see [Configure Autofeed
+    /// settings](https://developers.google.com/merchant/api/guides/data-sources/manage-various-data-sources#autofeed-settings).
     /// </remarks>
     public sealed partial class AutofeedSettingsServiceClientImpl : AutofeedSettingsServiceClient
     {

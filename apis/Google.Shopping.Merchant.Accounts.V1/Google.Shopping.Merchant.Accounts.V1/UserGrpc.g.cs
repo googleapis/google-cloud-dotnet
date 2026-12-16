@@ -25,6 +25,9 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support user API.
+  ///
+  /// For more information, see [Control access to your
+  /// account](https://developers.google.com/merchant/api/guides/accounts/control-access).
   /// </summary>
   public static partial class UserService
   {

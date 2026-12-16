@@ -28,55 +28,55 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
             "bXMucHJvdG8SJGdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52",
             "MRocZ29vZ2xlL2FwaS9hbm5vdGF0aW9ucy5wcm90bxoXZ29vZ2xlL2FwaS9j",
             "bGllbnQucHJvdG8aH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8a",
-            "GWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8imgQKB1Byb2dyYW0SEQoEbmFt",
-            "ZRgBIAEoCUID4EEIEh4KEWRvY3VtZW50YXRpb25fdXJpGAIgASgJQgPgQQMS",
-            "RwoFc3RhdGUYAyABKA4yMy5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNj",
-            "b3VudHMudjEuUHJvZ3JhbS5TdGF0ZUID4EEDEiAKE2FjdGl2ZV9yZWdpb25f",
-            "Y29kZXMYBCADKAlCA+BBAxJaChJ1bm1ldF9yZXF1aXJlbWVudHMYBSADKAsy",
-            "OS5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuUHJvZ3Jh",
-            "bS5SZXF1aXJlbWVudEID4EEDGmUKC1JlcXVpcmVtZW50EhIKBXRpdGxlGAEg",
-            "ASgJQgPgQQMSHgoRZG9jdW1lbnRhdGlvbl91cmkYAiABKAlCA+BBAxIiChVh",
-            "ZmZlY3RlZF9yZWdpb25fY29kZXMYAyADKAlCA+BBAyJLCgVTdGF0ZRIVChFT",
-            "VEFURV9VTlNQRUNJRklFRBAAEhAKDE5PVF9FTElHSUJMRRABEgwKCEVMSUdJ",
-            "QkxFEAISCwoHRU5BQkxFRBADOmHqQV4KIm1lcmNoYW50YXBpLmdvb2dsZWFw",
-            "aXMuY29tL1Byb2dyYW0SJWFjY291bnRzL3thY2NvdW50fS9wcm9ncmFtcy97",
-            "cHJvZ3JhbX0qCHByb2dyYW1zMgdwcm9ncmFtIk0KEUdldFByb2dyYW1SZXF1",
-            "ZXN0EjgKBG5hbWUYASABKAlCKuBBAvpBJAoibWVyY2hhbnRhcGkuZ29vZ2xl",
-            "YXBpcy5jb20vUHJvZ3JhbSKCAQoTTGlzdFByb2dyYW1zUmVxdWVzdBI6CgZw",
-            "YXJlbnQYASABKAlCKuBBAvpBJBIibWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5j",
-            "b20vUHJvZ3JhbRIWCglwYWdlX3NpemUYAiABKAVCA+BBARIXCgpwYWdlX3Rv",
-            "a2VuGAMgASgJQgPgQQEicAoUTGlzdFByb2dyYW1zUmVzcG9uc2USPwoIcHJv",
-            "Z3JhbXMYASADKAsyLS5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3Vu",
-            "dHMudjEuUHJvZ3JhbRIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiUAoURW5h",
-            "YmxlUHJvZ3JhbVJlcXVlc3QSOAoEbmFtZRgBIAEoCUIq4EEC+kEkCiJtZXJj",
-            "aGFudGFwaS5nb29nbGVhcGlzLmNvbS9Qcm9ncmFtIlEKFURpc2FibGVQcm9n",
-            "cmFtUmVxdWVzdBI4CgRuYW1lGAEgASgJQirgQQL6QSQKIm1lcmNoYW50YXBp",
-            "Lmdvb2dsZWFwaXMuY29tL1Byb2dyYW0y1AYKD1Byb2dyYW1zU2VydmljZRKu",
-            "AQoKR2V0UHJvZ3JhbRI3Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2Nv",
-            "dW50cy52MS5HZXRQcm9ncmFtUmVxdWVzdBotLmdvb2dsZS5zaG9wcGluZy5t",
-            "ZXJjaGFudC5hY2NvdW50cy52MS5Qcm9ncmFtIjjaQQRuYW1lgtPkkwIrEikv",
-            "YWNjb3VudHMvdjEve25hbWU9YWNjb3VudHMvKi9wcm9ncmFtcy8qfRLBAQoM",
-            "TGlzdFByb2dyYW1zEjkuZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291",
-            "bnRzLnYxLkxpc3RQcm9ncmFtc1JlcXVlc3QaOi5nb29nbGUuc2hvcHBpbmcu",
-            "bWVyY2hhbnQuYWNjb3VudHMudjEuTGlzdFByb2dyYW1zUmVzcG9uc2UiOtpB",
-            "BnBhcmVudILT5JMCKxIpL2FjY291bnRzL3YxL3twYXJlbnQ9YWNjb3VudHMv",
-            "Kn0vcHJvZ3JhbXMSvgEKDUVuYWJsZVByb2dyYW0SOi5nb29nbGUuc2hvcHBp",
-            "bmcubWVyY2hhbnQuYWNjb3VudHMudjEuRW5hYmxlUHJvZ3JhbVJlcXVlc3Qa",
-            "LS5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNjb3VudHMudjEuUHJvZ3Jh",
-            "bSJC2kEEbmFtZYLT5JMCNSIwL2FjY291bnRzL3YxL3tuYW1lPWFjY291bnRz",
-            "LyovcHJvZ3JhbXMvKn06ZW5hYmxlOgEqEsEBCg5EaXNhYmxlUHJvZ3JhbRI7",
-            "Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5EaXNhYmxl",
-            "UHJvZ3JhbVJlcXVlc3QaLS5nb29nbGUuc2hvcHBpbmcubWVyY2hhbnQuYWNj",
-            "b3VudHMudjEuUHJvZ3JhbSJD2kEEbmFtZYLT5JMCNiIxL2FjY291bnRzL3Yx",
-            "L3tuYW1lPWFjY291bnRzLyovcHJvZ3JhbXMvKn06ZGlzYWJsZToBKhpHykEa",
-            "bWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb23SQSdodHRwczovL3d3dy5nb29n",
-            "bGVhcGlzLmNvbS9hdXRoL2NvbnRlbnRCgAIKKGNvbS5nb29nbGUuc2hvcHBp",
-            "bmcubWVyY2hhbnQuYWNjb3VudHMudjFCDVByb2dyYW1zUHJvdG9QAVpKY2xv",
-            "dWQuZ29vZ2xlLmNvbS9nby9zaG9wcGluZy9tZXJjaGFudC9hY2NvdW50cy9h",
-            "cGl2MS9hY2NvdW50c3BiO2FjY291bnRzcGKqAiRHb29nbGUuU2hvcHBpbmcu",
-            "TWVyY2hhbnQuQWNjb3VudHMuVjHKAiRHb29nbGVcU2hvcHBpbmdcTWVyY2hh",
-            "bnRcQWNjb3VudHNcVjHqAihHb29nbGU6OlNob3BwaW5nOjpNZXJjaGFudDo6",
-            "QWNjb3VudHM6OlYxYgZwcm90bzM="));
+            "GWdvb2dsZS9hcGkvcmVzb3VyY2UucHJvdG8iogQKB1Byb2dyYW0SEgoEbmFt",
+            "ZRgBIAEoCUIE4kEBCBIfChFkb2N1bWVudGF0aW9uX3VyaRgCIAEoCUIE4kEB",
+            "AxJICgVzdGF0ZRgDIAEoDjIzLmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5h",
+            "Y2NvdW50cy52MS5Qcm9ncmFtLlN0YXRlQgTiQQEDEiEKE2FjdGl2ZV9yZWdp",
+            "b25fY29kZXMYBCADKAlCBOJBAQMSWwoSdW5tZXRfcmVxdWlyZW1lbnRzGAUg",
+            "AygLMjkuZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLlBy",
+            "b2dyYW0uUmVxdWlyZW1lbnRCBOJBAQMaaAoLUmVxdWlyZW1lbnQSEwoFdGl0",
+            "bGUYASABKAlCBOJBAQMSHwoRZG9jdW1lbnRhdGlvbl91cmkYAiABKAlCBOJB",
+            "AQMSIwoVYWZmZWN0ZWRfcmVnaW9uX2NvZGVzGAMgAygJQgTiQQEDIksKBVN0",
+            "YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASEAoMTk9UX0VMSUdJQkxFEAES",
+            "DAoIRUxJR0lCTEUQAhILCgdFTkFCTEVEEAM6YepBXgoibWVyY2hhbnRhcGku",
+            "Z29vZ2xlYXBpcy5jb20vUHJvZ3JhbRIlYWNjb3VudHMve2FjY291bnR9L3By",
+            "b2dyYW1zL3twcm9ncmFtfSoIcHJvZ3JhbXMyB3Byb2dyYW0iTgoRR2V0UHJv",
+            "Z3JhbVJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr4kEBAvpBJAoibWVyY2hhbnRh",
+            "cGkuZ29vZ2xlYXBpcy5jb20vUHJvZ3JhbSKFAQoTTGlzdFByb2dyYW1zUmVx",
+            "dWVzdBI7CgZwYXJlbnQYASABKAlCK+JBAQL6QSQSIm1lcmNoYW50YXBpLmdv",
+            "b2dsZWFwaXMuY29tL1Byb2dyYW0SFwoJcGFnZV9zaXplGAIgASgFQgTiQQEB",
+            "EhgKCnBhZ2VfdG9rZW4YAyABKAlCBOJBAQEicAoUTGlzdFByb2dyYW1zUmVz",
+            "cG9uc2USPwoIcHJvZ3JhbXMYASADKAsyLS5nb29nbGUuc2hvcHBpbmcubWVy",
+            "Y2hhbnQuYWNjb3VudHMudjEuUHJvZ3JhbRIXCg9uZXh0X3BhZ2VfdG9rZW4Y",
+            "AiABKAkiUQoURW5hYmxlUHJvZ3JhbVJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr",
+            "4kEBAvpBJAoibWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb20vUHJvZ3JhbSJS",
+            "ChVEaXNhYmxlUHJvZ3JhbVJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr4kEBAvpB",
+            "JAoibWVyY2hhbnRhcGkuZ29vZ2xlYXBpcy5jb20vUHJvZ3JhbTLUBgoPUHJv",
+            "Z3JhbXNTZXJ2aWNlEq4BCgpHZXRQcm9ncmFtEjcuZ29vZ2xlLnNob3BwaW5n",
+            "Lm1lcmNoYW50LmFjY291bnRzLnYxLkdldFByb2dyYW1SZXF1ZXN0Gi0uZ29v",
+            "Z2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291bnRzLnYxLlByb2dyYW0iONpB",
+            "BG5hbWWC0+STAisSKS9hY2NvdW50cy92MS97bmFtZT1hY2NvdW50cy8qL3By",
+            "b2dyYW1zLyp9EsEBCgxMaXN0UHJvZ3JhbXMSOS5nb29nbGUuc2hvcHBpbmcu",
+            "bWVyY2hhbnQuYWNjb3VudHMudjEuTGlzdFByb2dyYW1zUmVxdWVzdBo6Lmdv",
+            "b2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5MaXN0UHJvZ3Jh",
+            "bXNSZXNwb25zZSI62kEGcGFyZW50gtPkkwIrEikvYWNjb3VudHMvdjEve3Bh",
+            "cmVudD1hY2NvdW50cy8qfS9wcm9ncmFtcxK+AQoNRW5hYmxlUHJvZ3JhbRI6",
+            "Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MS5FbmFibGVQ",
+            "cm9ncmFtUmVxdWVzdBotLmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2Nv",
+            "dW50cy52MS5Qcm9ncmFtIkLaQQRuYW1lgtPkkwI1IjAvYWNjb3VudHMvdjEv",
+            "e25hbWU9YWNjb3VudHMvKi9wcm9ncmFtcy8qfTplbmFibGU6ASoSwQEKDkRp",
+            "c2FibGVQcm9ncmFtEjsuZ29vZ2xlLnNob3BwaW5nLm1lcmNoYW50LmFjY291",
+            "bnRzLnYxLkRpc2FibGVQcm9ncmFtUmVxdWVzdBotLmdvb2dsZS5zaG9wcGlu",
+            "Zy5tZXJjaGFudC5hY2NvdW50cy52MS5Qcm9ncmFtIkPaQQRuYW1lgtPkkwI2",
+            "IjEvYWNjb3VudHMvdjEve25hbWU9YWNjb3VudHMvKi9wcm9ncmFtcy8qfTpk",
+            "aXNhYmxlOgEqGkfKQRptZXJjaGFudGFwaS5nb29nbGVhcGlzLmNvbdJBJ2h0",
+            "dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvY29udGVudEKAAgooY29t",
+            "Lmdvb2dsZS5zaG9wcGluZy5tZXJjaGFudC5hY2NvdW50cy52MUINUHJvZ3Jh",
+            "bXNQcm90b1ABWkpjbG91ZC5nb29nbGUuY29tL2dvL3Nob3BwaW5nL21lcmNo",
+            "YW50L2FjY291bnRzL2FwaXYxL2FjY291bnRzcGI7YWNjb3VudHNwYqoCJEdv",
+            "b2dsZS5TaG9wcGluZy5NZXJjaGFudC5BY2NvdW50cy5WMcoCJEdvb2dsZVxT",
+            "aG9wcGluZ1xNZXJjaGFudFxBY2NvdW50c1xWMeoCKEdvb2dsZTo6U2hvcHBp",
+            "bmc6Ok1lcmNoYW50OjpBY2NvdW50czo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -101,13 +101,21 @@ namespace Google.Shopping.Merchant.Accounts.V1 {
   /// program, which enables products from a business's store to be shown across
   /// Google for free.
   ///
+  /// For more information, see
+  /// [Manage
+  /// programs](https://developers.google.com/merchant/api/guides/programs/overview).
+  ///
   /// The following list is the available set of program resource IDs accessible
   /// through the API:
   ///
-  /// * `checkout`
+  /// * [`checkout`](https://developers.google.com/merchant/api/guides/products/checkout-settings)
   /// * `free-listings`
+  /// * [`loyalty`](https://developers.google.com/merchant/api/guides/loyalty/loyalty-programs)
   /// * `product-ratings`
   /// * `shopping-ads`
+  /// * [`ucp-integration` (limited
+  /// access)](https://developers.google.com/merchant/api/reference/rest/accounts_v1alpha/accounts.programs.ucpSettings)
+  /// * [`youtube-affiliate`](https://support.google.com/merchants/answer/14815513)
   /// * `youtube-shopping-checkout`
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]

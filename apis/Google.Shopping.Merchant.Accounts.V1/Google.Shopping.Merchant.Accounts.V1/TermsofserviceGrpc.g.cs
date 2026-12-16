@@ -25,6 +25,10 @@ using grpc = global::Grpc.Core;
 namespace Google.Shopping.Merchant.Accounts.V1 {
   /// <summary>
   /// Service to support `TermsOfService` API.
+  ///
+  /// For more information, see
+  /// [Manage Terms of
+  /// Service](https://developers.google.com/merchant/api/guides/accounts/manage-tos-agreements).
   /// </summary>
   public static partial class TermsOfServiceService
   {
