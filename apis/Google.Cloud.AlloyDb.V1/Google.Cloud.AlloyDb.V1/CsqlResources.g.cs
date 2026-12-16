@@ -26,13 +26,13 @@ namespace Google.Cloud.AlloyDb.V1 {
           string.Concat(
             "Cixnb29nbGUvY2xvdWQvYWxsb3lkYi92MS9jc3FsX3Jlc291cmNlcy5wcm90",
             "bxIXZ29vZ2xlLmNsb3VkLmFsbG95ZGIudjEaH2dvb2dsZS9hcGkvZmllbGRf",
-            "YmVoYXZpb3IucHJvdG8iYAoXQ2xvdWRTUUxCYWNrdXBSdW5Tb3VyY2USDwoH",
-            "cHJvamVjdBgBIAEoCRIYCgtpbnN0YW5jZV9pZBgCIAEoCUID4EECEhoKDWJh",
-            "Y2t1cF9ydW5faWQYAyABKANCA+BBAkK7AQobY29tLmdvb2dsZS5jbG91ZC5h",
-            "bGxveWRiLnYxQhJDc3FsUmVzb3VyY2VzUHJvdG9QAVo1Y2xvdWQuZ29vZ2xl",
-            "LmNvbS9nby9hbGxveWRiL2FwaXYxL2FsbG95ZGJwYjthbGxveWRicGKqAhdH",
-            "b29nbGUuQ2xvdWQuQWxsb3lEYi5WMcoCF0dvb2dsZVxDbG91ZFxBbGxveURi",
-            "XFYx6gIaR29vZ2xlOjpDbG91ZDo6QWxsb3lEQjo6VjFiBnByb3RvMw=="));
+            "YmVoYXZpb3IucHJvdG8iYgoXQ2xvdWRTUUxCYWNrdXBSdW5Tb3VyY2USDwoH",
+            "cHJvamVjdBgBIAEoCRIZCgtpbnN0YW5jZV9pZBgCIAEoCUIE4kEBAhIbCg1i",
+            "YWNrdXBfcnVuX2lkGAMgASgDQgTiQQECQrsBChtjb20uZ29vZ2xlLmNsb3Vk",
+            "LmFsbG95ZGIudjFCEkNzcWxSZXNvdXJjZXNQcm90b1ABWjVjbG91ZC5nb29n",
+            "bGUuY29tL2dvL2FsbG95ZGIvYXBpdjEvYWxsb3lkYnBiO2FsbG95ZGJwYqoC",
+            "F0dvb2dsZS5DbG91ZC5BbGxveURiLlYxygIXR29vZ2xlXENsb3VkXEFsbG95",
+            "RGJcVjHqAhpHb29nbGU6OkNsb3VkOjpBbGxveURCOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {

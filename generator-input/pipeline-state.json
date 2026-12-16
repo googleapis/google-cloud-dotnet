@@ -202,7 +202,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-10-12T19:06:35.115983737Z",
-            "lastGeneratedCommit": "bb5b791bc013ef90cea669954f172f6da2590c57",
+            "lastGeneratedCommit": "d32b0820228a7d639d948ec9f28884c0be84c891",
             "lastReleasedCommit": "bb5b791bc013ef90cea669954f172f6da2590c57",
             "apiPaths": [
                 "google/cloud/alloydb/v1"
