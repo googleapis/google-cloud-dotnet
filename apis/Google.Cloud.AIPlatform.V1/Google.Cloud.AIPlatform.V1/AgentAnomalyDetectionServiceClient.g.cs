@@ -64,6 +64,14 @@ namespace Google.Cloud.AIPlatform.V1
             CreateAgentAnomalyDetectionScopeSettings = existing.CreateAgentAnomalyDetectionScopeSettings;
             CreateAgentAnomalyDetectionScopeOperationsSettings = existing.CreateAgentAnomalyDetectionScopeOperationsSettings.Clone();
             ListAgentAnomalyDetectionScopesSettings = existing.ListAgentAnomalyDetectionScopesSettings;
+            CreateDetectorSettings = existing.CreateDetectorSettings;
+            ListDetectorsSettings = existing.ListDetectorsSettings;
+            GetDetectorSettings = existing.GetDetectorSettings;
+            ListDetectorRevisionsSettings = existing.ListDetectorRevisionsSettings;
+            UpdateDetectorSettings = existing.UpdateDetectorSettings;
+            EnableDetectorSettings = existing.EnableDetectorSettings;
+            DisableDetectorSettings = existing.DisableDetectorSettings;
+            DeleteDetectorSettings = existing.DeleteDetectorSettings;
             ListAnalyzedSessionsSettings = existing.ListAnalyzedSessionsSettings;
             GetAnalyzedSessionSettings = existing.GetAnalyzedSessionSettings;
             ListAnalyzedInvocationsSettings = existing.ListAnalyzedInvocationsSettings;
@@ -255,6 +263,110 @@ namespace Google.Cloud.AIPlatform.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings ListAgentAnomalyDetectionScopesSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.CreateDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.CreateDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings CreateDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.ListDetectors</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.ListDetectorsAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ListDetectorsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.GetDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.GetDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings GetDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.ListDetectorRevisions</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings ListDetectorRevisionsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.UpdateDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.UpdateDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings UpdateDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.EnableDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.EnableDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings EnableDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.DisableDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.DisableDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings DisableDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AgentAnomalyDetectionServiceClient.DeleteDetector</c> and
+        /// <c>AgentAnomalyDetectionServiceClient.DeleteDetectorAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings DeleteDetectorSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -1713,6 +1825,1282 @@ namespace Google.Cloud.AIPlatform.V1
         }
 
         /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector CreateDetector(CreateDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(CreateDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(CreateDetectorRequest request, st::CancellationToken cancellationToken) =>
+            CreateDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector CreateDetector(string parent, Detector detector, string detectorId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateDetector(new CreateDetectorRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                DetectorId = detectorId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(string parent, Detector detector, string detectorId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateDetectorAsync(new CreateDetectorRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                DetectorId = detectorId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(string parent, Detector detector, string detectorId, st::CancellationToken cancellationToken) =>
+            CreateDetectorAsync(parent, detector, detectorId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector CreateDetector(gagr::LocationName parent, Detector detector, string detectorId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateDetector(new CreateDetectorRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                DetectorId = detectorId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(gagr::LocationName parent, Detector detector, string detectorId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateDetectorAsync(new CreateDetectorRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                DetectorId = detectorId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to create the Detector in.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="detector">
+        /// Required. The Detector to create.
+        /// </param>
+        /// <param name="detectorId">
+        /// Optional. The ID to use for the Detector, which becomes the final
+        /// component of its resource name. Must match
+        /// `^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$`. If omitted, the server generates one.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> CreateDetectorAsync(gagr::LocationName parent, Detector detector, string detectorId, st::CancellationToken cancellationToken) =>
+            CreateDetectorAsync(parent, detector, detectorId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorsResponse, Detector> ListDetectors(ListDetectorsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorsResponse, Detector> ListDetectorsAsync(ListDetectorsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to list the detectors from.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorsResponse, Detector> ListDetectors(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectors(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to list the detectors from.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorsResponse, Detector> ListDetectorsAsync(string parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to list the detectors from.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorsResponse, Detector> ListDetectors(gagr::LocationName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectors(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The resource name of the Location to list the detectors from.
+        /// Format: `projects/{project}/locations/{location}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorsResponse, Detector> ListDetectorsAsync(gagr::LocationName parent, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                ParentAsLocationName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector GetDetector(GetDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(GetDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(GetDetectorRequest request, st::CancellationToken cancellationToken) =>
+            GetDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector GetDetector(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetDetector(new GetDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            GetDetectorAsync(new GetDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(string name, st::CancellationToken cancellationToken) =>
+            GetDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector GetDetector(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            GetDetector(new GetDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            GetDetectorAsync(new GetDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The resource name of the detector.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> GetDetectorAsync(DetectorName name, st::CancellationToken cancellationToken) =>
+            GetDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisions(ListDetectorRevisionsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisionsAsync(ListDetectorRevisionsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The detector whose revisions to list.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisions(string name, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorRevisions(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The detector whose revisions to list.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisionsAsync(string name, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorRevisionsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The detector whose revisions to list.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisions(DetectorName name, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorRevisions(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The detector whose revisions to list.
+        /// Format: `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="pageToken">
+        /// The token returned from the previous request. A value of <c>null</c> or an empty string retrieves the first
+        /// page.
+        /// </param>
+        /// <param name="pageSize">
+        /// The size of page to request. The response will not be larger than this, but may be smaller. A value of
+        /// <c>null</c> or <c>0</c> uses a server-defined page size.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public virtual gax::PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisionsAsync(DetectorName name, string pageToken = null, int? pageSize = null, gaxgrpc::CallSettings callSettings = null)
+        {
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            };
+            if (pageToken != null)
+            {
+                request.PageToken = pageToken;
+            }
+            if (pageSize != null)
+            {
+                request.PageSize = pageSize.Value;
+            }
+            return ListDetectorRevisionsAsync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector UpdateDetector(UpdateDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> UpdateDetectorAsync(UpdateDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> UpdateDetectorAsync(UpdateDetectorRequest request, st::CancellationToken cancellationToken) =>
+            UpdateDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="detector">
+        /// Required. The detector resource to update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Optional. The list of fields to update. Supported paths are
+        /// `display_name`, `description` and `custom_detector_config`. `name` and
+        /// `state` are ignored if named; any other path is rejected with
+        /// INVALID_ARGUMENT.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector UpdateDetector(Detector detector, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateDetector(new UpdateDetectorRequest
+            {
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="detector">
+        /// Required. The detector resource to update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Optional. The list of fields to update. Supported paths are
+        /// `display_name`, `description` and `custom_detector_config`. `name` and
+        /// `state` are ignored if named; any other path is rejected with
+        /// INVALID_ARGUMENT.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> UpdateDetectorAsync(Detector detector, wkt::FieldMask updateMask, gaxgrpc::CallSettings callSettings = null) =>
+            UpdateDetectorAsync(new UpdateDetectorRequest
+            {
+                Detector = gax::GaxPreconditions.CheckNotNull(detector, nameof(detector)),
+                UpdateMask = updateMask,
+            }, callSettings);
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="detector">
+        /// Required. The detector resource to update.
+        /// </param>
+        /// <param name="updateMask">
+        /// Optional. The list of fields to update. Supported paths are
+        /// `display_name`, `description` and `custom_detector_config`. `name` and
+        /// `state` are ignored if named; any other path is rejected with
+        /// INVALID_ARGUMENT.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> UpdateDetectorAsync(Detector detector, wkt::FieldMask updateMask, st::CancellationToken cancellationToken) =>
+            UpdateDetectorAsync(detector, updateMask, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector EnableDetector(EnableDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(EnableDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(EnableDetectorRequest request, st::CancellationToken cancellationToken) =>
+            EnableDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector EnableDetector(string name, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetector(new EnableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetectorAsync(new EnableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(string name, st::CancellationToken cancellationToken) =>
+            EnableDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector EnableDetector(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetector(new EnableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetectorAsync(new EnableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(DetectorName name, st::CancellationToken cancellationToken) =>
+            EnableDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector EnableDetector(string name, string revisionId, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetector(new EnableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+                RevisionId = revisionId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(string name, string revisionId, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetectorAsync(new EnableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+                RevisionId = revisionId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(string name, string revisionId, st::CancellationToken cancellationToken) =>
+            EnableDetectorAsync(name, revisionId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector EnableDetector(DetectorName name, string revisionId, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetector(new EnableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+                RevisionId = revisionId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(DetectorName name, string revisionId, gaxgrpc::CallSettings callSettings = null) =>
+            EnableDetectorAsync(new EnableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+                RevisionId = revisionId ?? "",
+            }, callSettings);
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to enable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="revisionId">
+        /// Optional. The revision to run. Unset enables the detector's latest
+        /// revision, which is the common case: publish what I just wrote.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> EnableDetectorAsync(DetectorName name, string revisionId, st::CancellationToken cancellationToken) =>
+            EnableDetectorAsync(name, revisionId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector DisableDetector(DisableDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(DisableDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(DisableDetectorRequest request, st::CancellationToken cancellationToken) =>
+            DisableDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector DisableDetector(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DisableDetector(new DisableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DisableDetectorAsync(new DisableDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(string name, st::CancellationToken cancellationToken) =>
+            DisableDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual Detector DisableDetector(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            DisableDetector(new DisableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            DisableDetectorAsync(new DisableDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to disable.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<Detector> DisableDetectorAsync(DetectorName name, st::CancellationToken cancellationToken) =>
+            DisableDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void DeleteDetector(DeleteDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(DeleteDetectorRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(DeleteDetectorRequest request, st::CancellationToken cancellationToken) =>
+            DeleteDetectorAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void DeleteDetector(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteDetector(new DeleteDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(string name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteDetectorAsync(new DeleteDetectorRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(string name, st::CancellationToken cancellationToken) =>
+            DeleteDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual void DeleteDetector(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteDetector(new DeleteDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(DetectorName name, gaxgrpc::CallSettings callSettings = null) =>
+            DeleteDetectorAsync(new DeleteDetectorRequest
+            {
+                DetectorName = gax::GaxPreconditions.CheckNotNull(name, nameof(name)),
+            }, callSettings);
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the detector to delete.
+        /// Format:
+        /// `projects/{project}/locations/{location}/detectors/{detector}`
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task DeleteDetectorAsync(DetectorName name, st::CancellationToken cancellationToken) =>
+            DeleteDetectorAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
         /// Lists AnalyzedSessions in a MonitoredAgent.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -2745,6 +4133,22 @@ namespace Google.Cloud.AIPlatform.V1
 
         private readonly gaxgrpc::ApiCall<ListAgentAnomalyDetectionScopesRequest, ListAgentAnomalyDetectionScopesResponse> _callListAgentAnomalyDetectionScopes;
 
+        private readonly gaxgrpc::ApiCall<CreateDetectorRequest, Detector> _callCreateDetector;
+
+        private readonly gaxgrpc::ApiCall<ListDetectorsRequest, ListDetectorsResponse> _callListDetectors;
+
+        private readonly gaxgrpc::ApiCall<GetDetectorRequest, Detector> _callGetDetector;
+
+        private readonly gaxgrpc::ApiCall<ListDetectorRevisionsRequest, ListDetectorRevisionsResponse> _callListDetectorRevisions;
+
+        private readonly gaxgrpc::ApiCall<UpdateDetectorRequest, Detector> _callUpdateDetector;
+
+        private readonly gaxgrpc::ApiCall<EnableDetectorRequest, Detector> _callEnableDetector;
+
+        private readonly gaxgrpc::ApiCall<DisableDetectorRequest, Detector> _callDisableDetector;
+
+        private readonly gaxgrpc::ApiCall<DeleteDetectorRequest, wkt::Empty> _callDeleteDetector;
+
         private readonly gaxgrpc::ApiCall<ListAnalyzedSessionsRequest, ListAnalyzedSessionsResponse> _callListAnalyzedSessions;
 
         private readonly gaxgrpc::ApiCall<GetAnalyzedSessionRequest, AnalyzedSession> _callGetAnalyzedSession;
@@ -2806,6 +4210,30 @@ namespace Google.Cloud.AIPlatform.V1
             _callListAgentAnomalyDetectionScopes = clientHelper.BuildApiCall<ListAgentAnomalyDetectionScopesRequest, ListAgentAnomalyDetectionScopesResponse>("ListAgentAnomalyDetectionScopes", grpcClient.ListAgentAnomalyDetectionScopesAsync, grpcClient.ListAgentAnomalyDetectionScopes, effectiveSettings.ListAgentAnomalyDetectionScopesSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callListAgentAnomalyDetectionScopes);
             Modify_ListAgentAnomalyDetectionScopesApiCall(ref _callListAgentAnomalyDetectionScopes);
+            _callCreateDetector = clientHelper.BuildApiCall<CreateDetectorRequest, Detector>("CreateDetector", grpcClient.CreateDetectorAsync, grpcClient.CreateDetector, effectiveSettings.CreateDetectorSettings).WithGoogleRequestParam("parent", request => request.Parent);
+            Modify_ApiCall(ref _callCreateDetector);
+            Modify_CreateDetectorApiCall(ref _callCreateDetector);
+            _callListDetectors = clientHelper.BuildApiCall<ListDetectorsRequest, ListDetectorsResponse>("ListDetectors", grpcClient.ListDetectorsAsync, grpcClient.ListDetectors, effectiveSettings.ListDetectorsSettings).WithGoogleRequestParam("parent", request => request.Parent);
+            Modify_ApiCall(ref _callListDetectors);
+            Modify_ListDetectorsApiCall(ref _callListDetectors);
+            _callGetDetector = clientHelper.BuildApiCall<GetDetectorRequest, Detector>("GetDetector", grpcClient.GetDetectorAsync, grpcClient.GetDetector, effectiveSettings.GetDetectorSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callGetDetector);
+            Modify_GetDetectorApiCall(ref _callGetDetector);
+            _callListDetectorRevisions = clientHelper.BuildApiCall<ListDetectorRevisionsRequest, ListDetectorRevisionsResponse>("ListDetectorRevisions", grpcClient.ListDetectorRevisionsAsync, grpcClient.ListDetectorRevisions, effectiveSettings.ListDetectorRevisionsSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callListDetectorRevisions);
+            Modify_ListDetectorRevisionsApiCall(ref _callListDetectorRevisions);
+            _callUpdateDetector = clientHelper.BuildApiCall<UpdateDetectorRequest, Detector>("UpdateDetector", grpcClient.UpdateDetectorAsync, grpcClient.UpdateDetector, effectiveSettings.UpdateDetectorSettings).WithGoogleRequestParam("detector.name", request => request.Detector?.Name);
+            Modify_ApiCall(ref _callUpdateDetector);
+            Modify_UpdateDetectorApiCall(ref _callUpdateDetector);
+            _callEnableDetector = clientHelper.BuildApiCall<EnableDetectorRequest, Detector>("EnableDetector", grpcClient.EnableDetectorAsync, grpcClient.EnableDetector, effectiveSettings.EnableDetectorSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callEnableDetector);
+            Modify_EnableDetectorApiCall(ref _callEnableDetector);
+            _callDisableDetector = clientHelper.BuildApiCall<DisableDetectorRequest, Detector>("DisableDetector", grpcClient.DisableDetectorAsync, grpcClient.DisableDetector, effectiveSettings.DisableDetectorSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callDisableDetector);
+            Modify_DisableDetectorApiCall(ref _callDisableDetector);
+            _callDeleteDetector = clientHelper.BuildApiCall<DeleteDetectorRequest, wkt::Empty>("DeleteDetector", grpcClient.DeleteDetectorAsync, grpcClient.DeleteDetector, effectiveSettings.DeleteDetectorSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callDeleteDetector);
+            Modify_DeleteDetectorApiCall(ref _callDeleteDetector);
             _callListAnalyzedSessions = clientHelper.BuildApiCall<ListAnalyzedSessionsRequest, ListAnalyzedSessionsResponse>("ListAnalyzedSessions", grpcClient.ListAnalyzedSessionsAsync, grpcClient.ListAnalyzedSessions, effectiveSettings.ListAnalyzedSessionsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callListAnalyzedSessions);
             Modify_ListAnalyzedSessionsApiCall(ref _callListAnalyzedSessions);
@@ -2845,6 +4273,22 @@ namespace Google.Cloud.AIPlatform.V1
 
         partial void Modify_ListAgentAnomalyDetectionScopesApiCall(ref gaxgrpc::ApiCall<ListAgentAnomalyDetectionScopesRequest, ListAgentAnomalyDetectionScopesResponse> call);
 
+        partial void Modify_CreateDetectorApiCall(ref gaxgrpc::ApiCall<CreateDetectorRequest, Detector> call);
+
+        partial void Modify_ListDetectorsApiCall(ref gaxgrpc::ApiCall<ListDetectorsRequest, ListDetectorsResponse> call);
+
+        partial void Modify_GetDetectorApiCall(ref gaxgrpc::ApiCall<GetDetectorRequest, Detector> call);
+
+        partial void Modify_ListDetectorRevisionsApiCall(ref gaxgrpc::ApiCall<ListDetectorRevisionsRequest, ListDetectorRevisionsResponse> call);
+
+        partial void Modify_UpdateDetectorApiCall(ref gaxgrpc::ApiCall<UpdateDetectorRequest, Detector> call);
+
+        partial void Modify_EnableDetectorApiCall(ref gaxgrpc::ApiCall<EnableDetectorRequest, Detector> call);
+
+        partial void Modify_DisableDetectorApiCall(ref gaxgrpc::ApiCall<DisableDetectorRequest, Detector> call);
+
+        partial void Modify_DeleteDetectorApiCall(ref gaxgrpc::ApiCall<DeleteDetectorRequest, wkt::Empty> call);
+
         partial void Modify_ListAnalyzedSessionsApiCall(ref gaxgrpc::ApiCall<ListAnalyzedSessionsRequest, ListAnalyzedSessionsResponse> call);
 
         partial void Modify_GetAnalyzedSessionApiCall(ref gaxgrpc::ApiCall<GetAnalyzedSessionRequest, AnalyzedSession> call);
@@ -2883,6 +4327,22 @@ namespace Google.Cloud.AIPlatform.V1
         partial void Modify_CreateAgentAnomalyDetectionScopeRequest(ref CreateAgentAnomalyDetectionScopeRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_ListAgentAnomalyDetectionScopesRequest(ref ListAgentAnomalyDetectionScopesRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_CreateDetectorRequest(ref CreateDetectorRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_ListDetectorsRequest(ref ListDetectorsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_GetDetectorRequest(ref GetDetectorRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_ListDetectorRevisionsRequest(ref ListDetectorRevisionsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_UpdateDetectorRequest(ref UpdateDetectorRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_EnableDetectorRequest(ref EnableDetectorRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_DisableDetectorRequest(ref DisableDetectorRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_DeleteDetectorRequest(ref DeleteDetectorRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_ListAnalyzedSessionsRequest(ref ListAnalyzedSessionsRequest request, ref gaxgrpc::CallSettings settings);
 
@@ -3101,6 +4561,226 @@ namespace Google.Cloud.AIPlatform.V1
         }
 
         /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override Detector CreateDetector(CreateDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateDetectorRequest(ref request, ref callSettings);
+            return _callCreateDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Creates a new customer-defined Detector. The detector is always created
+        /// DISABLED; EnableDetector starts it scanning.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<Detector> CreateDetectorAsync(CreateDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateDetectorRequest(ref request, ref callSettings);
+            return _callCreateDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public override gax::PagedEnumerable<ListDetectorsResponse, Detector> ListDetectors(ListDetectorsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListDetectorsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedEnumerable<ListDetectorsRequest, ListDetectorsResponse, Detector>(_callListDetectors, request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the detectors in a Location.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public override gax::PagedAsyncEnumerable<ListDetectorsResponse, Detector> ListDetectorsAsync(ListDetectorsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListDetectorsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedAsyncEnumerable<ListDetectorsRequest, ListDetectorsResponse, Detector>(_callListDetectors, request, callSettings);
+        }
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override Detector GetDetector(GetDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetDetectorRequest(ref request, ref callSettings);
+            return _callGetDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Gets the details of a specific detector, including its current
+        /// configuration.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<Detector> GetDetectorAsync(GetDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_GetDetectorRequest(ref request, ref callSettings);
+            return _callGetDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable sequence of <see cref="Detector"/> resources.</returns>
+        public override gax::PagedEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisions(ListDetectorRevisionsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListDetectorRevisionsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedEnumerable<ListDetectorRevisionsRequest, ListDetectorRevisionsResponse, Detector>(_callListDetectorRevisions, request, callSettings);
+        }
+
+        /// <summary>
+        /// Lists the revisions of a detector, newest first. Each entry is the
+        /// detector as configured at one revision, with `revision_id` and
+        /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+        /// neither is a property of a revision, and GetDetector returns both.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A pageable asynchronous sequence of <see cref="Detector"/> resources.</returns>
+        public override gax::PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> ListDetectorRevisionsAsync(ListDetectorRevisionsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_ListDetectorRevisionsRequest(ref request, ref callSettings);
+            return new gaxgrpc::GrpcPagedAsyncEnumerable<ListDetectorRevisionsRequest, ListDetectorRevisionsResponse, Detector>(_callListDetectorRevisions, request, callSettings);
+        }
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override Detector UpdateDetector(UpdateDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateDetectorRequest(ref request, ref callSettings);
+            return _callUpdateDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Updates an existing detector. A mask covering `custom_detector_config`
+        /// replaces the whole config; `state` cannot be changed here, use
+        /// EnableDetector or DisableDetector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<Detector> UpdateDetectorAsync(UpdateDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_UpdateDetectorRequest(ref request, ref callSettings);
+            return _callUpdateDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override Detector EnableDetector(EnableDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_EnableDetectorRequest(ref request, ref callSettings);
+            return _callEnableDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Enables a specific detector so that it starts scanning, or updates an
+        /// already-ACTIVE detector to the requested configuration (see
+        /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+        /// detector that is already ACTIVE in the requested state succeeds and changes
+        /// nothing.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<Detector> EnableDetectorAsync(EnableDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_EnableDetectorRequest(ref request, ref callSettings);
+            return _callEnableDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override Detector DisableDetector(DisableDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DisableDetectorRequest(ref request, ref callSettings);
+            return _callDisableDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Disables a specific detector, so that it stops scanning. Disabling an
+        /// already-DISABLED detector succeeds and changes nothing. The detector's
+        /// config and history survive; only DeleteDetector removes a detector.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<Detector> DisableDetectorAsync(DisableDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DisableDetectorRequest(ref request, ref callSettings);
+            return _callDisableDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override void DeleteDetector(DeleteDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteDetectorRequest(ref request, ref callSettings);
+            _callDeleteDetector.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Deletes a specific detector. Hard and irreversible: the detector is gone
+        /// from every read path at once.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task DeleteDetectorAsync(DeleteDetectorRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DeleteDetectorRequest(ref request, ref callSettings);
+            return _callDeleteDetector.Async(request, callSettings);
+        }
+
+        /// <summary>
         /// Lists AnalyzedSessions in a MonitoredAgent.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -3291,6 +4971,14 @@ namespace Google.Cloud.AIPlatform.V1
     {
     }
 
+    public partial class ListDetectorsRequest : gaxgrpc::IPageRequest
+    {
+    }
+
+    public partial class ListDetectorRevisionsRequest : gaxgrpc::IPageRequest
+    {
+    }
+
     public partial class ListAnalyzedSessionsRequest : gaxgrpc::IPageRequest
     {
     }
@@ -3315,6 +5003,22 @@ namespace Google.Cloud.AIPlatform.V1
     {
         /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
         public scg::IEnumerator<AgentAnomalyDetectionScope> GetEnumerator() => AgentAnomalyDetectionScopes.GetEnumerator();
+
+        sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
+    }
+
+    public partial class ListDetectorsResponse : gaxgrpc::IPageResponse<Detector>
+    {
+        /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
+        public scg::IEnumerator<Detector> GetEnumerator() => Detectors.GetEnumerator();
+
+        sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
+    }
+
+    public partial class ListDetectorRevisionsResponse : gaxgrpc::IPageResponse<Detector>
+    {
+        /// <summary>Returns an enumerator that iterates through the resources in this response.</summary>
+        public scg::IEnumerator<Detector> GetEnumerator() => Detectors.GetEnumerator();
 
         sc::IEnumerator sc::IEnumerable.GetEnumerator() => GetEnumerator();
     }

@@ -90,6 +90,30 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesResponse> __Marshaller_google_cloud_aiplatform_v1_ListAgentAnomalyDetectionScopesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_CreateDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.Detector> __Marshaller_google_cloud_aiplatform_v1_Detector = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.Detector.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest> __Marshaller_google_cloud_aiplatform_v1_ListDetectorsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse> __Marshaller_google_cloud_aiplatform_v1_ListDetectorsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.GetDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_GetDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.GetDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest> __Marshaller_google_cloud_aiplatform_v1_ListDetectorRevisionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse> __Marshaller_google_cloud_aiplatform_v1_ListDetectorRevisionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_UpdateDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_EnableDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_DisableDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest> __Marshaller_google_cloud_aiplatform_v1_DeleteDetectorRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Protobuf.WellKnownTypes.Empty> __Marshaller_google_protobuf_Empty = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Protobuf.WellKnownTypes.Empty.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsRequest> __Marshaller_google_cloud_aiplatform_v1_ListAnalyzedSessionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsResponse> __Marshaller_google_cloud_aiplatform_v1_ListAnalyzedSessionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsResponse.Parser));
@@ -175,6 +199,70 @@ namespace Google.Cloud.AIPlatform.V1 {
         "ListAgentAnomalyDetectionScopes",
         __Marshaller_google_cloud_aiplatform_v1_ListAgentAnomalyDetectionScopesRequest,
         __Marshaller_google_cloud_aiplatform_v1_ListAgentAnomalyDetectionScopesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector> __Method_CreateDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateDetector",
+        __Marshaller_google_cloud_aiplatform_v1_CreateDetectorRequest,
+        __Marshaller_google_cloud_aiplatform_v1_Detector);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse> __Method_ListDetectors = new grpc::Method<global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListDetectors",
+        __Marshaller_google_cloud_aiplatform_v1_ListDetectorsRequest,
+        __Marshaller_google_cloud_aiplatform_v1_ListDetectorsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.GetDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector> __Method_GetDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.GetDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetDetector",
+        __Marshaller_google_cloud_aiplatform_v1_GetDetectorRequest,
+        __Marshaller_google_cloud_aiplatform_v1_Detector);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse> __Method_ListDetectorRevisions = new grpc::Method<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListDetectorRevisions",
+        __Marshaller_google_cloud_aiplatform_v1_ListDetectorRevisionsRequest,
+        __Marshaller_google_cloud_aiplatform_v1_ListDetectorRevisionsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector> __Method_UpdateDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateDetector",
+        __Marshaller_google_cloud_aiplatform_v1_UpdateDetectorRequest,
+        __Marshaller_google_cloud_aiplatform_v1_Detector);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector> __Method_EnableDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "EnableDetector",
+        __Marshaller_google_cloud_aiplatform_v1_EnableDetectorRequest,
+        __Marshaller_google_cloud_aiplatform_v1_Detector);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector> __Method_DisableDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DisableDetector",
+        __Marshaller_google_cloud_aiplatform_v1_DisableDetectorRequest,
+        __Marshaller_google_cloud_aiplatform_v1_Detector);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest, global::Google.Protobuf.WellKnownTypes.Empty> __Method_DeleteDetector = new grpc::Method<global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest, global::Google.Protobuf.WellKnownTypes.Empty>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteDetector",
+        __Marshaller_google_cloud_aiplatform_v1_DeleteDetectorRequest,
+        __Marshaller_google_protobuf_Empty);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsRequest, global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsResponse> __Method_ListAnalyzedSessions = new grpc::Method<global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsRequest, global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsResponse>(
@@ -326,6 +414,116 @@ namespace Google.Cloud.AIPlatform.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesResponse> ListAgentAnomalyDetectionScopes(global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new customer-defined Detector. The detector is always created
+      /// DISABLED; EnableDetector starts it scanning.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.Detector> CreateDetector(global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists the detectors in a Location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse> ListDetectors(global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets the details of a specific detector, including its current
+      /// configuration.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.Detector> GetDetector(global::Google.Cloud.AIPlatform.V1.GetDetectorRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists the revisions of a detector, newest first. Each entry is the
+      /// detector as configured at one revision, with `revision_id` and
+      /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+      /// neither is a property of a revision, and GetDetector returns both.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse> ListDetectorRevisions(global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Updates an existing detector. A mask covering `custom_detector_config`
+      /// replaces the whole config; `state` cannot be changed here, use
+      /// EnableDetector or DisableDetector.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.Detector> UpdateDetector(global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Enables a specific detector so that it starts scanning, or updates an
+      /// already-ACTIVE detector to the requested configuration (see
+      /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+      /// detector that is already ACTIVE in the requested state succeeds and changes
+      /// nothing.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.Detector> EnableDetector(global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Disables a specific detector, so that it stops scanning. Disabling an
+      /// already-DISABLED detector succeeds and changes nothing. The detector's
+      /// config and history survive; only DeleteDetector removes a detector.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AIPlatform.V1.Detector> DisableDetector(global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a specific detector. Hard and irreversible: the detector is gone
+      /// from every read path at once.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Protobuf.WellKnownTypes.Empty> DeleteDetector(global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -831,6 +1029,446 @@ namespace Google.Cloud.AIPlatform.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListAgentAnomalyDetectionScopes, null, options, request);
       }
       /// <summary>
+      /// Creates a new customer-defined Detector. The detector is always created
+      /// DISABLED; EnableDetector starts it scanning.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector CreateDetector(global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new customer-defined Detector. The detector is always created
+      /// DISABLED; EnableDetector starts it scanning.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector CreateDetector(global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateDetector, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new customer-defined Detector. The detector is always created
+      /// DISABLED; EnableDetector starts it scanning.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> CreateDetectorAsync(global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new customer-defined Detector. The detector is always created
+      /// DISABLED; EnableDetector starts it scanning.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> CreateDetectorAsync(global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateDetector, null, options, request);
+      }
+      /// <summary>
+      /// Lists the detectors in a Location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse ListDetectors(global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListDetectors(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists the detectors in a Location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse ListDetectors(global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListDetectors, null, options, request);
+      }
+      /// <summary>
+      /// Lists the detectors in a Location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse> ListDetectorsAsync(global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListDetectorsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists the detectors in a Location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse> ListDetectorsAsync(global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListDetectors, null, options, request);
+      }
+      /// <summary>
+      /// Gets the details of a specific detector, including its current
+      /// configuration.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector GetDetector(global::Google.Cloud.AIPlatform.V1.GetDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets the details of a specific detector, including its current
+      /// configuration.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector GetDetector(global::Google.Cloud.AIPlatform.V1.GetDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetDetector, null, options, request);
+      }
+      /// <summary>
+      /// Gets the details of a specific detector, including its current
+      /// configuration.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> GetDetectorAsync(global::Google.Cloud.AIPlatform.V1.GetDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets the details of a specific detector, including its current
+      /// configuration.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> GetDetectorAsync(global::Google.Cloud.AIPlatform.V1.GetDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetDetector, null, options, request);
+      }
+      /// <summary>
+      /// Lists the revisions of a detector, newest first. Each entry is the
+      /// detector as configured at one revision, with `revision_id` and
+      /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+      /// neither is a property of a revision, and GetDetector returns both.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse ListDetectorRevisions(global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListDetectorRevisions(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists the revisions of a detector, newest first. Each entry is the
+      /// detector as configured at one revision, with `revision_id` and
+      /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+      /// neither is a property of a revision, and GetDetector returns both.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse ListDetectorRevisions(global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListDetectorRevisions, null, options, request);
+      }
+      /// <summary>
+      /// Lists the revisions of a detector, newest first. Each entry is the
+      /// detector as configured at one revision, with `revision_id` and
+      /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+      /// neither is a property of a revision, and GetDetector returns both.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse> ListDetectorRevisionsAsync(global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListDetectorRevisionsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists the revisions of a detector, newest first. Each entry is the
+      /// detector as configured at one revision, with `revision_id` and
+      /// `revision_create_time` set. `state` and `selected_revision_id` are unset:
+      /// neither is a property of a revision, and GetDetector returns both.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse> ListDetectorRevisionsAsync(global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListDetectorRevisions, null, options, request);
+      }
+      /// <summary>
+      /// Updates an existing detector. A mask covering `custom_detector_config`
+      /// replaces the whole config; `state` cannot be changed here, use
+      /// EnableDetector or DisableDetector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector UpdateDetector(global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates an existing detector. A mask covering `custom_detector_config`
+      /// replaces the whole config; `state` cannot be changed here, use
+      /// EnableDetector or DisableDetector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector UpdateDetector(global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateDetector, null, options, request);
+      }
+      /// <summary>
+      /// Updates an existing detector. A mask covering `custom_detector_config`
+      /// replaces the whole config; `state` cannot be changed here, use
+      /// EnableDetector or DisableDetector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> UpdateDetectorAsync(global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates an existing detector. A mask covering `custom_detector_config`
+      /// replaces the whole config; `state` cannot be changed here, use
+      /// EnableDetector or DisableDetector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> UpdateDetectorAsync(global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateDetector, null, options, request);
+      }
+      /// <summary>
+      /// Enables a specific detector so that it starts scanning, or updates an
+      /// already-ACTIVE detector to the requested configuration (see
+      /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+      /// detector that is already ACTIVE in the requested state succeeds and changes
+      /// nothing.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector EnableDetector(global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return EnableDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Enables a specific detector so that it starts scanning, or updates an
+      /// already-ACTIVE detector to the requested configuration (see
+      /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+      /// detector that is already ACTIVE in the requested state succeeds and changes
+      /// nothing.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector EnableDetector(global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_EnableDetector, null, options, request);
+      }
+      /// <summary>
+      /// Enables a specific detector so that it starts scanning, or updates an
+      /// already-ACTIVE detector to the requested configuration (see
+      /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+      /// detector that is already ACTIVE in the requested state succeeds and changes
+      /// nothing.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> EnableDetectorAsync(global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return EnableDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Enables a specific detector so that it starts scanning, or updates an
+      /// already-ACTIVE detector to the requested configuration (see
+      /// `EnableDetectorRequest` for how `revision_id` is resolved). Enabling a
+      /// detector that is already ACTIVE in the requested state succeeds and changes
+      /// nothing.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> EnableDetectorAsync(global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_EnableDetector, null, options, request);
+      }
+      /// <summary>
+      /// Disables a specific detector, so that it stops scanning. Disabling an
+      /// already-DISABLED detector succeeds and changes nothing. The detector's
+      /// config and history survive; only DeleteDetector removes a detector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector DisableDetector(global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DisableDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Disables a specific detector, so that it stops scanning. Disabling an
+      /// already-DISABLED detector succeeds and changes nothing. The detector's
+      /// config and history survive; only DeleteDetector removes a detector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AIPlatform.V1.Detector DisableDetector(global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DisableDetector, null, options, request);
+      }
+      /// <summary>
+      /// Disables a specific detector, so that it stops scanning. Disabling an
+      /// already-DISABLED detector succeeds and changes nothing. The detector's
+      /// config and history survive; only DeleteDetector removes a detector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> DisableDetectorAsync(global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DisableDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Disables a specific detector, so that it stops scanning. Disabling an
+      /// already-DISABLED detector succeeds and changes nothing. The detector's
+      /// config and history survive; only DeleteDetector removes a detector.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AIPlatform.V1.Detector> DisableDetectorAsync(global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DisableDetector, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a specific detector. Hard and irreversible: the detector is gone
+      /// from every read path at once.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty DeleteDetector(global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteDetector(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a specific detector. Hard and irreversible: the detector is gone
+      /// from every read path at once.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Protobuf.WellKnownTypes.Empty DeleteDetector(global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteDetector, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a specific detector. Hard and irreversible: the detector is gone
+      /// from every read path at once.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> DeleteDetectorAsync(global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteDetectorAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a specific detector. Hard and irreversible: the detector is gone
+      /// from every read path at once.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Protobuf.WellKnownTypes.Empty> DeleteDetectorAsync(global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteDetector, null, options, request);
+      }
+      /// <summary>
       /// Lists AnalyzedSessions in a MonitoredAgent.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -1200,6 +1838,14 @@ namespace Google.Cloud.AIPlatform.V1 {
           .AddMethod(__Method_DeleteAgentAnomalyDetectionScope, serviceImpl.DeleteAgentAnomalyDetectionScope)
           .AddMethod(__Method_CreateAgentAnomalyDetectionScope, serviceImpl.CreateAgentAnomalyDetectionScope)
           .AddMethod(__Method_ListAgentAnomalyDetectionScopes, serviceImpl.ListAgentAnomalyDetectionScopes)
+          .AddMethod(__Method_CreateDetector, serviceImpl.CreateDetector)
+          .AddMethod(__Method_ListDetectors, serviceImpl.ListDetectors)
+          .AddMethod(__Method_GetDetector, serviceImpl.GetDetector)
+          .AddMethod(__Method_ListDetectorRevisions, serviceImpl.ListDetectorRevisions)
+          .AddMethod(__Method_UpdateDetector, serviceImpl.UpdateDetector)
+          .AddMethod(__Method_EnableDetector, serviceImpl.EnableDetector)
+          .AddMethod(__Method_DisableDetector, serviceImpl.DisableDetector)
+          .AddMethod(__Method_DeleteDetector, serviceImpl.DeleteDetector)
           .AddMethod(__Method_ListAnalyzedSessions, serviceImpl.ListAnalyzedSessions)
           .AddMethod(__Method_GetAnalyzedSession, serviceImpl.GetAnalyzedSession)
           .AddMethod(__Method_ListAnalyzedInvocations, serviceImpl.ListAnalyzedInvocations)
@@ -1223,6 +1869,14 @@ namespace Google.Cloud.AIPlatform.V1 {
       serviceBinder.AddMethod(__Method_DeleteAgentAnomalyDetectionScope, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.DeleteAgentAnomalyDetectionScopeRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteAgentAnomalyDetectionScope));
       serviceBinder.AddMethod(__Method_CreateAgentAnomalyDetectionScope, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.CreateAgentAnomalyDetectionScopeRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateAgentAnomalyDetectionScope));
       serviceBinder.AddMethod(__Method_ListAgentAnomalyDetectionScopes, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesRequest, global::Google.Cloud.AIPlatform.V1.ListAgentAnomalyDetectionScopesResponse>(serviceImpl.ListAgentAnomalyDetectionScopes));
+      serviceBinder.AddMethod(__Method_CreateDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.CreateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(serviceImpl.CreateDetector));
+      serviceBinder.AddMethod(__Method_ListDetectors, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.ListDetectorsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorsResponse>(serviceImpl.ListDetectors));
+      serviceBinder.AddMethod(__Method_GetDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.GetDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(serviceImpl.GetDetector));
+      serviceBinder.AddMethod(__Method_ListDetectorRevisions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest, global::Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse>(serviceImpl.ListDetectorRevisions));
+      serviceBinder.AddMethod(__Method_UpdateDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.UpdateDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(serviceImpl.UpdateDetector));
+      serviceBinder.AddMethod(__Method_EnableDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.EnableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(serviceImpl.EnableDetector));
+      serviceBinder.AddMethod(__Method_DisableDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.DisableDetectorRequest, global::Google.Cloud.AIPlatform.V1.Detector>(serviceImpl.DisableDetector));
+      serviceBinder.AddMethod(__Method_DeleteDetector, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.DeleteDetectorRequest, global::Google.Protobuf.WellKnownTypes.Empty>(serviceImpl.DeleteDetector));
       serviceBinder.AddMethod(__Method_ListAnalyzedSessions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsRequest, global::Google.Cloud.AIPlatform.V1.ListAnalyzedSessionsResponse>(serviceImpl.ListAnalyzedSessions));
       serviceBinder.AddMethod(__Method_GetAnalyzedSession, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.GetAnalyzedSessionRequest, global::Google.Cloud.AIPlatform.V1.AnalyzedSession>(serviceImpl.GetAnalyzedSession));
       serviceBinder.AddMethod(__Method_ListAnalyzedInvocations, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AIPlatform.V1.ListAnalyzedInvocationsRequest, global::Google.Cloud.AIPlatform.V1.ListAnalyzedInvocationsResponse>(serviceImpl.ListAnalyzedInvocations));

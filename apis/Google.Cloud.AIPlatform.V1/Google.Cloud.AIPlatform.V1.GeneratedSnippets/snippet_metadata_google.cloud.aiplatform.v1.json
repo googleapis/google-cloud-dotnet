@@ -2403,6 +2403,2514 @@
       ]
     },
     {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_sync",
+      "title": "CreateDetectorRequestObject",
+      "description": "Snippet for CreateDetector",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.CreateDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_async",
+      "title": "CreateDetectorRequestObjectAsync",
+      "description": "Snippet for CreateDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.CreateDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 48,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 46,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_sync_flattened",
+      "title": "CreateDetector",
+      "description": "Snippet for CreateDetector",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "System.String",
+            "name": "detectorId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_async_flattened",
+      "title": "CreateDetectorAsync",
+      "description": "Snippet for CreateDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "System.String",
+            "name": "detectorId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_sync_flattened_resourceNames",
+      "title": "CreateDetectorResourceNames",
+      "description": "Snippet for CreateDetector",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetector",
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "System.String",
+            "name": "detectorId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_CreateDetector_async_flattened_resourceNames",
+      "title": "CreateDetectorResourceNamesAsync",
+      "description": "Snippet for CreateDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.CreateDetectorResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "CreateDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.CreateDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "System.String",
+            "name": "detectorId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "CreateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.CreateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_sync",
+      "title": "ListDetectorsRequestObject",
+      "description": "Snippet for ListDetectors",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectors",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectors",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.ListDetectorsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 79,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 77,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_async",
+      "title": "ListDetectorsRequestObjectAsync",
+      "description": "Snippet for ListDetectorsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.ListDetectorsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 80,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 78,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_sync_flattened",
+      "title": "ListDetectors",
+      "description": "Snippet for ListDetectors",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectors",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectors",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_async_flattened",
+      "title": "ListDetectorsAsync",
+      "description": "Snippet for ListDetectorsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_sync_flattened_resourceNames",
+      "title": "ListDetectorsResourceNames",
+      "description": "Snippet for ListDetectors",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectors",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectors",
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectors_async_flattened_resourceNames",
+      "title": "ListDetectorsResourceNamesAsync",
+      "description": "Snippet for ListDetectorsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Api.Gax.ResourceNames.LocationName",
+            "name": "parent"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectors",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectors",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 77,
+          "type": "FULL"
+        },
+        {
+          "start": 38,
+          "end": 75,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_sync",
+      "title": "GetDetectorRequestObject",
+      "description": "Snippet for GetDetector",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.GetDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_async",
+      "title": "GetDetectorRequestObjectAsync",
+      "description": "Snippet for GetDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.GetDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_sync_flattened",
+      "title": "GetDetector",
+      "description": "Snippet for GetDetector",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_async_flattened",
+      "title": "GetDetectorAsync",
+      "description": "Snippet for GetDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_sync_flattened_resourceNames",
+      "title": "GetDetectorResourceNames",
+      "description": "Snippet for GetDetector",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_GetDetector_async_flattened_resourceNames",
+      "title": "GetDetectorResourceNamesAsync",
+      "description": "Snippet for GetDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.GetDetectorResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "GetDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.GetDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "GetDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.GetDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_sync",
+      "title": "ListDetectorRevisionsRequestObject",
+      "description": "Snippet for ListDetectorRevisions",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisions",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisions",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 78,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 76,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_async",
+      "title": "ListDetectorRevisionsRequestObjectAsync",
+      "description": "Snippet for ListDetectorRevisionsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisionsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.ListDetectorRevisionsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 79,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 77,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_sync_flattened",
+      "title": "ListDetectorRevisions",
+      "description": "Snippet for ListDetectorRevisions",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisions",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisions",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_async_flattened",
+      "title": "ListDetectorRevisionsAsync",
+      "description": "Snippet for ListDetectorRevisionsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisionsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_sync_flattened_resourceNames",
+      "title": "ListDetectorRevisionsResourceNames",
+      "description": "Snippet for ListDetectorRevisions",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisions",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisions",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 75,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 73,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListDetectorRevisions_async_flattened_resourceNames",
+      "title": "ListDetectorRevisionsResourceNamesAsync",
+      "description": "Snippet for ListDetectorRevisionsAsync",
+      "file": "AgentAnomalyDetectionServiceClient.ListDetectorRevisionsResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "ListDetectorRevisionsAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "pageToken"
+          },
+          {
+            "type": "System.Nullable[System.Int32]",
+            "name": "pageSize"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Api.Gax.PagedAsyncEnumerable<Google.Cloud.AIPlatform.V1.ListDetectorRevisionsResponse, Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "ListDetectorRevisions",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.ListDetectorRevisions",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 76,
+          "type": "FULL"
+        },
+        {
+          "start": 37,
+          "end": 74,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_UpdateDetector_sync",
+      "title": "UpdateDetectorRequestObject",
+      "description": "Snippet for UpdateDetector",
+      "file": "AgentAnomalyDetectionServiceClient.UpdateDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.UpdateDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.UpdateDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.UpdateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_UpdateDetector_async",
+      "title": "UpdateDetectorRequestObjectAsync",
+      "description": "Snippet for UpdateDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.UpdateDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.UpdateDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.UpdateDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.UpdateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 47,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_UpdateDetector_sync_flattened",
+      "title": "UpdateDetector",
+      "description": "Snippet for UpdateDetector",
+      "file": "AgentAnomalyDetectionServiceClient.UpdateDetectorSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.UpdateDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.UpdateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_UpdateDetector_async_flattened",
+      "title": "UpdateDetectorAsync",
+      "description": "Snippet for UpdateDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.UpdateDetectorAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "UpdateDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.UpdateDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.Detector",
+            "name": "detector"
+          },
+          {
+            "type": "Google.Protobuf.WellKnownTypes.FieldMask",
+            "name": "updateMask"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "UpdateDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.UpdateDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_sync",
+      "title": "EnableDetectorRequestObject",
+      "description": "Snippet for EnableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.EnableDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_async",
+      "title": "EnableDetectorRequestObjectAsync",
+      "description": "Snippet for EnableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.EnableDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_sync_flattened1",
+      "title": "EnableDetector1",
+      "description": "Snippet for EnableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector1Snippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_async_flattened1",
+      "title": "EnableDetector1Async",
+      "description": "Snippet for EnableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector1AsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_sync_flattened1_resourceNames",
+      "title": "EnableDetector1ResourceNames",
+      "description": "Snippet for EnableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector1ResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_async_flattened1_resourceNames",
+      "title": "EnableDetector1ResourceNamesAsync",
+      "description": "Snippet for EnableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector1ResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_sync_flattened2",
+      "title": "EnableDetector2",
+      "description": "Snippet for EnableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector2Snippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "revisionId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_async_flattened2",
+      "title": "EnableDetector2Async",
+      "description": "Snippet for EnableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector2AsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "revisionId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_sync_flattened2_resourceNames",
+      "title": "EnableDetector2ResourceNames",
+      "description": "Snippet for EnableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector2ResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "revisionId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_EnableDetector_async_flattened2_resourceNames",
+      "title": "EnableDetector2ResourceNamesAsync",
+      "description": "Snippet for EnableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.EnableDetector2ResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "EnableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.EnableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "revisionId"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "EnableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.EnableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_sync",
+      "title": "DisableDetectorRequestObject",
+      "description": "Snippet for DisableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DisableDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_async",
+      "title": "DisableDetectorRequestObjectAsync",
+      "description": "Snippet for DisableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DisableDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_sync_flattened",
+      "title": "DisableDetector",
+      "description": "Snippet for DisableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_async_flattened",
+      "title": "DisableDetectorAsync",
+      "description": "Snippet for DisableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_sync_flattened_resourceNames",
+      "title": "DisableDetectorResourceNames",
+      "description": "Snippet for DisableDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AIPlatform.V1.Detector",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DisableDetector_async_flattened_resourceNames",
+      "title": "DisableDetectorResourceNamesAsync",
+      "description": "Snippet for DisableDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DisableDetectorResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DisableDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DisableDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AIPlatform.V1.Detector>",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DisableDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DisableDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_sync",
+      "title": "DeleteDetectorRequestObject",
+      "description": "Snippet for DeleteDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DeleteDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 44,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_async",
+      "title": "DeleteDetectorRequestObjectAsync",
+      "description": "Snippet for DeleteDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DeleteDetectorRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_sync_flattened",
+      "title": "DeleteDetector",
+      "description": "Snippet for DeleteDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetector",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_async_flattened",
+      "title": "DeleteDetectorAsync",
+      "description": "Snippet for DeleteDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_sync_flattened_resourceNames",
+      "title": "DeleteDetectorResourceNames",
+      "description": "Snippet for DeleteDetector",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorResourceNamesSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetector",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetector",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 41,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_DeleteDetector_async_flattened_resourceNames",
+      "title": "DeleteDetectorResourceNamesAsync",
+      "description": "Snippet for DeleteDetectorAsync",
+      "file": "AgentAnomalyDetectionServiceClient.DeleteDetectorResourceNamesAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DeleteDetectorAsync",
+        "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient.DeleteDetectorAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AIPlatform.V1.DetectorName",
+            "name": "name"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task",
+        "client": {
+          "shortName": "AgentAnomalyDetectionServiceClient",
+          "fullName": "Google.Cloud.AIPlatform.V1.AgentAnomalyDetectionServiceClient"
+        },
+        "method": {
+          "shortName": "DeleteDetector",
+          "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService.DeleteDetector",
+          "service": {
+            "shortName": "AgentAnomalyDetectionService",
+            "fullName": "google.cloud.aiplatform.v1.AgentAnomalyDetectionService"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
       "regionTag": "aiplatform_v1_generated_AgentAnomalyDetectionService_ListAnalyzedSessions_sync",
       "title": "ListAnalyzedSessionsRequestObject",
       "description": "Snippet for ListAnalyzedSessions",
