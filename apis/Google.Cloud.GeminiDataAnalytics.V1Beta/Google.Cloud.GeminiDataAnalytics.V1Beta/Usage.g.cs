@@ -46,7 +46,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
   }
   #region Messages
   /// <summary>
-  /// Overall token usage tracking for the response.
+  /// Overall token usage tracking for the request.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TokenUsage : pb::IMessage<TokenUsage>

@@ -1354,12 +1354,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1378,12 +1379,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1402,12 +1404,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1449,12 +1452,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -1473,12 +1477,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1497,12 +1502,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         /// </param>
         /// <param name="updateMask">
         /// Optional. Field mask is used to specify the fields to be overwritten in the
-        /// DataAgent resource by the update.
-        /// The fields specified in the update_mask are relative to the resource, not
-        /// the full request. A field will be overwritten if it is in the mask. If the
-        /// user does not provide a mask then all fields with non-default values
-        /// present in the request will be overwritten. If a wildcard mask is provided,
-        /// all fields will be overwritten.
+        /// `DataAgent` resource by the update.
+        /// The fields specified in `update_mask` are relative to the resource, not
+        /// the full request (for example, `display_name`, `description`, or
+        /// `data_analytics_agent.staging_context`). A field is overwritten if it is
+        /// in the mask. Currently, `update_mask` must specify at least one valid
+        /// field path; omitting `update_mask`, passing an empty mask, or passing a
+        /// wildcard mask such as `*` returns `INVALID_ARGUMENT`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -1968,7 +1974,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             SetIamPolicyAsync(resource, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -1978,7 +1984,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -1988,7 +1994,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -2025,21 +2031,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             lro::Operation<SetAgentOpsObservabilityResponse, SetAgentOpsObservabilityMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), SetAgentOpsObservabilityOperationsClient, callSettings);
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -2052,21 +2058,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2079,21 +2085,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2101,21 +2107,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             SetAgentOpsObservabilityAsync(parent, telemetryEnabled, dataSourceType, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -2128,21 +2134,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2155,21 +2161,21 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for SetAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to set agent observability
+        /// settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="telemetryEnabled">
-        /// Optional. Whether to enable or disable AgentOps observability.
-        /// When update_mask is provided, this field is ignored unless specified in the
-        /// mask.
+        /// Optional. Whether to enable or disable agent observability. If you provide
+        /// `update_mask`, this field is ignored unless the mask includes
+        /// `telemetry_enabled`.
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to set observability settings.
-        /// Examples: "bigquery", "looker"
+        /// The only supported value is `bigquery`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2177,7 +2183,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             SetAgentOpsObservabilityAsync(parent, telemetryEnabled, dataSourceType, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2186,7 +2192,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2195,7 +2201,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
@@ -2204,15 +2210,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             RetrieveAgentOpsObservabilityAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -2224,15 +2230,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2244,15 +2250,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2260,15 +2266,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             RetrieveAgentOpsObservabilityAsync(parent, dataSourceType, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -2280,15 +2286,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2300,15 +2306,15 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
             }, callSettings);
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="parent">
-        /// Required. Parent value for RetrieveAgentOpsObservabilityRequest.
-        /// Format: projects/{project}/locations/{location}
+        /// Required. The project and location for which to retrieve agent
+        /// observability settings. Format: `projects/{project}/locations/{location}`
         /// </param>
         /// <param name="dataSourceType">
         /// Required. The data source type for which to retrieve observability
-        /// settings. Examples: "bigquery", "looker"
+        /// settings. The only supported value is `bigquery`.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -2745,7 +2751,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         public override lro::OperationsClient SetAgentOpsObservabilityOperationsClient { get; }
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -2758,7 +2764,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         }
 
         /// <summary>
-        /// Enables/Disables required GCP services and configures AgentOps
+        /// Enables or disables required Google Cloud services and configures agent
         /// observability settings.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -2771,7 +2777,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         }
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
@@ -2783,7 +2789,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta
         }
 
         /// <summary>
-        /// Gets AgentOps observability settings and status of required services.
+        /// Gets agent observability settings and the status of required services.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>

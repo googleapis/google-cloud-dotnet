@@ -346,7 +346,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
       }
 
       /// <summary>
-      /// Enables/Disables required GCP services and configures AgentOps
+      /// Enables or disables required Google Cloud services and configures agent
       /// observability settings.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -359,7 +359,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
       }
 
       /// <summary>
-      /// Gets AgentOps observability settings and status of required services.
+      /// Gets agent observability settings and the status of required services.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -932,7 +932,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return CallInvoker.AsyncUnaryCall(__Method_SetIamPolicy, null, options, request);
       }
       /// <summary>
-      /// Enables/Disables required GCP services and configures AgentOps
+      /// Enables or disables required Google Cloud services and configures agent
       /// observability settings.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -946,7 +946,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return SetAgentOpsObservability(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Enables/Disables required GCP services and configures AgentOps
+      /// Enables or disables required Google Cloud services and configures agent
       /// observability settings.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -958,7 +958,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return CallInvoker.BlockingUnaryCall(__Method_SetAgentOpsObservability, null, options, request);
       }
       /// <summary>
-      /// Enables/Disables required GCP services and configures AgentOps
+      /// Enables or disables required Google Cloud services and configures agent
       /// observability settings.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -972,7 +972,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return SetAgentOpsObservabilityAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Enables/Disables required GCP services and configures AgentOps
+      /// Enables or disables required Google Cloud services and configures agent
       /// observability settings.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -984,7 +984,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return CallInvoker.AsyncUnaryCall(__Method_SetAgentOpsObservability, null, options, request);
       }
       /// <summary>
-      /// Gets AgentOps observability settings and status of required services.
+      /// Gets agent observability settings and the status of required services.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -997,7 +997,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return RetrieveAgentOpsObservability(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets AgentOps observability settings and status of required services.
+      /// Gets agent observability settings and the status of required services.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -1008,7 +1008,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return CallInvoker.BlockingUnaryCall(__Method_RetrieveAgentOpsObservability, null, options, request);
       }
       /// <summary>
-      /// Gets AgentOps observability settings and status of required services.
+      /// Gets agent observability settings and the status of required services.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -1021,7 +1021,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
         return RetrieveAgentOpsObservabilityAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Gets AgentOps observability settings and status of required services.
+      /// Gets agent observability settings and the status of required services.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
