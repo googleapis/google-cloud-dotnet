@@ -29,6 +29,10 @@ namespace Google.Cloud.Tools.Snippets
             // using Google.Apis.Logging;
             // using Google.Cloud.Translation.V2;
 
+            // Warning: Enabling REST logging may output unredacted sensitive data
+            // (such as credentials, tokens, headers, URIs, and payloads). Use for local
+            // troubleshooting only, avoid enabling in production, and sanitize logs before sharing.
+
             // Register a verbose console logger
             ApplicationContext.RegisterLogger(new ConsoleLogger(LogLevel.All));
 

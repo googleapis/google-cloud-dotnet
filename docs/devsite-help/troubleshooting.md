@@ -5,6 +5,11 @@ if the sections below don't cover your question.
 
 ## How can I trace gRPC issues?
 
+**Warning**: Transport-level gRPC logging (such as `Grpc.Net.Client` debug/trace logging or `Grpc.Core`
+with `GRPC_TRACE`) is intended for troubleshooting only and may record sensitive metadata, headers,
+tokens, or payloads without redaction. Avoid enabling verbose transport logging in production, and
+sanitize logs before exporting or sharing them.
+
 When working with libraries that use gRPC, you need to be aware of which gRPC
 implementation you're using in order to enable logging.
 
@@ -136,6 +141,13 @@ I1128 12:45:03.564911 0 ..\..\..\src\core\lib\surface\init.cc:196: grpc_init(voi
 
 ## How can I trace requests and responses in REST-based APIs?
 
+**Warning**: REST request and response logging is intended for troubleshooting only and should not be
+enabled in production. Logged output is not automatically redacted and may include sensitive data such as
+authentication credentials and tokens (for example, OAuth bearer tokens in `Authorization` headers),
+customer-supplied encryption keys (CSEK), query parameters, resumable upload IDs, and request or response
+bodies. Always sanitize logs before exporting or sharing them, and restrict `LogEvents` to the minimum
+event types needed.
+
 For libraries that use HTTP1.1 and REST (Google.Cloud.Storage.V1, Google.Cloud.BigQuery.V2, Google.Cloud.Translation.V2),
 it can be useful to perfom request and response logging. There are two aspects to this:
 
@@ -150,9 +162,10 @@ headers and the response body:
 [!code-cs[](../examples/help.Faq.txt#RestLogging)]
 
 To log *all* events from the message handler, you can set the `LogEvents` property to
-`~LogEventType.None`.
+`~LogEventType.None`. Use this only for local debugging, as it logs unredacted headers, URIs, and
+request/response bodies (and buffers full request and response bodies in memory).
 
-The above sample code produces output such as this:
+The above sample code produces output such as this (sensitive values below have been manually replaced with `[...]`):
 
 ```text
 D2022-11-28 12:50:31.615723 Google.Apis.Auth.OAuth2.DefaultCredentialProvider Loading Credential from file [...]
