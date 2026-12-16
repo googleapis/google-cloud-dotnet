@@ -2485,8 +2485,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int DatabaseReferenceFieldNumber = 1;
     private global::Google.Cloud.GeminiDataAnalytics.V1Beta.AlloyDbDatabaseReference databaseReference_;
     /// <summary>
-    /// Required. Singular proto that supports specifying which database and tables
-    /// to include.
+    /// Required. Reference that specifies which database and tables to include.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3109,6 +3108,11 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> tableIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The table ids. Denotes all tables if unset.
+    ///
+    /// This list selects the tables whose schema is used to generate the
+    /// query. It is not an access control: a query can read any table that the
+    /// credentials used for the query are allowed to read. To limit access to
+    /// data, use database roles and IAM.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3125,6 +3129,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     /// Optional. References to tables within the database. Each reference
     /// specifies a table and can optionally include the table's schema to provide
     /// context for the query.
+    ///
+    /// Like `table_ids`, this list selects the tables that are used to generate
+    /// the query. It is not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3450,8 +3457,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int DatabaseReferenceFieldNumber = 1;
     private global::Google.Cloud.GeminiDataAnalytics.V1Beta.BigtableDatabaseReference databaseReference_;
     /// <summary>
-    /// Required. Singular proto that supports specifying which database and tables
-    /// to include.
+    /// Required. Reference that specifies which instance and tables to include.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3748,6 +3754,11 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> tableIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The table ids. Denotes all tables if unset.
+    ///
+    /// This list selects the tables whose schema is used to generate the
+    /// query. It is not an access control: a query can read any table that the
+    /// credentials used for the query are allowed to read. To limit access to
+    /// data, use IAM.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3764,6 +3775,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     /// Optional. References to tables within the database. Each reference
     /// specifies a table and can optionally include the table's schema to provide
     /// context for the query.
+    ///
+    /// Like `table_ids`, this list selects the tables that are used to generate
+    /// the query. It is not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4017,8 +4031,8 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int DatabaseReferenceFieldNumber = 1;
     private global::Google.Cloud.GeminiDataAnalytics.V1Beta.FirestoreDatabaseReference databaseReference_;
     /// <summary>
-    /// Required. Singular proto that supports specifying which database and tables
-    /// to include.
+    /// Required. Reference that specifies which database and collections to
+    /// include.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4282,7 +4296,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int ProjectIdFieldNumber = 1;
     private string projectId_ = "";
     /// <summary>
-    /// Required. Project the firestore database belongs to.
+    /// Required. Project the Firestore database belongs to.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4315,6 +4329,11 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> collectionIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The collection ids. Denotes all collections if unset.
+    ///
+    /// This list selects the collections whose schema is used to generate the
+    /// query. It is not an access control: a query can read any collection that
+    /// the credentials used for the query are allowed to read. To limit access
+    /// to data, use IAM.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4331,6 +4350,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     /// Optional. References to collections within the database. Each reference
     /// specifies a collection and can optionally include the collection's schema
     /// to provide context for the query.
+    ///
+    /// Like `collection_ids`, this list selects the collections that are used to
+    /// generate the query. It is not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4585,8 +4607,8 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int DatabaseReferenceFieldNumber = 1;
     private global::Google.Cloud.GeminiDataAnalytics.V1Beta.SpannerDatabaseReference databaseReference_;
     /// <summary>
-    /// Required. Singular proto that supports specifying which database and tables
-    /// to include.
+    /// Required. Reference that specifies which database, tables, and graphs to
+    /// include.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4918,6 +4940,11 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> tableIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The table ids. Denotes all tables if unset.
+    ///
+    /// This list selects the tables whose schema is used to generate the
+    /// query. It is not an access control: a query can read any table that the
+    /// credentials used for the query are allowed to read. To limit access to
+    /// data, use database roles and IAM.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4934,6 +4961,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     /// Optional. References to tables within the database. Each reference
     /// specifies a table and can optionally include the table's schema to provide
     /// context for the query.
+    ///
+    /// Like `table_ids`, this list selects the tables that are used to generate
+    /// the query. It is not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4983,6 +5013,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> graphIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The graph IDs to query.
+    ///
+    /// This list selects the graphs that are used to generate the query. It is
+    /// not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5373,8 +5406,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     public const int DatabaseReferenceFieldNumber = 1;
     private global::Google.Cloud.GeminiDataAnalytics.V1Beta.CloudSqlDatabaseReference databaseReference_;
     /// <summary>
-    /// Required. Singular proto that supports specifying which database and tables
-    /// to include.
+    /// Required. Reference that specifies which database and tables to include.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5719,6 +5751,11 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     private readonly pbc::RepeatedField<string> tableIds_ = new pbc::RepeatedField<string>();
     /// <summary>
     /// Optional. The table ids. Denotes all tables if unset.
+    ///
+    /// This list selects the tables whose schema is used to generate the
+    /// query. It is not an access control: a query can read any table that the
+    /// credentials used for the query are allowed to read. To limit access to
+    /// data, use database roles and IAM.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5735,6 +5772,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1Beta {
     /// Optional. References to tables within the database. Each reference
     /// specifies a table and can optionally include the table's schema to provide
     /// context for the query.
+    ///
+    /// Like `table_ids`, this list selects the tables that are used to generate
+    /// the query. It is not an access control.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
