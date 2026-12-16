@@ -1499,6 +1499,1131 @@ namespace GoogleCSharpSnippets
             // End snippet
         }
 
+        /// <summary>Snippet for CreateDetector</summary>
+        public void CreateDetectorRequestObject()
+        {
+            // Snippet: CreateDetector(CreateDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            CreateDetectorRequest request = new CreateDetectorRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Detector = new Detector(),
+                DetectorId = "",
+            };
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.CreateDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateDetectorAsync</summary>
+        public async Task CreateDetectorRequestObjectAsync()
+        {
+            // Snippet: CreateDetectorAsync(CreateDetectorRequest, CallSettings)
+            // Additional: CreateDetectorAsync(CreateDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateDetectorRequest request = new CreateDetectorRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Detector = new Detector(),
+                DetectorId = "",
+            };
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.CreateDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateDetector</summary>
+        public void CreateDetector()
+        {
+            // Snippet: CreateDetector(string, Detector, string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            Detector detector = new Detector();
+            string detectorId = "";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.CreateDetector(parent, detector, detectorId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateDetectorAsync</summary>
+        public async Task CreateDetectorAsync()
+        {
+            // Snippet: CreateDetectorAsync(string, Detector, string, CallSettings)
+            // Additional: CreateDetectorAsync(string, Detector, string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            Detector detector = new Detector();
+            string detectorId = "";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.CreateDetectorAsync(parent, detector, detectorId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateDetector</summary>
+        public void CreateDetectorResourceNames()
+        {
+            // Snippet: CreateDetector(LocationName, Detector, string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            Detector detector = new Detector();
+            string detectorId = "";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.CreateDetector(parent, detector, detectorId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateDetectorAsync</summary>
+        public async Task CreateDetectorResourceNamesAsync()
+        {
+            // Snippet: CreateDetectorAsync(LocationName, Detector, string, CallSettings)
+            // Additional: CreateDetectorAsync(LocationName, Detector, string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            Detector detector = new Detector();
+            string detectorId = "";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.CreateDetectorAsync(parent, detector, detectorId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectors</summary>
+        public void ListDetectorsRequestObject()
+        {
+            // Snippet: ListDetectors(ListDetectorsRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+            };
+            // Make the request
+            PagedEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectors(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorsAsync</summary>
+        public async Task ListDetectorsRequestObjectAsync()
+        {
+            // Snippet: ListDetectorsAsync(ListDetectorsRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            ListDetectorsRequest request = new ListDetectorsRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectors</summary>
+        public void ListDetectors()
+        {
+            // Snippet: ListDetectors(string, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectors(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorsAsync</summary>
+        public async Task ListDetectorsAsync()
+        {
+            // Snippet: ListDetectorsAsync(string, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectors</summary>
+        public void ListDetectorsResourceNames()
+        {
+            // Snippet: ListDetectors(LocationName, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectors(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorsAsync</summary>
+        public async Task ListDetectorsResourceNamesAsync()
+        {
+            // Snippet: ListDetectorsAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetector</summary>
+        public void GetDetectorRequestObject()
+        {
+            // Snippet: GetDetector(GetDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            GetDetectorRequest request = new GetDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+                RevisionId = "",
+            };
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.GetDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetectorAsync</summary>
+        public async Task GetDetectorRequestObjectAsync()
+        {
+            // Snippet: GetDetectorAsync(GetDetectorRequest, CallSettings)
+            // Additional: GetDetectorAsync(GetDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            GetDetectorRequest request = new GetDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+                RevisionId = "",
+            };
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.GetDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetector</summary>
+        public void GetDetector()
+        {
+            // Snippet: GetDetector(string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.GetDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetectorAsync</summary>
+        public async Task GetDetectorAsync()
+        {
+            // Snippet: GetDetectorAsync(string, CallSettings)
+            // Additional: GetDetectorAsync(string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.GetDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetector</summary>
+        public void GetDetectorResourceNames()
+        {
+            // Snippet: GetDetector(DetectorName, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.GetDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetDetectorAsync</summary>
+        public async Task GetDetectorResourceNamesAsync()
+        {
+            // Snippet: GetDetectorAsync(DetectorName, CallSettings)
+            // Additional: GetDetectorAsync(DetectorName, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.GetDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisions</summary>
+        public void ListDetectorRevisionsRequestObject()
+        {
+            // Snippet: ListDetectorRevisions(ListDetectorRevisionsRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            PagedEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisions(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisionsAsync</summary>
+        public async Task ListDetectorRevisionsRequestObjectAsync()
+        {
+            // Snippet: ListDetectorRevisionsAsync(ListDetectorRevisionsRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            ListDetectorRevisionsRequest request = new ListDetectorRevisionsRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisions</summary>
+        public void ListDetectorRevisions()
+        {
+            // Snippet: ListDetectorRevisions(string, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            PagedEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisions(name);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisionsAsync</summary>
+        public async Task ListDetectorRevisionsAsync()
+        {
+            // Snippet: ListDetectorRevisionsAsync(string, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync(name);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisions</summary>
+        public void ListDetectorRevisionsResourceNames()
+        {
+            // Snippet: ListDetectorRevisions(DetectorName, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            PagedEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisions(name);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListDetectorRevisionsAsync</summary>
+        public async Task ListDetectorRevisionsResourceNamesAsync()
+        {
+            // Snippet: ListDetectorRevisionsAsync(DetectorName, string, int?, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            PagedAsyncEnumerable<ListDetectorRevisionsResponse, Detector> response = agentAnomalyDetectionServiceClient.ListDetectorRevisionsAsync(name);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (Detector item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListDetectorRevisionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (Detector item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<Detector> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (Detector item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateDetector</summary>
+        public void UpdateDetectorRequestObject()
+        {
+            // Snippet: UpdateDetector(UpdateDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            UpdateDetectorRequest request = new UpdateDetectorRequest
+            {
+                Detector = new Detector(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.UpdateDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateDetectorAsync</summary>
+        public async Task UpdateDetectorRequestObjectAsync()
+        {
+            // Snippet: UpdateDetectorAsync(UpdateDetectorRequest, CallSettings)
+            // Additional: UpdateDetectorAsync(UpdateDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            UpdateDetectorRequest request = new UpdateDetectorRequest
+            {
+                Detector = new Detector(),
+                UpdateMask = new FieldMask(),
+            };
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.UpdateDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateDetector</summary>
+        public void UpdateDetector()
+        {
+            // Snippet: UpdateDetector(Detector, FieldMask, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            Detector detector = new Detector();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.UpdateDetector(detector, updateMask);
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateDetectorAsync</summary>
+        public async Task UpdateDetectorAsync()
+        {
+            // Snippet: UpdateDetectorAsync(Detector, FieldMask, CallSettings)
+            // Additional: UpdateDetectorAsync(Detector, FieldMask, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            Detector detector = new Detector();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.UpdateDetectorAsync(detector, updateMask);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetector</summary>
+        public void EnableDetectorRequestObject()
+        {
+            // Snippet: EnableDetector(EnableDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            EnableDetectorRequest request = new EnableDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+                RevisionId = "",
+            };
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.EnableDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetectorAsync</summary>
+        public async Task EnableDetectorRequestObjectAsync()
+        {
+            // Snippet: EnableDetectorAsync(EnableDetectorRequest, CallSettings)
+            // Additional: EnableDetectorAsync(EnableDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            EnableDetectorRequest request = new EnableDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+                RevisionId = "",
+            };
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.EnableDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetector</summary>
+        public void EnableDetector1()
+        {
+            // Snippet: EnableDetector(string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.EnableDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetectorAsync</summary>
+        public async Task EnableDetector1Async()
+        {
+            // Snippet: EnableDetectorAsync(string, CallSettings)
+            // Additional: EnableDetectorAsync(string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.EnableDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetector</summary>
+        public void EnableDetector1ResourceNames()
+        {
+            // Snippet: EnableDetector(DetectorName, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.EnableDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetectorAsync</summary>
+        public async Task EnableDetector1ResourceNamesAsync()
+        {
+            // Snippet: EnableDetectorAsync(DetectorName, CallSettings)
+            // Additional: EnableDetectorAsync(DetectorName, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.EnableDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetector</summary>
+        public void EnableDetector2()
+        {
+            // Snippet: EnableDetector(string, string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            string revisionId = "";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.EnableDetector(name, revisionId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetectorAsync</summary>
+        public async Task EnableDetector2Async()
+        {
+            // Snippet: EnableDetectorAsync(string, string, CallSettings)
+            // Additional: EnableDetectorAsync(string, string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            string revisionId = "";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.EnableDetectorAsync(name, revisionId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetector</summary>
+        public void EnableDetector2ResourceNames()
+        {
+            // Snippet: EnableDetector(DetectorName, string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            string revisionId = "";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.EnableDetector(name, revisionId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for EnableDetectorAsync</summary>
+        public async Task EnableDetector2ResourceNamesAsync()
+        {
+            // Snippet: EnableDetectorAsync(DetectorName, string, CallSettings)
+            // Additional: EnableDetectorAsync(DetectorName, string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            string revisionId = "";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.EnableDetectorAsync(name, revisionId);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetector</summary>
+        public void DisableDetectorRequestObject()
+        {
+            // Snippet: DisableDetector(DisableDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DisableDetectorRequest request = new DisableDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.DisableDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetectorAsync</summary>
+        public async Task DisableDetectorRequestObjectAsync()
+        {
+            // Snippet: DisableDetectorAsync(DisableDetectorRequest, CallSettings)
+            // Additional: DisableDetectorAsync(DisableDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DisableDetectorRequest request = new DisableDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.DisableDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetector</summary>
+        public void DisableDetector()
+        {
+            // Snippet: DisableDetector(string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.DisableDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetectorAsync</summary>
+        public async Task DisableDetectorAsync()
+        {
+            // Snippet: DisableDetectorAsync(string, CallSettings)
+            // Additional: DisableDetectorAsync(string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.DisableDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetector</summary>
+        public void DisableDetectorResourceNames()
+        {
+            // Snippet: DisableDetector(DetectorName, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = agentAnomalyDetectionServiceClient.DisableDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DisableDetectorAsync</summary>
+        public async Task DisableDetectorResourceNamesAsync()
+        {
+            // Snippet: DisableDetectorAsync(DetectorName, CallSettings)
+            // Additional: DisableDetectorAsync(DetectorName, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            Detector response = await agentAnomalyDetectionServiceClient.DisableDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetector</summary>
+        public void DeleteDetectorRequestObject()
+        {
+            // Snippet: DeleteDetector(DeleteDetectorRequest, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DeleteDetectorRequest request = new DeleteDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            agentAnomalyDetectionServiceClient.DeleteDetector(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetectorAsync</summary>
+        public async Task DeleteDetectorRequestObjectAsync()
+        {
+            // Snippet: DeleteDetectorAsync(DeleteDetectorRequest, CallSettings)
+            // Additional: DeleteDetectorAsync(DeleteDetectorRequest, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteDetectorRequest request = new DeleteDetectorRequest
+            {
+                DetectorName = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]"),
+            };
+            // Make the request
+            await agentAnomalyDetectionServiceClient.DeleteDetectorAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetector</summary>
+        public void DeleteDetector()
+        {
+            // Snippet: DeleteDetector(string, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            agentAnomalyDetectionServiceClient.DeleteDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetectorAsync</summary>
+        public async Task DeleteDetectorAsync()
+        {
+            // Snippet: DeleteDetectorAsync(string, CallSettings)
+            // Additional: DeleteDetectorAsync(string, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/detectors/[DETECTOR]";
+            // Make the request
+            await agentAnomalyDetectionServiceClient.DeleteDetectorAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetector</summary>
+        public void DeleteDetectorResourceNames()
+        {
+            // Snippet: DeleteDetector(DetectorName, CallSettings)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = AgentAnomalyDetectionServiceClient.Create();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            agentAnomalyDetectionServiceClient.DeleteDetector(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteDetectorAsync</summary>
+        public async Task DeleteDetectorResourceNamesAsync()
+        {
+            // Snippet: DeleteDetectorAsync(DetectorName, CallSettings)
+            // Additional: DeleteDetectorAsync(DetectorName, CancellationToken)
+            // Create client
+            AgentAnomalyDetectionServiceClient agentAnomalyDetectionServiceClient = await AgentAnomalyDetectionServiceClient.CreateAsync();
+            // Initialize request argument(s)
+            DetectorName name = DetectorName.FromProjectLocationDetector("[PROJECT]", "[LOCATION]", "[DETECTOR]");
+            // Make the request
+            await agentAnomalyDetectionServiceClient.DeleteDetectorAsync(name);
+            // End snippet
+        }
+
         /// <summary>Snippet for ListAnalyzedSessions</summary>
         public void ListAnalyzedSessionsRequestObject()
         {

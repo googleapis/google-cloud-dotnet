@@ -28,16 +28,40 @@
                 "CreateAgentAnomalyDetectionScopeAsync"
               ]
             },
+            "CreateDetector": {
+              "methods": [
+                "CreateDetector",
+                "CreateDetectorAsync"
+              ]
+            },
             "DeleteAgentAnomalyDetectionScope": {
               "methods": [
                 "DeleteAgentAnomalyDetectionScope",
                 "DeleteAgentAnomalyDetectionScopeAsync"
               ]
             },
+            "DeleteDetector": {
+              "methods": [
+                "DeleteDetector",
+                "DeleteDetectorAsync"
+              ]
+            },
+            "DisableDetector": {
+              "methods": [
+                "DisableDetector",
+                "DisableDetectorAsync"
+              ]
+            },
             "DisableMonitoredAgent": {
               "methods": [
                 "DisableMonitoredAgent",
                 "DisableMonitoredAgentAsync"
+              ]
+            },
+            "EnableDetector": {
+              "methods": [
+                "EnableDetector",
+                "EnableDetectorAsync"
               ]
             },
             "EnableMonitoredAgent": {
@@ -64,6 +88,12 @@
                 "GetAnalyzedSessionAsync"
               ]
             },
+            "GetDetector": {
+              "methods": [
+                "GetDetector",
+                "GetDetectorAsync"
+              ]
+            },
             "GetMonitoredAgent": {
               "methods": [
                 "GetMonitoredAgent",
@@ -88,10 +118,28 @@
                 "ListAnalyzedSessionsAsync"
               ]
             },
+            "ListDetectorRevisions": {
+              "methods": [
+                "ListDetectorRevisions",
+                "ListDetectorRevisionsAsync"
+              ]
+            },
+            "ListDetectors": {
+              "methods": [
+                "ListDetectors",
+                "ListDetectorsAsync"
+              ]
+            },
             "ListMonitoredAgents": {
               "methods": [
                 "ListMonitoredAgents",
                 "ListMonitoredAgentsAsync"
+              ]
+            },
+            "UpdateDetector": {
+              "methods": [
+                "UpdateDetector",
+                "UpdateDetectorAsync"
               ]
             }
           }
