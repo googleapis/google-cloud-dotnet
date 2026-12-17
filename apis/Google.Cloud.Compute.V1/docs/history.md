@@ -1,5 +1,18 @@
 # Version history
 
+## Version 4.4.0, released 2026-12-17
+
+### New features
+
+- Update Compute Engine v1 API artifacts to revision 20261210
+- Add GENERAL_PURPOSE_E4A value to Commitment.Type
+
+### Documentation improvements
+
+- Update documentation in proto definitions
+- Update Compute Engine v1 API artifacts to revision 20261106
+- Update BackendServiceHAPolicy documentation in compute.proto
+
 ## Version 4.3.0, released 2026-11-17
 
 ### New features
