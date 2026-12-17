@@ -25,8 +25,8 @@ public class PlacesClientSnippets
     [SkippableFact()]
     public void GettingStarted()
     {
-        // See b/414750416
-        TestEnvironment.SkipOnRestrictedEnvironment();
+        // See b/580005696
+        TestEnvironment.SkipOnLibrarianEnvironment();
 
         // Sample: GettingStarted
         PlacesClient client = PlacesClient.Create();
