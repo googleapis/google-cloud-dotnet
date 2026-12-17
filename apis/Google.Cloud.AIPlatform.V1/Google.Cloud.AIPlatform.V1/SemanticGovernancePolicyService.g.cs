@@ -32,119 +32,147 @@ namespace Google.Cloud.AIPlatform.V1 {
             "ZC9haXBsYXRmb3JtL3YxL29wZXJhdGlvbi5wcm90bxojZ29vZ2xlL2xvbmdy",
             "dW5uaW5nL29wZXJhdGlvbnMucHJvdG8aG2dvb2dsZS9wcm90b2J1Zi9lbXB0",
             "eS5wcm90bxogZ29vZ2xlL3Byb3RvYnVmL2ZpZWxkX21hc2sucHJvdG8aH2dv",
-            "b2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8i3gYKGFNlbWFudGljR292",
-            "ZXJuYW5jZVBvbGljeRISCgRuYW1lGAEgASgJQgTiQQEIEjUKC2NyZWF0ZV90",
-            "aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI1",
-            "Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
-            "bXBCBOJBAQMSEgoEZXRhZxgEIAEoCUIE4kEBARIaCgxkaXNwbGF5X25hbWUY",
-            "BSABKAlCBOJBAQESGQoLZGVzY3JpcHRpb24YBiABKAlCBOJBAQESKQobbmF0",
-            "dXJhbF9sYW5ndWFnZV9jb25zdHJhaW50GAcgASgJQgTiQQECEjoKBWFnZW50",
-            "GAggASgJQiviQQEC+kEkCiJhZ2VudHJlZ2lzdHJ5Lmdvb2dsZWFwaXMuY29t",
-            "L0FnZW50ElUKCW1jcF90b29scxgJIAMoCzI8Lmdvb2dsZS5jbG91ZC5haXBs",
-            "YXRmb3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeS5NY3BUb29sQgTi",
-            "QQEBEhwKDmFnZW50X2lkZW50aXR5GAogASgJQgTiQQEDEmIKHGFnZW50X3Jl",
-            "c3BvbnNlX2N1c3RvbWl6YXRpb24YDCABKAsyNi5nb29nbGUuY2xvdWQuYWlw",
-            "bGF0Zm9ybS52MS5BZ2VudFJlc3BvbnNlQ3VzdG9taXphdGlvbkIE4kEBARpj",
-            "CgdNY3BUb29sEkMKCm1jcF9zZXJ2ZXIYASABKAlCL+JBAQL6QSgKJmFnZW50",
-            "cmVnaXN0cnkuZ29vZ2xlYXBpcy5jb20vTWNwU2VydmVyEhMKBXRvb2xzGAIg",
-            "AygJQgTiQQECOs8B6kHLAQoyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNvbS9T",
-            "ZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSX3Byb2plY3RzL3twcm9qZWN0fS9s",
-            "b2NhdGlvbnMve2xvY2F0aW9ufS9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2ll",
-            "cy97c2VtYW50aWNfZ292ZXJuYW5jZV9wb2xpY3l9KhpzZW1hbnRpY0dvdmVy",
-            "bmFuY2VQb2xpY2llczIYc2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5IoECCiVD",
-            "cmVhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lSZXF1ZXN0EksKBnBhcmVu",
-            "dBgBIAEoCUI74kEBAvpBNBIyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNvbS9T",
-            "ZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSXgoac2VtYW50aWNfZ292ZXJuYW5j",
-            "ZV9wb2xpY3kYAiABKAsyNC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5T",
-            "ZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lCBOJBAQISKwodc2VtYW50aWNfZ292",
-            "ZXJuYW5jZV9wb2xpY3lfaWQYAyABKAlCBOJBAQIibwoiR2V0U2VtYW50aWNH",
-            "b3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJJCgRuYW1lGAEgASgJQjviQQEC+kE0",
-            "CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1NlbWFudGljR292ZXJuYW5j",
-            "ZVBvbGljeSKnAQolTGlzdFNlbWFudGljR292ZXJuYW5jZVBvbGljaWVzUmVx",
-            "dWVzdBJLCgZwYXJlbnQYASABKAlCO+JBAQL6QTQSMmFpcGxhdGZvcm0uZ29v",
-            "Z2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5EhcKCXBhZ2Vf",
-            "c2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMgASgJQgTiQQEBIp0B",
-            "CiZMaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXNSZXNwb25zZRJaChxz",
-            "ZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGljaWVzGAEgAygLMjQuZ29vZ2xlLmNs",
-            "b3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5EhcK",
-            "D25leHRfcGFnZV90b2tlbhgCIAEoCSK+AQolVXBkYXRlU2VtYW50aWNHb3Zl",
-            "cm5hbmNlUG9saWN5UmVxdWVzdBJeChpzZW1hbnRpY19nb3Zlcm5hbmNlX3Bv",
-            "bGljeRgBIAEoCzI0Lmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLlNlbWFu",
-            "dGljR292ZXJuYW5jZVBvbGljeUIE4kEBAhI1Cgt1cGRhdGVfbWFzaxgCIAEo",
-            "CzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJBAQEihgEKJURlbGV0",
-            "ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeVJlcXVlc3QSSQoEbmFtZRgBIAEo",
-            "CUI74kEBAvpBNAoyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNvbS9TZW1hbnRp",
-            "Y0dvdmVybmFuY2VQb2xpY3kSEgoEZXRhZxgCIAEoCUIE4kEBASI6ChpBZ2Vu",
-            "dFJlc3BvbnNlQ3VzdG9taXphdGlvbhIcCg5kZW5pYWxfbWVzc2FnZRgBIAEo",
-            "CUIE4kEBASKBAQovQ3JlYXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5T3Bl",
-            "cmF0aW9uTWV0YWRhdGESTgoQZ2VuZXJpY19tZXRhZGF0YRgBIAEoCzI0Lmdv",
-            "b2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLkdlbmVyaWNPcGVyYXRpb25NZXRh",
-            "ZGF0YSKBAQovVXBkYXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5T3BlcmF0",
-            "aW9uTWV0YWRhdGESTgoQZ2VuZXJpY19tZXRhZGF0YRgBIAEoCzI0Lmdvb2ds",
-            "ZS5jbG91ZC5haXBsYXRmb3JtLnYxLkdlbmVyaWNPcGVyYXRpb25NZXRhZGF0",
-            "YSKBAQovRGVsZXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5T3BlcmF0aW9u",
-            "TWV0YWRhdGESTgoQZ2VuZXJpY19tZXRhZGF0YRgBIAEoCzI0Lmdvb2dsZS5j",
-            "bG91ZC5haXBsYXRmb3JtLnYxLkdlbmVyaWNPcGVyYXRpb25NZXRhZGF0YTLm",
-            "DAofU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5U2VydmljZRL3AgoeQ3JlYXRl",
-            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5EkEuZ29vZ2xlLmNsb3VkLmFpcGxh",
-            "dGZvcm0udjEuQ3JlYXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVz",
-            "dBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24i8gHKQUsKGFNlbWFu",
-            "dGljR292ZXJuYW5jZVBvbGljeRIvQ3JlYXRlU2VtYW50aWNHb3Zlcm5hbmNl",
-            "UG9saWN5T3BlcmF0aW9uTWV0YWRhdGHaQT9wYXJlbnQsc2VtYW50aWNfZ292",
-            "ZXJuYW5jZV9wb2xpY3ksc2VtYW50aWNfZ292ZXJuYW5jZV9wb2xpY3lfaWSC",
-            "0+STAlwiPi92MS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3Nl",
-            "bWFudGljR292ZXJuYW5jZVBvbGljaWVzOhpzZW1hbnRpY19nb3Zlcm5hbmNl",
-            "X3BvbGljeRLiAQobR2V0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Ej4uZ29v",
-            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuR2V0U2VtYW50aWNHb3Zlcm5hbmNl",
-            "UG9saWN5UmVxdWVzdBo0Lmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLlNl",
-            "bWFudGljR292ZXJuYW5jZVBvbGljeSJN2kEEbmFtZYLT5JMCQBI+L3YxL3tu",
-            "YW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovc2VtYW50aWNHb3Zlcm5hbmNl",
-            "UG9saWNpZXMvKn0S+AEKHkxpc3RTZW1hbnRpY0dvdmVybmFuY2VQb2xpY2ll",
-            "cxJBLmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLkxpc3RTZW1hbnRpY0dv",
-            "dmVybmFuY2VQb2xpY2llc1JlcXVlc3QaQi5nb29nbGUuY2xvdWQuYWlwbGF0",
-            "Zm9ybS52MS5MaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXNSZXNwb25z",
-            "ZSJP2kEGcGFyZW50gtPkkwJAEj4vdjEve3BhcmVudD1wcm9qZWN0cy8qL2xv",
-            "Y2F0aW9ucy8qfS9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llcxL5AgoeVXBk",
-            "YXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5EkEuZ29vZ2xlLmNsb3VkLmFp",
-            "cGxhdGZvcm0udjEuVXBkYXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVx",
-            "dWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24i9AHKQUsKGFNl",
-            "bWFudGljR292ZXJuYW5jZVBvbGljeRIvVXBkYXRlU2VtYW50aWNHb3Zlcm5h",
-            "bmNlUG9saWN5T3BlcmF0aW9uTWV0YWRhdGHaQSZzZW1hbnRpY19nb3Zlcm5h",
-            "bmNlX3BvbGljeSx1cGRhdGVfbWFza4LT5JMCdzJZL3YxL3tzZW1hbnRpY19n",
-            "b3Zlcm5hbmNlX3BvbGljeS5uYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyov",
-            "c2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMvKn06GnNlbWFudGljX2dvdmVy",
-            "bmFuY2VfcG9saWN5Ep0CCh5EZWxldGVTZW1hbnRpY0dvdmVybmFuY2VQb2xp",
-            "Y3kSQS5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5EZWxldGVTZW1hbnRp",
-            "Y0dvdmVybmFuY2VQb2xpY3lSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5n",
-            "Lk9wZXJhdGlvbiKYAcpBSAoVZ29vZ2xlLnByb3RvYnVmLkVtcHR5Ei9EZWxl",
-            "dGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lPcGVyYXRpb25NZXRhZGF0YdpB",
-            "BG5hbWWC0+STAkAqPi92MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
-            "L3NlbWFudGljR292ZXJuYW5jZVBvbGljaWVzLyp9Gk3KQRlhaXBsYXRmb3Jt",
-            "Lmdvb2dsZWFwaXMuY29t0kEuaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20v",
-            "YXV0aC9jbG91ZC1wbGF0Zm9ybUKtAwoeY29tLmdvb2dsZS5jbG91ZC5haXBs",
-            "YXRmb3JtLnYxQiRTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lTZXJ2aWNlUHJv",
-            "dG9QAVo+Y2xvdWQuZ29vZ2xlLmNvbS9nby9haXBsYXRmb3JtL2FwaXYxL2Fp",
-            "cGxhdGZvcm1wYjthaXBsYXRmb3JtcGKqAhpHb29nbGUuQ2xvdWQuQUlQbGF0",
-            "Zm9ybS5WMcoCGkdvb2dsZVxDbG91ZFxBSVBsYXRmb3JtXFYx6gIdR29vZ2xl",
-            "OjpDbG91ZDo6QUlQbGF0Zm9ybTo6VjHqQVwKImFnZW50cmVnaXN0cnkuZ29v",
-            "Z2xlYXBpcy5jb20vQWdlbnQSNnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlv",
-            "bnMve2xvY2F0aW9ufS9hZ2VudHMve2FnZW50fepBaQomYWdlbnRyZWdpc3Ry",
-            "eS5nb29nbGVhcGlzLmNvbS9NY3BTZXJ2ZXISP3Byb2plY3RzL3twcm9qZWN0",
-            "fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9tY3BTZXJ2ZXJzL3ttY3Bfc2VydmVy",
-            "fWIGcHJvdG8z"));
+            "b2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8aF2dvb2dsZS9ycGMvc3Rh",
+            "dHVzLnByb3RvIt4GChhTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSEgoEbmFt",
+            "ZRgBIAEoCUIE4kEBCBI1CgtjcmVhdGVfdGltZRgCIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRlX3RpbWUYAyABKAsy",
+            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEhIKBGV0YWcYBCAB",
+            "KAlCBOJBAQESGgoMZGlzcGxheV9uYW1lGAUgASgJQgTiQQEBEhkKC2Rlc2Ny",
+            "aXB0aW9uGAYgASgJQgTiQQEBEikKG25hdHVyYWxfbGFuZ3VhZ2VfY29uc3Ry",
+            "YWludBgHIAEoCUIE4kEBAhI6CgVhZ2VudBgIIAEoCUIr4kEBAvpBJAoiYWdl",
+            "bnRyZWdpc3RyeS5nb29nbGVhcGlzLmNvbS9BZ2VudBJVCgltY3BfdG9vbHMY",
+            "CSADKAsyPC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dv",
+            "dmVybmFuY2VQb2xpY3kuTWNwVG9vbEIE4kEBARIcCg5hZ2VudF9pZGVudGl0",
+            "eRgKIAEoCUIE4kEBAxJiChxhZ2VudF9yZXNwb25zZV9jdXN0b21pemF0aW9u",
+            "GAwgASgLMjYuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuQWdlbnRSZXNw",
+            "b25zZUN1c3RvbWl6YXRpb25CBOJBAQEaYwoHTWNwVG9vbBJDCgptY3Bfc2Vy",
+            "dmVyGAEgASgJQi/iQQEC+kEoCiZhZ2VudHJlZ2lzdHJ5Lmdvb2dsZWFwaXMu",
+            "Y29tL01jcFNlcnZlchITCgV0b29scxgCIAMoCUIE4kEBAjrPAepBywEKMmFp",
+            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
+            "aWN5El9wcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0v",
+            "c2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMve3NlbWFudGljX2dvdmVybmFu",
+            "Y2VfcG9saWN5fSoac2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMyGHNlbWFu",
+            "dGljR292ZXJuYW5jZVBvbGljeSKhAgolQ3JlYXRlU2VtYW50aWNHb3Zlcm5h",
+            "bmNlUG9saWN5UmVxdWVzdBJLCgZwYXJlbnQYASABKAlCO+JBAQL6QTQSMmFp",
+            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
+            "aWN5El4KGnNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5GAIgASgLMjQuZ29v",
+            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
+            "aWN5QgTiQQECEisKHXNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5X2lkGAMg",
+            "ASgJQgTiQQECEh4KEGlnbm9yZV9jb25mbGljdHMYBSABKAhCBOJBAQEibwoi",
+            "R2V0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJJCgRuYW1lGAEg",
+            "ASgJQjviQQEC+kE0CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1NlbWFu",
+            "dGljR292ZXJuYW5jZVBvbGljeSKnAQolTGlzdFNlbWFudGljR292ZXJuYW5j",
+            "ZVBvbGljaWVzUmVxdWVzdBJLCgZwYXJlbnQYASABKAlCO+JBAQL6QTQSMmFp",
+            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
+            "aWN5EhcKCXBhZ2Vfc2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMg",
+            "ASgJQgTiQQEBIp0BCiZMaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXNS",
+            "ZXNwb25zZRJaChxzZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGljaWVzGAEgAygL",
+            "MjQuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5h",
+            "bmNlUG9saWN5EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSLeAQolVXBkYXRl",
+            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJeChpzZW1hbnRpY19n",
+            "b3Zlcm5hbmNlX3BvbGljeRgBIAEoCzI0Lmdvb2dsZS5jbG91ZC5haXBsYXRm",
+            "b3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUIE4kEBAhI1Cgt1cGRh",
+            "dGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJB",
+            "AQESHgoQaWdub3JlX2NvbmZsaWN0cxgEIAEoCEIE4kEBASKGAQolRGVsZXRl",
+            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJJCgRuYW1lGAEgASgJ",
+            "QjviQQEC+kE0CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1NlbWFudGlj",
+            "R292ZXJuYW5jZVBvbGljeRISCgRldGFnGAIgASgJQgTiQQEBIr4ECh9TZW1h",
+            "bnRpY0dvdmVybmFuY2VQb2xpY3lGaW5kaW5nElsKBHR5cGUYASABKA4yRy5n",
+            "b29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQ",
+            "b2xpY3lGaW5kaW5nLkZpbmRpbmdUeXBlQgTiQQEDEmsKEWludm9sdmVkX3Bv",
+            "bGljaWVzGAIgAygLMkouZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2Vt",
+            "YW50aWNHb3Zlcm5hbmNlUG9saWN5RmluZGluZy5JbnZvbHZlZFBvbGljeUIE",
+            "4kEBAxIUCgZyZWFzb24YAyABKAlCBOJBAQMSGQoLZXhwbGFuYXRpb24YBCAB",
+            "KAlCBOJBAQMSHQoPZXhhbXBsZV9yZXF1ZXN0GAUgASgJQgTiQQEDEhwKDmFm",
+            "ZmVjdGVkX3Rvb2xzGAcgAygJQgTiQQEDGogBCg5JbnZvbHZlZFBvbGljeRJf",
+            "ChpzZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGljeRgBIAEoCUI74kEBA/pBNAoy",
+            "YWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNvbS9TZW1hbnRpY0dvdmVybmFuY2VQ",
+            "b2xpY3kSFQoHZXhjZXJwdBgCIAEoCUIE4kEBAyJYCgtGaW5kaW5nVHlwZRIc",
+            "ChhGSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIMCghDT05GTElDVBABEg4K",
+            "Ck9WRVJSSURERU4QAhINCglSRURVTkRBTlQQAyK/AgogU2VtYW50aWNHb3Zl",
+            "cm5hbmNlUG9saWN5QW5hbHlzaXMSVwoFc3RhdGUYASABKA4yQi5nb29nbGUu",
+            "Y2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lB",
+            "bmFseXNpcy5TdGF0ZUIE4kEBAxInCgVlcnJvchgCIAEoCzISLmdvb2dsZS5y",
+            "cGMuU3RhdHVzQgTiQQEDElMKCGZpbmRpbmdzGAMgAygLMjsuZ29vZ2xlLmNs",
+            "b3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Rmlu",
+            "ZGluZ0IE4kEBAyJECgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEgsK",
+            "B0NIRUNLRUQQARIKCgZGQUlMRUQQAhILCgdTS0lQUEVEEAMiOgoaQWdlbnRS",
+            "ZXNwb25zZUN1c3RvbWl6YXRpb24SHAoOZGVuaWFsX21lc3NhZ2UYASABKAlC",
+            "BOJBAQEi3gEKL0NyZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
+            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
+            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
+            "dGESWwoPcG9saWN5X2FuYWx5c2lzGAIgASgLMjwuZ29vZ2xlLmNsb3VkLmFp",
+            "cGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5QW5hbHlzaXNC",
+            "BOJBAQMi3gEKL1VwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
+            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
+            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
+            "dGESWwoPcG9saWN5X2FuYWx5c2lzGAIgASgLMjwuZ29vZ2xlLmNsb3VkLmFp",
+            "cGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5QW5hbHlzaXNC",
+            "BOJBAQMigQEKL0RlbGV0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
+            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
+            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
+            "dGEy5gwKH1NlbWFudGljR292ZXJuYW5jZVBvbGljeVNlcnZpY2US9wIKHkNy",
+            "ZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeRJBLmdvb2dsZS5jbG91ZC5h",
+            "aXBsYXRmb3JtLnYxLkNyZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeVJl",
+            "cXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIvIBykFLChhT",
+            "ZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSL0NyZWF0ZVNlbWFudGljR292ZXJu",
+            "YW5jZVBvbGljeU9wZXJhdGlvbk1ldGFkYXRh2kE/cGFyZW50LHNlbWFudGlj",
+            "X2dvdmVybmFuY2VfcG9saWN5LHNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5",
+            "X2lkgtPkkwJcIj4vdjEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
+            "fS9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llczoac2VtYW50aWNfZ292ZXJu",
+            "YW5jZV9wb2xpY3kS4gEKG0dldFNlbWFudGljR292ZXJuYW5jZVBvbGljeRI+",
+            "Lmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLkdldFNlbWFudGljR292ZXJu",
+            "YW5jZVBvbGljeVJlcXVlc3QaNC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52",
+            "MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kiTdpBBG5hbWWC0+STAkASPi92",
+            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3NlbWFudGljR292ZXJu",
+            "YW5jZVBvbGljaWVzLyp9EvgBCh5MaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9s",
+            "aWNpZXMSQS5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5MaXN0U2VtYW50",
+            "aWNHb3Zlcm5hbmNlUG9saWNpZXNSZXF1ZXN0GkIuZ29vZ2xlLmNsb3VkLmFp",
+            "cGxhdGZvcm0udjEuTGlzdFNlbWFudGljR292ZXJuYW5jZVBvbGljaWVzUmVz",
+            "cG9uc2UiT9pBBnBhcmVudILT5JMCQBI+L3YxL3twYXJlbnQ9cHJvamVjdHMv",
+            "Ki9sb2NhdGlvbnMvKn0vc2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMS+QIK",
+            "HlVwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeRJBLmdvb2dsZS5jbG91",
+            "ZC5haXBsYXRmb3JtLnYxLlVwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGlj",
+            "eVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIvQBykFL",
+            "ChhTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSL1VwZGF0ZVNlbWFudGljR292",
+            "ZXJuYW5jZVBvbGljeU9wZXJhdGlvbk1ldGFkYXRh2kEmc2VtYW50aWNfZ292",
+            "ZXJuYW5jZV9wb2xpY3ksdXBkYXRlX21hc2uC0+STAncyWS92MS97c2VtYW50",
+            "aWNfZ292ZXJuYW5jZV9wb2xpY3kubmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
+            "cy8qL3NlbWFudGljR292ZXJuYW5jZVBvbGljaWVzLyp9OhpzZW1hbnRpY19n",
+            "b3Zlcm5hbmNlX3BvbGljeRKdAgoeRGVsZXRlU2VtYW50aWNHb3Zlcm5hbmNl",
+            "UG9saWN5EkEuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuRGVsZXRlU2Vt",
+            "YW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBodLmdvb2dsZS5sb25ncnVu",
+            "bmluZy5PcGVyYXRpb24imAHKQUgKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIv",
+            "RGVsZXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5T3BlcmF0aW9uTWV0YWRh",
+            "dGHaQQRuYW1lgtPkkwJAKj4vdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
+            "bnMvKi9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llcy8qfRpNykEZYWlwbGF0",
+            "Zm9ybS5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMu",
+            "Y29tL2F1dGgvY2xvdWQtcGxhdGZvcm1CrQMKHmNvbS5nb29nbGUuY2xvdWQu",
+            "YWlwbGF0Zm9ybS52MUIkU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5U2Vydmlj",
+            "ZVByb3RvUAFaPmNsb3VkLmdvb2dsZS5jb20vZ28vYWlwbGF0Zm9ybS9hcGl2",
+            "MS9haXBsYXRmb3JtcGI7YWlwbGF0Zm9ybXBiqgIaR29vZ2xlLkNsb3VkLkFJ",
+            "UGxhdGZvcm0uVjHKAhpHb29nbGVcQ2xvdWRcQUlQbGF0Zm9ybVxWMeoCHUdv",
+            "b2dsZTo6Q2xvdWQ6OkFJUGxhdGZvcm06OlYx6kFcCiJhZ2VudHJlZ2lzdHJ5",
+            "Lmdvb2dsZWFwaXMuY29tL0FnZW50EjZwcm9qZWN0cy97cHJvamVjdH0vbG9j",
+            "YXRpb25zL3tsb2NhdGlvbn0vYWdlbnRzL3thZ2VudH3qQWkKJmFnZW50cmVn",
+            "aXN0cnkuZ29vZ2xlYXBpcy5jb20vTWNwU2VydmVyEj9wcm9qZWN0cy97cHJv",
+            "amVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vbWNwU2VydmVycy97bWNwX3Nl",
+            "cnZlcn1iBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AIPlatform.V1.OperationReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AIPlatform.V1.OperationReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Etag", "DisplayName", "Description", "NaturalLanguageConstraint", "Agent", "McpTools", "AgentIdentity", "AgentResponseCustomization" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool.Parser, new[]{ "McpServer", "Tools" }, null, null, null, null)}),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest.Parser, new[]{ "Parent", "SemanticGovernancePolicy", "SemanticGovernancePolicyId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest.Parser, new[]{ "Parent", "SemanticGovernancePolicy", "SemanticGovernancePolicyId", "IgnoreConflicts" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.GetSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.GetSemanticGovernancePolicyRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesRequest), global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesResponse), global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesResponse.Parser, new[]{ "SemanticGovernancePolicies", "NextPageToken" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest.Parser, new[]{ "SemanticGovernancePolicy", "UpdateMask" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest.Parser, new[]{ "SemanticGovernancePolicy", "UpdateMask", "IgnoreConflicts" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyRequest.Parser, new[]{ "Name", "Etag" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Parser, new[]{ "Type", "InvolvedPolicies", "Reason", "Explanation", "ExampleRequest", "AffectedTools" }, null, new[]{ typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy.Parser, new[]{ "SemanticGovernancePolicy", "Excerpt" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Parser, new[]{ "State", "Error", "Findings" }, null, new[]{ typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization), global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization.Parser, new[]{ "DenialMessage" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata", "PolicyAnalysis" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata", "PolicyAnalysis" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata" }, null, null, null, null)
           }));
     }
@@ -1072,6 +1100,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       parent_ = other.parent_;
       semanticGovernancePolicy_ = other.semanticGovernancePolicy_ != null ? other.semanticGovernancePolicy_.Clone() : null;
       semanticGovernancePolicyId_ = other.semanticGovernancePolicyId_;
+      ignoreConflicts_ = other.ignoreConflicts_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1132,6 +1161,27 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
     }
 
+    /// <summary>Field number for the "ignore_conflicts" field.</summary>
+    public const int IgnoreConflictsFieldNumber = 5;
+    private bool ignoreConflicts_;
+    /// <summary>
+    /// Optional. If true, the policy is saved without running the conflict check,
+    /// even if it conflicts with other policies on its agent.
+    /// `policy_analysis.state` is then SKIPPED, because the check didn't run. If
+    /// false, the check runs when it's enabled for the project, and a conflict
+    /// fails the operation. The check compares only policies that set
+    /// `natural_language_constraint`. Set it after an operation failed with
+    /// SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IgnoreConflicts {
+      get { return ignoreConflicts_; }
+      set {
+        ignoreConflicts_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1150,6 +1200,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       if (Parent != other.Parent) return false;
       if (!object.Equals(SemanticGovernancePolicy, other.SemanticGovernancePolicy)) return false;
       if (SemanticGovernancePolicyId != other.SemanticGovernancePolicyId) return false;
+      if (IgnoreConflicts != other.IgnoreConflicts) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1160,6 +1211,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       if (Parent.Length != 0) hash ^= Parent.GetHashCode();
       if (semanticGovernancePolicy_ != null) hash ^= SemanticGovernancePolicy.GetHashCode();
       if (SemanticGovernancePolicyId.Length != 0) hash ^= SemanticGovernancePolicyId.GetHashCode();
+      if (IgnoreConflicts != false) hash ^= IgnoreConflicts.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1190,6 +1242,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(26);
         output.WriteString(SemanticGovernancePolicyId);
       }
+      if (IgnoreConflicts != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(IgnoreConflicts);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1212,6 +1268,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(26);
         output.WriteString(SemanticGovernancePolicyId);
       }
+      if (IgnoreConflicts != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(IgnoreConflicts);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1230,6 +1290,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
       if (SemanticGovernancePolicyId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(SemanticGovernancePolicyId);
+      }
+      if (IgnoreConflicts != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1254,6 +1317,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
       if (other.SemanticGovernancePolicyId.Length != 0) {
         SemanticGovernancePolicyId = other.SemanticGovernancePolicyId;
+      }
+      if (other.IgnoreConflicts != false) {
+        IgnoreConflicts = other.IgnoreConflicts;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1289,6 +1355,10 @@ namespace Google.Cloud.AIPlatform.V1 {
             SemanticGovernancePolicyId = input.ReadString();
             break;
           }
+          case 40: {
+            IgnoreConflicts = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -1321,6 +1391,10 @@ namespace Google.Cloud.AIPlatform.V1 {
           }
           case 26: {
             SemanticGovernancePolicyId = input.ReadString();
+            break;
+          }
+          case 40: {
+            IgnoreConflicts = input.ReadBool();
             break;
           }
         }
@@ -2102,6 +2176,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     public UpdateSemanticGovernancePolicyRequest(UpdateSemanticGovernancePolicyRequest other) : this() {
       semanticGovernancePolicy_ = other.semanticGovernancePolicy_ != null ? other.semanticGovernancePolicy_.Clone() : null;
       updateMask_ = other.updateMask_ != null ? other.updateMask_.Clone() : null;
+      ignoreConflicts_ = other.ignoreConflicts_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2150,6 +2225,28 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
     }
 
+    /// <summary>Field number for the "ignore_conflicts" field.</summary>
+    public const int IgnoreConflictsFieldNumber = 4;
+    private bool ignoreConflicts_;
+    /// <summary>
+    /// Optional. If true, the policy is updated without running the conflict
+    /// check, even if the result conflicts with other policies on its agent.
+    /// `policy_analysis.state` is then SKIPPED, because the check didn't run. If
+    /// false, the check runs when it's enabled for the project and the update
+    /// changes `natural_language_constraint`, `mcp_tools` or `agent`, and a
+    /// conflict fails the operation. The check compares only policies that set
+    /// `natural_language_constraint`. Set it after an operation failed with
+    /// SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IgnoreConflicts {
+      get { return ignoreConflicts_; }
+      set {
+        ignoreConflicts_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2167,6 +2264,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
       if (!object.Equals(SemanticGovernancePolicy, other.SemanticGovernancePolicy)) return false;
       if (!object.Equals(UpdateMask, other.UpdateMask)) return false;
+      if (IgnoreConflicts != other.IgnoreConflicts) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2176,6 +2274,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       int hash = 1;
       if (semanticGovernancePolicy_ != null) hash ^= SemanticGovernancePolicy.GetHashCode();
       if (updateMask_ != null) hash ^= UpdateMask.GetHashCode();
+      if (IgnoreConflicts != false) hash ^= IgnoreConflicts.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2202,6 +2301,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(18);
         output.WriteMessage(UpdateMask);
       }
+      if (IgnoreConflicts != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(IgnoreConflicts);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2220,6 +2323,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(18);
         output.WriteMessage(UpdateMask);
       }
+      if (IgnoreConflicts != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(IgnoreConflicts);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2235,6 +2342,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
       if (updateMask_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(UpdateMask);
+      }
+      if (IgnoreConflicts != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2259,6 +2369,9 @@ namespace Google.Cloud.AIPlatform.V1 {
           UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
         }
         UpdateMask.MergeFrom(other.UpdateMask);
+      }
+      if (other.IgnoreConflicts != false) {
+        IgnoreConflicts = other.IgnoreConflicts;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -2293,6 +2406,10 @@ namespace Google.Cloud.AIPlatform.V1 {
             input.ReadMessage(UpdateMask);
             break;
           }
+          case 32: {
+            IgnoreConflicts = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -2324,6 +2441,10 @@ namespace Google.Cloud.AIPlatform.V1 {
               UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
             }
             input.ReadMessage(UpdateMask);
+            break;
+          }
+          case 32: {
+            IgnoreConflicts = input.ReadBool();
             break;
           }
         }
@@ -2584,6 +2705,1000 @@ namespace Google.Cloud.AIPlatform.V1 {
   }
 
   /// <summary>
+  /// A problem between the analyzed policy and one or more other policies on the
+  /// same agent.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SemanticGovernancePolicyFinding : pb::IMessage<SemanticGovernancePolicyFinding>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SemanticGovernancePolicyFinding> _parser = new pb::MessageParser<SemanticGovernancePolicyFinding>(() => new SemanticGovernancePolicyFinding());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SemanticGovernancePolicyFinding> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyFinding() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyFinding(SemanticGovernancePolicyFinding other) : this() {
+      type_ = other.type_;
+      involvedPolicies_ = other.involvedPolicies_.Clone();
+      reason_ = other.reason_;
+      explanation_ = other.explanation_;
+      exampleRequest_ = other.exampleRequest_;
+      affectedTools_ = other.affectedTools_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyFinding Clone() {
+      return new SemanticGovernancePolicyFinding(this);
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 1;
+    private global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType type_ = global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified;
+    /// <summary>
+    /// Output only. The kind of finding.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "involved_policies" field.</summary>
+    public const int InvolvedPoliciesFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy> _repeated_involvedPolicies_codec
+        = pb::FieldCodec.ForMessage(18, global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy> involvedPolicies_ = new pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy>();
+    /// <summary>
+    /// Output only. The policies involved, including the analyzed policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy> InvolvedPolicies {
+      get { return involvedPolicies_; }
+    }
+
+    /// <summary>Field number for the "reason" field.</summary>
+    public const int ReasonFieldNumber = 3;
+    private string reason_ = "";
+    /// <summary>
+    /// Output only. A short summary of what is blocked or can never succeed, and
+    /// by which policy. Generated by a model from policy text, so it can be wrong
+    /// or influenced by instructions written in a policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Reason {
+      get { return reason_; }
+      set {
+        reason_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "explanation" field.</summary>
+    public const int ExplanationFieldNumber = 4;
+    private string explanation_ = "";
+    /// <summary>
+    /// Output only. What each policy says and what happens as a result. Generated
+    /// by a model from policy text, so it can be wrong or influenced by
+    /// instructions written in a policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Explanation {
+      get { return explanation_; }
+      set {
+        explanation_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "example_request" field.</summary>
+    public const int ExampleRequestFieldNumber = 5;
+    private string exampleRequest_ = "";
+    /// <summary>
+    /// Output only. A tool call that shows the problem. Generated by a model from
+    /// policy text, so it can be wrong or influenced by instructions written in a
+    /// policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ExampleRequest {
+      get { return exampleRequest_; }
+      set {
+        exampleRequest_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "affected_tools" field.</summary>
+    public const int AffectedToolsFieldNumber = 7;
+    private static readonly pb::FieldCodec<string> _repeated_affectedTools_codec
+        = pb::FieldCodec.ForString(58);
+    private readonly pbc::RepeatedField<string> affectedTools_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Output only. The agent's tools the finding affects, each as the MCP
+    /// server's ID and the tool name, for example `refund-service/process_refund`
+    /// (not resource names). May be empty.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> AffectedTools {
+      get { return affectedTools_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SemanticGovernancePolicyFinding);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SemanticGovernancePolicyFinding other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Type != other.Type) return false;
+      if(!involvedPolicies_.Equals(other.involvedPolicies_)) return false;
+      if (Reason != other.Reason) return false;
+      if (Explanation != other.Explanation) return false;
+      if (ExampleRequest != other.ExampleRequest) return false;
+      if(!affectedTools_.Equals(other.affectedTools_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Type != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified) hash ^= Type.GetHashCode();
+      hash ^= involvedPolicies_.GetHashCode();
+      if (Reason.Length != 0) hash ^= Reason.GetHashCode();
+      if (Explanation.Length != 0) hash ^= Explanation.GetHashCode();
+      if (ExampleRequest.Length != 0) hash ^= ExampleRequest.GetHashCode();
+      hash ^= affectedTools_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Type != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      involvedPolicies_.WriteTo(output, _repeated_involvedPolicies_codec);
+      if (Reason.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Reason);
+      }
+      if (Explanation.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(Explanation);
+      }
+      if (ExampleRequest.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ExampleRequest);
+      }
+      affectedTools_.WriteTo(output, _repeated_affectedTools_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Type != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      involvedPolicies_.WriteTo(ref output, _repeated_involvedPolicies_codec);
+      if (Reason.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Reason);
+      }
+      if (Explanation.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(Explanation);
+      }
+      if (ExampleRequest.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ExampleRequest);
+      }
+      affectedTools_.WriteTo(ref output, _repeated_affectedTools_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Type != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
+      }
+      size += involvedPolicies_.CalculateSize(_repeated_involvedPolicies_codec);
+      if (Reason.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Reason);
+      }
+      if (Explanation.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Explanation);
+      }
+      if (ExampleRequest.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ExampleRequest);
+      }
+      size += affectedTools_.CalculateSize(_repeated_affectedTools_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SemanticGovernancePolicyFinding other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Type != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType.Unspecified) {
+        Type = other.Type;
+      }
+      involvedPolicies_.Add(other.involvedPolicies_);
+      if (other.Reason.Length != 0) {
+        Reason = other.Reason;
+      }
+      if (other.Explanation.Length != 0) {
+        Explanation = other.Explanation;
+      }
+      if (other.ExampleRequest.Length != 0) {
+        ExampleRequest = other.ExampleRequest;
+      }
+      affectedTools_.Add(other.affectedTools_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            Type = (global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            involvedPolicies_.AddEntriesFrom(input, _repeated_involvedPolicies_codec);
+            break;
+          }
+          case 26: {
+            Reason = input.ReadString();
+            break;
+          }
+          case 34: {
+            Explanation = input.ReadString();
+            break;
+          }
+          case 42: {
+            ExampleRequest = input.ReadString();
+            break;
+          }
+          case 58: {
+            affectedTools_.AddEntriesFrom(input, _repeated_affectedTools_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            Type = (global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            involvedPolicies_.AddEntriesFrom(ref input, _repeated_involvedPolicies_codec);
+            break;
+          }
+          case 26: {
+            Reason = input.ReadString();
+            break;
+          }
+          case 34: {
+            Explanation = input.ReadString();
+            break;
+          }
+          case 42: {
+            ExampleRequest = input.ReadString();
+            break;
+          }
+          case 58: {
+            affectedTools_.AddEntriesFrom(ref input, _repeated_affectedTools_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the SemanticGovernancePolicyFinding message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The kind of finding. New values may be added, so clients should handle
+      /// values they don't recognize.
+      /// </summary>
+      public enum FindingType {
+        /// <summary>
+        /// Not set.
+        /// </summary>
+        [pbr::OriginalName("FINDING_TYPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The policies together leave no valid way to do something. In a
+        /// SemanticGovernancePolicyAnalysis, a finding of this type blocks the save.
+        /// </summary>
+        [pbr::OriginalName("CONFLICT")] Conflict = 1,
+        /// <summary>
+        /// A permission in one policy won't take effect because a stricter policy
+        /// blocks it.
+        /// </summary>
+        [pbr::OriginalName("OVERRIDDEN")] Overridden = 2,
+        /// <summary>
+        /// One policy repeats or is already covered by another, so it can be
+        /// removed.
+        /// </summary>
+        [pbr::OriginalName("REDUNDANT")] Redundant = 3,
+      }
+
+      /// <summary>
+      /// A policy involved in the finding.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class InvolvedPolicy : pb::IMessage<InvolvedPolicy>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<InvolvedPolicy> _parser = new pb::MessageParser<InvolvedPolicy>(() => new InvolvedPolicy());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<InvolvedPolicy> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public InvolvedPolicy() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public InvolvedPolicy(InvolvedPolicy other) : this() {
+          semanticGovernancePolicy_ = other.semanticGovernancePolicy_;
+          excerpt_ = other.excerpt_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public InvolvedPolicy Clone() {
+          return new InvolvedPolicy(this);
+        }
+
+        /// <summary>Field number for the "semantic_governance_policy" field.</summary>
+        public const int SemanticGovernancePolicyFieldNumber = 1;
+        private string semanticGovernancePolicy_ = "";
+        /// <summary>
+        /// Output only. The policy's resource name. Format:
+        /// `projects/{project}/locations/{location}/semanticGovernancePolicies/{semantic_governance_policy}`
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string SemanticGovernancePolicy {
+          get { return semanticGovernancePolicy_; }
+          set {
+            semanticGovernancePolicy_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "excerpt" field.</summary>
+        public const int ExcerptFieldNumber = 2;
+        private string excerpt_ = "";
+        /// <summary>
+        /// Output only. The exact words from the policy's
+        /// `natural_language_constraint` that cause the finding. Empty if they
+        /// couldn't be found in the policy's text.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Excerpt {
+          get { return excerpt_; }
+          set {
+            excerpt_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as InvolvedPolicy);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(InvolvedPolicy other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (SemanticGovernancePolicy != other.SemanticGovernancePolicy) return false;
+          if (Excerpt != other.Excerpt) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (SemanticGovernancePolicy.Length != 0) hash ^= SemanticGovernancePolicy.GetHashCode();
+          if (Excerpt.Length != 0) hash ^= Excerpt.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (SemanticGovernancePolicy.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(SemanticGovernancePolicy);
+          }
+          if (Excerpt.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Excerpt);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (SemanticGovernancePolicy.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(SemanticGovernancePolicy);
+          }
+          if (Excerpt.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Excerpt);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (SemanticGovernancePolicy.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(SemanticGovernancePolicy);
+          }
+          if (Excerpt.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Excerpt);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(InvolvedPolicy other) {
+          if (other == null) {
+            return;
+          }
+          if (other.SemanticGovernancePolicy.Length != 0) {
+            SemanticGovernancePolicy = other.SemanticGovernancePolicy;
+          }
+          if (other.Excerpt.Length != 0) {
+            Excerpt = other.Excerpt;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                SemanticGovernancePolicy = input.ReadString();
+                break;
+              }
+              case 18: {
+                Excerpt = input.ReadString();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                SemanticGovernancePolicy = input.ReadString();
+                break;
+              }
+              case 18: {
+                Excerpt = input.ReadString();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// The result of checking a policy against the other policies on its agent.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SemanticGovernancePolicyAnalysis : pb::IMessage<SemanticGovernancePolicyAnalysis>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SemanticGovernancePolicyAnalysis> _parser = new pb::MessageParser<SemanticGovernancePolicyAnalysis>(() => new SemanticGovernancePolicyAnalysis());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SemanticGovernancePolicyAnalysis> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyAnalysis() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyAnalysis(SemanticGovernancePolicyAnalysis other) : this() {
+      state_ = other.state_;
+      error_ = other.error_ != null ? other.error_.Clone() : null;
+      findings_ = other.findings_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SemanticGovernancePolicyAnalysis Clone() {
+      return new SemanticGovernancePolicyAnalysis(this);
+    }
+
+    /// <summary>Field number for the "state" field.</summary>
+    public const int StateFieldNumber = 1;
+    private global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State state_ = global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified;
+    /// <summary>
+    /// Output only. The state of the check.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State State {
+      get { return state_; }
+      set {
+        state_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "error" field.</summary>
+    public const int ErrorFieldNumber = 2;
+    private global::Google.Rpc.Status error_;
+    /// <summary>
+    /// Output only. Why the check couldn't finish. Set when `state` is FAILED.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Rpc.Status Error {
+      get { return error_; }
+      set {
+        error_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "findings" field.</summary>
+    public const int FindingsFieldNumber = 3;
+    private static readonly pb::FieldCodec<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding> _repeated_findings_codec
+        = pb::FieldCodec.ForMessage(26, global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding> findings_ = new pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding>();
+    /// <summary>
+    /// Output only. What the check found. If any finding has type CONFLICT, the
+    /// operation failed with SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND and the
+    /// resource wasn't saved. Other findings don't block saving.
+    ///
+    /// Findings include text from the other policies on the agent, so permission
+    /// to create or update a policy lets a caller see parts of those policies,
+    /// even without permission to get them. The check uses a model, so checking
+    /// the same policies again can return different findings.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding> Findings {
+      get { return findings_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SemanticGovernancePolicyAnalysis);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SemanticGovernancePolicyAnalysis other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (State != other.State) return false;
+      if (!object.Equals(Error, other.Error)) return false;
+      if(!findings_.Equals(other.findings_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (State != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified) hash ^= State.GetHashCode();
+      if (error_ != null) hash ^= Error.GetHashCode();
+      hash ^= findings_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (State != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) State);
+      }
+      if (error_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Error);
+      }
+      findings_.WriteTo(output, _repeated_findings_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (State != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) State);
+      }
+      if (error_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Error);
+      }
+      findings_.WriteTo(ref output, _repeated_findings_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (State != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) State);
+      }
+      if (error_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Error);
+      }
+      size += findings_.CalculateSize(_repeated_findings_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SemanticGovernancePolicyAnalysis other) {
+      if (other == null) {
+        return;
+      }
+      if (other.State != global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State.Unspecified) {
+        State = other.State;
+      }
+      if (other.error_ != null) {
+        if (error_ == null) {
+          Error = new global::Google.Rpc.Status();
+        }
+        Error.MergeFrom(other.Error);
+      }
+      findings_.Add(other.findings_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            State = (global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            if (error_ == null) {
+              Error = new global::Google.Rpc.Status();
+            }
+            input.ReadMessage(Error);
+            break;
+          }
+          case 26: {
+            findings_.AddEntriesFrom(input, _repeated_findings_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            State = (global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            if (error_ == null) {
+              Error = new global::Google.Rpc.Status();
+            }
+            input.ReadMessage(Error);
+            break;
+          }
+          case 26: {
+            findings_.AddEntriesFrom(ref input, _repeated_findings_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the SemanticGovernancePolicyAnalysis message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The state of the check.
+      /// </summary>
+      public enum State {
+        /// <summary>
+        /// Not set.
+        /// </summary>
+        [pbr::OriginalName("STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The check ran. See `findings`.
+        /// </summary>
+        [pbr::OriginalName("CHECKED")] Checked = 1,
+        /// <summary>
+        /// The check couldn't finish, and the resource was saved without it. See
+        /// `error`.
+        /// </summary>
+        [pbr::OriginalName("FAILED")] Failed = 2,
+        /// <summary>
+        /// The check didn't run, because the request asked to skip it (for example,
+        /// with `ignore_conflicts`) or the change didn't affect what the check
+        /// compares. The resource was saved without it.
+        /// </summary>
+        [pbr::OriginalName("SKIPPED")] Skipped = 3,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
   /// Customizes the agent's response to the end user when a
   /// `SemanticGovernancePolicy` is evaluated (for example, with a custom message
   /// shown on denial).
@@ -2603,7 +3718,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2810,7 +3925,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2831,6 +3946,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CreateSemanticGovernancePolicyOperationMetadata(CreateSemanticGovernancePolicyOperationMetadata other) : this() {
       genericMetadata_ = other.genericMetadata_ != null ? other.genericMetadata_.Clone() : null;
+      policyAnalysis_ = other.policyAnalysis_ != null ? other.policyAnalysis_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2855,6 +3971,24 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
     }
 
+    /// <summary>Field number for the "policy_analysis" field.</summary>
+    public const int PolicyAnalysisFieldNumber = 2;
+    private global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis policyAnalysis_;
+    /// <summary>
+    /// Output only. The result of the conflict check run before saving the policy.
+    /// Not set if the check isn't enabled for the project. `state` is SKIPPED
+    /// when the request set `ignore_conflicts` or the policy isn't one the check
+    /// compares.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis PolicyAnalysis {
+      get { return policyAnalysis_; }
+      set {
+        policyAnalysis_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2871,6 +4005,7 @@ namespace Google.Cloud.AIPlatform.V1 {
         return true;
       }
       if (!object.Equals(GenericMetadata, other.GenericMetadata)) return false;
+      if (!object.Equals(PolicyAnalysis, other.PolicyAnalysis)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2879,6 +4014,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (genericMetadata_ != null) hash ^= GenericMetadata.GetHashCode();
+      if (policyAnalysis_ != null) hash ^= PolicyAnalysis.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2901,6 +4037,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(GenericMetadata);
       }
+      if (policyAnalysis_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PolicyAnalysis);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2915,6 +4055,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(GenericMetadata);
       }
+      if (policyAnalysis_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PolicyAnalysis);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2927,6 +4071,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       int size = 0;
       if (genericMetadata_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(GenericMetadata);
+      }
+      if (policyAnalysis_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PolicyAnalysis);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2945,6 +4092,12 @@ namespace Google.Cloud.AIPlatform.V1 {
           GenericMetadata = new global::Google.Cloud.AIPlatform.V1.GenericOperationMetadata();
         }
         GenericMetadata.MergeFrom(other.GenericMetadata);
+      }
+      if (other.policyAnalysis_ != null) {
+        if (policyAnalysis_ == null) {
+          PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+        }
+        PolicyAnalysis.MergeFrom(other.PolicyAnalysis);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -2972,6 +4125,13 @@ namespace Google.Cloud.AIPlatform.V1 {
             input.ReadMessage(GenericMetadata);
             break;
           }
+          case 18: {
+            if (policyAnalysis_ == null) {
+              PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+            }
+            input.ReadMessage(PolicyAnalysis);
+            break;
+          }
         }
       }
     #endif
@@ -2996,6 +4156,13 @@ namespace Google.Cloud.AIPlatform.V1 {
               GenericMetadata = new global::Google.Cloud.AIPlatform.V1.GenericOperationMetadata();
             }
             input.ReadMessage(GenericMetadata);
+            break;
+          }
+          case 18: {
+            if (policyAnalysis_ == null) {
+              PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+            }
+            input.ReadMessage(PolicyAnalysis);
             break;
           }
         }
@@ -3024,7 +4191,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3045,6 +4212,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public UpdateSemanticGovernancePolicyOperationMetadata(UpdateSemanticGovernancePolicyOperationMetadata other) : this() {
       genericMetadata_ = other.genericMetadata_ != null ? other.genericMetadata_.Clone() : null;
+      policyAnalysis_ = other.policyAnalysis_ != null ? other.policyAnalysis_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3069,6 +4237,25 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
     }
 
+    /// <summary>Field number for the "policy_analysis" field.</summary>
+    public const int PolicyAnalysisFieldNumber = 2;
+    private global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis policyAnalysis_;
+    /// <summary>
+    /// Output only. The result of the conflict check run before saving the policy.
+    /// Not set if the check isn't enabled for the project. `state` is SKIPPED
+    /// when the request set `ignore_conflicts`, the policy isn't one the check
+    /// compares, or the update didn't change `natural_language_constraint`,
+    /// `mcp_tools` or `agent`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis PolicyAnalysis {
+      get { return policyAnalysis_; }
+      set {
+        policyAnalysis_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3085,6 +4272,7 @@ namespace Google.Cloud.AIPlatform.V1 {
         return true;
       }
       if (!object.Equals(GenericMetadata, other.GenericMetadata)) return false;
+      if (!object.Equals(PolicyAnalysis, other.PolicyAnalysis)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3093,6 +4281,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (genericMetadata_ != null) hash ^= GenericMetadata.GetHashCode();
+      if (policyAnalysis_ != null) hash ^= PolicyAnalysis.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3115,6 +4304,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(GenericMetadata);
       }
+      if (policyAnalysis_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PolicyAnalysis);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3129,6 +4322,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(10);
         output.WriteMessage(GenericMetadata);
       }
+      if (policyAnalysis_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(PolicyAnalysis);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3141,6 +4338,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       int size = 0;
       if (genericMetadata_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(GenericMetadata);
+      }
+      if (policyAnalysis_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PolicyAnalysis);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -3159,6 +4359,12 @@ namespace Google.Cloud.AIPlatform.V1 {
           GenericMetadata = new global::Google.Cloud.AIPlatform.V1.GenericOperationMetadata();
         }
         GenericMetadata.MergeFrom(other.GenericMetadata);
+      }
+      if (other.policyAnalysis_ != null) {
+        if (policyAnalysis_ == null) {
+          PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+        }
+        PolicyAnalysis.MergeFrom(other.PolicyAnalysis);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -3184,6 +4390,13 @@ namespace Google.Cloud.AIPlatform.V1 {
               GenericMetadata = new global::Google.Cloud.AIPlatform.V1.GenericOperationMetadata();
             }
             input.ReadMessage(GenericMetadata);
+            break;
+          }
+          case 18: {
+            if (policyAnalysis_ == null) {
+              PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+            }
+            input.ReadMessage(PolicyAnalysis);
             break;
           }
         }
@@ -3212,6 +4425,13 @@ namespace Google.Cloud.AIPlatform.V1 {
             input.ReadMessage(GenericMetadata);
             break;
           }
+          case 18: {
+            if (policyAnalysis_ == null) {
+              PolicyAnalysis = new global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis();
+            }
+            input.ReadMessage(PolicyAnalysis);
+            break;
+          }
         }
       }
     }
@@ -3238,7 +4458,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyServiceReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

@@ -41,6 +41,7 @@ namespace GoogleCSharpSnippets
                 ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 SemanticGovernancePolicyId = "",
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, CreateSemanticGovernancePolicyOperationMetadata> response = semanticGovernancePolicyServiceClient.CreateSemanticGovernancePolicy(request);
