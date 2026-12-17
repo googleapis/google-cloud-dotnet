@@ -39,6 +39,7 @@ namespace GoogleCSharpSnippets
                 ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 SemanticGovernancePolicyId = "",
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, CreateSemanticGovernancePolicyOperationMetadata> response = semanticGovernancePolicyServiceClient.CreateSemanticGovernancePolicy(request);
@@ -74,6 +75,7 @@ namespace GoogleCSharpSnippets
                 ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 SemanticGovernancePolicyId = "",
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, CreateSemanticGovernancePolicyOperationMetadata> response = await semanticGovernancePolicyServiceClient.CreateSemanticGovernancePolicyAsync(request);
@@ -596,6 +598,7 @@ namespace GoogleCSharpSnippets
             {
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 UpdateMask = new FieldMask(),
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, UpdateSemanticGovernancePolicyOperationMetadata> response = semanticGovernancePolicyServiceClient.UpdateSemanticGovernancePolicy(request);
@@ -630,6 +633,7 @@ namespace GoogleCSharpSnippets
             {
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 UpdateMask = new FieldMask(),
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, UpdateSemanticGovernancePolicyOperationMetadata> response = await semanticGovernancePolicyServiceClient.UpdateSemanticGovernancePolicyAsync(request);

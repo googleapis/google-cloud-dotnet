@@ -41,6 +41,7 @@ namespace GoogleCSharpSnippets
             {
                 SemanticGovernancePolicy = new SemanticGovernancePolicy(),
                 UpdateMask = new FieldMask(),
+                IgnoreConflicts = false,
             };
             // Make the request
             Operation<SemanticGovernancePolicy, UpdateSemanticGovernancePolicyOperationMetadata> response = await semanticGovernancePolicyServiceClient.UpdateSemanticGovernancePolicyAsync(request);

@@ -886,4 +886,23 @@ namespace Google.Cloud.AIPlatform.V1
             set => Name = value?.ToString() ?? "";
         }
     }
+
+    public partial class SemanticGovernancePolicyFinding
+    {
+        public partial class Types
+        {
+            public partial class InvolvedPolicy
+            {
+                /// <summary>
+                /// <see cref="SemanticGovernancePolicyName"/>-typed view over the
+                /// <see cref="SemanticGovernancePolicy"/> resource name property.
+                /// </summary>
+                public SemanticGovernancePolicyName SemanticGovernancePolicyAsSemanticGovernancePolicyName
+                {
+                    get => string.IsNullOrEmpty(SemanticGovernancePolicy) ? null : SemanticGovernancePolicyName.Parse(SemanticGovernancePolicy, allowUnparsed: true);
+                    set => SemanticGovernancePolicy = value?.ToString() ?? "";
+                }
+            }
+        }
+    }
 }
