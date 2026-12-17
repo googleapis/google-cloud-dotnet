@@ -21,7 +21,7 @@ namespace Google.Cloud.Compute.V1.IntegrationTests
     [Collection(nameof(ComputeFixture))]
     public sealed class InstancesTest
     {
-        private const string DiskImage = "projects/debian-cloud/global/images/family/debian-12";
+        private const string DiskImage = "projects/cos-cloud/global/images/family/cos-stable";
 
         private readonly ITestOutputHelper _output;
         private readonly ComputeFixture _fixture;
