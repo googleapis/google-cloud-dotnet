@@ -968,12 +968,12 @@
         },
         {
             "id": "Google.Cloud.Compute.V1",
-            "currentVersion": "4.3.0",
+            "currentVersion": "4.4.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-17T19:48:00.432602287Z",
+            "releaseTimestamp": "2026-12-17T20:53:37.857307730Z",
             "lastGeneratedCommit": "5be1ecb615b254a4b518f354d7c514ad73821378",
-            "lastReleasedCommit": "855217a6b3054992d6d0cb58370312bda024af04",
+            "lastReleasedCommit": "5be1ecb615b254a4b518f354d7c514ad73821378",
             "apiPaths": [
                 "google/cloud/compute/v1"
             ],
