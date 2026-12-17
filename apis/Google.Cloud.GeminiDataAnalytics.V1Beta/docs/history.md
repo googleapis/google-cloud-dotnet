@@ -1,5 +1,15 @@
 # Version history
 
+## Version 1.0.0-beta15, released 2026-12-17
+
+### New features
+
+- Add PublishInfo message and DataAgent.publish_info field to configure external publish channels
+
+### Documentation improvements
+
+- Clarify BigQuery Agent Analytics validation, update_mask behavior, datasource schema selection, and usage tracking
+
 ## Version 1.0.0-beta14, released 2026-11-09
 
 ### New features
