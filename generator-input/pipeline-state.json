@@ -5023,7 +5023,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-07T19:56:52.688501982Z",
-            "lastGeneratedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
+            "lastGeneratedCommit": "3705cac590f526b444b78c9f6c19ae8bd53d0cd6",
             "lastReleasedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
             "apiPaths": [
                 "google/cloud/agentregistryendpoint/v1"
