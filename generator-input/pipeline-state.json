@@ -988,7 +988,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-09-11T18:37:38.276106838Z",
-            "lastGeneratedCommit": "02fc2b28bc702c8bb45735631ea0ad66893067fb",
+            "lastGeneratedCommit": "3d8ffefd25e7fbe4f5096e4b5ceb7a03f1dde930",
             "lastReleasedCommit": "02fc2b28bc702c8bb45735631ea0ad66893067fb",
             "apiPaths": [
                 "google/cloud/confidentialcomputing/v1"

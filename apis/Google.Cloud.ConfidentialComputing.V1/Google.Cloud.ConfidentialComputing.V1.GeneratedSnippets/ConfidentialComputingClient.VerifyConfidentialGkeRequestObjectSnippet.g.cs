@@ -40,6 +40,8 @@ namespace GoogleCSharpSnippets
                 TpmAttestation = new TpmAttestation(),
                 Options = new VerifyConfidentialGkeRequest.Types.ConfidentialGkeOptions(),
                 PlatformType = VerifyConfidentialGkeRequest.Types.PlatformType.Unspecified,
+                BmsaiAttestation = new BmsaiAttestation(),
+                VmIdentityToken = "",
             };
             // Make the request
             VerifyConfidentialGkeResponse response = confidentialComputingClient.VerifyConfidentialGke(request);

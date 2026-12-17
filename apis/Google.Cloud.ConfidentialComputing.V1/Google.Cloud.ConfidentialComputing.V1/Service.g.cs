@@ -29,88 +29,89 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
             "djEaHGdvb2dsZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8aF2dvb2dsZS9hcGkv",
             "Y2xpZW50LnByb3RvGh9nb29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3Rv",
             "Ghlnb29nbGUvYXBpL3Jlc291cmNlLnByb3RvGh9nb29nbGUvcHJvdG9idWYv",
-            "dGltZXN0YW1wLnByb3RvGhdnb29nbGUvcnBjL3N0YXR1cy5wcm90byKlAgoJ",
-            "Q2hhbGxlbmdlEhEKBG5hbWUYASABKAlCA+BBAxI0CgtjcmVhdGVfdGltZRgC",
-            "IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI0CgtleHBp",
-            "cmVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BB",
-            "AxIRCgR1c2VkGAQgASgIQgPgQQMSFgoJdHBtX25vbmNlGAYgASgJQgPgQQM6",
-            "bupBawouY29uZmlkZW50aWFsY29tcHV0aW5nLmdvb2dsZWFwaXMuY29tL0No",
-            "YWxsZW5nZRI5cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRp",
-            "b259L2NoYWxsZW5nZXMve3V1aWR9Ip0BChZDcmVhdGVDaGFsbGVuZ2VSZXF1",
-            "ZXN0EjkKBnBhcmVudBgBIAEoCUIp4EEC+kEjCiFsb2NhdGlvbnMuZ29vZ2xl",
-            "YXBpcy5jb20vTG9jYXRpb24SSAoJY2hhbGxlbmdlGAIgASgLMjAuZ29vZ2xl",
-            "LmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5DaGFsbGVuZ2VCA+BB",
-            "AiLNBgoYVmVyaWZ5QXR0ZXN0YXRpb25SZXF1ZXN0ElEKB3RkX2NjZWwYBiAB",
-            "KAsyOS5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlRk",
-            "eENjZWxBdHRlc3RhdGlvbkID4EEBSAASXAoTc2V2X3NucF9hdHRlc3RhdGlv",
-            "bhgHIAEoCzI4Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcu",
-            "djEuU2V2U25wQXR0ZXN0YXRpb25CA+BBAUgAElsKEm52aWRpYV9hdHRlc3Rh",
-            "dGlvbhgJIAEoCzI4Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRp",
-            "bmcudjEuTnZpZGlhQXR0ZXN0YXRpb25CA+BBAUgBEkkKCWNoYWxsZW5nZRgB",
-            "IAEoCUI24EEC+kEwCi5jb25maWRlbnRpYWxjb21wdXRpbmcuZ29vZ2xlYXBp",
-            "cy5jb20vQ2hhbGxlbmdlElMKD2djcF9jcmVkZW50aWFscxgCIAEoCzI1Lmdv",
-            "b2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuR2NwQ3JlZGVu",
-            "dGlhbHNCA+BBARJTCg90cG1fYXR0ZXN0YXRpb24YAyABKAsyNS5nb29nbGUu",
-            "Y2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlRwbUF0dGVzdGF0aW9u",
-            "QgPgQQISYgoXY29uZmlkZW50aWFsX3NwYWNlX2luZm8YBCABKAsyPC5nb29n",
-            "bGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLkNvbmZpZGVudGlh",
-            "bFNwYWNlSW5mb0ID4EEBEk8KDXRva2VuX29wdGlvbnMYBSABKAsyMy5nb29n",
-            "bGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlRva2VuT3B0aW9u",
-            "c0ID4EEBEhUKCGF0dGVzdGVyGAggASgJQgPgQQESOQoIaW5zdGFuY2UYCiAB",
-            "KAlCJ+BBAfpBIQofY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZUIR",
-            "Cg90ZWVfYXR0ZXN0YXRpb25CFAoSZGV2aWNlX2F0dGVzdGF0aW9uIrsKChFO",
-            "dmlkaWFBdHRlc3RhdGlvbhJkCgNzcHQYASABKAsyVS5nb29nbGUuY2xvdWQu",
-            "Y29uZmlkZW50aWFsY29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uLlNp",
-            "bmdsZVBhc3N0aHJvdWdoQXR0ZXN0YXRpb25IABJiCgVwcGNpZRgCIAEoCzJR",
-            "Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuTnZpZGlh",
-            "QXR0ZXN0YXRpb24uUHJvdGVjdGVkUGNpZUF0dGVzdGF0aW9uSAASbAoDbXB0",
-            "GAMgASgLMl0uZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
-            "MS5OdmlkaWFBdHRlc3RhdGlvbi5NdWx0aUdwdVNlY3VyZVBhc3N0aHJvdWdo",
-            "QXR0ZXN0YXRpb25IABqUAgoHR3B1SW5mbxIRCgR1dWlkGAEgASgJQgPgQQES",
-            "GwoOZHJpdmVyX3ZlcnNpb24YAiABKAlCA+BBARIaCg12Ymlvc192ZXJzaW9u",
-            "GAMgASgJQgPgQQEScAoVZ3B1X2FyY2hpdGVjdHVyZV90eXBlGAQgASgOMkwu",
-            "Z29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5OdmlkaWFB",
-            "dHRlc3RhdGlvbi5HcHVBcmNoaXRlY3R1cmVUeXBlQgPgQQESKgodYXR0ZXN0",
-            "YXRpb25fY2VydGlmaWNhdGVfY2hhaW4YBSABKAxCA+BBARIfChJhdHRlc3Rh",
-            "dGlvbl9yZXBvcnQYBiABKAxCA+BBARpsCgpTd2l0Y2hJbmZvEhEKBHV1aWQY",
-            "ASABKAlCA+BBARIqCh1hdHRlc3RhdGlvbl9jZXJ0aWZpY2F0ZV9jaGFpbhgC",
-            "IAEoDEID4EEBEh8KEmF0dGVzdGF0aW9uX3JlcG9ydBgDIAEoDEID4EEBGngK",
-            "HFNpbmdsZVBhc3N0aHJvdWdoQXR0ZXN0YXRpb24SWAoJZ3B1X3F1b3RlGAEg",
-            "ASgLMkAuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5O",
-            "dmlkaWFBdHRlc3RhdGlvbi5HcHVJbmZvQgPgQQEa1gEKGFByb3RlY3RlZFBj",
-            "aWVBdHRlc3RhdGlvbhJZCgpncHVfcXVvdGVzGAEgAygLMkAuZ29vZ2xlLmNs",
-            "b3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5OdmlkaWFBdHRlc3RhdGlv",
-            "bi5HcHVJbmZvQgPgQQESXwoNc3dpdGNoX3F1b3RlcxgCIAMoCzJDLmdvb2ds",
-            "ZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuTnZpZGlhQXR0ZXN0",
-            "YXRpb24uU3dpdGNoSW5mb0ID4EEBGoEBCiRNdWx0aUdwdVNlY3VyZVBhc3N0",
-            "aHJvdWdoQXR0ZXN0YXRpb24SWQoKZ3B1X3F1b3RlcxgBIAMoCzJALmdvb2ds",
-            "ZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuTnZpZGlhQXR0ZXN0",
-            "YXRpb24uR3B1SW5mb0ID4EEBIoMBChNHcHVBcmNoaXRlY3R1cmVUeXBlEiUK",
-            "IUdQVV9BUkNISVRFQ1RVUkVfVFlQRV9VTlNQRUNJRklFRBAAEiAKHEdQVV9B",
-            "UkNISVRFQ1RVUkVfVFlQRV9IT1BQRVIQCBIjCh9HUFVfQVJDSElURUNUVVJF",
-            "X1RZUEVfQkxBQ0tXRUxMEApCDAoKY2NfZmVhdHVyZSKDAQoSVGR4Q2NlbEF0",
-            "dGVzdGF0aW9uEhwKD2NjZWxfYWNwaV90YWJsZRgBIAEoDEID4EEBEhYKCWNj",
-            "ZWxfZGF0YRgCIAEoDEID4EEBEiAKE2Nhbm9uaWNhbF9ldmVudF9sb2cYAyAB",
-            "KAxCA+BBARIVCgh0ZF9xdW90ZRgEIAEoDEID4EEBIj8KEVNldlNucEF0dGVz",
-            "dGF0aW9uEhMKBnJlcG9ydBgBIAEoDEID4EEBEhUKCGF1eF9ibG9iGAIgASgM",
-            "QgPgQQEibAoZVmVyaWZ5QXR0ZXN0YXRpb25SZXNwb25zZRIeChFvaWRjX2Ns",
-            "YWltc190b2tlbhgCIAEoCUID4EEDEi8KDnBhcnRpYWxfZXJyb3JzGAMgAygL",
-            "MhIuZ29vZ2xlLnJwYy5TdGF0dXNCA+BBAyIzCg5HY3BDcmVkZW50aWFscxIh",
-            "ChlzZXJ2aWNlX2FjY291bnRfaWRfdG9rZW5zGAIgAygJIoUCCgxUb2tlbk9w",
-            "dGlvbnMSaQoaYXdzX3ByaW5jaXBhbF90YWdzX29wdGlvbnMYBCABKAsyPi5n",
-            "b29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLkF3c1ByaW5j",
-            "aXBhbFRhZ3NPcHRpb25zQgPgQQFIABIVCghhdWRpZW5jZRgBIAEoCUID4EEB",
-            "EhIKBW5vbmNlGAIgAygJQgPgQQESSQoKdG9rZW5fdHlwZRgDIAEoDjIwLmdv",
-            "b2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVG9rZW5UeXBl",
-            "QgPgQQFCFAoSdG9rZW5fdHlwZV9vcHRpb25zIvYCChdBd3NQcmluY2lwYWxU",
-            "YWdzT3B0aW9ucxJ4ChZhbGxvd2VkX3ByaW5jaXBhbF90YWdzGAEgASgLMlMu",
-            "Z29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5Bd3NQcmlu",
-            "Y2lwYWxUYWdzT3B0aW9ucy5BbGxvd2VkUHJpbmNpcGFsVGFnc0ID4EEBGuAB",
-            "ChRBbGxvd2VkUHJpbmNpcGFsVGFncxKVAQoaY29udGFpbmVyX2ltYWdlX3Np",
-            "Z25hdHVyZXMYASABKAsybC5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29t",
-            "cHV0aW5nLnYxLkF3c1ByaW5jaXBhbFRhZ3NPcHRpb25zLkFsbG93ZWRQcmlu",
-            "Y2lwYWxUYWdzLkNvbnRhaW5lckltYWdlU2lnbmF0dXJlc0ID4EEBGjAKGENv",
-            "bnRhaW5lckltYWdlU2lnbmF0dXJlcxIUCgdrZXlfaWRzGAEgAygJQgPgQQEi",
+            "dGltZXN0YW1wLnByb3RvGhdnb29nbGUvcnBjL3N0YXR1cy5wcm90byKqAgoJ",
+            "Q2hhbGxlbmdlEhIKBG5hbWUYASABKAlCBOJBAQMSNQoLY3JlYXRlX3RpbWUY",
+            "AiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC2V4",
+            "cGlyZV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE",
+            "4kEBAxISCgR1c2VkGAQgASgIQgTiQQEDEhcKCXRwbV9ub25jZRgGIAEoCUIE",
+            "4kEBAzpu6kFrCi5jb25maWRlbnRpYWxjb21wdXRpbmcuZ29vZ2xlYXBpcy5j",
+            "b20vQ2hhbGxlbmdlEjlwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3ts",
+            "b2NhdGlvbn0vY2hhbGxlbmdlcy97dXVpZH0inwEKFkNyZWF0ZUNoYWxsZW5n",
+            "ZVJlcXVlc3QSOgoGcGFyZW50GAEgASgJQiriQQEC+kEjCiFsb2NhdGlvbnMu",
+            "Z29vZ2xlYXBpcy5jb20vTG9jYXRpb24SSQoJY2hhbGxlbmdlGAIgASgLMjAu",
+            "Z29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5DaGFsbGVu",
+            "Z2VCBOJBAQIi1wYKGFZlcmlmeUF0dGVzdGF0aW9uUmVxdWVzdBJSCgd0ZF9j",
+            "Y2VsGAYgASgLMjkuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGlu",
+            "Zy52MS5UZHhDY2VsQXR0ZXN0YXRpb25CBOJBAQFIABJdChNzZXZfc25wX2F0",
+            "dGVzdGF0aW9uGAcgASgLMjguZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNv",
+            "bXB1dGluZy52MS5TZXZTbnBBdHRlc3RhdGlvbkIE4kEBAUgAElwKEm52aWRp",
+            "YV9hdHRlc3RhdGlvbhgJIAEoCzI4Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRp",
+            "YWxjb21wdXRpbmcudjEuTnZpZGlhQXR0ZXN0YXRpb25CBOJBAQFIARJKCglj",
+            "aGFsbGVuZ2UYASABKAlCN+JBAQL6QTAKLmNvbmZpZGVudGlhbGNvbXB1dGlu",
+            "Zy5nb29nbGVhcGlzLmNvbS9DaGFsbGVuZ2USVAoPZ2NwX2NyZWRlbnRpYWxz",
+            "GAIgASgLMjUuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
+            "MS5HY3BDcmVkZW50aWFsc0IE4kEBARJUCg90cG1fYXR0ZXN0YXRpb24YAyAB",
+            "KAsyNS5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlRw",
+            "bUF0dGVzdGF0aW9uQgTiQQECEmMKF2NvbmZpZGVudGlhbF9zcGFjZV9pbmZv",
+            "GAQgASgLMjwuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
+            "MS5Db25maWRlbnRpYWxTcGFjZUluZm9CBOJBAQESUAoNdG9rZW5fb3B0aW9u",
+            "cxgFIAEoCzIzLmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcu",
+            "djEuVG9rZW5PcHRpb25zQgTiQQEBEhYKCGF0dGVzdGVyGAggASgJQgTiQQEB",
+            "EjoKCGluc3RhbmNlGAogASgJQijiQQEB+kEhCh9jb21wdXRlLmdvb2dsZWFw",
+            "aXMuY29tL0luc3RhbmNlQhEKD3RlZV9hdHRlc3RhdGlvbkIUChJkZXZpY2Vf",
+            "YXR0ZXN0YXRpb24iyAoKEU52aWRpYUF0dGVzdGF0aW9uEmQKA3NwdBgBIAEo",
+            "CzJVLmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuTnZp",
+            "ZGlhQXR0ZXN0YXRpb24uU2luZ2xlUGFzc3Rocm91Z2hBdHRlc3RhdGlvbkgA",
+            "EmIKBXBwY2llGAIgASgLMlEuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNv",
+            "bXB1dGluZy52MS5OdmlkaWFBdHRlc3RhdGlvbi5Qcm90ZWN0ZWRQY2llQXR0",
+            "ZXN0YXRpb25IABJsCgNtcHQYAyABKAsyXS5nb29nbGUuY2xvdWQuY29uZmlk",
+            "ZW50aWFsY29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uLk11bHRpR3B1",
+            "U2VjdXJlUGFzc3Rocm91Z2hBdHRlc3RhdGlvbkgAGpoCCgdHcHVJbmZvEhIK",
+            "BHV1aWQYASABKAlCBOJBAQESHAoOZHJpdmVyX3ZlcnNpb24YAiABKAlCBOJB",
+            "AQESGwoNdmJpb3NfdmVyc2lvbhgDIAEoCUIE4kEBARJxChVncHVfYXJjaGl0",
+            "ZWN0dXJlX3R5cGUYBCABKA4yTC5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFs",
+            "Y29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uLkdwdUFyY2hpdGVjdHVy",
+            "ZVR5cGVCBOJBAQESKwodYXR0ZXN0YXRpb25fY2VydGlmaWNhdGVfY2hhaW4Y",
+            "BSABKAxCBOJBAQESIAoSYXR0ZXN0YXRpb25fcmVwb3J0GAYgASgMQgTiQQEB",
+            "Gm8KClN3aXRjaEluZm8SEgoEdXVpZBgBIAEoCUIE4kEBARIrCh1hdHRlc3Rh",
+            "dGlvbl9jZXJ0aWZpY2F0ZV9jaGFpbhgCIAEoDEIE4kEBARIgChJhdHRlc3Rh",
+            "dGlvbl9yZXBvcnQYAyABKAxCBOJBAQEaeQocU2luZ2xlUGFzc3Rocm91Z2hB",
+            "dHRlc3RhdGlvbhJZCglncHVfcXVvdGUYASABKAsyQC5nb29nbGUuY2xvdWQu",
+            "Y29uZmlkZW50aWFsY29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uLkdw",
+            "dUluZm9CBOJBAQEa2AEKGFByb3RlY3RlZFBjaWVBdHRlc3RhdGlvbhJaCgpn",
+            "cHVfcXVvdGVzGAEgAygLMkAuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNv",
+            "bXB1dGluZy52MS5OdmlkaWFBdHRlc3RhdGlvbi5HcHVJbmZvQgTiQQEBEmAK",
+            "DXN3aXRjaF9xdW90ZXMYAiADKAsyQy5nb29nbGUuY2xvdWQuY29uZmlkZW50",
+            "aWFsY29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uLlN3aXRjaEluZm9C",
+            "BOJBAQEaggEKJE11bHRpR3B1U2VjdXJlUGFzc3Rocm91Z2hBdHRlc3RhdGlv",
+            "bhJaCgpncHVfcXVvdGVzGAEgAygLMkAuZ29vZ2xlLmNsb3VkLmNvbmZpZGVu",
+            "dGlhbGNvbXB1dGluZy52MS5OdmlkaWFBdHRlc3RhdGlvbi5HcHVJbmZvQgTi",
+            "QQEBIoMBChNHcHVBcmNoaXRlY3R1cmVUeXBlEiUKIUdQVV9BUkNISVRFQ1RV",
+            "UkVfVFlQRV9VTlNQRUNJRklFRBAAEiAKHEdQVV9BUkNISVRFQ1RVUkVfVFlQ",
+            "RV9IT1BQRVIQCBIjCh9HUFVfQVJDSElURUNUVVJFX1RZUEVfQkxBQ0tXRUxM",
+            "EApCDAoKY2NfZmVhdHVyZSKHAQoSVGR4Q2NlbEF0dGVzdGF0aW9uEh0KD2Nj",
+            "ZWxfYWNwaV90YWJsZRgBIAEoDEIE4kEBARIXCgljY2VsX2RhdGEYAiABKAxC",
+            "BOJBAQESIQoTY2Fub25pY2FsX2V2ZW50X2xvZxgDIAEoDEIE4kEBARIWCgh0",
+            "ZF9xdW90ZRgEIAEoDEIE4kEBASJBChFTZXZTbnBBdHRlc3RhdGlvbhIUCgZy",
+            "ZXBvcnQYASABKAxCBOJBAQESFgoIYXV4X2Jsb2IYAiABKAxCBOJBAQEibgoZ",
+            "VmVyaWZ5QXR0ZXN0YXRpb25SZXNwb25zZRIfChFvaWRjX2NsYWltc190b2tl",
+            "bhgCIAEoCUIE4kEBAxIwCg5wYXJ0aWFsX2Vycm9ycxgDIAMoCzISLmdvb2ds",
+            "ZS5ycGMuU3RhdHVzQgTiQQEDIjMKDkdjcENyZWRlbnRpYWxzEiEKGXNlcnZp",
+            "Y2VfYWNjb3VudF9pZF90b2tlbnMYAiADKAkiiQIKDFRva2VuT3B0aW9ucxJq",
+            "Chphd3NfcHJpbmNpcGFsX3RhZ3Nfb3B0aW9ucxgEIAEoCzI+Lmdvb2dsZS5j",
+            "bG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuQXdzUHJpbmNpcGFsVGFn",
+            "c09wdGlvbnNCBOJBAQFIABIWCghhdWRpZW5jZRgBIAEoCUIE4kEBARITCgVu",
+            "b25jZRgCIAMoCUIE4kEBARJKCgp0b2tlbl90eXBlGAMgASgOMjAuZ29vZ2xl",
+            "LmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5Ub2tlblR5cGVCBOJB",
+            "AQFCFAoSdG9rZW5fdHlwZV9vcHRpb25zIvkCChdBd3NQcmluY2lwYWxUYWdz",
+            "T3B0aW9ucxJ5ChZhbGxvd2VkX3ByaW5jaXBhbF90YWdzGAEgASgLMlMuZ29v",
+            "Z2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5Bd3NQcmluY2lw",
+            "YWxUYWdzT3B0aW9ucy5BbGxvd2VkUHJpbmNpcGFsVGFnc0IE4kEBARriAQoU",
+            "QWxsb3dlZFByaW5jaXBhbFRhZ3MSlgEKGmNvbnRhaW5lcl9pbWFnZV9zaWdu",
+            "YXR1cmVzGAEgASgLMmwuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1",
+            "dGluZy52MS5Bd3NQcmluY2lwYWxUYWdzT3B0aW9ucy5BbGxvd2VkUHJpbmNp",
+            "cGFsVGFncy5Db250YWluZXJJbWFnZVNpZ25hdHVyZXNCBOJBAQEaMQoYQ29u",
+            "dGFpbmVySW1hZ2VTaWduYXR1cmVzEhUKB2tleV9pZHMYASADKAlCBOJBAQEi",
             "jwMKDlRwbUF0dGVzdGF0aW9uEksKBnF1b3RlcxgBIAMoCzI7Lmdvb2dsZS5j",
             "bG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVHBtQXR0ZXN0YXRpb24u",
             "UXVvdGUSFQoNdGNnX2V2ZW50X2xvZxgCIAEoDBIbChNjYW5vbmljYWxfZXZl",
@@ -119,106 +120,112 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
             "ZXMYAiADKAsySi5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5n",
             "LnYxLlRwbUF0dGVzdGF0aW9uLlF1b3RlLlBjclZhbHVlc0VudHJ5EhEKCXJh",
             "d19xdW90ZRgDIAEoDBIVCg1yYXdfc2lnbmF0dXJlGAQgASgMGjAKDlBjclZh",
-            "bHVlc0VudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgCIAEoDDoCOAEiagoV",
-            "Q29uZmlkZW50aWFsU3BhY2VJbmZvElEKD3NpZ25lZF9lbnRpdGllcxgBIAMo",
+            "bHVlc0VudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgCIAEoDDoCOAEiawoV",
+            "Q29uZmlkZW50aWFsU3BhY2VJbmZvElIKD3NpZ25lZF9lbnRpdGllcxgBIAMo",
             "CzIzLmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuU2ln",
-            "bmVkRW50aXR5QgPgQQEidwoMU2lnbmVkRW50aXR5EmcKGmNvbnRhaW5lcl9p",
-            "bWFnZV9zaWduYXR1cmVzGAEgAygLMj4uZ29vZ2xlLmNsb3VkLmNvbmZpZGVu",
-            "dGlhbGNvbXB1dGluZy52MS5Db250YWluZXJJbWFnZVNpZ25hdHVyZUID4EEB",
-            "Iq8BChdDb250YWluZXJJbWFnZVNpZ25hdHVyZRIUCgdwYXlsb2FkGAEgASgM",
-            "QgPgQQESFgoJc2lnbmF0dXJlGAIgASgMQgPgQQESFwoKcHVibGljX2tleRgD",
-            "IAEoDEID4EEBEk0KB3NpZ19hbGcYBCABKA4yNy5nb29nbGUuY2xvdWQuY29u",
-            "ZmlkZW50aWFsY29tcHV0aW5nLnYxLlNpZ25pbmdBbGdvcml0aG1CA+BBASLx",
-            "CAoeVmVyaWZ5Q29uZmlkZW50aWFsU3BhY2VSZXF1ZXN0ElEKB3RkX2NjZWwY",
-            "AyABKAsyOS5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYx",
-            "LlRkeENjZWxBdHRlc3RhdGlvbkID4EEESAASVQoPdHBtX2F0dGVzdGF0aW9u",
-            "GAQgASgLMjUuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
-            "MS5UcG1BdHRlc3RhdGlvbkID4EEESAASSQoJY2hhbGxlbmdlGAEgASgJQjbg",
-            "QQL6QTAKLmNvbmZpZGVudGlhbGNvbXB1dGluZy5nb29nbGVhcGlzLmNvbS9D",
-            "aGFsbGVuZ2USUwoPZ2NwX2NyZWRlbnRpYWxzGAIgASgLMjUuZ29vZ2xlLmNs",
-            "b3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5HY3BDcmVkZW50aWFsc0ID",
-            "4EEBElEKD3NpZ25lZF9lbnRpdGllcxgFIAMoCzIzLmdvb2dsZS5jbG91ZC5j",
-            "b25maWRlbnRpYWxjb21wdXRpbmcudjEuU2lnbmVkRW50aXR5QgPgQQESXgoV",
-            "Z2NlX3NoaWVsZGVkX2lkZW50aXR5GAYgASgLMjouZ29vZ2xlLmNsb3VkLmNv",
-            "bmZpZGVudGlhbGNvbXB1dGluZy52MS5HY2VTaGllbGRlZElkZW50aXR5QgPg",
-            "QQESdAoHb3B0aW9ucxgHIAEoCzJeLmdvb2dsZS5jbG91ZC5jb25maWRlbnRp",
-            "YWxjb21wdXRpbmcudjEuVmVyaWZ5Q29uZmlkZW50aWFsU3BhY2VSZXF1ZXN0",
-            "LkNvbmZpZGVudGlhbFNwYWNlT3B0aW9uc0ID4EEBElkKEm52aWRpYV9hdHRl",
-            "c3RhdGlvbhgIIAEoCzI4Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21w",
-            "dXRpbmcudjEuTnZpZGlhQXR0ZXN0YXRpb25CA+BBARrtAgoYQ29uZmlkZW50",
-            "aWFsU3BhY2VPcHRpb25zEmkKGmF3c19wcmluY2lwYWxfdGFnc19vcHRpb25z",
-            "GAUgASgLMj4uZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
-            "MS5Bd3NQcmluY2lwYWxUYWdzT3B0aW9uc0ID4EEBSAASFQoIYXVkaWVuY2UY",
-            "ASABKAlCA+BBARJPCg10b2tlbl9wcm9maWxlGAIgASgOMjMuZ29vZ2xlLmNs",
-            "b3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5Ub2tlblByb2ZpbGVCA+BB",
-            "ARISCgVub25jZRgDIAMoCUID4EEBElEKDnNpZ25hdHVyZV90eXBlGAQgASgO",
-            "MjQuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5TaWdu",
-            "YXR1cmVUeXBlQgPgQQFCFwoVdG9rZW5fcHJvZmlsZV9vcHRpb25zQhEKD3Rl",
-            "ZV9hdHRlc3RhdGlvbiJHChNHY2VTaGllbGRlZElkZW50aXR5EhQKB2FrX2Nl",
-            "cnQYASABKAxCA+BBARIaCg1ha19jZXJ0X2NoYWluGAIgAygMQgPgQQEicgof",
-            "VmVyaWZ5Q29uZmlkZW50aWFsU3BhY2VSZXNwb25zZRIeChFhdHRlc3RhdGlv",
-            "bl90b2tlbhgBIAEoCUID4EEDEi8KDnBhcnRpYWxfZXJyb3JzGAIgAygLMhIu",
-            "Z29vZ2xlLnJwYy5TdGF0dXNCA+BBAyKgBQocVmVyaWZ5Q29uZmlkZW50aWFs",
-            "R2tlUmVxdWVzdBJQCg90cG1fYXR0ZXN0YXRpb24YAiABKAsyNS5nb29nbGUu",
-            "Y2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlRwbUF0dGVzdGF0aW9u",
-            "SAASSQoJY2hhbGxlbmdlGAEgASgJQjbgQQL6QTAKLmNvbmZpZGVudGlhbGNv",
-            "bXB1dGluZy5nb29nbGVhcGlzLmNvbS9DaGFsbGVuZ2UScAoHb3B0aW9ucxgD",
-            "IAEoCzJaLmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEu",
-            "VmVyaWZ5Q29uZmlkZW50aWFsR2tlUmVxdWVzdC5Db25maWRlbnRpYWxHa2VP",
-            "cHRpb25zQgPgQQESbAoNcGxhdGZvcm1fdHlwZRgEIAEoDjJQLmdvb2dsZS5j",
-            "bG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVmVyaWZ5Q29uZmlkZW50",
-            "aWFsR2tlUmVxdWVzdC5QbGF0Zm9ybVR5cGVCA+BBARqWAQoWQ29uZmlkZW50",
-            "aWFsR2tlT3B0aW9ucxIVCghhdWRpZW5jZRgBIAEoCUID4EEBEhIKBW5vbmNl",
-            "GAMgAygJQgPgQQESUQoOc2lnbmF0dXJlX3R5cGUYBCABKA4yNC5nb29nbGUu",
-            "Y2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlNpZ25hdHVyZVR5cGVC",
-            "A+BBASJXCgxQbGF0Zm9ybVR5cGUSHQoZUExBVEZPUk1fVFlQRV9VTlNQRUNJ",
-            "RklFRBAAEhMKD1ZJUlRVQUxJWkVEX0NWTRABEhMKD0JBUkVfTUVUQUxfVlRQ",
-            "TRACQhEKD3RlZV9hdHRlc3RhdGlvbiI/Ch1WZXJpZnlDb25maWRlbnRpYWxH",
-            "a2VSZXNwb25zZRIeChFhdHRlc3RhdGlvbl90b2tlbhgBIAEoCUID4EEDKn8K",
-            "EFNpZ25pbmdBbGdvcml0aG0SIQodU0lHTklOR19BTEdPUklUSE1fVU5TUEVD",
-            "SUZJRUQQABIVChFSU0FTU0FfUFNTX1NIQTI1NhABEhoKFlJTQVNTQV9QS0NT",
-            "MVYxNV9TSEEyNTYQAhIVChFFQ0RTQV9QMjU2X1NIQTI1NhADKo4BCglUb2tl",
-            "blR5cGUSGgoWVE9LRU5fVFlQRV9VTlNQRUNJRklFRBAAEhMKD1RPS0VOX1RZ",
-            "UEVfT0lEQxABEhIKDlRPS0VOX1RZUEVfUEtJEAISGgoWVE9LRU5fVFlQRV9M",
-            "SU1JVEVEX0FXUxADEiAKHFRPS0VOX1RZUEVfQVdTX1BSSU5DSVBBTFRBR1MQ",
-            "BCpgCg1TaWduYXR1cmVUeXBlEh4KGlNJR05BVFVSRV9UWVBFX1VOU1BFQ0lG",
-            "SUVEEAASFwoTU0lHTkFUVVJFX1RZUEVfT0lEQxABEhYKElNJR05BVFVSRV9U",
-            "WVBFX1BLSRACKmMKDFRva2VuUHJvZmlsZRIdChlUT0tFTl9QUk9GSUxFX1VO",
-            "U1BFQ0lGSUVEEAASHQoZVE9LRU5fUFJPRklMRV9ERUZBVUxUX0VBVBABEhUK",
-            "EVRPS0VOX1BST0ZJTEVfQVdTEAIytQgKFUNvbmZpZGVudGlhbENvbXB1dGlu",
-            "ZxLYAQoPQ3JlYXRlQ2hhbGxlbmdlEj0uZ29vZ2xlLmNsb3VkLmNvbmZpZGVu",
-            "dGlhbGNvbXB1dGluZy52MS5DcmVhdGVDaGFsbGVuZ2VSZXF1ZXN0GjAuZ29v",
-            "Z2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5DaGFsbGVuZ2Ui",
-            "VNpBEHBhcmVudCxjaGFsbGVuZ2WC0+STAjsiLi92MS97cGFyZW50PXByb2pl",
-            "Y3RzLyovbG9jYXRpb25zLyp9L2NoYWxsZW5nZXM6CWNoYWxsZW5nZRLoAQoR",
-            "VmVyaWZ5QXR0ZXN0YXRpb24SPy5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFs",
-            "Y29tcHV0aW5nLnYxLlZlcmlmeUF0dGVzdGF0aW9uUmVxdWVzdBpALmdvb2ds",
-            "ZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVmVyaWZ5QXR0ZXN0",
-            "YXRpb25SZXNwb25zZSJQgtPkkwJKIkUvdjEve2NoYWxsZW5nZT1wcm9qZWN0",
-            "cy8qL2xvY2F0aW9ucy8qL2NoYWxsZW5nZXMvKn06dmVyaWZ5QXR0ZXN0YXRp",
-            "b246ASoSgAIKF1ZlcmlmeUNvbmZpZGVudGlhbFNwYWNlEkUuZ29vZ2xlLmNs",
-            "b3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5WZXJpZnlDb25maWRlbnRp",
-            "YWxTcGFjZVJlcXVlc3QaRi5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29t",
-            "cHV0aW5nLnYxLlZlcmlmeUNvbmZpZGVudGlhbFNwYWNlUmVzcG9uc2UiVoLT",
-            "5JMCUCJLL3YxL3tjaGFsbGVuZ2U9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9j",
-            "aGFsbGVuZ2VzLyp9OnZlcmlmeUNvbmZpZGVudGlhbFNwYWNlOgEqEvgBChVW",
-            "ZXJpZnlDb25maWRlbnRpYWxHa2USQy5nb29nbGUuY2xvdWQuY29uZmlkZW50",
-            "aWFsY29tcHV0aW5nLnYxLlZlcmlmeUNvbmZpZGVudGlhbEdrZVJlcXVlc3Qa",
-            "RC5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlZlcmlm",
-            "eUNvbmZpZGVudGlhbEdrZVJlc3BvbnNlIlSC0+STAk4iSS92MS97Y2hhbGxl",
-            "bmdlPXByb2plY3RzLyovbG9jYXRpb25zLyovY2hhbGxlbmdlcy8qfTp2ZXJp",
-            "ZnlDb25maWRlbnRpYWxHa2U6ASoaWMpBJGNvbmZpZGVudGlhbGNvbXB1dGlu",
-            "Zy5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29t",
-            "L2F1dGgvY2xvdWQtcGxhdGZvcm1ChgMKKWNvbS5nb29nbGUuY2xvdWQuY29u",
-            "ZmlkZW50aWFsY29tcHV0aW5nLnYxQgxTZXJ2aWNlUHJvdG9QAVpfY2xvdWQu",
-            "Z29vZ2xlLmNvbS9nby9jb25maWRlbnRpYWxjb21wdXRpbmcvYXBpdjEvY29u",
-            "ZmlkZW50aWFsY29tcHV0aW5ncGI7Y29uZmlkZW50aWFsY29tcHV0aW5ncGKq",
-            "AiVHb29nbGUuQ2xvdWQuQ29uZmlkZW50aWFsQ29tcHV0aW5nLlYxygIlR29v",
-            "Z2xlXENsb3VkXENvbmZpZGVudGlhbENvbXB1dGluZ1xWMeoCKEdvb2dsZTo6",
-            "Q2xvdWQ6OkNvbmZpZGVudGlhbENvbXB1dGluZzo6VjHqQWwKH2NvbXB1dGUu",
-            "Z29vZ2xlYXBpcy5jb20vSW5zdGFuY2USNHByb2plY3RzL3twcm9qZWN0fS96",
-            "b25lcy97em9uZX0vaW5zdGFuY2VzL3tpbnN0YW5jZX0qCWluc3RhbmNlczII",
-            "aW5zdGFuY2ViBnByb3RvMw=="));
+            "bmVkRW50aXR5QgTiQQEBIngKDFNpZ25lZEVudGl0eRJoChpjb250YWluZXJf",
+            "aW1hZ2Vfc2lnbmF0dXJlcxgBIAMoCzI+Lmdvb2dsZS5jbG91ZC5jb25maWRl",
+            "bnRpYWxjb21wdXRpbmcudjEuQ29udGFpbmVySW1hZ2VTaWduYXR1cmVCBOJB",
+            "AQEiswEKF0NvbnRhaW5lckltYWdlU2lnbmF0dXJlEhUKB3BheWxvYWQYASAB",
+            "KAxCBOJBAQESFwoJc2lnbmF0dXJlGAIgASgMQgTiQQEBEhgKCnB1YmxpY19r",
+            "ZXkYAyABKAxCBOJBAQESTgoHc2lnX2FsZxgEIAEoDjI3Lmdvb2dsZS5jbG91",
+            "ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuU2lnbmluZ0FsZ29yaXRobUIE",
+            "4kEBASL+CAoeVmVyaWZ5Q29uZmlkZW50aWFsU3BhY2VSZXF1ZXN0ElIKB3Rk",
+            "X2NjZWwYAyABKAsyOS5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0",
+            "aW5nLnYxLlRkeENjZWxBdHRlc3RhdGlvbkIE4kEBBEgAElYKD3RwbV9hdHRl",
+            "c3RhdGlvbhgEIAEoCzI1Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21w",
+            "dXRpbmcudjEuVHBtQXR0ZXN0YXRpb25CBOJBAQRIABJKCgljaGFsbGVuZ2UY",
+            "ASABKAlCN+JBAQL6QTAKLmNvbmZpZGVudGlhbGNvbXB1dGluZy5nb29nbGVh",
+            "cGlzLmNvbS9DaGFsbGVuZ2USVAoPZ2NwX2NyZWRlbnRpYWxzGAIgASgLMjUu",
+            "Z29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5HY3BDcmVk",
+            "ZW50aWFsc0IE4kEBARJSCg9zaWduZWRfZW50aXRpZXMYBSADKAsyMy5nb29n",
+            "bGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlNpZ25lZEVudGl0",
+            "eUIE4kEBARJfChVnY2Vfc2hpZWxkZWRfaWRlbnRpdHkYBiABKAsyOi5nb29n",
+            "bGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLkdjZVNoaWVsZGVk",
+            "SWRlbnRpdHlCBOJBAQESdQoHb3B0aW9ucxgHIAEoCzJeLmdvb2dsZS5jbG91",
+            "ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVmVyaWZ5Q29uZmlkZW50aWFs",
+            "U3BhY2VSZXF1ZXN0LkNvbmZpZGVudGlhbFNwYWNlT3B0aW9uc0IE4kEBARJa",
+            "ChJudmlkaWFfYXR0ZXN0YXRpb24YCCABKAsyOC5nb29nbGUuY2xvdWQuY29u",
+            "ZmlkZW50aWFsY29tcHV0aW5nLnYxLk52aWRpYUF0dGVzdGF0aW9uQgTiQQEB",
+            "GvICChhDb25maWRlbnRpYWxTcGFjZU9wdGlvbnMSagoaYXdzX3ByaW5jaXBh",
+            "bF90YWdzX29wdGlvbnMYBSABKAsyPi5nb29nbGUuY2xvdWQuY29uZmlkZW50",
+            "aWFsY29tcHV0aW5nLnYxLkF3c1ByaW5jaXBhbFRhZ3NPcHRpb25zQgTiQQEB",
+            "SAASFgoIYXVkaWVuY2UYASABKAlCBOJBAQESUAoNdG9rZW5fcHJvZmlsZRgC",
+            "IAEoDjIzLmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEu",
+            "VG9rZW5Qcm9maWxlQgTiQQEBEhMKBW5vbmNlGAMgAygJQgTiQQEBElIKDnNp",
+            "Z25hdHVyZV90eXBlGAQgASgOMjQuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlh",
+            "bGNvbXB1dGluZy52MS5TaWduYXR1cmVUeXBlQgTiQQEBQhcKFXRva2VuX3By",
+            "b2ZpbGVfb3B0aW9uc0IRCg90ZWVfYXR0ZXN0YXRpb24iSQoTR2NlU2hpZWxk",
+            "ZWRJZGVudGl0eRIVCgdha19jZXJ0GAEgASgMQgTiQQEBEhsKDWFrX2NlcnRf",
+            "Y2hhaW4YAiADKAxCBOJBAQEidAofVmVyaWZ5Q29uZmlkZW50aWFsU3BhY2VS",
+            "ZXNwb25zZRIfChFhdHRlc3RhdGlvbl90b2tlbhgBIAEoCUIE4kEBAxIwCg5w",
+            "YXJ0aWFsX2Vycm9ycxgCIAMoCzISLmdvb2dsZS5ycGMuU3RhdHVzQgTiQQED",
+            "IqwGChxWZXJpZnlDb25maWRlbnRpYWxHa2VSZXF1ZXN0ElAKD3RwbV9hdHRl",
+            "c3RhdGlvbhgCIAEoCzI1Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21w",
+            "dXRpbmcudjEuVHBtQXR0ZXN0YXRpb25IABJKCgljaGFsbGVuZ2UYASABKAlC",
+            "N+JBAQL6QTAKLmNvbmZpZGVudGlhbGNvbXB1dGluZy5nb29nbGVhcGlzLmNv",
+            "bS9DaGFsbGVuZ2UScQoHb3B0aW9ucxgDIAEoCzJaLmdvb2dsZS5jbG91ZC5j",
+            "b25maWRlbnRpYWxjb21wdXRpbmcudjEuVmVyaWZ5Q29uZmlkZW50aWFsR2tl",
+            "UmVxdWVzdC5Db25maWRlbnRpYWxHa2VPcHRpb25zQgTiQQEBEm0KDXBsYXRm",
+            "b3JtX3R5cGUYBCABKA4yUC5nb29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29t",
+            "cHV0aW5nLnYxLlZlcmlmeUNvbmZpZGVudGlhbEdrZVJlcXVlc3QuUGxhdGZv",
+            "cm1UeXBlQgTiQQEBElgKEWJtc2FpX2F0dGVzdGF0aW9uGAUgASgLMjcuZ29v",
+            "Z2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5CbXNhaUF0dGVz",
+            "dGF0aW9uQgTiQQEBEh8KEXZtX2lkZW50aXR5X3Rva2VuGAYgASgJQgTiQQEB",
+            "GpkBChZDb25maWRlbnRpYWxHa2VPcHRpb25zEhYKCGF1ZGllbmNlGAEgASgJ",
+            "QgTiQQEBEhMKBW5vbmNlGAMgAygJQgTiQQEBElIKDnNpZ25hdHVyZV90eXBl",
+            "GAQgASgOMjQuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52",
+            "MS5TaWduYXR1cmVUeXBlQgTiQQEBImIKDFBsYXRmb3JtVHlwZRIdChlQTEFU",
+            "Rk9STV9UWVBFX1VOU1BFQ0lGSUVEEAASEwoPVklSVFVBTElaRURfQ1ZNEAES",
+            "EwoPQkFSRV9NRVRBTF9WVFBNEAISCQoFQk1TQUkQA0IRCg90ZWVfYXR0ZXN0",
+            "YXRpb24ibAoQQm1zYWlBdHRlc3RhdGlvbhIXCgljbXdfdG9rZW4YASABKAxC",
+            "BOJBAQISHAoOZHJ0bV9ldmVudF9sb2cYAiABKAxCBOJBAQISIQoTY2Fub25p",
+            "Y2FsX2V2ZW50X2xvZxgDIAEoDEIE4kEBAiJACh1WZXJpZnlDb25maWRlbnRp",
+            "YWxHa2VSZXNwb25zZRIfChFhdHRlc3RhdGlvbl90b2tlbhgBIAEoCUIE4kEB",
+            "Ayp/ChBTaWduaW5nQWxnb3JpdGhtEiEKHVNJR05JTkdfQUxHT1JJVEhNX1VO",
+            "U1BFQ0lGSUVEEAASFQoRUlNBU1NBX1BTU19TSEEyNTYQARIaChZSU0FTU0Ff",
+            "UEtDUzFWMTVfU0hBMjU2EAISFQoRRUNEU0FfUDI1Nl9TSEEyNTYQAyqOAQoJ",
+            "VG9rZW5UeXBlEhoKFlRPS0VOX1RZUEVfVU5TUEVDSUZJRUQQABITCg9UT0tF",
+            "Tl9UWVBFX09JREMQARISCg5UT0tFTl9UWVBFX1BLSRACEhoKFlRPS0VOX1RZ",
+            "UEVfTElNSVRFRF9BV1MQAxIgChxUT0tFTl9UWVBFX0FXU19QUklOQ0lQQUxU",
+            "QUdTEAQqYAoNU2lnbmF0dXJlVHlwZRIeChpTSUdOQVRVUkVfVFlQRV9VTlNQ",
+            "RUNJRklFRBAAEhcKE1NJR05BVFVSRV9UWVBFX09JREMQARIWChJTSUdOQVRV",
+            "UkVfVFlQRV9QS0kQAipjCgxUb2tlblByb2ZpbGUSHQoZVE9LRU5fUFJPRklM",
+            "RV9VTlNQRUNJRklFRBAAEh0KGVRPS0VOX1BST0ZJTEVfREVGQVVMVF9FQVQQ",
+            "ARIVChFUT0tFTl9QUk9GSUxFX0FXUxACMrUIChVDb25maWRlbnRpYWxDb21w",
+            "dXRpbmcS2AEKD0NyZWF0ZUNoYWxsZW5nZRI9Lmdvb2dsZS5jbG91ZC5jb25m",
+            "aWRlbnRpYWxjb21wdXRpbmcudjEuQ3JlYXRlQ2hhbGxlbmdlUmVxdWVzdBow",
+            "Lmdvb2dsZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuQ2hhbGxl",
+            "bmdlIlTaQRBwYXJlbnQsY2hhbGxlbmdlgtPkkwI7Ii4vdjEve3BhcmVudD1w",
+            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9jaGFsbGVuZ2VzOgljaGFsbGVuZ2US",
+            "6AEKEVZlcmlmeUF0dGVzdGF0aW9uEj8uZ29vZ2xlLmNsb3VkLmNvbmZpZGVu",
+            "dGlhbGNvbXB1dGluZy52MS5WZXJpZnlBdHRlc3RhdGlvblJlcXVlc3QaQC5n",
+            "b29nbGUuY2xvdWQuY29uZmlkZW50aWFsY29tcHV0aW5nLnYxLlZlcmlmeUF0",
+            "dGVzdGF0aW9uUmVzcG9uc2UiUILT5JMCSiJFL3YxL3tjaGFsbGVuZ2U9cHJv",
+            "amVjdHMvKi9sb2NhdGlvbnMvKi9jaGFsbGVuZ2VzLyp9OnZlcmlmeUF0dGVz",
+            "dGF0aW9uOgEqEoACChdWZXJpZnlDb25maWRlbnRpYWxTcGFjZRJFLmdvb2ds",
+            "ZS5jbG91ZC5jb25maWRlbnRpYWxjb21wdXRpbmcudjEuVmVyaWZ5Q29uZmlk",
+            "ZW50aWFsU3BhY2VSZXF1ZXN0GkYuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlh",
+            "bGNvbXB1dGluZy52MS5WZXJpZnlDb25maWRlbnRpYWxTcGFjZVJlc3BvbnNl",
+            "IlaC0+STAlAiSy92MS97Y2hhbGxlbmdlPXByb2plY3RzLyovbG9jYXRpb25z",
+            "LyovY2hhbGxlbmdlcy8qfTp2ZXJpZnlDb25maWRlbnRpYWxTcGFjZToBKhL4",
+            "AQoVVmVyaWZ5Q29uZmlkZW50aWFsR2tlEkMuZ29vZ2xlLmNsb3VkLmNvbmZp",
+            "ZGVudGlhbGNvbXB1dGluZy52MS5WZXJpZnlDb25maWRlbnRpYWxHa2VSZXF1",
+            "ZXN0GkQuZ29vZ2xlLmNsb3VkLmNvbmZpZGVudGlhbGNvbXB1dGluZy52MS5W",
+            "ZXJpZnlDb25maWRlbnRpYWxHa2VSZXNwb25zZSJUgtPkkwJOIkkvdjEve2No",
+            "YWxsZW5nZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2NoYWxsZW5nZXMvKn06",
+            "dmVyaWZ5Q29uZmlkZW50aWFsR2tlOgEqGljKQSRjb25maWRlbnRpYWxjb21w",
+            "dXRpbmcuZ29vZ2xlYXBpcy5jb23SQS5odHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL2Nsb3VkLXBsYXRmb3JtQoYDCiljb20uZ29vZ2xlLmNsb3Vk",
+            "LmNvbmZpZGVudGlhbGNvbXB1dGluZy52MUIMU2VydmljZVByb3RvUAFaX2Ns",
+            "b3VkLmdvb2dsZS5jb20vZ28vY29uZmlkZW50aWFsY29tcHV0aW5nL2FwaXYx",
+            "L2NvbmZpZGVudGlhbGNvbXB1dGluZ3BiO2NvbmZpZGVudGlhbGNvbXB1dGlu",
+            "Z3BiqgIlR29vZ2xlLkNsb3VkLkNvbmZpZGVudGlhbENvbXB1dGluZy5WMcoC",
+            "JUdvb2dsZVxDbG91ZFxDb25maWRlbnRpYWxDb21wdXRpbmdcVjHqAihHb29n",
+            "bGU6OkNsb3VkOjpDb25maWRlbnRpYWxDb21wdXRpbmc6OlYx6kFsCh9jb21w",
+            "dXRlLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlEjRwcm9qZWN0cy97cHJvamVj",
+            "dH0vem9uZXMve3pvbmV9L2luc3RhbmNlcy97aW5zdGFuY2V9KglpbnN0YW5j",
+            "ZXMyCGluc3RhbmNlYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.ConfidentialComputing.V1.SigningAlgorithm), typeof(global::Google.Cloud.ConfidentialComputing.V1.TokenType), typeof(global::Google.Cloud.ConfidentialComputing.V1.SignatureType), typeof(global::Google.Cloud.ConfidentialComputing.V1.TokenProfile), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -243,7 +250,8 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceRequest), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceRequest.Parser, new[]{ "TdCcel", "TpmAttestation", "Challenge", "GcpCredentials", "SignedEntities", "GceShieldedIdentity", "Options", "NvidiaAttestation" }, new[]{ "TeeAttestation" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceRequest.Types.ConfidentialSpaceOptions), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceRequest.Types.ConfidentialSpaceOptions.Parser, new[]{ "AwsPrincipalTagsOptions", "Audience", "TokenProfile", "Nonce", "SignatureType" }, new[]{ "TokenProfileOptions" }, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.GceShieldedIdentity), global::Google.Cloud.ConfidentialComputing.V1.GceShieldedIdentity.Parser, new[]{ "AkCert", "AkCertChain" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceResponse), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialSpaceResponse.Parser, new[]{ "AttestationToken", "PartialErrors" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Parser, new[]{ "TpmAttestation", "Challenge", "Options", "PlatformType" }, new[]{ "TeeAttestation" }, new[]{ typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.ConfidentialGkeOptions), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.ConfidentialGkeOptions.Parser, new[]{ "Audience", "Nonce", "SignatureType" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Parser, new[]{ "TpmAttestation", "Challenge", "Options", "PlatformType", "BmsaiAttestation", "VmIdentityToken" }, new[]{ "TeeAttestation" }, new[]{ typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.ConfidentialGkeOptions), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.ConfidentialGkeOptions.Parser, new[]{ "Audience", "Nonce", "SignatureType" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation), global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation.Parser, new[]{ "CmwToken", "DrtmEventLog", "CanonicalEventLog" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeResponse), global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeResponse.Parser, new[]{ "AttestationToken" }, null, null, null, null)
           }));
     }
@@ -8302,6 +8310,8 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       challenge_ = other.challenge_;
       options_ = other.options_ != null ? other.options_.Clone() : null;
       platformType_ = other.platformType_;
+      bmsaiAttestation_ = other.bmsaiAttestation_ != null ? other.bmsaiAttestation_.Clone() : null;
+      vmIdentityToken_ = other.vmIdentityToken_;
       switch (other.TeeAttestationCase) {
         case TeeAttestationOneofCase.TpmAttestation:
           TpmAttestation = other.TpmAttestation.Clone();
@@ -8369,8 +8379,9 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
     public const int PlatformTypeFieldNumber = 4;
     private global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType platformType_ = global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType.Unspecified;
     /// <summary>
-    /// Optional. Optional platform security architecture hint for the verifier
-    /// engine. Defaults to `VIRTUALIZED_CVM` behavior if unspecified.
+    /// Optional. The platform type of the attester. It determines which
+    /// attestation evidence is required. Defaults to `VIRTUALIZED_CVM` behavior if
+    /// unspecified.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -8378,6 +8389,38 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       get { return platformType_; }
       set {
         platformType_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "bmsai_attestation" field.</summary>
+    public const int BmsaiAttestationFieldNumber = 5;
+    private global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation bmsaiAttestation_;
+    /// <summary>
+    /// Optional. Evidence from an NVIDIA BareMetal Secure AI (BMSAI) host.
+    /// Required when `platform_type` is `BMSAI`, and must not be set otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation BmsaiAttestation {
+      get { return bmsaiAttestation_; }
+      set {
+        bmsaiAttestation_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "vm_identity_token" field.</summary>
+    public const int VmIdentityTokenFieldNumber = 6;
+    private string vmIdentityToken_ = "";
+    /// <summary>
+    /// Optional. The VM identity token of the host, from the Compute Engine
+    /// metadata server. Required when `platform_type` is `BMSAI`.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string VmIdentityToken {
+      get { return vmIdentityToken_; }
+      set {
+        vmIdentityToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
     }
 
@@ -8420,6 +8463,8 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       if (Challenge != other.Challenge) return false;
       if (!object.Equals(Options, other.Options)) return false;
       if (PlatformType != other.PlatformType) return false;
+      if (!object.Equals(BmsaiAttestation, other.BmsaiAttestation)) return false;
+      if (VmIdentityToken != other.VmIdentityToken) return false;
       if (TeeAttestationCase != other.TeeAttestationCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -8432,6 +8477,8 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       if (Challenge.Length != 0) hash ^= Challenge.GetHashCode();
       if (options_ != null) hash ^= Options.GetHashCode();
       if (PlatformType != global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType.Unspecified) hash ^= PlatformType.GetHashCode();
+      if (bmsaiAttestation_ != null) hash ^= BmsaiAttestation.GetHashCode();
+      if (VmIdentityToken.Length != 0) hash ^= VmIdentityToken.GetHashCode();
       hash ^= (int) teeAttestationCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -8467,6 +8514,14 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
         output.WriteRawTag(32);
         output.WriteEnum((int) PlatformType);
       }
+      if (bmsaiAttestation_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(BmsaiAttestation);
+      }
+      if (VmIdentityToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(VmIdentityToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -8493,6 +8548,14 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
         output.WriteRawTag(32);
         output.WriteEnum((int) PlatformType);
       }
+      if (bmsaiAttestation_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(BmsaiAttestation);
+      }
+      if (VmIdentityToken.Length != 0) {
+        output.WriteRawTag(50);
+        output.WriteString(VmIdentityToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -8514,6 +8577,12 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       }
       if (PlatformType != global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) PlatformType);
+      }
+      if (bmsaiAttestation_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BmsaiAttestation);
+      }
+      if (VmIdentityToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(VmIdentityToken);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -8538,6 +8607,15 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
       }
       if (other.PlatformType != global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType.Unspecified) {
         PlatformType = other.PlatformType;
+      }
+      if (other.bmsaiAttestation_ != null) {
+        if (bmsaiAttestation_ == null) {
+          BmsaiAttestation = new global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation();
+        }
+        BmsaiAttestation.MergeFrom(other.BmsaiAttestation);
+      }
+      if (other.VmIdentityToken.Length != 0) {
+        VmIdentityToken = other.VmIdentityToken;
       }
       switch (other.TeeAttestationCase) {
         case TeeAttestationOneofCase.TpmAttestation:
@@ -8591,6 +8669,17 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
             PlatformType = (global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType) input.ReadEnum();
             break;
           }
+          case 42: {
+            if (bmsaiAttestation_ == null) {
+              BmsaiAttestation = new global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation();
+            }
+            input.ReadMessage(BmsaiAttestation);
+            break;
+          }
+          case 50: {
+            VmIdentityToken = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -8634,6 +8723,17 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
             PlatformType = (global::Google.Cloud.ConfidentialComputing.V1.VerifyConfidentialGkeRequest.Types.PlatformType) input.ReadEnum();
             break;
           }
+          case 42: {
+            if (bmsaiAttestation_ == null) {
+              BmsaiAttestation = new global::Google.Cloud.ConfidentialComputing.V1.BmsaiAttestation();
+            }
+            input.ReadMessage(BmsaiAttestation);
+            break;
+          }
+          case 50: {
+            VmIdentityToken = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -8661,6 +8761,12 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
         /// Bare Metal host using a vTPM.
         /// </summary>
         [pbr::OriginalName("BARE_METAL_VTPM")] BareMetalVtpm = 2,
+        /// <summary>
+        /// NVIDIA BareMetal Secure AI (BMSAI) host.
+        /// `bmsai_attestation` and `vm_identity_token` are required, and
+        /// `tpm_attestation` must not be set.
+        /// </summary>
+        [pbr::OriginalName("BMSAI")] Bmsai = 3,
       }
 
       /// <summary>
@@ -8946,6 +9052,292 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
   }
 
   /// <summary>
+  /// Evidence from an NVIDIA BareMetal Secure AI (BMSAI) host.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class BmsaiAttestation : pb::IMessage<BmsaiAttestation>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<BmsaiAttestation> _parser = new pb::MessageParser<BmsaiAttestation>(() => new BmsaiAttestation());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<BmsaiAttestation> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ConfidentialComputing.V1.ServiceReflection.Descriptor.MessageTypes[18]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BmsaiAttestation() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BmsaiAttestation(BmsaiAttestation other) : this() {
+      cmwToken_ = other.cmwToken_;
+      drtmEventLog_ = other.drtmEventLog_;
+      canonicalEventLog_ = other.canonicalEventLog_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public BmsaiAttestation Clone() {
+      return new BmsaiAttestation(this);
+    }
+
+    /// <summary>Field number for the "cmw_token" field.</summary>
+    public const int CmwTokenFieldNumber = 1;
+    private pb::ByteString cmwToken_ = pb::ByteString.Empty;
+    /// <summary>
+    /// Required. CBOR-encoded Conceptual Message Wrapper (CMW, tag 907) bundle
+    /// with the BMSAI Platform token (lane 44234) and Tenant token (lane 44241).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString CmwToken {
+      get { return cmwToken_; }
+      set {
+        cmwToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "drtm_event_log" field.</summary>
+    public const int DrtmEventLogFieldNumber = 2;
+    private pb::ByteString drtmEventLog_ = pb::ByteString.Empty;
+    /// <summary>
+    /// Required. The Dynamic Root of Trust for Measurement (DRTM) event log of the
+    /// host boot.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString DrtmEventLog {
+      get { return drtmEventLog_; }
+      set {
+        drtmEventLog_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "canonical_event_log" field.</summary>
+    public const int CanonicalEventLogFieldNumber = 3;
+    private pb::ByteString canonicalEventLog_ = pb::ByteString.Empty;
+    /// <summary>
+    /// Required. The Canonical Event Log of Confidential GKE events.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pb::ByteString CanonicalEventLog {
+      get { return canonicalEventLog_; }
+      set {
+        canonicalEventLog_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as BmsaiAttestation);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(BmsaiAttestation other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (CmwToken != other.CmwToken) return false;
+      if (DrtmEventLog != other.DrtmEventLog) return false;
+      if (CanonicalEventLog != other.CanonicalEventLog) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (CmwToken.Length != 0) hash ^= CmwToken.GetHashCode();
+      if (DrtmEventLog.Length != 0) hash ^= DrtmEventLog.GetHashCode();
+      if (CanonicalEventLog.Length != 0) hash ^= CanonicalEventLog.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (CmwToken.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteBytes(CmwToken);
+      }
+      if (DrtmEventLog.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteBytes(DrtmEventLog);
+      }
+      if (CanonicalEventLog.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteBytes(CanonicalEventLog);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (CmwToken.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteBytes(CmwToken);
+      }
+      if (DrtmEventLog.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteBytes(DrtmEventLog);
+      }
+      if (CanonicalEventLog.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteBytes(CanonicalEventLog);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (CmwToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(CmwToken);
+      }
+      if (DrtmEventLog.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(DrtmEventLog);
+      }
+      if (CanonicalEventLog.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeBytesSize(CanonicalEventLog);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(BmsaiAttestation other) {
+      if (other == null) {
+        return;
+      }
+      if (other.CmwToken.Length != 0) {
+        CmwToken = other.CmwToken;
+      }
+      if (other.DrtmEventLog.Length != 0) {
+        DrtmEventLog = other.DrtmEventLog;
+      }
+      if (other.CanonicalEventLog.Length != 0) {
+        CanonicalEventLog = other.CanonicalEventLog;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            CmwToken = input.ReadBytes();
+            break;
+          }
+          case 18: {
+            DrtmEventLog = input.ReadBytes();
+            break;
+          }
+          case 26: {
+            CanonicalEventLog = input.ReadBytes();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            CmwToken = input.ReadBytes();
+            break;
+          }
+          case 18: {
+            DrtmEventLog = input.ReadBytes();
+            break;
+          }
+          case 26: {
+            CanonicalEventLog = input.ReadBytes();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// VerifyConfidentialGkeResponse response is returened once a Confidential GKE
   /// attestation has been successfully verified, containing a signed OIDC token.
   /// </summary>
@@ -8964,7 +9356,7 @@ namespace Google.Cloud.ConfidentialComputing.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ConfidentialComputing.V1.ServiceReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Cloud.ConfidentialComputing.V1.ServiceReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
