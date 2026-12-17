@@ -1,5 +1,14 @@
 # Version history
 
+## Version 3.81.0, released 2026-12-17
+
+### New features
+
+- Add conflict check fields to SemanticGovernancePolicyService v1
+- Add SemanticGovernancePolicyFinding
+- Add SemanticGovernancePolicyAnalysis
+- Add Detector API and AnalyzedSession.SeveritySummary.detector_display_names to AgentAnomalyDetectionService v1
+
 ## Version 3.80.0, released 2026-12-07
 
 ### New features
