@@ -1,5 +1,12 @@
 # Version history
 
+## Version 1.6.0, released 2026-12-17
+
+### New features
+
+- Add DownloadCertifications RPC to download compliance certification packages
+- Add DownloadCertificationsRequest and DownloadCertificationsResponse messages
+
 ## Version 1.5.0, released 2026-12-03
 
 ### New features
