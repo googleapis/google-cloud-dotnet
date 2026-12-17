@@ -62,6 +62,7 @@ namespace Google.Cloud.AuditManager.V1
             GetResourceEnrollmentStatusSettings = existing.GetResourceEnrollmentStatusSettings;
             ListResourceEnrollmentStatusesSettings = existing.ListResourceEnrollmentStatusesSettings;
             ListControlsSettings = existing.ListControlsSettings;
+            DownloadCertificationsSettings = existing.DownloadCertificationsSettings;
             LocationsSettings = existing.LocationsSettings;
             OnCopy(existing);
         }
@@ -274,6 +275,18 @@ namespace Google.Cloud.AuditManager.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings ListControlsSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(100), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>AuditManagerClient.DownloadCertifications</c> and <c>AuditManagerClient.DownloadCertificationsAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings DownloadCertificationsSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
 
         /// <summary>
         /// The settings to use for the <see cref="gcl::LocationsClient"/> associated with the client.
@@ -2962,6 +2975,101 @@ namespace Google.Cloud.AuditManager.V1
             }
             return ListControlsAsync(request, callSettings);
         }
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual DownloadCertificationsResponse DownloadCertifications(DownloadCertificationsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<DownloadCertificationsResponse> DownloadCertificationsAsync(DownloadCertificationsRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<DownloadCertificationsResponse> DownloadCertificationsAsync(DownloadCertificationsRequest request, st::CancellationToken cancellationToken) =>
+            DownloadCertificationsAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the organization, folder, or project that you want to
+        /// download compliance documents for. Supported formats include:
+        /// `organizations/{organization}/locations/global`
+        /// `folders/{folder}/locations/global`
+        /// `projects/{project}/locations/global`
+        /// </param>
+        /// <param name="certificationFramework">
+        /// Required. The certification framework to download. Supported values:
+        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
+        /// return an `INVALID_ARGUMENT` error.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual DownloadCertificationsResponse DownloadCertifications(string name, string certificationFramework, gaxgrpc::CallSettings callSettings = null) =>
+            DownloadCertifications(new DownloadCertificationsRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+                CertificationFramework = gax::GaxPreconditions.CheckNotNullOrEmpty(certificationFramework, nameof(certificationFramework)),
+            }, callSettings);
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the organization, folder, or project that you want to
+        /// download compliance documents for. Supported formats include:
+        /// `organizations/{organization}/locations/global`
+        /// `folders/{folder}/locations/global`
+        /// `projects/{project}/locations/global`
+        /// </param>
+        /// <param name="certificationFramework">
+        /// Required. The certification framework to download. Supported values:
+        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
+        /// return an `INVALID_ARGUMENT` error.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<DownloadCertificationsResponse> DownloadCertificationsAsync(string name, string certificationFramework, gaxgrpc::CallSettings callSettings = null) =>
+            DownloadCertificationsAsync(new DownloadCertificationsRequest
+            {
+                Name = gax::GaxPreconditions.CheckNotNullOrEmpty(name, nameof(name)),
+                CertificationFramework = gax::GaxPreconditions.CheckNotNullOrEmpty(certificationFramework, nameof(certificationFramework)),
+            }, callSettings);
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="name">
+        /// Required. The name of the organization, folder, or project that you want to
+        /// download compliance documents for. Supported formats include:
+        /// `organizations/{organization}/locations/global`
+        /// `folders/{folder}/locations/global`
+        /// `projects/{project}/locations/global`
+        /// </param>
+        /// <param name="certificationFramework">
+        /// Required. The certification framework to download. Supported values:
+        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
+        /// return an `INVALID_ARGUMENT` error.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<DownloadCertificationsResponse> DownloadCertificationsAsync(string name, string certificationFramework, st::CancellationToken cancellationToken) =>
+            DownloadCertificationsAsync(name, certificationFramework, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
     }
 
     /// <summary>AuditManager client wrapper implementation, for convenient use.</summary>
@@ -2993,6 +3101,8 @@ namespace Google.Cloud.AuditManager.V1
         private readonly gaxgrpc::ApiCall<ListResourceEnrollmentStatusesRequest, ListResourceEnrollmentStatusesResponse> _callListResourceEnrollmentStatuses;
 
         private readonly gaxgrpc::ApiCall<ListControlsRequest, ListControlsResponse> _callListControls;
+
+        private readonly gaxgrpc::ApiCall<DownloadCertificationsRequest, DownloadCertificationsResponse> _callDownloadCertifications;
 
         /// <summary>
         /// Constructs a client wrapper for the AuditManager service, with the specified gRPC client and settings.
@@ -3047,6 +3157,9 @@ namespace Google.Cloud.AuditManager.V1
             _callListControls = clientHelper.BuildApiCall<ListControlsRequest, ListControlsResponse>("ListControls", grpcClient.ListControlsAsync, grpcClient.ListControls, effectiveSettings.ListControlsSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callListControls);
             Modify_ListControlsApiCall(ref _callListControls);
+            _callDownloadCertifications = clientHelper.BuildApiCall<DownloadCertificationsRequest, DownloadCertificationsResponse>("DownloadCertifications", grpcClient.DownloadCertificationsAsync, grpcClient.DownloadCertifications, effectiveSettings.DownloadCertificationsSettings).WithGoogleRequestParam("name", request => request.Name);
+            Modify_ApiCall(ref _callDownloadCertifications);
+            Modify_DownloadCertificationsApiCall(ref _callDownloadCertifications);
             OnConstruction(grpcClient, effectiveSettings, clientHelper);
         }
 
@@ -3075,6 +3188,8 @@ namespace Google.Cloud.AuditManager.V1
         partial void Modify_ListResourceEnrollmentStatusesApiCall(ref gaxgrpc::ApiCall<ListResourceEnrollmentStatusesRequest, ListResourceEnrollmentStatusesResponse> call);
 
         partial void Modify_ListControlsApiCall(ref gaxgrpc::ApiCall<ListControlsRequest, ListControlsResponse> call);
+
+        partial void Modify_DownloadCertificationsApiCall(ref gaxgrpc::ApiCall<DownloadCertificationsRequest, DownloadCertificationsResponse> call);
 
         partial void OnConstruction(AuditManager.AuditManagerClient grpcClient, AuditManagerSettings effectiveSettings, gaxgrpc::ClientHelper clientHelper);
 
@@ -3107,6 +3222,8 @@ namespace Google.Cloud.AuditManager.V1
         partial void Modify_ListResourceEnrollmentStatusesRequest(ref ListResourceEnrollmentStatusesRequest request, ref gaxgrpc::CallSettings settings);
 
         partial void Modify_ListControlsRequest(ref ListControlsRequest request, ref gaxgrpc::CallSettings settings);
+
+        partial void Modify_DownloadCertificationsRequest(ref DownloadCertificationsRequest request, ref gaxgrpc::CallSettings settings);
 
         /// <summary>
         /// Creates a new audit schedule in a given location for an organization,
@@ -3433,6 +3550,30 @@ namespace Google.Cloud.AuditManager.V1
         {
             Modify_ListControlsRequest(ref request, ref callSettings);
             return new gaxgrpc::GrpcPagedAsyncEnumerable<ListControlsRequest, ListControlsResponse, Control>(_callListControls, request, callSettings);
+        }
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override DownloadCertificationsResponse DownloadCertifications(DownloadCertificationsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DownloadCertificationsRequest(ref request, ref callSettings);
+            return _callDownloadCertifications.Sync(request, callSettings);
+        }
+
+        /// <summary>
+        /// Download multiple compliance documents in a single zip file.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override stt::Task<DownloadCertificationsResponse> DownloadCertificationsAsync(DownloadCertificationsRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_DownloadCertificationsRequest(ref request, ref callSettings);
+            return _callDownloadCertifications.Async(request, callSettings);
         }
     }
 

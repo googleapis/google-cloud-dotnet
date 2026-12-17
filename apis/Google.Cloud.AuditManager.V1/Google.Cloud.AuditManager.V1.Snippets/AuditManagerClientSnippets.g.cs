@@ -2522,5 +2522,69 @@ namespace GoogleCSharpSnippets
             string nextPageToken = singlePage.NextPageToken;
             // End snippet
         }
+
+        /// <summary>Snippet for DownloadCertifications</summary>
+        public void DownloadCertificationsRequestObject()
+        {
+            // Snippet: DownloadCertifications(DownloadCertificationsRequest, CallSettings)
+            // Create client
+            AuditManagerClient auditManagerClient = AuditManagerClient.Create();
+            // Initialize request argument(s)
+            DownloadCertificationsRequest request = new DownloadCertificationsRequest
+            {
+                Name = "",
+                CertificationFramework = "",
+            };
+            // Make the request
+            DownloadCertificationsResponse response = auditManagerClient.DownloadCertifications(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DownloadCertificationsAsync</summary>
+        public async Task DownloadCertificationsRequestObjectAsync()
+        {
+            // Snippet: DownloadCertificationsAsync(DownloadCertificationsRequest, CallSettings)
+            // Additional: DownloadCertificationsAsync(DownloadCertificationsRequest, CancellationToken)
+            // Create client
+            AuditManagerClient auditManagerClient = await AuditManagerClient.CreateAsync();
+            // Initialize request argument(s)
+            DownloadCertificationsRequest request = new DownloadCertificationsRequest
+            {
+                Name = "",
+                CertificationFramework = "",
+            };
+            // Make the request
+            DownloadCertificationsResponse response = await auditManagerClient.DownloadCertificationsAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DownloadCertifications</summary>
+        public void DownloadCertifications()
+        {
+            // Snippet: DownloadCertifications(string, string, CallSettings)
+            // Create client
+            AuditManagerClient auditManagerClient = AuditManagerClient.Create();
+            // Initialize request argument(s)
+            string name = "";
+            string certificationFramework = "";
+            // Make the request
+            DownloadCertificationsResponse response = auditManagerClient.DownloadCertifications(name, certificationFramework);
+            // End snippet
+        }
+
+        /// <summary>Snippet for DownloadCertificationsAsync</summary>
+        public async Task DownloadCertificationsAsync()
+        {
+            // Snippet: DownloadCertificationsAsync(string, string, CallSettings)
+            // Additional: DownloadCertificationsAsync(string, string, CancellationToken)
+            // Create client
+            AuditManagerClient auditManagerClient = await AuditManagerClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "";
+            string certificationFramework = "";
+            // Make the request
+            DownloadCertificationsResponse response = await auditManagerClient.DownloadCertificationsAsync(name, certificationFramework);
+            // End snippet
+        }
     }
 }
