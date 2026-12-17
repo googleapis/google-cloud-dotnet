@@ -405,7 +405,7 @@ namespace Google.Cloud.Datastore.V1.Snippets
 
         // Snippets ported from https://cloud.google.com/datastore/docs/concepts/queries
 
-        [Fact(Skip = "Requires composite index configuration")]
+        [Fact]
         public void CompositeFilterQuery()
         {
             string projectId = _fixture.ProjectId;
@@ -496,7 +496,7 @@ namespace Google.Cloud.Datastore.V1.Snippets
             // End sample
         }
 
-        [Fact(Skip = "Requires composite index configuration")]
+        [Fact]
         public void ProjectionQuery()
         {
             string projectId = _fixture.ProjectId;
