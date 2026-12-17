@@ -1,5 +1,16 @@
 # Version history
 
+## Version 2.22.0, released 2026-12-17
+
+### New features
+
+- Expose container_statuses in Revision
+- Add CpuScaling and automatic scaling fields to WorkerPoolScaling
+
+### Documentation improvements
+
+- Mark Condition status fields as output only
+
 ## Version 2.21.0, released 2026-11-17
 
 ### New features
