@@ -1,5 +1,22 @@
 # Version history
 
+## Version 1.6.0, released 2026-12-17
+
+### New features
+
+- Add LoyaltyProgramService and LoyaltyProgram resource to Merchant API Accounts v1
+- Add home_page_uri field to Account
+- Add WAITING state to Handshake.ApprovalState
+
+### Documentation improvements
+
+- Document UnclaimHomepage inheritance and exemption rules in HomepageService
+- Clarify RegisterGcp prerequisites and UnregisterGcp permissions in DeveloperRegistrationService
+- Document EnableProgram eligibility errors and add loyalty, ucp-integration, and youtube-affiliate links in ProgramsService
+- Document rate_groups requirement on InsertShippingSettings in ShippingSettingsService
+- Update AccountService account_aggregation description and service overview documentation
+- Add developer guide links and documentation clarifications across Accounts v1 services and resources
+
 ## Version 1.5.0, released 2026-03-23
 
 ### New features
