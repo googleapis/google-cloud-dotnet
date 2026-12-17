@@ -16,6 +16,12 @@
                 "CreateAuditScheduleAsync"
               ]
             },
+            "DownloadCertifications": {
+              "methods": [
+                "DownloadCertifications",
+                "DownloadCertificationsAsync"
+              ]
+            },
             "EnrollResource": {
               "methods": [
                 "EnrollResource",

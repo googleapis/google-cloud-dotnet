@@ -4288,6 +4288,206 @@
           "type": "SHORT"
         }
       ]
+    },
+    {
+      "regionTag": "auditmanager_v1_generated_AuditManager_DownloadCertifications_sync",
+      "title": "DownloadCertificationsRequestObject",
+      "description": "Snippet for DownloadCertifications",
+      "file": "AuditManagerClient.DownloadCertificationsRequestObjectSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DownloadCertifications",
+        "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient.DownloadCertifications",
+        "parameters": [
+          {
+            "type": "Google.Cloud.AuditManager.V1.DownloadCertificationsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AuditManager.V1.DownloadCertificationsResponse",
+        "client": {
+          "shortName": "AuditManagerClient",
+          "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient"
+        },
+        "method": {
+          "shortName": "DownloadCertifications",
+          "fullName": "google.cloud.auditmanager.v1.AuditManager.DownloadCertifications",
+          "service": {
+            "shortName": "AuditManager",
+            "fullName": "google.cloud.auditmanager.v1.AuditManager"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 45,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 43,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "auditmanager_v1_generated_AuditManager_DownloadCertifications_async",
+      "title": "DownloadCertificationsRequestObjectAsync",
+      "description": "Snippet for DownloadCertificationsAsync",
+      "file": "AuditManagerClient.DownloadCertificationsRequestObjectAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DownloadCertificationsAsync",
+        "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient.DownloadCertificationsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "Google.Cloud.AuditManager.V1.DownloadCertificationsRequest",
+            "name": "request"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AuditManager.V1.DownloadCertificationsResponse>",
+        "client": {
+          "shortName": "AuditManagerClient",
+          "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient"
+        },
+        "method": {
+          "shortName": "DownloadCertifications",
+          "fullName": "google.cloud.auditmanager.v1.AuditManager.DownloadCertifications",
+          "service": {
+            "shortName": "AuditManager",
+            "fullName": "google.cloud.auditmanager.v1.AuditManager"
+          }
+        }
+      },
+      "canonical": true,
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 46,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "auditmanager_v1_generated_AuditManager_DownloadCertifications_sync_flattened",
+      "title": "DownloadCertifications",
+      "description": "Snippet for DownloadCertifications",
+      "file": "AuditManagerClient.DownloadCertificationsSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DownloadCertifications",
+        "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient.DownloadCertifications",
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "certificationFramework"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "Google.Cloud.AuditManager.V1.DownloadCertificationsResponse",
+        "client": {
+          "shortName": "AuditManagerClient",
+          "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient"
+        },
+        "method": {
+          "shortName": "DownloadCertifications",
+          "fullName": "google.cloud.auditmanager.v1.AuditManager.DownloadCertifications",
+          "service": {
+            "shortName": "AuditManager",
+            "fullName": "google.cloud.auditmanager.v1.AuditManager"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 42,
+          "type": "FULL"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "type": "SHORT"
+        }
+      ]
+    },
+    {
+      "regionTag": "auditmanager_v1_generated_AuditManager_DownloadCertifications_async_flattened",
+      "title": "DownloadCertificationsAsync",
+      "description": "Snippet for DownloadCertificationsAsync",
+      "file": "AuditManagerClient.DownloadCertificationsAsyncSnippet.g.cs",
+      "language": "C_SHARP",
+      "clientMethod": {
+        "shortName": "DownloadCertificationsAsync",
+        "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient.DownloadCertificationsAsync",
+        "async": true,
+        "parameters": [
+          {
+            "type": "System.String",
+            "name": "name"
+          },
+          {
+            "type": "System.String",
+            "name": "certificationFramework"
+          },
+          {
+            "type": "Google.Api.Gax.Grpc.CallSettings",
+            "name": "callSettings"
+          }
+        ],
+        "resultType": "System.Threading.Tasks.Task<Google.Cloud.AuditManager.V1.DownloadCertificationsResponse>",
+        "client": {
+          "shortName": "AuditManagerClient",
+          "fullName": "Google.Cloud.AuditManager.V1.AuditManagerClient"
+        },
+        "method": {
+          "shortName": "DownloadCertifications",
+          "fullName": "google.cloud.auditmanager.v1.AuditManager.DownloadCertifications",
+          "service": {
+            "shortName": "AuditManager",
+            "fullName": "google.cloud.auditmanager.v1.AuditManager"
+          }
+        }
+      },
+      "origin": "API_DEFINITION",
+      "segments": [
+        {
+          "start": 20,
+          "end": 43,
+          "type": "FULL"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "type": "SHORT"
+        }
+      ]
     }
   ]
 }

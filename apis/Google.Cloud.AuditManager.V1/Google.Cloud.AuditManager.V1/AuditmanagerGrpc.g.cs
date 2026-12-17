@@ -107,6 +107,10 @@ namespace Google.Cloud.AuditManager.V1 {
     static readonly grpc::Marshaller<global::Google.Cloud.AuditManager.V1.ListControlsRequest> __Marshaller_google_cloud_auditmanager_v1_ListControlsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AuditManager.V1.ListControlsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.AuditManager.V1.ListControlsResponse> __Marshaller_google_cloud_auditmanager_v1_ListControlsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AuditManager.V1.ListControlsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest> __Marshaller_google_cloud_auditmanager_v1_DownloadCertificationsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse> __Marshaller_google_cloud_auditmanager_v1_DownloadCertificationsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.AuditManager.V1.CreateAuditScheduleRequest, global::Google.Cloud.AuditManager.V1.AuditSchedule> __Method_CreateAuditSchedule = new grpc::Method<global::Google.Cloud.AuditManager.V1.CreateAuditScheduleRequest, global::Google.Cloud.AuditManager.V1.AuditSchedule>(
@@ -203,6 +207,14 @@ namespace Google.Cloud.AuditManager.V1 {
         "ListControls",
         __Marshaller_google_cloud_auditmanager_v1_ListControlsRequest,
         __Marshaller_google_cloud_auditmanager_v1_ListControlsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest, global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse> __Method_DownloadCertifications = new grpc::Method<global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest, global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DownloadCertifications",
+        __Marshaller_google_cloud_auditmanager_v1_DownloadCertificationsRequest,
+        __Marshaller_google_cloud_auditmanager_v1_DownloadCertificationsResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -372,6 +384,18 @@ namespace Google.Cloud.AuditManager.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AuditManager.V1.ListControlsResponse> ListControls(global::Google.Cloud.AuditManager.V1.ListControlsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Download multiple compliance documents in a single zip file.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse> DownloadCertifications(global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -1053,6 +1077,54 @@ namespace Google.Cloud.AuditManager.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_ListControls, null, options, request);
       }
+      /// <summary>
+      /// Download multiple compliance documents in a single zip file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse DownloadCertifications(global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DownloadCertifications(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Download multiple compliance documents in a single zip file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse DownloadCertifications(global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DownloadCertifications, null, options, request);
+      }
+      /// <summary>
+      /// Download multiple compliance documents in a single zip file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse> DownloadCertificationsAsync(global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DownloadCertificationsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Download multiple compliance documents in a single zip file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse> DownloadCertificationsAsync(global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DownloadCertifications, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override AuditManagerClient NewInstance(ClientBaseConfiguration configuration)
@@ -1078,7 +1150,8 @@ namespace Google.Cloud.AuditManager.V1 {
           .AddMethod(__Method_GetAuditReport, serviceImpl.GetAuditReport)
           .AddMethod(__Method_GetResourceEnrollmentStatus, serviceImpl.GetResourceEnrollmentStatus)
           .AddMethod(__Method_ListResourceEnrollmentStatuses, serviceImpl.ListResourceEnrollmentStatuses)
-          .AddMethod(__Method_ListControls, serviceImpl.ListControls).Build();
+          .AddMethod(__Method_ListControls, serviceImpl.ListControls)
+          .AddMethod(__Method_DownloadCertifications, serviceImpl.DownloadCertifications).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -1100,6 +1173,7 @@ namespace Google.Cloud.AuditManager.V1 {
       serviceBinder.AddMethod(__Method_GetResourceEnrollmentStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AuditManager.V1.GetResourceEnrollmentStatusRequest, global::Google.Cloud.AuditManager.V1.ResourceEnrollmentStatus>(serviceImpl.GetResourceEnrollmentStatus));
       serviceBinder.AddMethod(__Method_ListResourceEnrollmentStatuses, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AuditManager.V1.ListResourceEnrollmentStatusesRequest, global::Google.Cloud.AuditManager.V1.ListResourceEnrollmentStatusesResponse>(serviceImpl.ListResourceEnrollmentStatuses));
       serviceBinder.AddMethod(__Method_ListControls, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AuditManager.V1.ListControlsRequest, global::Google.Cloud.AuditManager.V1.ListControlsResponse>(serviceImpl.ListControls));
+      serviceBinder.AddMethod(__Method_DownloadCertifications, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.AuditManager.V1.DownloadCertificationsRequest, global::Google.Cloud.AuditManager.V1.DownloadCertificationsResponse>(serviceImpl.DownloadCertifications));
     }
 
   }
