@@ -485,7 +485,7 @@ namespace Google.Cloud.Datastore.V1.Snippets
         // See [RunQueryLazily](ref) for a synchronous example.
         // End see-also
 
-        [Fact(Skip = "b/457968834")]
+        [Fact]
         public void Lookup()
         {
             string projectId = _fixture.ProjectId;
@@ -497,7 +497,7 @@ namespace Google.Cloud.Datastore.V1.Snippets
             Entity message = new Entity { Key = keyFactory.CreateIncompleteKey(), ["text"] = "Original" };
             db.Insert(message);
 
-            using (DatastoreTransaction transaction = db.BeginTransaction())
+            using (DatastoreTransaction transaction = db.BeginTransaction(TransactionOptions.CreateReadOnly()))
             {
                 // Look the message up at the start of the transaction
                 Entity fetched1 = transaction.Lookup(message.Key);
