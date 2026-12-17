@@ -32,7 +32,7 @@ namespace Google.Cloud.Compute.V1.IntegrationTests
         [SkippableFact]
         public void CreateInstance()
         {
-            TestEnvironment.SkipOnRestrictedEnvironment();
+            TestEnvironment.SkipOnLibrarianEnvironment();
             string projectId = _fixture.ProjectId;
             string zone = _fixture.Zone;
             string machineType =
