@@ -3222,6 +3222,12 @@ namespace Google.Cloud.Compute.V1
 
                 /// <summary>
                 /// Wire representation of
+                /// <see cref="global::Google.Cloud.Compute.V1.Commitment.Types.Type.GeneralPurposeE4A"/>.
+                /// </summary>
+                public const string GeneralPurposeE4A = "GENERAL_PURPOSE_E4A";
+
+                /// <summary>
+                /// Wire representation of
                 /// <see cref="global::Google.Cloud.Compute.V1.Commitment.Types.Type.GeneralPurposeN2"/>.
                 /// </summary>
                 public const string GeneralPurposeN2 = "GENERAL_PURPOSE_N2";
