@@ -973,7 +973,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T19:48:00.432602287Z",
-            "lastGeneratedCommit": "56eddd2a45213efec86ad4a36246923b0b7a1a58",
+            "lastGeneratedCommit": "5be1ecb615b254a4b518f354d7c514ad73821378",
             "lastReleasedCommit": "855217a6b3054992d6d0cb58370312bda024af04",
             "apiPaths": [
                 "google/cloud/compute/v1"
