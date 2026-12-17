@@ -1,5 +1,15 @@
 # Version history
 
+## Version 1.0.0-alpha07, released 2026-12-17
+
+### New features
+
+- Add BMSAI attestation fields to `VerifyConfidentialGkeRequest`
+
+### Documentation improvements
+
+- Update comments for `tee_attestation` and `platform_type` in `VerifyConfidentialGkeRequest`
+
 ## Version 1.0.0-alpha06, released 2025-11-05
 
 ### New features
