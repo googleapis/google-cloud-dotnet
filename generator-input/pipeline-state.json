@@ -2673,12 +2673,12 @@
         },
         {
             "id": "Google.Cloud.Run.V2",
-            "currentVersion": "2.21.0",
+            "currentVersion": "2.22.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-11-17T20:15:23.819265531Z",
+            "releaseTimestamp": "2026-12-17T20:59:55.825251974Z",
             "lastGeneratedCommit": "44ad918362bdde7f074bad6f530febda91ae6150",
-            "lastReleasedCommit": "bf54c1031efddde9cdfee0f89254315d0116a5f9",
+            "lastReleasedCommit": "44ad918362bdde7f074bad6f530febda91ae6150",
             "apiPaths": [
                 "google/cloud/run/v2"
             ],
