@@ -19,7 +19,7 @@ jobs:
       DOTNET_NOLOGO: true
     services:
       emulator:
-        image: gcr.io/cloud-spanner-emulator/emulator:1.5.61@sha256:70ec012f4c286ba2e7d5f38b81d1e2ddc6aef215553cbbad9239c194068a1b55
+        image: gcr.io/cloud-spanner-emulator/emulator:1.5.62@sha256:75b3e9927053afef83e082f8211cae17673cfc6a9447819b6d49c6a1dba40dbb
         ports:
           - 9010:9010
           - 9020:9020
