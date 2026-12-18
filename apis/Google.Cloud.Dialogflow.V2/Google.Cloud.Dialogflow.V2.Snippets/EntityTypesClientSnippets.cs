@@ -27,7 +27,7 @@ namespace Google.Cloud.Dialogflow.V2.Snippets
 
         public EntityTypesClientSnippets(DialogflowFixture fixture) => _fixture = fixture;
 
-        [Fact(Skip = "Only works for projects that already have an agent")]
+        [Fact]
         public void ListEntityTypes()
         {
             string projectId = _fixture.ProjectId;
