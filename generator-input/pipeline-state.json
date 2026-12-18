@@ -4711,7 +4711,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-17T20:46:20.801442445Z",
-            "lastGeneratedCommit": "7114d7ef233acb34eb66293dbb972104c6e48576",
+            "lastGeneratedCommit": "1896d3008e09647fcd3069027ff7ea4ab9b48208",
             "lastReleasedCommit": "7114d7ef233acb34eb66293dbb972104c6e48576",
             "apiPaths": [
                 "google/cloud/geminidataanalytics/v1"

@@ -30,39 +30,41 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
             "aS9yZXNvdXJjZS5wcm90bxo+Z29vZ2xlL2Nsb3VkL2dlbWluaWRhdGFhbmFs",
             "eXRpY3MvdjEvZGF0YV9hbmFseXRpY3NfYWdlbnQucHJvdG8aNGdvb2dsZS9j",
             "bG91ZC9nZW1pbmlkYXRhYW5hbHl0aWNzL3YxL2RhdGFzb3VyY2UucHJvdG8a",
-            "H2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8itAcKCURhdGFBZ2Vu",
-            "dBJXChRkYXRhX2FuYWx5dGljc19hZ2VudBhlIAEoCzI3Lmdvb2dsZS5jbG91",
-            "ZC5nZW1pbmlkYXRhYW5hbHl0aWNzLnYxLkRhdGFBbmFseXRpY3NBZ2VudEgA",
-            "EhMKBG5hbWUYASABKAlCBeJBAgEIEhoKDGRpc3BsYXlfbmFtZRgDIAEoCUIE",
-            "4kEBARIZCgtkZXNjcmlwdGlvbhgEIAEoCUIE4kEBARJQCgZsYWJlbHMYBSAD",
-            "KAsyOi5nb29nbGUuY2xvdWQuZ2VtaW5pZGF0YWFuYWx5dGljcy52MS5EYXRh",
-            "QWdlbnQuTGFiZWxzRW50cnlCBOJBAQESNQoLY3JlYXRlX3RpbWUYByABKAsy",
-            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC3VwZGF0ZV90",
-            "aW1lGAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI1",
-            "CgtkZWxldGVfdGltZRgMIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3Rh",
-            "bXBCBOJBAQMSNAoKcHVyZ2VfdGltZRgNIAEoCzIaLmdvb2dsZS5wcm90b2J1",
-            "Zi5UaW1lc3RhbXBCBOJBAQMSQAoHa21zX2tleRgOIAEoCUIq4kEBAfpBIwoh",
-            "Y2xvdWRrbXMuZ29vZ2xlYXBpcy5jb20vQ3J5cHRvS2V5SAGIAQESMwogYmln",
-            "cXVlcnlfYWdlbnRfYW5hbHl0aWNzX2VuYWJsZWQYEiABKAhCBOJBAQFIAogB",
-            "ARJpCh5iaWdxdWVyeV9hZ2VudF9hbmFseXRpY3NfdGFibGUYEyABKAsyOy5n",
-            "b29nbGUuY2xvdWQuZ2VtaW5pZGF0YWFuYWx5dGljcy52MS5CaWdRdWVyeVRh",
-            "YmxlUmVmZXJlbmNlQgTiQQEBGi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEo",
-            "CRINCgV2YWx1ZRgCIAEoCToCOAE6igHqQYYBCixnZW1pbmlkYXRhYW5hbHl0",
-            "aWNzLmdvb2dsZWFwaXMuY29tL0RhdGFBZ2VudBI/cHJvamVjdHMve3Byb2pl",
-            "Y3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2RhdGFBZ2VudHMve2RhdGFfYWdl",
-            "bnR9KgpkYXRhQWdlbnRzMglkYXRhQWdlbnRCBgoEdHlwZUIKCghfa21zX2tl",
-            "eUIjCiFfYmlncXVlcnlfYWdlbnRfYW5hbHl0aWNzX2VuYWJsZWRCiwIKJ2Nv",
-            "bS5nb29nbGUuY2xvdWQuZ2VtaW5pZGF0YWFuYWx5dGljcy52MUIORGF0YUFn",
-            "ZW50UHJvdG9QAVpZY2xvdWQuZ29vZ2xlLmNvbS9nby9nZW1pbmlkYXRhYW5h",
-            "bHl0aWNzL2FwaXYxL2dlbWluaWRhdGFhbmFseXRpY3NwYjtnZW1pbmlkYXRh",
-            "YW5hbHl0aWNzcGKqAiNHb29nbGUuQ2xvdWQuR2VtaW5pRGF0YUFuYWx5dGlj",
-            "cy5WMcoCI0dvb2dsZVxDbG91ZFxHZW1pbmlEYXRhQW5hbHl0aWNzXFYx6gIm",
-            "R29vZ2xlOjpDbG91ZDo6R2VtaW5pRGF0YUFuYWx5dGljczo6VjFiBnByb3Rv",
-            "Mw=="));
+            "Nmdvb2dsZS9jbG91ZC9nZW1pbmlkYXRhYW5hbHl0aWNzL3YxL3B1Ymxpc2hf",
+            "aW5mby5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byKC",
+            "CAoJRGF0YUFnZW50ElcKFGRhdGFfYW5hbHl0aWNzX2FnZW50GGUgASgLMjcu",
+            "Z29vZ2xlLmNsb3VkLmdlbWluaWRhdGFhbmFseXRpY3MudjEuRGF0YUFuYWx5",
+            "dGljc0FnZW50SAASEwoEbmFtZRgBIAEoCUIF4kECAQgSGgoMZGlzcGxheV9u",
+            "YW1lGAMgASgJQgTiQQEBEhkKC2Rlc2NyaXB0aW9uGAQgASgJQgTiQQEBElAK",
+            "BmxhYmVscxgFIAMoCzI6Lmdvb2dsZS5jbG91ZC5nZW1pbmlkYXRhYW5hbHl0",
+            "aWNzLnYxLkRhdGFBZ2VudC5MYWJlbHNFbnRyeUIE4kEBARI1CgtjcmVhdGVf",
+            "dGltZRgHIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMS",
+            "NQoLdXBkYXRlX3RpbWUYCCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
+            "YW1wQgTiQQEDEjUKC2RlbGV0ZV90aW1lGAwgASgLMhouZ29vZ2xlLnByb3Rv",
+            "YnVmLlRpbWVzdGFtcEIE4kEBAxI0CgpwdXJnZV90aW1lGA0gASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJACgdrbXNfa2V5GA4gASgJ",
+            "QiriQQEB+kEjCiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9DcnlwdG9LZXlI",
+            "AYgBARJMCgxwdWJsaXNoX2luZm8YDyABKAsyMC5nb29nbGUuY2xvdWQuZ2Vt",
+            "aW5pZGF0YWFuYWx5dGljcy52MS5QdWJsaXNoSW5mb0IE4kEBARIzCiBiaWdx",
+            "dWVyeV9hZ2VudF9hbmFseXRpY3NfZW5hYmxlZBgSIAEoCEIE4kEBAUgCiAEB",
+            "EmkKHmJpZ3F1ZXJ5X2FnZW50X2FuYWx5dGljc190YWJsZRgTIAEoCzI7Lmdv",
+            "b2dsZS5jbG91ZC5nZW1pbmlkYXRhYW5hbHl0aWNzLnYxLkJpZ1F1ZXJ5VGFi",
+            "bGVSZWZlcmVuY2VCBOJBAQEaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJ",
+            "Eg0KBXZhbHVlGAIgASgJOgI4ATqKAepBhgEKLGdlbWluaWRhdGFhbmFseXRp",
+            "Y3MuZ29vZ2xlYXBpcy5jb20vRGF0YUFnZW50Ej9wcm9qZWN0cy97cHJvamVj",
+            "dH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vZGF0YUFnZW50cy97ZGF0YV9hZ2Vu",
+            "dH0qCmRhdGFBZ2VudHMyCWRhdGFBZ2VudEIGCgR0eXBlQgoKCF9rbXNfa2V5",
+            "QiMKIV9iaWdxdWVyeV9hZ2VudF9hbmFseXRpY3NfZW5hYmxlZEKLAgonY29t",
+            "Lmdvb2dsZS5jbG91ZC5nZW1pbmlkYXRhYW5hbHl0aWNzLnYxQg5EYXRhQWdl",
+            "bnRQcm90b1ABWlljbG91ZC5nb29nbGUuY29tL2dvL2dlbWluaWRhdGFhbmFs",
+            "eXRpY3MvYXBpdjEvZ2VtaW5pZGF0YWFuYWx5dGljc3BiO2dlbWluaWRhdGFh",
+            "bmFseXRpY3NwYqoCI0dvb2dsZS5DbG91ZC5HZW1pbmlEYXRhQW5hbHl0aWNz",
+            "LlYxygIjR29vZ2xlXENsb3VkXEdlbWluaURhdGFBbmFseXRpY3NcVjHqAiZH",
+            "b29nbGU6OkNsb3VkOjpHZW1pbmlEYXRhQW5hbHl0aWNzOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.GeminiDataAnalytics.V1.DataAnalyticsAgentReflection.Descriptor, global::Google.Cloud.GeminiDataAnalytics.V1.DatasourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.GeminiDataAnalytics.V1.DataAnalyticsAgentReflection.Descriptor, global::Google.Cloud.GeminiDataAnalytics.V1.DatasourceReflection.Descriptor, global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfoReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.GeminiDataAnalytics.V1.DataAgent), global::Google.Cloud.GeminiDataAnalytics.V1.DataAgent.Parser, new[]{ "DataAnalyticsAgent", "Name", "DisplayName", "Description", "Labels", "CreateTime", "UpdateTime", "DeleteTime", "PurgeTime", "KmsKey", "BigqueryAgentAnalyticsEnabled", "BigqueryAgentAnalyticsTable" }, new[]{ "Type", "KmsKey", "BigqueryAgentAnalyticsEnabled" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, })
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.GeminiDataAnalytics.V1.DataAgent), global::Google.Cloud.GeminiDataAnalytics.V1.DataAgent.Parser, new[]{ "DataAnalyticsAgent", "Name", "DisplayName", "Description", "Labels", "CreateTime", "UpdateTime", "DeleteTime", "PurgeTime", "KmsKey", "PublishInfo", "BigqueryAgentAnalyticsEnabled", "BigqueryAgentAnalyticsTable" }, new[]{ "Type", "KmsKey", "BigqueryAgentAnalyticsEnabled" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, })
           }));
     }
     #endregion
@@ -118,6 +120,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       deleteTime_ = other.deleteTime_ != null ? other.deleteTime_.Clone() : null;
       purgeTime_ = other.purgeTime_ != null ? other.purgeTime_.Clone() : null;
       kmsKey_ = other.kmsKey_;
+      publishInfo_ = other.publishInfo_ != null ? other.publishInfo_.Clone() : null;
       bigqueryAgentAnalyticsEnabled_ = other.bigqueryAgentAnalyticsEnabled_;
       bigqueryAgentAnalyticsTable_ = other.bigqueryAgentAnalyticsTable_ != null ? other.bigqueryAgentAnalyticsTable_.Clone() : null;
       switch (other.TypeCase) {
@@ -323,6 +326,34 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       kmsKey_ = null;
     }
 
+    /// <summary>Field number for the "publish_info" field.</summary>
+    public const int PublishInfoFieldNumber = 15;
+    private global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfo publishInfo_;
+    /// <summary>
+    /// Optional. Configures external channels (such as Agent Registry) where the
+    /// data agent is published. This field is independent of
+    /// `DataAnalyticsAgent.published_context`.
+    ///
+    /// To unpublish from all channels, clear `publish_info.publish_channels` and
+    /// include `publish_info` in `update_mask`. Deleting the data agent removes
+    /// its registrations, and undeleting it re-publishes according to this field.
+    ///
+    /// Callers need the standard `DataAgent` create, update, or delete IAM
+    /// permission (`geminidataanalytics.dataAgents.create`,
+    /// `geminidataanalytics.dataAgents.update`, or
+    /// `geminidataanalytics.dataAgents.delete`) plus
+    /// `geminidataanalytics.dataAgents.get` when publishing. No separate Agent
+    /// Registry IAM permission is required.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfo PublishInfo {
+      get { return publishInfo_; }
+      set {
+        publishInfo_ = value;
+      }
+    }
+
     /// <summary>Field number for the "bigquery_agent_analytics_enabled" field.</summary>
     public const int BigqueryAgentAnalyticsEnabledFieldNumber = 18;
     private readonly static bool BigqueryAgentAnalyticsEnabledDefaultValue = false;
@@ -392,11 +423,27 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
     /// `UpdateDataAgent` as described below. A call to `UpdateDataAgent` writes a
     /// field if the field is in `update_mask` or, when `update_mask` is omitted,
     /// if the field is present in the request, even if its value is unchanged.
-    /// The following are rejected with `INVALID_ARGUMENT`:
+    /// Requests that violate any of the following requirements are rejected
+    /// with `INVALID_ARGUMENT`:
     ///
+    /// * `project_id`, `dataset_id`, and `table_id` must be valid BigQuery
+    /// identifiers (at most 1,024 characters for `project_id` and `dataset_id`,
+    /// and at most 1,024 UTF-8 bytes for `table_id`): `project_id` must follow the
+    /// BigQuery project ID format; `dataset_id` may contain only ASCII letters,
+    /// digits, and underscores (`_`); and `table_id` must be non-blank and may
+    /// contain only Unicode letters, marks, numbers, connectors (including `_`),
+    /// dashes, and spaces.
     /// * The table must belong to the same project as the agent.
-    /// * The agent's data source must be BigQuery. BigQuery Agent Analytics is not
-    /// supported for Looker, Looker Studio or AlloyDB agents.
+    /// * The agent's data source must be BigQuery. Agents with any other data
+    /// source aren't supported.
+    ///
+    /// Identifier format is checked on `CreateDataAgent`. On `UpdateDataAgent`,
+    /// each identifier written by the call (when new or changed; a subfield mask
+    /// such as `bigquery_agent_analytics_table.table_id` validates only the
+    /// written fields in the mask) is checked, along with any update that makes
+    /// trace logging take effect over a stored malformed table (such as turning
+    /// `bigquery_agent_analytics_enabled` on, publishing a draft that already has
+    /// it on, or switching from a non-BigQuery data source to BigQuery).
     ///
     /// On `UpdateDataAgent`, the table's project is checked whenever the call
     /// writes a table to this field, or turns `bigquery_agent_analytics_enabled`
@@ -487,6 +534,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       if (!object.Equals(DeleteTime, other.DeleteTime)) return false;
       if (!object.Equals(PurgeTime, other.PurgeTime)) return false;
       if (KmsKey != other.KmsKey) return false;
+      if (!object.Equals(PublishInfo, other.PublishInfo)) return false;
       if (BigqueryAgentAnalyticsEnabled != other.BigqueryAgentAnalyticsEnabled) return false;
       if (!object.Equals(BigqueryAgentAnalyticsTable, other.BigqueryAgentAnalyticsTable)) return false;
       if (TypeCase != other.TypeCase) return false;
@@ -507,6 +555,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       if (deleteTime_ != null) hash ^= DeleteTime.GetHashCode();
       if (purgeTime_ != null) hash ^= PurgeTime.GetHashCode();
       if (HasKmsKey) hash ^= KmsKey.GetHashCode();
+      if (publishInfo_ != null) hash ^= PublishInfo.GetHashCode();
       if (HasBigqueryAgentAnalyticsEnabled) hash ^= BigqueryAgentAnalyticsEnabled.GetHashCode();
       if (bigqueryAgentAnalyticsTable_ != null) hash ^= BigqueryAgentAnalyticsTable.GetHashCode();
       hash ^= (int) typeCase_;
@@ -560,6 +609,10 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       if (HasKmsKey) {
         output.WriteRawTag(114);
         output.WriteString(KmsKey);
+      }
+      if (publishInfo_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(PublishInfo);
       }
       if (HasBigqueryAgentAnalyticsEnabled) {
         output.WriteRawTag(144, 1);
@@ -616,6 +669,10 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
         output.WriteRawTag(114);
         output.WriteString(KmsKey);
       }
+      if (publishInfo_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(PublishInfo);
+      }
       if (HasBigqueryAgentAnalyticsEnabled) {
         output.WriteRawTag(144, 1);
         output.WriteBool(BigqueryAgentAnalyticsEnabled);
@@ -665,6 +722,9 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       }
       if (HasKmsKey) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(KmsKey);
+      }
+      if (publishInfo_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PublishInfo);
       }
       if (HasBigqueryAgentAnalyticsEnabled) {
         size += 2 + 1;
@@ -720,6 +780,12 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
       }
       if (other.HasKmsKey) {
         KmsKey = other.KmsKey;
+      }
+      if (other.publishInfo_ != null) {
+        if (publishInfo_ == null) {
+          PublishInfo = new global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfo();
+        }
+        PublishInfo.MergeFrom(other.PublishInfo);
       }
       if (other.HasBigqueryAgentAnalyticsEnabled) {
         BigqueryAgentAnalyticsEnabled = other.BigqueryAgentAnalyticsEnabled;
@@ -804,6 +870,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
           }
           case 114: {
             KmsKey = input.ReadString();
+            break;
+          }
+          case 122: {
+            if (publishInfo_ == null) {
+              PublishInfo = new global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfo();
+            }
+            input.ReadMessage(PublishInfo);
             break;
           }
           case 144: {
@@ -891,6 +964,13 @@ namespace Google.Cloud.GeminiDataAnalytics.V1 {
           }
           case 114: {
             KmsKey = input.ReadString();
+            break;
+          }
+          case 122: {
+            if (publishInfo_ == null) {
+              PublishInfo = new global::Google.Cloud.GeminiDataAnalytics.V1.PublishInfo();
+            }
+            input.ReadMessage(PublishInfo);
             break;
           }
           case 144: {
