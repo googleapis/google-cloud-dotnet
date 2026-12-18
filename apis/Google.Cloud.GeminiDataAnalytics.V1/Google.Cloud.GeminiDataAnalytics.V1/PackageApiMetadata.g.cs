@@ -74,6 +74,7 @@ namespace Google.Cloud.GeminiDataAnalytics.V1
             yield return DataAnalyticsAgentReflection.Descriptor;
             yield return DataChatServiceReflection.Descriptor;
             yield return DatasourceReflection.Descriptor;
+            yield return PublishInfoReflection.Descriptor;
             yield return gcl::LocationsReflection.Descriptor;
             yield return lro::OperationsReflection.Descriptor;
         }
