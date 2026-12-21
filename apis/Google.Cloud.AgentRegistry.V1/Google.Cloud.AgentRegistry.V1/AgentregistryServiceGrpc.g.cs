@@ -791,9 +791,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
       }
 
       /// <summary>
-      /// =========================================================================
-      /// # Skills Collection APIs
-      ///
       /// Creates a Skill resource container, optionally publishing the initial
       /// SkillRevision inline in a single, atomic CRUD roundtrip.
       /// </summary>
@@ -1062,9 +1059,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
       }
 
       /// <summary>
-      /// =========================================================================
-      /// # Skill Encryption Spec Service Methods
-      ///
       /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
       /// a specific project and location.
       /// </summary>
@@ -2036,9 +2030,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_FetchAvailableBindings, null, options, request);
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skills Collection APIs
-      ///
       /// Creates a Skill resource container, optionally publishing the initial
       /// SkillRevision inline in a single, atomic CRUD roundtrip.
       /// </summary>
@@ -2053,9 +2044,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CreateSkill(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skills Collection APIs
-      ///
       /// Creates a Skill resource container, optionally publishing the initial
       /// SkillRevision inline in a single, atomic CRUD roundtrip.
       /// </summary>
@@ -2068,9 +2056,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_CreateSkill, null, options, request);
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skills Collection APIs
-      ///
       /// Creates a Skill resource container, optionally publishing the initial
       /// SkillRevision inline in a single, atomic CRUD roundtrip.
       /// </summary>
@@ -2085,9 +2070,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CreateSkillAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skills Collection APIs
-      ///
       /// Creates a Skill resource container, optionally publishing the initial
       /// SkillRevision inline in a single, atomic CRUD roundtrip.
       /// </summary>
@@ -3120,9 +3102,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListAiApplicationEndpoints, null, options, request);
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skill Encryption Spec Service Methods
-      ///
       /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
       /// a specific project and location.
       /// </summary>
@@ -3137,9 +3116,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return GetSkillEncryptionSpec(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skill Encryption Spec Service Methods
-      ///
       /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
       /// a specific project and location.
       /// </summary>
@@ -3152,9 +3128,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetSkillEncryptionSpec, null, options, request);
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skill Encryption Spec Service Methods
-      ///
       /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
       /// a specific project and location.
       /// </summary>
@@ -3169,9 +3142,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
         return GetSkillEncryptionSpecAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// =========================================================================
-      /// # Skill Encryption Spec Service Methods
-      ///
       /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
       /// a specific project and location.
       /// </summary>
