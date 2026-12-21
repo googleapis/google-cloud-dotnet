@@ -193,7 +193,7 @@ namespace Google.Cloud.BigQuery.V2
         }
 
         // Request creation for Jobs.Insert
-        private JobsResource.InsertRequest CreateInsertQueryJobRequest(string sql, IEnumerable<BigQueryParameter> parameters, QueryOptions options)
+        private JobInsertRequest CreateInsertQueryJobRequest(string sql, IEnumerable<BigQueryParameter> parameters, QueryOptions options)
         {
             GaxPreconditions.CheckNotNull(sql, nameof(sql));
             if (parameters != null)

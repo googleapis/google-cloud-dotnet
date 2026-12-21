@@ -15,9 +15,11 @@
 using Google.Api.Gax;
 using Google.Api.Gax.Rest;
 using Google.Apis.Bigquery.v2.Data;
+using Google.Apis.Http;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Net;
 using System.Threading;
 using System.Threading.Tasks;
 using static Google.Apis.Bigquery.v2.JobsResource;
@@ -220,14 +222,14 @@ namespace Google.Cloud.BigQuery.V2
         }
 
         // Request creation
-        private GetRequest CreateGetJobRequest(JobReference jobReference, GetJobOptions options)
+        private GetRequest CreateGetJobRequest(JobReference jobReference, GetJobOptions options, bool retryNotFound = false)
         {
             GaxPreconditions.CheckNotNull(jobReference, nameof(jobReference));
 
             var request = Service.Jobs.Get(jobReference.ProjectId, jobReference.JobId);
             request.Location = jobReference.Location;
             options?.ModifyRequest(request);
-            RetryHandler.MarkAsRetriable(request);
+            RetryHandler.MarkAsRetriable(request, retryNotFound);
             request.PrettyPrint = PrettyPrint;
             return request;
         }
@@ -252,7 +254,7 @@ namespace Google.Cloud.BigQuery.V2
             return request;
         }
 
-        private InsertRequest CreateExtractJobRequest(TableReference tableReference, IEnumerable<string> destinationUris, CreateExtractJobOptions options)
+        private JobInsertRequest CreateExtractJobRequest(TableReference tableReference, IEnumerable<string> destinationUris, CreateExtractJobOptions options)
         {
             GaxPreconditions.CheckNotNull(tableReference, nameof(tableReference));
             GaxPreconditions.CheckNotNull(destinationUris, nameof(destinationUris));
@@ -264,7 +266,7 @@ namespace Google.Cloud.BigQuery.V2
             return CreateInsertJobRequest(new JobConfiguration { Extract = extract }, options);
         }
 
-        private InsertRequest CreateCopyJobRequest(IEnumerable<TableReference> sources, TableReference destination, CreateCopyJobOptions options)
+        private JobInsertRequest CreateCopyJobRequest(IEnumerable<TableReference> sources, TableReference destination, CreateCopyJobOptions options)
         {
             GaxPreconditions.CheckNotNull(sources, nameof(sources));
             GaxPreconditions.CheckNotNull(destination, nameof(destination));
@@ -276,7 +278,7 @@ namespace Google.Cloud.BigQuery.V2
             return CreateInsertJobRequest(new JobConfiguration { Copy = copy }, options);
         }
 
-        private InsertRequest CreateLoadJobRequest(IEnumerable<string> sourceUris, TableReference destination, TableSchema schema, CreateLoadJobOptions options)
+        private JobInsertRequest CreateLoadJobRequest(IEnumerable<string> sourceUris, TableReference destination, TableSchema schema, CreateLoadJobOptions options)
         {
             GaxPreconditions.CheckNotNull(sourceUris, nameof(sourceUris));
             GaxPreconditions.CheckNotNull(destination, nameof(destination));
@@ -289,18 +291,73 @@ namespace Google.Cloud.BigQuery.V2
             return request;
         }
 
-        private InsertRequest CreateInsertJobRequest(JobConfiguration configuration, JobCreationOptions options)
+        private JobInsertRequest CreateInsertJobRequest(JobConfiguration configuration, JobCreationOptions options)
         {
+            bool generatedJobId = options?.JobId is null;
             var job = CreateJob(configuration, options);
             var request = Service.Jobs.Insert(job, job.JobReference.ProjectId);
-
-            // It's safe to retry job inserts when they include a job ID, which ours always do.
-            RetryHandler.MarkAsRetriable(request);
             request.PrettyPrint = PrettyPrint;
-            return request;
+            return new JobInsertRequest(this, request, generatedJobId ? job.JobReference : null);
         }
 
-        private InsertRequest CreateModelExtractJobRequest(ModelReference modelReference, IEnumerable<string> destinationUris, CreateModelExtractJobOptions options)
+        // An insert can succeed even if its response is lost. Retrying with the same ID then
+        // returns a duplicate. Only an ID we generated can safely identify our own job.
+        private sealed class JobInsertRequest : IHttpUnsuccessfulResponseHandler
+        {
+            private readonly BigQueryClientImpl _client;
+            private readonly InsertRequest _request;
+            private readonly JobReference _generatedJobReference;
+            private bool _isRetry;
+
+            internal JobInsertRequest(BigQueryClientImpl client, InsertRequest request, JobReference generatedJobReference)
+            {
+                _client = client;
+                _request = request;
+                _generatedJobReference = generatedJobReference;
+                request.AddUnsuccessfulResponseHandler(this);
+            }
+
+            public Task<bool> HandleResponseAsync(HandleUnsuccessfulResponseArgs args)
+            {
+                _isRetry = args.CurrentFailedTry > 1;
+                return RetryHandler.Default.HandleResponseAsync(args);
+            }
+
+            private bool CanRecover(GoogleApiException exception) =>
+                _generatedJobReference != null && _isRetry && exception.HttpStatusCode == HttpStatusCode.Conflict &&
+                exception.Error?.Errors is { Count: > 0 } errors && errors.All(error => error?.Reason == "duplicate");
+
+            // The job may not be visible immediately after the conflict. Only this lookup
+            // retries 404s, using the normal backoff and attempt limit for a single request.
+            private GetRequest CreateRecoveryRequest() =>
+                _client.CreateGetJobRequest(_generatedJobReference, options: null, retryNotFound: true);
+
+            internal Job Execute()
+            {
+                try
+                {
+                    return _request.Execute();
+                }
+                catch (GoogleApiException ex) when (CanRecover(ex))
+                {
+                    return CreateRecoveryRequest().Execute();
+                }
+            }
+
+            internal async Task<Job> ExecuteAsync(CancellationToken cancellationToken)
+            {
+                try
+                {
+                    return await _request.ExecuteAsync(cancellationToken).ConfigureAwait(false);
+                }
+                catch (GoogleApiException ex) when (CanRecover(ex))
+                {
+                    return await CreateRecoveryRequest().ExecuteAsync(cancellationToken).ConfigureAwait(false);
+                }
+            }
+        }
+
+        private JobInsertRequest CreateModelExtractJobRequest(ModelReference modelReference, IEnumerable<string> destinationUris, CreateModelExtractJobOptions options)
         {
             GaxPreconditions.CheckNotNull(modelReference, nameof(modelReference));
             GaxPreconditions.CheckNotNull(destinationUris, nameof(destinationUris));
