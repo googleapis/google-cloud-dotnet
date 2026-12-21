@@ -1,0 +1,21 @@
+codecov:
+  archive:
+    uploads: false
+
+coverage:
+  range: 80..100
+  status:
+    project: off
+    patch: off
+
+comment: false
+
+flags:
+  unit-tests:
+    carryforward: false
+  spanner-emulator:
+    carryforward: true
+
+ignore:
+  - "**/*.g.cs"
+  - "**/Source/V1/SourceContext.cs"
