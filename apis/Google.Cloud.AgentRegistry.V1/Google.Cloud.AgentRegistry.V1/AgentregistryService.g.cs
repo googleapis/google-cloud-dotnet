@@ -7580,7 +7580,7 @@ namespace Google.Cloud.AgentRegistry.V1 {
     private int pageSize_;
     /// <summary>
     /// Optional. Requested page size. Server may return fewer items than
-    /// requested. Page size is 500 if unspecified and is capped at `500` even if a
+    /// requested. Page size is 25 if unspecified and is capped at `25` even if a
     /// larger value is given.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10909,9 +10909,6 @@ namespace Google.Cloud.AgentRegistry.V1 {
   }
 
   /// <summary>
-  /// =========================================================================
-  /// # Skills Messages
-  ///
   /// Message requesting creation of a logical Skill container.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]

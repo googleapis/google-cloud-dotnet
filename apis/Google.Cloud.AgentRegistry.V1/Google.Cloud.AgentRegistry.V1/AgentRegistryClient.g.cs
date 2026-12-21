@@ -3898,9 +3898,6 @@ namespace Google.Cloud.AgentRegistry.V1
         }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -3911,9 +3908,6 @@ namespace Google.Cloud.AgentRegistry.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -3924,9 +3918,6 @@ namespace Google.Cloud.AgentRegistry.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -3963,9 +3954,6 @@ namespace Google.Cloud.AgentRegistry.V1
             lro::Operation<Skill, OperationMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateSkillOperationsClient, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -3992,9 +3980,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -4021,9 +4006,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -4045,9 +4027,6 @@ namespace Google.Cloud.AgentRegistry.V1
             CreateSkillAsync(parent, skill, skillId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -4074,9 +4053,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -4103,9 +4079,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -6854,9 +6827,6 @@ namespace Google.Cloud.AgentRegistry.V1
         }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6867,9 +6837,6 @@ namespace Google.Cloud.AgentRegistry.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6880,9 +6847,6 @@ namespace Google.Cloud.AgentRegistry.V1
             throw new sys::NotImplementedException();
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6893,9 +6857,6 @@ namespace Google.Cloud.AgentRegistry.V1
             GetSkillEncryptionSpecAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6912,9 +6873,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6931,9 +6889,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6947,9 +6902,6 @@ namespace Google.Cloud.AgentRegistry.V1
             GetSkillEncryptionSpecAsync(name, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6966,9 +6918,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -6985,9 +6934,6 @@ namespace Google.Cloud.AgentRegistry.V1
             }, callSettings);
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -8062,9 +8008,6 @@ namespace Google.Cloud.AgentRegistry.V1
         public override lro::OperationsClient CreateSkillOperationsClient { get; }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -8078,9 +8021,6 @@ namespace Google.Cloud.AgentRegistry.V1
         }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skills Collection APIs
-        /// 
         /// Creates a Skill resource container, optionally publishing the initial
         /// SkillRevision inline in a single, atomic CRUD roundtrip.
         /// </summary>
@@ -8616,9 +8556,6 @@ namespace Google.Cloud.AgentRegistry.V1
         }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
@@ -8632,9 +8569,6 @@ namespace Google.Cloud.AgentRegistry.V1
         }
 
         /// <summary>
-        /// =========================================================================
-        /// # Skill Encryption Spec Service Methods
-        /// 
         /// Gets the customer-managed encryption key (CMEK) configuration for Skills in
         /// a specific project and location.
         /// </summary>
