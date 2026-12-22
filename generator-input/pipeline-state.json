@@ -4516,7 +4516,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-17T21:05:29.390897612Z",
-            "lastGeneratedCommit": "209aef820196429fbeea1005d917b315d940eaba",
+            "lastGeneratedCommit": "d4a9d154833094f4e365c3a8f194a2bf165d7480",
             "lastReleasedCommit": "209aef820196429fbeea1005d917b315d940eaba",
             "apiPaths": [
                 "google/cloud/auditmanager/v1"
