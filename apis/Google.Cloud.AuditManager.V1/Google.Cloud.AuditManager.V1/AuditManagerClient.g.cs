@@ -3015,8 +3015,14 @@ namespace Google.Cloud.AuditManager.V1
         /// </param>
         /// <param name="certificationFramework">
         /// Required. The certification framework to download. Supported values:
-        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
-        /// return an `INVALID_ARGUMENT` error.
+        /// 
+        /// * `fedramp-20x-class-b`
+        /// * `fedramp-cr26-google-services-certification-data`
+        /// * `fedramp-cr26-workspace-certification-data`
+        /// * `fedramp-cr26-emergency-test-files`
+        /// 
+        /// Values are case-insensitive. Unsupported values return an
+        /// `INVALID_ARGUMENT` error.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>The RPC response.</returns>
@@ -3039,8 +3045,14 @@ namespace Google.Cloud.AuditManager.V1
         /// </param>
         /// <param name="certificationFramework">
         /// Required. The certification framework to download. Supported values:
-        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
-        /// return an `INVALID_ARGUMENT` error.
+        /// 
+        /// * `fedramp-20x-class-b`
+        /// * `fedramp-cr26-google-services-certification-data`
+        /// * `fedramp-cr26-workspace-certification-data`
+        /// * `fedramp-cr26-emergency-test-files`
+        /// 
+        /// Values are case-insensitive. Unsupported values return an
+        /// `INVALID_ARGUMENT` error.
         /// </param>
         /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
         /// <returns>A Task containing the RPC response.</returns>
@@ -3063,8 +3075,14 @@ namespace Google.Cloud.AuditManager.V1
         /// </param>
         /// <param name="certificationFramework">
         /// Required. The certification framework to download. Supported values:
-        /// `fedramp-20x-class-b`. Values are case-insensitive. Unsupported values
-        /// return an `INVALID_ARGUMENT` error.
+        /// 
+        /// * `fedramp-20x-class-b`
+        /// * `fedramp-cr26-google-services-certification-data`
+        /// * `fedramp-cr26-workspace-certification-data`
+        /// * `fedramp-cr26-emergency-test-files`
+        /// 
+        /// Values are case-insensitive. Unsupported values return an
+        /// `INVALID_ARGUMENT` error.
         /// </param>
         /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
         /// <returns>A Task containing the RPC response.</returns>
