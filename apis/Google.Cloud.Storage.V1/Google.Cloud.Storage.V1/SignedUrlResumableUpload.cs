@@ -29,12 +29,27 @@ namespace Google.Cloud.Storage.V1
     /// <seealso cref="UrlSigner"/>
     public sealed class SignedUrlResumableUpload : ResumableUpload
     {
+        private static readonly HttpClient s_defaultHttpClient = new HttpClient(CreateDefaultHttpClientHandler());
+
         private string SignedUrl { get; set; }
 
         private SignedUrlResumableUpload(string signedUrl, Stream contentStream, ResumableUploadOptions options)
             : base(contentStream, options)
         {
             SignedUrl = signedUrl;
+        }
+
+        internal static HttpClientHandler CreateDefaultHttpClientHandler()
+        {
+            var handler = new HttpClientHandler
+            {
+                UseCookies = false
+            };
+            if (handler.SupportsRedirectConfiguration)
+            {
+                handler.AllowAutoRedirect = false;
+            }
+            return handler;
         }
 
         /// <summary>
@@ -61,8 +76,8 @@ namespace Google.Cloud.Storage.V1
         /// <inheritdoc/>
         public override async Task<Uri> InitiateSessionAsync(CancellationToken cancellationToken)
         {
-            var httpClient = Options?.HttpClient ?? new HttpClient();
-            var request = new HttpRequestMessage(HttpMethod.Post, SignedUrl);
+            var httpClient = Options?.HttpClient ?? s_defaultHttpClient;
+            using var request = new HttpRequestMessage(HttpMethod.Post, SignedUrl);
 
             // The request may auto-populate the Content-Type to be "application/x-www-form-urlencoded",
             // so force it to be null so it is not auto-populated.
@@ -71,7 +86,7 @@ namespace Google.Cloud.Storage.V1
 
             request.Headers.Add("x-goog-resumable", "start");
             Options?.ModifySessionInitiationRequest?.Invoke(request);
-            var result = await httpClient.SendAsync(request, cancellationToken).ConfigureAwait(false);
+            using var result = await httpClient.SendAsync(request, cancellationToken).ConfigureAwait(false);
             if (!result.IsSuccessStatusCode)
             {
                 throw await ExceptionForResponseAsync(result).ConfigureAwait(false);
