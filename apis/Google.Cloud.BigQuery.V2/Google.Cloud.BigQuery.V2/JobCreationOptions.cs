@@ -31,16 +31,21 @@ namespace Google.Cloud.BigQuery.V2
         public string ProjectId { get; set; }
 
         /// <summary>
-        /// If specified, use this prefix when generating a job ID. (Job IDs are always generated client-side
-        /// by this library, to allow insertion to be retried where necessary.) It is an error to set both this
-        /// property and <see cref="JobId"/>.
+        /// If specified, use this prefix when generating a job ID.
+        /// It is an error to set both this property and <see cref="JobId"/>.
         /// </summary>
         public string JobIdPrefix { get; set; }
 
         /// <summary>
-        /// If specified, this ID will be used to create the job. It is an error to set both this property
-        /// and <see cref="JobIdPrefix"/>.
+        /// The ID to use for the job. If unset, the client generates an ID.
+        /// It is an error to set both this property and <see cref="JobIdPrefix"/>.
         /// </summary>
+        /// <remarks>
+        /// For non-upload <c>jobs.insert</c> requests, the client reuses the generated ID on each retry.
+        /// If a retry reports a duplicate for that ID, the client retrieves the existing job.
+        /// If you supply the ID, the duplicate may refer to a different job, so the client throws
+        /// a <see cref="GoogleApiException"/> instead.
+        /// </remarks>
         public string JobId { get; set; }
 
         /// <summary>
