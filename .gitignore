@@ -34,6 +34,7 @@ integration-test-failures.txt
 integration-test-failures.txt.tmp
 results.xml
 *.runsettings
+!coverage.runsettings
 
 # Speech language codes temporary output
 language-codes.tmp.txt

@@ -25,6 +25,7 @@ namespace Google.Cloud.ClientTesting
     {
         private static readonly List<string> s_exemptedNamespacePrefixs = new List<string>
         {
+            "Coverlet.Core.Instrumentation.Tracker", // Used for code coverage on some CI jobs.
             "Microsoft.CodeAnalysis",
             "System.Runtime.CompilerServices"
         };
