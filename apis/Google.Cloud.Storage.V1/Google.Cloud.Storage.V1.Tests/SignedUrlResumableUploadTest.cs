@@ -27,6 +27,7 @@ namespace Google.Cloud.Storage.V1.Tests;
 public class SignedUrlResumableUploadTest
 {
     private const string SyntheticSignature = "sig-secret-value";
+    private const string SyntheticSessionToken = "tok-secret-value";
 
     [Fact]
     public void CreateDefaultHttpClientHandler_DisablesAutoRedirectAndCookies()
@@ -87,6 +88,101 @@ public class SignedUrlResumableUploadTest
         var apiException = Assert.IsType<GoogleApiException>(progress.Exception);
         Assert.Equal(HttpStatusCode.TemporaryRedirect, apiException.HttpStatusCode);
         Assert.Equal(1, handler.RequestCount);
+    }
+
+    [Theory]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=sig", "https://storage.googleapis.com/upload?upload_id=123", "https://storage.googleapis.com/upload?upload_id=123")]
+    [InlineData("https://uploads.example.com/o?X-Goog-Signature=sig", "https://uploads.example.com/upload?upload_id=123", "https://uploads.example.com/upload?upload_id=123")]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=sig", "/upload/session?upload_id=123", "https://storage.googleapis.com/upload/session?upload_id=123")]
+    [InlineData("http://127.0.0.1:4443/b/o", "http://localhost:4443/upload?upload_id=123", "http://localhost:4443/upload?upload_id=123")]
+    [InlineData("http://localhost:4443/b/o", "http://127.0.0.1:4443/upload?upload_id=123", "http://127.0.0.1:4443/upload?upload_id=123")]
+    public async Task InitiateSessionAsync_ValidLocation_ReturnsResolvedSessionUri(
+        string signedUrl, string locationHeader, string expectedSessionUri)
+    {
+        var handler = new FakeHttpMessageHandler(_ => CreateOkResponse(locationHeader));
+        var options = new ResumableUploadOptions { HttpClient = new HttpClient(handler) };
+
+        Uri sessionUri = await SignedUrlResumableUpload.InitiateSessionAsync(signedUrl, options);
+
+        Assert.Equal(new Uri(expectedSessionUri), sessionUri);
+    }
+
+    [Fact]
+    public void InitiateSession_DisallowedLocation_ThrowsInvalidOperationException()
+    {
+        var handler = new FakeHttpMessageHandler(_ => CreateOkResponse("https://evil.example.com/upload?upload_id=" + SyntheticSessionToken));
+        var options = new ResumableUploadOptions { HttpClient = new HttpClient(handler) };
+
+        var exception = Assert.Throws<InvalidOperationException>(
+            () => SignedUrlResumableUpload.InitiateSession("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, options));
+
+        Assert.DoesNotContain(SyntheticSignature, exception.Message);
+        Assert.DoesNotContain(SyntheticSessionToken, exception.Message);
+    }
+
+    [Theory]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "http://storage.googleapis.com/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "https://evil.example.com/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "https://storage.googleapis.com:8443/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://127.0.0.1:443/b/o?X-Goog-Signature=" + SyntheticSignature, "https://localhost:443/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "https://user:secretpass@storage.googleapis.com/upload?upload_id=" + SyntheticSessionToken, "secretpass")]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "ftp://storage.googleapis.com/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, "//evil.example.com/upload?upload_id=" + SyntheticSessionToken, null)]
+    [InlineData("https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature, null, null)]
+    public async Task InitiateSessionAsync_DisallowedLocation_ThrowsInvalidOperationExceptionWithoutLeakingSecrets(
+        string signedUrl, string locationHeader, string secretToExclude)
+    {
+        var handler = new FakeHttpMessageHandler(_ => CreateOkResponse(locationHeader));
+        var options = new ResumableUploadOptions { HttpClient = new HttpClient(handler) };
+
+        var exception = await Assert.ThrowsAsync<InvalidOperationException>(
+            () => SignedUrlResumableUpload.InitiateSessionAsync(signedUrl, options));
+
+        Assert.DoesNotContain(SyntheticSignature, exception.Message);
+        Assert.DoesNotContain(SyntheticSessionToken, exception.Message);
+        if (secretToExclude != null)
+        {
+            Assert.DoesNotContain(secretToExclude, exception.Message);
+        }
+    }
+
+    [Fact]
+    public async Task UploadAsync_DisallowedLocation_FailsWithoutSendingPutRequest()
+    {
+        const string signedUrl = "https://storage.googleapis.com/b/o?X-Goog-Signature=" + SyntheticSignature;
+        var handler = new FakeHttpMessageHandler(_ => CreateOkResponse("http://storage.googleapis.com/upload?upload_id=" + SyntheticSessionToken));
+        var options = new ResumableUploadOptions { HttpClient = new HttpClient(handler) };
+        var upload = SignedUrlResumableUpload.Create(signedUrl, new MemoryStream(Encoding.UTF8.GetBytes("payload")), options);
+
+        var progress = await upload.UploadAsync();
+
+        Assert.Equal(UploadStatus.Failed, progress.Status);
+        Assert.IsType<InvalidOperationException>(progress.Exception);
+        Assert.Equal(1, handler.RequestCount);
+    }
+
+    [Theory]
+    [InlineData("https://user:pass@storage.googleapis.com/b/o")]
+    [InlineData("/relative/path")]
+    public async Task InitiateSessionAsync_InvalidInitiationUri_ThrowsBeforeSendingRequest(string signedUrl)
+    {
+        var handler = new FakeHttpMessageHandler(_ => CreateOkResponse("https://storage.googleapis.com/upload"));
+        var options = new ResumableUploadOptions { HttpClient = new HttpClient(handler) };
+
+        await Assert.ThrowsAsync<InvalidOperationException>(
+            () => SignedUrlResumableUpload.InitiateSessionAsync(signedUrl, options));
+
+        Assert.Equal(0, handler.RequestCount);
+    }
+
+    private static HttpResponseMessage CreateOkResponse(string locationHeader)
+    {
+        var response = new HttpResponseMessage(HttpStatusCode.OK);
+        if (locationHeader != null)
+        {
+            response.Headers.Location = new Uri(locationHeader, UriKind.RelativeOrAbsolute);
+        }
+        return response;
     }
 
     private static HttpResponseMessage CreateRedirectResponse(HttpStatusCode statusCode, string location)

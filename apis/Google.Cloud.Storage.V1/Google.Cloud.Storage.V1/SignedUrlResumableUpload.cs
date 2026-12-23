@@ -86,13 +86,92 @@ namespace Google.Cloud.Storage.V1
 
             request.Headers.Add("x-goog-resumable", "start");
             Options?.ModifySessionInitiationRequest?.Invoke(request);
+
+            Uri initiationUri = request.RequestUri;
+            ValidateUploadUri(initiationUri);
+
             using var result = await httpClient.SendAsync(request, cancellationToken).ConfigureAwait(false);
             if (!result.IsSuccessStatusCode)
             {
                 throw await ExceptionForResponseAsync(result).ConfigureAwait(false);
             }
-            return result.Headers.Location;
+
+            if (result.Headers.Location == null ||
+                !Uri.TryCreate(initiationUri, result.Headers.Location, out Uri sessionUri))
+            {
+                throw new InvalidOperationException("The upload session initiation response did not contain a valid Location URI.");
+            }
+
+            ValidateUploadUri(sessionUri, initiationUri);
+            return sessionUri;
         }
+
+        private static void ValidateUploadUri(Uri uri, Uri expectedBaseUri = null)
+        {
+            if (uri == null || !uri.IsAbsoluteUri)
+            {
+                throw new InvalidOperationException("The upload URI must be an absolute HTTP or HTTPS URI.");
+            }
+
+            if (!IsHttpOrHttpsScheme(uri))
+            {
+                throw new InvalidOperationException($"The upload URI scheme '{uri.Scheme}' is not supported. Only http and https URIs are allowed.");
+            }
+
+            if (uri.Port <= 0)
+            {
+                throw new InvalidOperationException($"The upload URI for origin '{FormatOrigin(uri)}' must specify a valid port.");
+            }
+
+            if (!string.IsNullOrEmpty(uri.UserInfo))
+            {
+                throw new InvalidOperationException($"The upload URI for origin '{FormatOrigin(uri)}' must not contain user information.");
+            }
+
+            if (expectedBaseUri != null && !AreEquivalentOrigin(expectedBaseUri, uri))
+            {
+                throw new InvalidOperationException($"The upload URI origin '{FormatOrigin(uri)}' does not match the expected origin '{FormatOrigin(expectedBaseUri)}'.");
+            }
+        }
+
+        private static bool AreEquivalentOrigin(Uri expectedBase, Uri candidate)
+        {
+            if (AreSameOrigin(expectedBase, candidate))
+            {
+                return true;
+            }
+
+            // Allow local emulator host aliases (localhost, 127.0.0.1, ::1) for plaintext HTTP on the same port.
+            return string.Equals(expectedBase.Scheme, Uri.UriSchemeHttp, StringComparison.OrdinalIgnoreCase) &&
+                   string.Equals(candidate.Scheme, Uri.UriSchemeHttp, StringComparison.OrdinalIgnoreCase) &&
+                   expectedBase.Port == candidate.Port &&
+                   IsLoopbackAlias(expectedBase) &&
+                   IsLoopbackAlias(candidate);
+        }
+
+        private static bool IsHttpOrHttpsScheme(Uri uri) =>
+            uri != null &&
+            uri.IsAbsoluteUri &&
+            (string.Equals(uri.Scheme, Uri.UriSchemeHttp, StringComparison.OrdinalIgnoreCase) ||
+             string.Equals(uri.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase));
+
+        private static bool AreSameOrigin(Uri first, Uri second) =>
+            IsHttpOrHttpsScheme(first) &&
+            IsHttpOrHttpsScheme(second) &&
+            first.Port > 0 &&
+            second.Port > 0 &&
+            first.Port == second.Port &&
+            string.Equals(first.Scheme, second.Scheme, StringComparison.OrdinalIgnoreCase) &&
+            string.Equals(first.IdnHost, second.IdnHost, StringComparison.OrdinalIgnoreCase);
+
+        private static string FormatOrigin(Uri uri) =>
+            uri.GetComponents(UriComponents.SchemeAndServer, UriFormat.UriEscaped);
+
+        private static bool IsLoopbackAlias(Uri uri) =>
+            string.Equals(uri.IdnHost, "localhost", StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(uri.IdnHost, "127.0.0.1", StringComparison.Ordinal) ||
+            string.Equals(uri.IdnHost, "::1", StringComparison.Ordinal) ||
+            string.Equals(uri.IdnHost, "[::1]", StringComparison.Ordinal);
 
         /// <summary>
         /// Initiates the resumable upload session by posting to the signed URL and returns the session URI.
