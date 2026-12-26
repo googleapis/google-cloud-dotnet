@@ -12,6 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -59,6 +60,82 @@ namespace Google.Cloud.Storage.V1.Tests
             hasher.UpdateHash(source.ToArray(), 0, source.Count());
             byte[] actualHash = hasher.GetHash();
             Assert.Equal(expectedHash, actualHash);
+        }
+
+        // The hash is computed 8 bytes at a time, so these tests cover each position within
+        // a group of 8, and each number of bytes left over.
+
+        [Fact]
+        public void Hash_EveryByteValueInEveryPosition()
+        {
+            for (int position = 0; position < 8; position++)
+            {
+                for (int value = 0; value < 256; value++)
+                {
+                    byte[] data = new byte[8];
+                    data[position] = (byte) value;
+                    AssertHash(data, 0, data.Length);
+                }
+            }
+        }
+
+        [Fact]
+        public void Hash_EveryOffsetAndLength()
+        {
+            byte[] data = CreateRandomData(50);
+            for (int offset = 0; offset <= data.Length; offset++)
+            {
+                for (int length = 0; length <= data.Length - offset; length++)
+                {
+                    AssertHash(data, offset, length);
+                }
+            }
+        }
+
+        [Fact]
+        public void Hash_SplitAnywhere()
+        {
+            byte[] data = CreateRandomData(50);
+            byte[] expectedHash = ComputeHashBitByBit(data, 0, data.Length);
+            for (int split = 0; split <= data.Length; split++)
+            {
+                var hasher = new Crc32c();
+                hasher.UpdateHash(data, 0, split);
+                hasher.UpdateHash(data, split, data.Length - split);
+                Assert.Equal(expectedHash, hasher.GetHash());
+            }
+        }
+
+        private static void AssertHash(byte[] data, int offset, int length)
+        {
+            var hasher = new Crc32c();
+            hasher.UpdateHash(data, offset, length);
+            Assert.Equal(ComputeHashBitByBit(data, offset, length), hasher.GetHash());
+        }
+
+        private static byte[] CreateRandomData(int length)
+        {
+            byte[] data = new byte[length];
+            new Random(1).NextBytes(data);
+            return data;
+        }
+
+        /// <summary>
+        /// Computes the hash directly from the CRC32C polynomial, without any lookup tables.
+        /// </summary>
+        private static byte[] ComputeHashBitByBit(byte[] data, int offset, int length)
+        {
+            uint crc = 0xffffffff;
+            for (int i = offset; i < offset + length; i++)
+            {
+                crc ^= data[i];
+                for (int bit = 0; bit < 8; bit++)
+                {
+                    crc = (crc & 1) == 0 ? crc >> 1 : (crc >> 1) ^ 0x82f63b78;
+                }
+            }
+            crc = ~crc;
+            return new[] { (byte) (crc >> 24), (byte) (crc >> 16), (byte) (crc >> 8), (byte) crc };
         }
     }
 }
