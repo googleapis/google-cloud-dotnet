@@ -30,172 +30,192 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             "bGUvYXBpL3Jlc291cmNlLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0",
             "YW1wLnByb3RvGhpnb29nbGUvdHlwZS9kYXRldGltZS5wcm90bxoZZ29vZ2xl",
             "L3R5cGUvZGVjaW1hbC5wcm90bxoXZ29vZ2xlL3R5cGUvbW9uZXkucHJvdG8i",
-            "jTEKDFByaXZhdGVPZmZlchJqChRzaW5nbGVfcHJvZHVjdF9vZmZlchgMIAEo",
+            "gTgKDFByaXZhdGVPZmZlchJrChRzaW5nbGVfcHJvZHVjdF9vZmZlchgMIAEo",
             "CzJFLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2",
-            "YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyQgPgQQFIABIRCgRuYW1lGAEg",
-            "ASgJQgPgQQgSTAoFc3RhdGUYAyABKA4yOC5nb29nbGUuY2xvdWQuY29tbWVy",
-            "Y2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLlN0YXRlQgPgQQMSgQEK",
-            "IXB1Ymxpc2hfcmVxdWlyZW1lbnRfZ29vZ2xlX3JldmlldxgEIAEoCzJRLmdv",
-            "b2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2Zm",
-            "ZXIuUHVibGlzaFJlcXVpcmVtZW50R29vZ2xlUmV2aWV3QgPgQQMSNAoLY3Jl",
-            "YXRlX3RpbWUYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPg",
-            "QQMSNAoLdXBkYXRlX3RpbWUYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
-            "ZXN0YW1wQgPgQQMSNQoMcHVibGlzaF90aW1lGAggASgLMhouZ29vZ2xlLnBy",
-            "b3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKC2FjY2VwdF90aW1lGAkgASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKC2NhbmNlbF90aW1l",
-            "GAogASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjEKCGVu",
-            "ZF90aW1lGBYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EED",
-            "Eh4KEWNhbmNlbGxhdGlvbl9ub3RlGAsgASgJQgPgQQMSYQoQcmVzZWxsZXJf",
-            "Y29udGFjdBgUIAEoCzJCLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXIuUmVzZWxsZXJDb250YWN0QgPgQQMSGgoN",
-            "aW50ZXJuYWxfbm90ZRgQIAEoCUID4EEBEl4KD29mZmVyX2RlYWxfdHlwZRgV",
-            "IAEoDjJALmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Q",
-            "cml2YXRlT2ZmZXIuT2ZmZXJEZWFsVHlwZUID4EEBEhIKBXRpdGxlGAIgASgJ",
-            "QgPgQQESGgoNY3VzdG9tZXJfbm90ZRgRIAEoCUID4EEBEl8KD3BhcnRuZXJf",
-            "Y29udGFjdBgOIAEoCzJBLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXIuUGFydG5lckNvbnRhY3RCA+BBARJSCghj",
-            "dXN0b21lchgNIAEoCzI7Lmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXIuQ3VzdG9tZXJCA+BBARI4ChRhY2NlcHRf",
-            "ZGVhZGxpbmVfdGltZRgFIAEoCzIVLmdvb2dsZS50eXBlLkRhdGVUaW1lQgPg",
-            "QQESSgoEdGVybRgPIAEoCzI3Lmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1",
-            "Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuVGVybUID4EEBGl4KHlB1Ymxpc2hS",
-            "ZXF1aXJlbWVudEdvb2dsZVJldmlldxI8ChNyZXZpZXdfYXBwcm92ZV90aW1l",
-            "GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDGjsKD1Jl",
-            "c2VsbGVyQ29udGFjdBIUCgdjb250YWN0GAEgASgJQgPgQQMSEgoFZW1haWwY",
-            "AiABKAlCA+BBAxo6Cg5QYXJ0bmVyQ29udGFjdBIUCgdjb250YWN0GAEgASgJ",
-            "QgPgQQESEgoFZW1haWwYAiABKAlCA+BBARq7AQoIQ3VzdG9tZXISGQoMZW50",
-            "aXR5X3RpdGxlGAEgASgJQgPgQQESFAoHY29udGFjdBgCIAEoCUID4EEBEhIK",
-            "BWVtYWlsGAMgASgJQgPgQQESFgoHYWRkcmVzcxgEIAEoCUIFGAHgQQMSUgoW",
-            "dGFyZ2V0X2JpbGxpbmdfYWNjb3VudBgFIAEoCUIy4EEB+kEsCipjbG91ZGJp",
-            "bGxpbmcuZ29vZ2xlYXBpcy5jb20vQmlsbGluZ0FjY291bnQauwUKBFRlcm0S",
-            "HgoPZHVyYXRpb25fbW9udGhzGAQgASgFQgPgQQFIABI4ChJzY2hlZHVsZWRf",
-            "ZW5kX3RpbWUYBSABKAsyFS5nb29nbGUudHlwZS5EYXRlVGltZUID4EEBSAAS",
-            "IAoRbWF4X3JlbmV3YWxfY291bnQYBiABKAVCA+BBAUgBEiIKEXVubGltaXRl",
-            "ZF9yZW5ld2FsGAcgASgIQgUYAeBBA0gBEl4KDHN0YXJ0X3BvbGljeRgBIAEo",
-            "DjJDLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2",
-            "YXRlT2ZmZXIuVGVybS5TdGFydFBvbGljeUID4EEBEjgKFHNjaGVkdWxlZF9z",
-            "dGFydF90aW1lGAIgASgLMhUuZ29vZ2xlLnR5cGUuRGF0ZVRpbWVCA+BBARJa",
-            "CgplbmRfcG9saWN5GAMgASgOMkEuZ29vZ2xlLmNsb3VkLmNvbW1lcmNlcHJv",
-            "ZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5UZXJtLkVuZFBvbGljeUID4EEB",
-            "EjsKF2VmZmVjdGl2ZV90ZXJtX2VuZF90aW1lGAggASgLMhUuZ29vZ2xlLnR5",
-            "cGUuRGF0ZVRpbWVCA+BBAyJUCgtTdGFydFBvbGljeRIcChhTVEFSVF9QT0xJ",
-            "Q1lfVU5TUEVDSUZJRUQQABINCglJTU1FRElBVEUQARIYChRTQ0hFRFVMRURf",
-            "U1RBUlRfVElNRRACImwKCUVuZFBvbGljeRIaChZFTkRfUE9MSUNZX1VOU1BF",
-            "Q0lGSUVEEAASEgoOQUZURVJfRFVSQVRJT04QARIWChJTQ0hFRFVMRURfRU5E",
-            "X1RJTUUQAhIXChNNQVRDSF9BTUVOREVEX09GRkVSEANCEQoPZW5kX3BvbGlj",
-            "eV9kYXRhQgkKB3JlbmV3YWwalhsKElNpbmdsZVByb2R1Y3RPZmZlchJVChVh",
-            "bWVuZGVkX3ByaXZhdGVfb2ZmZXIYAyABKAlCNOBBAfpBLgosY29tbWVyY2Vw",
-            "cm9kdWNlci5nb29nbGVhcGlzLmNvbS9Qcml2YXRlT2ZmZXJIABJXChZhbWVu",
-            "ZGVkX3N0YW5kYXJkX29mZmVyGAQgASgJQjXgQQH6QS8KLWNvbW1lcmNlcHJv",
-            "ZHVjZXIuZ29vZ2xlYXBpcy5jb20vU3RhbmRhcmRPZmZlckgAEoMBChdzdGFu",
-            "ZGFyZF9pbnRlcnZhbF9wcmljZRgFIAEoCzJbLmdvb2dsZS5jbG91ZC5jb21t",
-            "ZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVj",
-            "dE9mZmVyLlN0YW5kYXJkSW50ZXJ2YWxQcmljZUID4EEBSAESfwoVY3VzdG9t",
-            "X2ludGVydmFsX3ByaWNlGAYgASgLMlkuZ29vZ2xlLmNsb3VkLmNvbW1lcmNl",
-            "cHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5TaW5nbGVQcm9kdWN0T2Zm",
-            "ZXIuQ3VzdG9tSW50ZXJ2YWxQcmljZUID4EEBSAESUgoTYmFzZV9zdGFuZGFy",
-            "ZF9vZmZlchgBIAEoCUI14EEB+kEvCi1jb21tZXJjZXByb2R1Y2VyLmdvb2ds",
-            "ZWFwaXMuY29tL1N0YW5kYXJkT2ZmZXISGgoNc2VydmljZV9sZXZlbBgCIAEo",
-            "CUID4EEDEisKHnJlc2VsbGVyX3ByaXZhdGVfb2ZmZXJfcGxhbl9pZBgKIAEo",
-            "CUID4EEDEmQKCGZlYXR1cmVzGAggAygLMk0uZ29vZ2xlLmNsb3VkLmNvbW1l",
+            "YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyQgTiQQEBSAASEgoEbmFtZRgB",
+            "IAEoCUIE4kEBCBJNCgVzdGF0ZRgDIAEoDjI4Lmdvb2dsZS5jbG91ZC5jb21t",
+            "ZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuU3RhdGVCBOJBAQMS",
+            "ggEKIXB1Ymxpc2hfcmVxdWlyZW1lbnRfZ29vZ2xlX3JldmlldxgEIAEoCzJR",
+            "Lmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRl",
+            "T2ZmZXIuUHVibGlzaFJlcXVpcmVtZW50R29vZ2xlUmV2aWV3QgTiQQEDEjUK",
+            "C2NyZWF0ZV90aW1lGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgHIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCBOJBAQMSNgoMcHVibGlzaF90aW1lGAggASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI1CgthY2NlcHRfdGltZRgJ",
+            "IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLY2Fu",
+            "Y2VsX3RpbWUYCiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTi",
+            "QQEDEjQKCnN0YXJ0X3RpbWUYFyABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
+            "ZXN0YW1wQgTiQQEDEjIKCGVuZF90aW1lGBYgASgLMhouZ29vZ2xlLnByb3Rv",
+            "YnVmLlRpbWVzdGFtcEIE4kEBAxIfChFjYW5jZWxsYXRpb25fbm90ZRgLIAEo",
+            "CUIE4kEBAxJiChByZXNlbGxlcl9jb250YWN0GBQgASgLMkIuZ29vZ2xlLmNs",
+            "b3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5SZXNl",
+            "bGxlckNvbnRhY3RCBOJBAQMSGwoNaW50ZXJuYWxfbm90ZRgQIAEoCUIE4kEB",
+            "ARJfCg9vZmZlcl9kZWFsX3R5cGUYFSABKA4yQC5nb29nbGUuY2xvdWQuY29t",
+            "bWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLk9mZmVyRGVhbFR5",
+            "cGVCBOJBAQESEwoFdGl0bGUYAiABKAlCBOJBAQESGwoNY3VzdG9tZXJfbm90",
+            "ZRgRIAEoCUIE4kEBARJgCg9wYXJ0bmVyX2NvbnRhY3QYDiABKAsyQS5nb29n",
+            "bGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVy",
+            "LlBhcnRuZXJDb250YWN0QgTiQQEBElMKCGN1c3RvbWVyGA0gASgLMjsuZ29v",
+            "Z2xlLmNsb3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZl",
+            "ci5DdXN0b21lckIE4kEBARI5ChRhY2NlcHRfZGVhZGxpbmVfdGltZRgFIAEo",
+            "CzIVLmdvb2dsZS50eXBlLkRhdGVUaW1lQgTiQQEBEksKBHRlcm0YDyABKAsy",
+            "Ny5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0",
+            "ZU9mZmVyLlRlcm1CBOJBAQEa9wUKHlB1Ymxpc2hSZXF1aXJlbWVudEdvb2ds",
+            "ZVJldmlldxI9ChNyZXZpZXdfYXBwcm92ZV90aW1lGAIgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxKBAQoQcmVxdWlyZWRfcmV2aWV3",
+            "cxgDIAMoCzJgLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0",
+            "YS5Qcml2YXRlT2ZmZXIuUHVibGlzaFJlcXVpcmVtZW50R29vZ2xlUmV2aWV3",
+            "LlJlcXVpcmVkUmV2aWV3QgXiQQIDBhqRBAoOUmVxdWlyZWRSZXZpZXcShgEK",
+            "C3Jldmlld190eXBlGAEgASgOMmsuZ29vZ2xlLmNsb3VkLmNvbW1lcmNlcHJv",
+            "ZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5QdWJsaXNoUmVxdWlyZW1lbnRH",
+            "b29nbGVSZXZpZXcuUmVxdWlyZWRSZXZpZXcuUmV2aWV3VHlwZUIE4kEBAxKI",
+            "AQoMcmV2aWV3X3N0YXRlGAIgASgOMmwuZ29vZ2xlLmNsb3VkLmNvbW1lcmNl",
+            "cHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5QdWJsaXNoUmVxdWlyZW1l",
+            "bnRHb29nbGVSZXZpZXcuUmVxdWlyZWRSZXZpZXcuUmV2aWV3U3RhdGVCBOJB",
+            "AQMSHAoOc3RhdHVzX21lc3NhZ2UYAyABKAlCBOJBAQMidwoKUmV2aWV3VHlw",
+            "ZRIbChdSRVZJRVdfVFlQRV9VTlNQRUNJRklFRBAAEhQKEFJFU0VMTEVSX0NP",
+            "TlNFTlQQARIZChVDT01NSVRfRFJBV0RPV05fVEVSTVMQAhIbChdQUk9EVUNU",
+            "X1NQRUNJRklDX1JFVklFVxADIlQKC1Jldmlld1N0YXRlEhwKGFJFVklFV19T",
+            "VEFURV9VTlNQRUNJRklFRBAAEgsKB1BFTkRJTkcQARIMCghBUFBST1ZFRBAC",
+            "EgwKCFJFSkVDVEVEEAMaPQoPUmVzZWxsZXJDb250YWN0EhUKB2NvbnRhY3QY",
+            "ASABKAlCBOJBAQMSEwoFZW1haWwYAiABKAlCBOJBAQMaPAoOUGFydG5lckNv",
+            "bnRhY3QSFQoHY29udGFjdBgBIAEoCUIE4kEBARITCgVlbWFpbBgCIAEoCUIE",
+            "4kEBARrAAQoIQ3VzdG9tZXISGgoMZW50aXR5X3RpdGxlGAEgASgJQgTiQQEB",
+            "EhUKB2NvbnRhY3QYAiABKAlCBOJBAQESEwoFZW1haWwYAyABKAlCBOJBAQES",
+            "FwoHYWRkcmVzcxgEIAEoCUIGGAHiQQEDElMKFnRhcmdldF9iaWxsaW5nX2Fj",
+            "Y291bnQYBSABKAlCM+JBAQH6QSwKKmNsb3VkYmlsbGluZy5nb29nbGVhcGlz",
+            "LmNvbS9CaWxsaW5nQWNjb3VudBrDBQoEVGVybRIfCg9kdXJhdGlvbl9tb250",
+            "aHMYBCABKAVCBOJBAQFIABI5ChJzY2hlZHVsZWRfZW5kX3RpbWUYBSABKAsy",
+            "FS5nb29nbGUudHlwZS5EYXRlVGltZUIE4kEBAUgAEiEKEW1heF9yZW5ld2Fs",
+            "X2NvdW50GAYgASgFQgTiQQEBSAESIwoRdW5saW1pdGVkX3JlbmV3YWwYByAB",
+            "KAhCBhgB4kEBA0gBEl8KDHN0YXJ0X3BvbGljeRgBIAEoDjJDLmdvb2dsZS5j",
+            "bG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuVGVy",
+            "bS5TdGFydFBvbGljeUIE4kEBARI5ChRzY2hlZHVsZWRfc3RhcnRfdGltZRgC",
+            "IAEoCzIVLmdvb2dsZS50eXBlLkRhdGVUaW1lQgTiQQEBElsKCmVuZF9wb2xp",
+            "Y3kYAyABKA4yQS5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJl",
+            "dGEuUHJpdmF0ZU9mZmVyLlRlcm0uRW5kUG9saWN5QgTiQQEBEjwKF2VmZmVj",
+            "dGl2ZV90ZXJtX2VuZF90aW1lGAggASgLMhUuZ29vZ2xlLnR5cGUuRGF0ZVRp",
+            "bWVCBOJBAQMiVAoLU3RhcnRQb2xpY3kSHAoYU1RBUlRfUE9MSUNZX1VOU1BF",
+            "Q0lGSUVEEAASDQoJSU1NRURJQVRFEAESGAoUU0NIRURVTEVEX1NUQVJUX1RJ",
+            "TUUQAiJsCglFbmRQb2xpY3kSGgoWRU5EX1BPTElDWV9VTlNQRUNJRklFRBAA",
+            "EhIKDkFGVEVSX0RVUkFUSU9OEAESFgoSU0NIRURVTEVEX0VORF9USU1FEAIS",
+            "FwoTTUFUQ0hfQU1FTkRFRF9PRkZFUhADQhEKD2VuZF9wb2xpY3lfZGF0YUIJ",
+            "CgdyZW5ld2FsGoYcChJTaW5nbGVQcm9kdWN0T2ZmZXISVgoVYW1lbmRlZF9w",
+            "cml2YXRlX29mZmVyGAMgASgJQjXiQQEB+kEuCixjb21tZXJjZXByb2R1Y2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1ByaXZhdGVPZmZlckgAElgKFmFtZW5kZWRfc3Rh",
+            "bmRhcmRfb2ZmZXIYBCABKAlCNuJBAQH6QS8KLWNvbW1lcmNlcHJvZHVjZXIu",
+            "Z29vZ2xlYXBpcy5jb20vU3RhbmRhcmRPZmZlckgAEoQBChdzdGFuZGFyZF9p",
+            "bnRlcnZhbF9wcmljZRgFIAEoCzJbLmdvb2dsZS5jbG91ZC5jb21tZXJjZXBy",
+            "b2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVy",
+            "LlN0YW5kYXJkSW50ZXJ2YWxQcmljZUIE4kEBAUgBEoABChVjdXN0b21faW50",
+            "ZXJ2YWxfcHJpY2UYBiABKAsyWS5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9k",
+            "dWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLlNpbmdsZVByb2R1Y3RPZmZlci5D",
+            "dXN0b21JbnRlcnZhbFByaWNlQgTiQQEBSAESUwoTYmFzZV9zdGFuZGFyZF9v",
+            "ZmZlchgBIAEoCUI24kEBAfpBLwotY29tbWVyY2Vwcm9kdWNlci5nb29nbGVh",
+            "cGlzLmNvbS9TdGFuZGFyZE9mZmVyEhsKDXNlcnZpY2VfbGV2ZWwYAiABKAlC",
+            "BOJBAQMSLAoecmVzZWxsZXJfcHJpdmF0ZV9vZmZlcl9wbGFuX2lkGAogASgJ",
+            "QgTiQQEDEmUKCGZlYXR1cmVzGAggAygLMk0uZ29vZ2xlLmNsb3VkLmNvbW1l",
             "cmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5TaW5nbGVQcm9kdWN0",
-            "T2ZmZXIuRmVhdHVyZUID4EEBEn4KHmVmZmVjdGl2ZV9pbnN0YWxsbWVudF90",
-            "aW1lbGluZRgHIAMoCzJRLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLkluc3Rh",
-            "bGxtZW50QgPgQQMScAoOY29udHJhY3RfdmFsdWUYCyABKAsyUy5nb29nbGUu",
-            "Y2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLlNp",
-            "bmdsZVByb2R1Y3RPZmZlci5Db250cmFjdFZhbHVlQgPgQQMSbgoNcmV2ZW51",
-            "ZV9zaGFyZRgMIAEoCzJSLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLlJldmVu",
-            "dWVTaGFyZUID4EEDEoUBChlhZGRpdGlvbmFsX2NvbnRyYWN0X3ZhbHVlGA0g",
-            "ASgLMl0uZ29vZ2xlLmNsb3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlBy",
-            "aXZhdGVPZmZlci5TaW5nbGVQcm9kdWN0T2ZmZXIuQWRkaXRpb25hbENvbnRy",
-            "YWN0VmFsdWVCA+BBARo4CgdGZWF0dXJlEhkKDGRpc3BsYXlfbmFtZRgBIAEo",
-            "CUID4EEBEhIKBXZhbHVlGAIgASgJQgPgQQEaiAgKClByaWNlTW9kZWwScQoI",
-            "ZmxhdF9mZWUYAiABKAsyWC5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNl",
-            "ci52MWJldGEuUHJpdmF0ZU9mZmVyLlNpbmdsZVByb2R1Y3RPZmZlci5Qcmlj",
-            "ZU1vZGVsLkZsYXRGZWVCA+BBAUgAEnYKCmNvbW1pdG1lbnQYAyABKAsyWy5n",
-            "b29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9m",
-            "ZmVyLlNpbmdsZVByb2R1Y3RPZmZlci5QcmljZU1vZGVsLkNvbW1pdG1lbnRC",
-            "A+BBAUgAEmoKBXVzYWdlGAEgASgLMlYuZ29vZ2xlLmNsb3VkLmNvbW1lcmNl",
+            "T2ZmZXIuRmVhdHVyZUIE4kEBARJ/Ch5lZmZlY3RpdmVfaW5zdGFsbG1lbnRf",
+            "dGltZWxpbmUYByADKAsyUS5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNl",
+            "ci52MWJldGEuUHJpdmF0ZU9mZmVyLlNpbmdsZVByb2R1Y3RPZmZlci5JbnN0",
+            "YWxsbWVudEIE4kEBAxJxCg5jb250cmFjdF92YWx1ZRgLIAEoCzJTLmdvb2ds",
+            "ZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIu",
+            "U2luZ2xlUHJvZHVjdE9mZmVyLkNvbnRyYWN0VmFsdWVCBOJBAQMSbwoNcmV2",
+            "ZW51ZV9zaGFyZRgMIAEoCzJSLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1",
+            "Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLlJl",
+            "dmVudWVTaGFyZUIE4kEBAxKGAQoZYWRkaXRpb25hbF9jb250cmFjdF92YWx1",
+            "ZRgNIAEoCzJdLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0",
+            "YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLkFkZGl0aW9uYWxD",
+            "b250cmFjdFZhbHVlQgTiQQEBGjoKB0ZlYXR1cmUSGgoMZGlzcGxheV9uYW1l",
+            "GAEgASgJQgTiQQEBEhMKBXZhbHVlGAIgASgJQgTiQQEBGpUICgpQcmljZU1v",
+            "ZGVsEnIKCGZsYXRfZmVlGAIgASgLMlguZ29vZ2xlLmNsb3VkLmNvbW1lcmNl",
             "cHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5TaW5nbGVQcm9kdWN0T2Zm",
-            "ZXIuUHJpY2VNb2RlbC5Vc2FnZUID4EEBGrgBCgtTa3VEaXNjb3VudBI6CgNz",
-            "a3UYASABKAlCK+BBAfpBJQojY29tbWVyY2Vwcm9kdWNlci5nb29nbGVhcGlz",
-            "LmNvbS9Ta3VIABIgChFjbG91ZF9iaWxsaW5nX3NrdRgDIAEoCUID4EEBSAAS",
-            "NQoQZGlzY291bnRfcGVyY2VudBgCIAEoCzIULmdvb2dsZS50eXBlLkRlY2lt",
-            "YWxCA+BBAUgBQggKBnRhcmdldEIKCghkaXNjb3VudBq+AQoFVXNhZ2USOwoY",
-            "ZGVmYXVsdF9kaXNjb3VudF9wZXJjZW50GAEgASgLMhQuZ29vZ2xlLnR5cGUu",
-            "RGVjaW1hbEID4EEBEngKDXNrdV9kaXNjb3VudHMYAiADKAsyXC5nb29nbGUu",
-            "Y2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLlNp",
-            "bmdsZVByb2R1Y3RPZmZlci5QcmljZU1vZGVsLlNrdURpc2NvdW50QgPgQQEa",
-            "PQoHRmxhdEZlZRIyChFmbGF0X2ZlZV9vdmVycmlkZRgBIAEoCzISLmdvb2ds",
-            "ZS50eXBlLk1vbmV5QgPgQQEa1wEKCkNvbW1pdG1lbnQSMgoRY29tbWl0bWVu",
-            "dF9hbW91bnQYASABKAsyEi5nb29nbGUudHlwZS5Nb25leUID4EEBEjMKEGRp",
-            "c2NvdW50X3BlcmNlbnQYAiABKAsyFC5nb29nbGUudHlwZS5EZWNpbWFsQgPg",
-            "QQESMgoRYWRkaXRpb25hbF9jcmVkaXQYAyABKAsyEi5nb29nbGUudHlwZS5N",
-            "b25leUID4EEBEiwKH2Rpc2NhcmRfcHJldmlvdXNfY3JlZGl0X2JhbGFuY2UY",
-            "BCABKAhCA+BBAUIOCgxzdWJzY3JpcHRpb24ayAMKFVN0YW5kYXJkSW50ZXJ2",
-            "YWxQcmljZRKMAQoRc3RhbmRhcmRfaW50ZXJ2YWwYASABKA4ybC5nb29nbGUu",
-            "Y2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJldGEuUHJpdmF0ZU9mZmVyLlNp",
-            "bmdsZVByb2R1Y3RPZmZlci5TdGFuZGFyZEludGVydmFsUHJpY2UuU3RhbmRh",
-            "cmRJbnRlcnZhbEID4EEBEmoKC3ByaWNlX21vZGVsGAIgASgLMlAuZ29vZ2xl",
-            "LmNsb3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5T",
-            "aW5nbGVQcm9kdWN0T2ZmZXIuUHJpY2VNb2RlbEID4EEBIrMBChBTdGFuZGFy",
-            "ZEludGVydmFsEiEKHVNUQU5EQVJEX0lOVEVSVkFMX1VOU1BFQ0lGSUVEEAAS",
-            "FwoPTU9OVEhMWV9QT1NUUEFZEAEaAggBEhQKEE1PTlRITFlfUFJPUkFURUQQ",
-            "AhIYChRNT05USExZX05PVF9QUk9SQVRFRBADEhoKFlFVQVJURVJMWV9OT1Rf",
-            "UFJPUkFURUQQBBIXChNZRUFSTFlfTk9UX1BST1JBVEVEEAUaqQEKC0luc3Rh",
-            "bGxtZW50Ei4KCnN0YXJ0X3RpbWUYASABKAsyFS5nb29nbGUudHlwZS5EYXRl",
-            "VGltZUID4EEBEmoKC3ByaWNlX21vZGVsGAIgASgLMlAuZ29vZ2xlLmNsb3Vk",
+            "ZXIuUHJpY2VNb2RlbC5GbGF0RmVlQgTiQQEBSAASdwoKY29tbWl0bWVudBgD",
+            "IAEoCzJbLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Q",
+            "cml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLlByaWNlTW9kZWwuQ29t",
+            "bWl0bWVudEIE4kEBAUgAEmsKBXVzYWdlGAEgASgLMlYuZ29vZ2xlLmNsb3Vk",
             "LmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5TaW5nbGVQ",
-            "cm9kdWN0T2ZmZXIuUHJpY2VNb2RlbEID4EEBGoMBChNDdXN0b21JbnRlcnZh",
-            "bFByaWNlEmwKDGluc3RhbGxtZW50cxgBIAMoCzJRLmdvb2dsZS5jbG91ZC5j",
-            "b21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJv",
-            "ZHVjdE9mZmVyLkluc3RhbGxtZW50QgPgQQEaRgoNQ29udHJhY3RWYWx1ZRI1",
-            "ChR0b3RhbF9jb250cmFjdF92YWx1ZRgBIAEoCzISLmdvb2dsZS50eXBlLk1v",
-            "bmV5QgPgQQMapgEKDFJldmVudWVTaGFyZRJKCidjdXJyZW50X3Rlcm1fdmVu",
-            "ZG9yX25ldF9yZXZlbnVlX3BlcmNlbnQYASABKAsyFC5nb29nbGUudHlwZS5E",
-            "ZWNpbWFsQgPgQQMSSgoncmVuZXdhbF90ZXJtX3ZlbmRvcl9uZXRfcmV2ZW51",
-            "ZV9wZXJjZW50GAIgASgLMhQuZ29vZ2xlLnR5cGUuRGVjaW1hbEID4EEDGo4B",
-            "ChdBZGRpdGlvbmFsQ29udHJhY3RWYWx1ZRIvCg5jb250cmFjdF92YWx1ZRgB",
-            "IAEoCzISLmdvb2dsZS50eXBlLk1vbmV5QgPgQQESQgoNZWxpZ2libGVfc2t1",
-            "cxgCIAMoCUIr4EEB+kElCiNjb21tZXJjZXByb2R1Y2VyLmdvb2dsZWFwaXMu",
-            "Y29tL1NrdUIPCg1hbWVuZGVkX29mZmVyQgcKBXByaWNlIn0KBVN0YXRlEhUK",
-            "EVNUQVRFX1VOU1BFQ0lGSUVEEAASCQoFRFJBRlQQARIOCgpQVUJMSVNISU5H",
-            "EAISDQoJUFVCTElTSEVEEAMSDAoIQUNDRVBURUQQBBINCglDQU5DRUxMRUQQ",
-            "BRILCgdFWFBJUkVEEAYSCQoFRU5ERUQQByJvCg1PZmZlckRlYWxUeXBlEh8K",
-            "G09GRkVSX0RFQUxfVFlQRV9VTlNQRUNJRklFRBAAEhEKDUNIQU5ORUxfU0hJ",
-            "RlQQARINCglNSUdSQVRJT04QAhISCg5OQVRJVkVfUkVORVdBTBADEgcKA05F",
-            "VxAEOpYB6kGSAQosY29tbWVyY2Vwcm9kdWNlci5nb29nbGVhcGlzLmNvbS9Q",
-            "cml2YXRlT2ZmZXISRXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xv",
-            "Y2F0aW9ufS9wcml2YXRlT2ZmZXJzL3twcml2YXRlX29mZmVyfSoNcHJpdmF0",
-            "ZU9mZmVyczIMcHJpdmF0ZU9mZmVyQgkKB2NvbnRlbnQiyAUKFFByaXZhdGVP",
-            "ZmZlckRvY3VtZW50Eh0KDmlubGluZV9jb250ZW50GAYgASgMQgPgQQFIABIR",
-            "CgRuYW1lGAEgASgJQgPgQQgSNAoLY3JlYXRlX3RpbWUYAiABKAsyGi5nb29n",
-            "bGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoLdXBkYXRlX3RpbWUYAyAB",
-            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSYwoNZG9jdW1l",
-            "bnRfdHlwZRgEIAEoDjJHLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2Vy",
-            "LnYxYmV0YS5Qcml2YXRlT2ZmZXJEb2N1bWVudC5Eb2N1bWVudFR5cGVCA+BB",
-            "AhIWCgltaW1lX3R5cGUYBSABKAlCA+BBASLDAQoMRG9jdW1lbnRUeXBlEh0K",
-            "GURPQ1VNRU5UX1RZUEVfVU5TUEVDSUZJRUQQABIlCiFDVVNUT01fRU5EX1VT",
-            "RVJfTElDRU5TRV9BR1JFRU1FTlQQARIVChFTVEFURU1FTlRfT0ZfV09SSxAC",
-            "EioKJlNUQU5EQVJEX0VORF9VU0VSX0xJQ0VOU0VfQUdSRUVNRU5UX1YxEAMS",
-            "KgomU1RBTkRBUkRfRU5EX1VTRVJfTElDRU5TRV9BR1JFRU1FTlRfVjIQBDrD",
-            "AepBvwEKNGNvbW1lcmNlcHJvZHVjZXIuZ29vZ2xlYXBpcy5jb20vUHJpdmF0",
-            "ZU9mZmVyRG9jdW1lbnQSWnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMv",
-            "e2xvY2F0aW9ufS9wcml2YXRlT2ZmZXJzL3twcml2YXRlX29mZmVyfS9kb2N1",
-            "bWVudHMve2RvY3VtZW50fSoVcHJpdmF0ZU9mZmVyRG9jdW1lbnRzMhRwcml2",
-            "YXRlT2ZmZXJEb2N1bWVudEIJCgdjb250ZW50Qo0CCihjb20uZ29vZ2xlLmNs",
-            "b3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhQhFQcml2YXRlT2ZmZXJQcm90",
-            "b1ABWlRjbG91ZC5nb29nbGUuY29tL2dvL2NvbW1lcmNlcHJvZHVjZXIvYXBp",
-            "djFiZXRhL2NvbW1lcmNlcHJvZHVjZXJwYjtjb21tZXJjZXByb2R1Y2VycGKq",
-            "AiRHb29nbGUuQ2xvdWQuQ29tbWVyY2VQcm9kdWNlci5WMUJldGHKAiRHb29n",
-            "bGVcQ2xvdWRcQ29tbWVyY2VQcm9kdWNlclxWMWJldGHqAidHb29nbGU6OkNs",
-            "b3VkOjpDb21tZXJjZVByb2R1Y2VyOjpWMWJldGFiBnByb3RvMw=="));
+            "cm9kdWN0T2ZmZXIuUHJpY2VNb2RlbC5Vc2FnZUIE4kEBARq7AQoLU2t1RGlz",
+            "Y291bnQSOwoDc2t1GAEgASgJQiziQQEB+kElCiNjb21tZXJjZXByb2R1Y2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1NrdUgAEiEKEWNsb3VkX2JpbGxpbmdfc2t1GAMg",
+            "ASgJQgTiQQEBSAASNgoQZGlzY291bnRfcGVyY2VudBgCIAEoCzIULmdvb2ds",
+            "ZS50eXBlLkRlY2ltYWxCBOJBAQFIAUIICgZ0YXJnZXRCCgoIZGlzY291bnQa",
+            "wAEKBVVzYWdlEjwKGGRlZmF1bHRfZGlzY291bnRfcGVyY2VudBgBIAEoCzIU",
+            "Lmdvb2dsZS50eXBlLkRlY2ltYWxCBOJBAQESeQoNc2t1X2Rpc2NvdW50cxgC",
+            "IAMoCzJcLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Q",
+            "cml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLlByaWNlTW9kZWwuU2t1",
+            "RGlzY291bnRCBOJBAQEaPgoHRmxhdEZlZRIzChFmbGF0X2ZlZV9vdmVycmlk",
+            "ZRgBIAEoCzISLmdvb2dsZS50eXBlLk1vbmV5QgTiQQEBGtsBCgpDb21taXRt",
+            "ZW50EjMKEWNvbW1pdG1lbnRfYW1vdW50GAEgASgLMhIuZ29vZ2xlLnR5cGUu",
+            "TW9uZXlCBOJBAQESNAoQZGlzY291bnRfcGVyY2VudBgCIAEoCzIULmdvb2ds",
+            "ZS50eXBlLkRlY2ltYWxCBOJBAQESMwoRYWRkaXRpb25hbF9jcmVkaXQYAyAB",
+            "KAsyEi5nb29nbGUudHlwZS5Nb25leUIE4kEBARItCh9kaXNjYXJkX3ByZXZp",
+            "b3VzX2NyZWRpdF9iYWxhbmNlGAQgASgIQgTiQQEBQg4KDHN1YnNjcmlwdGlv",
+            "bhrKAwoVU3RhbmRhcmRJbnRlcnZhbFByaWNlEo0BChFzdGFuZGFyZF9pbnRl",
+            "cnZhbBgBIAEoDjJsLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYx",
+            "YmV0YS5Qcml2YXRlT2ZmZXIuU2luZ2xlUHJvZHVjdE9mZmVyLlN0YW5kYXJk",
+            "SW50ZXJ2YWxQcmljZS5TdGFuZGFyZEludGVydmFsQgTiQQEBEmsKC3ByaWNl",
+            "X21vZGVsGAIgASgLMlAuZ29vZ2xlLmNsb3VkLmNvbW1lcmNlcHJvZHVjZXIu",
+            "djFiZXRhLlByaXZhdGVPZmZlci5TaW5nbGVQcm9kdWN0T2ZmZXIuUHJpY2VN",
+            "b2RlbEIE4kEBASKzAQoQU3RhbmRhcmRJbnRlcnZhbBIhCh1TVEFOREFSRF9J",
+            "TlRFUlZBTF9VTlNQRUNJRklFRBAAEhcKD01PTlRITFlfUE9TVFBBWRABGgII",
+            "ARIUChBNT05USExZX1BST1JBVEVEEAISGAoUTU9OVEhMWV9OT1RfUFJPUkFU",
+            "RUQQAxIaChZRVUFSVEVSTFlfTk9UX1BST1JBVEVEEAQSFwoTWUVBUkxZX05P",
+            "VF9QUk9SQVRFRBAFGvUBCgtJbnN0YWxsbWVudBIvCgpzdGFydF90aW1lGAEg",
+            "ASgLMhUuZ29vZ2xlLnR5cGUuRGF0ZVRpbWVCBOJBAQESawoLcHJpY2VfbW9k",
+            "ZWwYAiABKAsyUC5nb29nbGUuY2xvdWQuY29tbWVyY2Vwcm9kdWNlci52MWJl",
+            "dGEuUHJpdmF0ZU9mZmVyLlNpbmdsZVByb2R1Y3RPZmZlci5QcmljZU1vZGVs",
+            "QgTiQQEBEkgKJHN1YnNjcmlwdGlvbl9yZXNlbGxlcl9tYXJnaW5fcGVyY2Vu",
+            "dBgDIAEoCzIULmdvb2dsZS50eXBlLkRlY2ltYWxCBOJBAQMahAEKE0N1c3Rv",
+            "bUludGVydmFsUHJpY2USbQoMaW5zdGFsbG1lbnRzGAEgAygLMlEuZ29vZ2xl",
+            "LmNsb3VkLmNvbW1lcmNlcHJvZHVjZXIudjFiZXRhLlByaXZhdGVPZmZlci5T",
+            "aW5nbGVQcm9kdWN0T2ZmZXIuSW5zdGFsbG1lbnRCBOJBAQEaRwoNQ29udHJh",
+            "Y3RWYWx1ZRI2ChR0b3RhbF9jb250cmFjdF92YWx1ZRgBIAEoCzISLmdvb2ds",
+            "ZS50eXBlLk1vbmV5QgTiQQEDGqgBCgxSZXZlbnVlU2hhcmUSSwonY3VycmVu",
+            "dF90ZXJtX3ZlbmRvcl9uZXRfcmV2ZW51ZV9wZXJjZW50GAEgASgLMhQuZ29v",
+            "Z2xlLnR5cGUuRGVjaW1hbEIE4kEBAxJLCidyZW5ld2FsX3Rlcm1fdmVuZG9y",
+            "X25ldF9yZXZlbnVlX3BlcmNlbnQYAiABKAsyFC5nb29nbGUudHlwZS5EZWNp",
+            "bWFsQgTiQQEDGpABChdBZGRpdGlvbmFsQ29udHJhY3RWYWx1ZRIwCg5jb250",
+            "cmFjdF92YWx1ZRgBIAEoCzISLmdvb2dsZS50eXBlLk1vbmV5QgTiQQEBEkMK",
+            "DWVsaWdpYmxlX3NrdXMYAiADKAlCLOJBAQH6QSUKI2NvbW1lcmNlcHJvZHVj",
+            "ZXIuZ29vZ2xlYXBpcy5jb20vU2t1Qg8KDWFtZW5kZWRfb2ZmZXJCBwoFcHJp",
+            "Y2UiiwEKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASCQoFRFJBRlQQ",
+            "ARIOCgpQVUJMSVNISU5HEAISDQoJUFVCTElTSEVEEAMSDAoIQUNDRVBURUQQ",
+            "BBINCglDQU5DRUxMRUQQBRILCgdFWFBJUkVEEAYSCQoFRU5ERUQQBxIMCghS",
+            "RUpFQ1RFRBAIIm8KDU9mZmVyRGVhbFR5cGUSHwobT0ZGRVJfREVBTF9UWVBF",
+            "X1VOU1BFQ0lGSUVEEAASEQoNQ0hBTk5FTF9TSElGVBABEg0KCU1JR1JBVElP",
+            "ThACEhIKDk5BVElWRV9SRU5FV0FMEAMSBwoDTkVXEAQ6lgHqQZIBCixjb21t",
+            "ZXJjZXByb2R1Y2VyLmdvb2dsZWFwaXMuY29tL1ByaXZhdGVPZmZlchJFcHJv",
+            "amVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L3ByaXZhdGVP",
+            "ZmZlcnMve3ByaXZhdGVfb2ZmZXJ9Kg1wcml2YXRlT2ZmZXJzMgxwcml2YXRl",
+            "T2ZmZXJCCQoHY29udGVudCLOBQoUUHJpdmF0ZU9mZmVyRG9jdW1lbnQSHgoO",
+            "aW5saW5lX2NvbnRlbnQYBiABKAxCBOJBAQFIABISCgRuYW1lGAEgASgJQgTi",
+            "QQEIEjUKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRp",
+            "bWVzdGFtcEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSZAoNZG9jdW1lbnRfdHlwZRgEIAEo",
+            "DjJHLmdvb2dsZS5jbG91ZC5jb21tZXJjZXByb2R1Y2VyLnYxYmV0YS5Qcml2",
+            "YXRlT2ZmZXJEb2N1bWVudC5Eb2N1bWVudFR5cGVCBOJBAQISFwoJbWltZV90",
+            "eXBlGAUgASgJQgTiQQEBIsMBCgxEb2N1bWVudFR5cGUSHQoZRE9DVU1FTlRf",
+            "VFlQRV9VTlNQRUNJRklFRBAAEiUKIUNVU1RPTV9FTkRfVVNFUl9MSUNFTlNF",
+            "X0FHUkVFTUVOVBABEhUKEVNUQVRFTUVOVF9PRl9XT1JLEAISKgomU1RBTkRB",
+            "UkRfRU5EX1VTRVJfTElDRU5TRV9BR1JFRU1FTlRfVjEQAxIqCiZTVEFOREFS",
+            "RF9FTkRfVVNFUl9MSUNFTlNFX0FHUkVFTUVOVF9WMhAEOsMB6kG/AQo0Y29t",
+            "bWVyY2Vwcm9kdWNlci5nb29nbGVhcGlzLmNvbS9Qcml2YXRlT2ZmZXJEb2N1",
+            "bWVudBJacHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259",
+            "L3ByaXZhdGVPZmZlcnMve3ByaXZhdGVfb2ZmZXJ9L2RvY3VtZW50cy97ZG9j",
+            "dW1lbnR9KhVwcml2YXRlT2ZmZXJEb2N1bWVudHMyFHByaXZhdGVPZmZlckRv",
+            "Y3VtZW50QgkKB2NvbnRlbnRCjQIKKGNvbS5nb29nbGUuY2xvdWQuY29tbWVy",
+            "Y2Vwcm9kdWNlci52MWJldGFCEVByaXZhdGVPZmZlclByb3RvUAFaVGNsb3Vk",
+            "Lmdvb2dsZS5jb20vZ28vY29tbWVyY2Vwcm9kdWNlci9hcGl2MWJldGEvY29t",
+            "bWVyY2Vwcm9kdWNlcnBiO2NvbW1lcmNlcHJvZHVjZXJwYqoCJEdvb2dsZS5D",
+            "bG91ZC5Db21tZXJjZVByb2R1Y2VyLlYxQmV0YcoCJEdvb2dsZVxDbG91ZFxD",
+            "b21tZXJjZVByb2R1Y2VyXFYxYmV0YeoCJ0dvb2dsZTo6Q2xvdWQ6OkNvbW1l",
+            "cmNlUHJvZHVjZXI6OlYxYmV0YWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.DatetimeReflection.Descriptor, global::Google.Type.DecimalReflection.Descriptor, global::Google.Type.MoneyReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Parser, new[]{ "SingleProductOffer", "Name", "State", "PublishRequirementGoogleReview", "CreateTime", "UpdateTime", "PublishTime", "AcceptTime", "CancelTime", "EndTime", "CancellationNote", "ResellerContact", "InternalNote", "OfferDealType", "Title", "CustomerNote", "PartnerContact", "Customer", "AcceptDeadlineTime", "Term" }, new[]{ "Content" }, new[]{ typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.State), typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.OfferDealType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Parser, new[]{ "ReviewApproveTime" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Parser, new[]{ "SingleProductOffer", "Name", "State", "PublishRequirementGoogleReview", "CreateTime", "UpdateTime", "PublishTime", "AcceptTime", "CancelTime", "StartTime", "EndTime", "CancellationNote", "ResellerContact", "InternalNote", "OfferDealType", "Title", "CustomerNote", "PartnerContact", "Customer", "AcceptDeadlineTime", "Term" }, new[]{ "Content" }, new[]{ typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.State), typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.OfferDealType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Parser, new[]{ "ReviewApproveTime", "RequiredReviews" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Parser, new[]{ "ReviewType", "ReviewState", "StatusMessage" }, null, new[]{ typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType), typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState) }, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.ResellerContact), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.ResellerContact.Parser, new[]{ "Contact", "Email" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PartnerContact), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PartnerContact.Parser, new[]{ "Contact", "Email" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.Customer), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.Customer.Parser, new[]{ "EntityTitle", "Contact", "Email", "Address", "TargetBillingAccount" }, null, null, null, null),
@@ -206,7 +226,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel.Types.FlatFee), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel.Types.FlatFee.Parser, new[]{ "FlatFeeOverride" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel.Types.Commitment), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel.Types.Commitment.Parser, new[]{ "CommitmentAmount", "DiscountPercent", "AdditionalCredit", "DiscardPreviousCreditBalance" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.StandardIntervalPrice), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.StandardIntervalPrice.Parser, new[]{ "StandardInterval", "PriceModel" }, null, new[]{ typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.StandardIntervalPrice.Types.StandardInterval) }, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.Installment), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.Installment.Parser, new[]{ "StartTime", "PriceModel" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.Installment), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.Installment.Parser, new[]{ "StartTime", "PriceModel", "SubscriptionResellerMarginPercent" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.CustomIntervalPrice), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.CustomIntervalPrice.Parser, new[]{ "Installments" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.ContractValue), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.ContractValue.Parser, new[]{ "TotalContractValue" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.RevenueShare), global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.RevenueShare.Parser, new[]{ "CurrentTermVendorNetRevenuePercent", "RenewalTermVendorNetRevenuePercent" }, null, null, null, null),
@@ -269,6 +289,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
       publishTime_ = other.publishTime_ != null ? other.publishTime_.Clone() : null;
       acceptTime_ = other.acceptTime_ != null ? other.acceptTime_.Clone() : null;
       cancelTime_ = other.cancelTime_ != null ? other.cancelTime_.Clone() : null;
+      startTime_ = other.startTime_ != null ? other.startTime_.Clone() : null;
       endTime_ = other.endTime_ != null ? other.endTime_.Clone() : null;
       cancellationNote_ = other.cancellationNote_;
       resellerContact_ = other.resellerContact_ != null ? other.resellerContact_.Clone() : null;
@@ -432,6 +453,23 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
       }
     }
 
+    /// <summary>Field number for the "start_time" field.</summary>
+    public const int StartTimeFieldNumber = 23;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp startTime_;
+    /// <summary>
+    /// Output only. The time when the offer took effect (e.g. subscription booked
+    /// or discount started). Only populated for accepted offers that are currently
+    /// active or ended.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp StartTime {
+      get { return startTime_; }
+      set {
+        startTime_ = value;
+      }
+    }
+
     /// <summary>Field number for the "end_time" field.</summary>
     public const int EndTimeFieldNumber = 22;
     private global::Google.Protobuf.WellKnownTypes.Timestamp endTime_;
@@ -538,7 +576,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
     private string customerNote_ = "";
     /// <summary>
     /// Optional. Unstructured text content that is visible to the customer.
-    /// Maximum length: 120 characters.
+    /// Maximum length: 200 characters.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -697,6 +735,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
       if (!object.Equals(PublishTime, other.PublishTime)) return false;
       if (!object.Equals(AcceptTime, other.AcceptTime)) return false;
       if (!object.Equals(CancelTime, other.CancelTime)) return false;
+      if (!object.Equals(StartTime, other.StartTime)) return false;
       if (!object.Equals(EndTime, other.EndTime)) return false;
       if (CancellationNote != other.CancellationNote) return false;
       if (!object.Equals(ResellerContact, other.ResellerContact)) return false;
@@ -725,6 +764,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
       if (publishTime_ != null) hash ^= PublishTime.GetHashCode();
       if (acceptTime_ != null) hash ^= AcceptTime.GetHashCode();
       if (cancelTime_ != null) hash ^= CancelTime.GetHashCode();
+      if (startTime_ != null) hash ^= StartTime.GetHashCode();
       if (endTime_ != null) hash ^= EndTime.GetHashCode();
       if (CancellationNote.Length != 0) hash ^= CancellationNote.GetHashCode();
       if (resellerContact_ != null) hash ^= ResellerContact.GetHashCode();
@@ -835,6 +875,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         output.WriteRawTag(178, 1);
         output.WriteMessage(EndTime);
       }
+      if (startTime_ != null) {
+        output.WriteRawTag(186, 1);
+        output.WriteMessage(StartTime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -925,6 +969,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         output.WriteRawTag(178, 1);
         output.WriteMessage(EndTime);
       }
+      if (startTime_ != null) {
+        output.WriteRawTag(186, 1);
+        output.WriteMessage(StartTime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -961,6 +1009,9 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
       }
       if (cancelTime_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(CancelTime);
+      }
+      if (startTime_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(StartTime);
       }
       if (endTime_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(EndTime);
@@ -1048,6 +1099,12 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
           CancelTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
         }
         CancelTime.MergeFrom(other.CancelTime);
+      }
+      if (other.startTime_ != null) {
+        if (startTime_ == null) {
+          StartTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        StartTime.MergeFrom(other.StartTime);
       }
       if (other.endTime_ != null) {
         if (endTime_ == null) {
@@ -1249,6 +1306,13 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             input.ReadMessage(EndTime);
             break;
           }
+          case 186: {
+            if (startTime_ == null) {
+              StartTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(StartTime);
+            break;
+          }
         }
       }
     #endif
@@ -1389,6 +1453,13 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             input.ReadMessage(EndTime);
             break;
           }
+          case 186: {
+            if (startTime_ == null) {
+              StartTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(StartTime);
+            break;
+          }
         }
       }
     }
@@ -1401,6 +1472,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
     public static partial class Types {
       /// <summary>
       /// State of an offer.
+      ///
+      /// Additional states may be added in the future. New states are announced in
+      /// release notes before they are returned. Clients should handle unrecognized
+      /// values.
       /// </summary>
       public enum State {
         /// <summary>
@@ -1422,7 +1497,9 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         /// </summary>
         [pbr::OriginalName("PUBLISHED")] Published = 3,
         /// <summary>
-        /// The offer has been accepted by the customer.
+        /// The offer has been accepted by the customer. This state does not signal
+        /// the offer has been started. To check if the offer has started, see
+        /// `start_time`.
         /// </summary>
         [pbr::OriginalName("ACCEPTED")] Accepted = 4,
         /// <summary>
@@ -1442,6 +1519,13 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         /// the end of their term or have been terminated.
         /// </summary>
         [pbr::OriginalName("ENDED")] Ended = 7,
+        /// <summary>
+        /// The offer was rejected during Google review.
+        ///
+        /// Rejected offers are terminal: they cannot be updated, republished, or
+        /// accepted by the customer, and a new offer must be created to resubmit.
+        /// </summary>
+        [pbr::OriginalName("REJECTED")] Rejected = 8,
       }
 
       /// <summary>
@@ -1520,6 +1604,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public PublishRequirementGoogleReview(PublishRequirementGoogleReview other) : this() {
           reviewApproveTime_ = other.reviewApproveTime_ != null ? other.reviewApproveTime_.Clone() : null;
+          requiredReviews_ = other.requiredReviews_.Clone();
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -1533,7 +1618,8 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         public const int ReviewApproveTimeFieldNumber = 2;
         private global::Google.Protobuf.WellKnownTypes.Timestamp reviewApproveTime_;
         /// <summary>
-        /// Output only. The approval time of the Google review process.
+        /// Output only. The time when the Google review process completed and the
+        /// offer was approved. Unset until the review is approved.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1542,6 +1628,22 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
           set {
             reviewApproveTime_ = value;
           }
+        }
+
+        /// <summary>Field number for the "required_reviews" field.</summary>
+        public const int RequiredReviewsFieldNumber = 3;
+        private static readonly pb::FieldCodec<global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview> _repeated_requiredReviews_codec
+            = pb::FieldCodec.ForMessage(26, global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Parser);
+        private readonly pbc::RepeatedField<global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview> requiredReviews_ = new pbc::RepeatedField<global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview>();
+        /// <summary>
+        /// Output only. Unordered list. Individual Google reviews required before
+        /// this offer can be published. Duplicate review types will not appear in
+        /// this list.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public pbc::RepeatedField<global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview> RequiredReviews {
+          get { return requiredReviews_; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1560,6 +1662,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             return true;
           }
           if (!object.Equals(ReviewApproveTime, other.ReviewApproveTime)) return false;
+          if(!requiredReviews_.Equals(other.requiredReviews_)) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -1568,6 +1671,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         public override int GetHashCode() {
           int hash = 1;
           if (reviewApproveTime_ != null) hash ^= ReviewApproveTime.GetHashCode();
+          hash ^= requiredReviews_.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -1590,6 +1694,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             output.WriteRawTag(18);
             output.WriteMessage(ReviewApproveTime);
           }
+          requiredReviews_.WriteTo(output, _repeated_requiredReviews_codec);
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -1604,6 +1709,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             output.WriteRawTag(18);
             output.WriteMessage(ReviewApproveTime);
           }
+          requiredReviews_.WriteTo(ref output, _repeated_requiredReviews_codec);
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -1617,6 +1723,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
           if (reviewApproveTime_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReviewApproveTime);
           }
+          size += requiredReviews_.CalculateSize(_repeated_requiredReviews_codec);
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
           }
@@ -1635,6 +1742,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             }
             ReviewApproveTime.MergeFrom(other.ReviewApproveTime);
           }
+          requiredReviews_.Add(other.requiredReviews_);
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
 
@@ -1659,6 +1767,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                   ReviewApproveTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
                 }
                 input.ReadMessage(ReviewApproveTime);
+                break;
+              }
+              case 26: {
+                requiredReviews_.AddEntriesFrom(input, _repeated_requiredReviews_codec);
                 break;
               }
             }
@@ -1687,10 +1799,366 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 input.ReadMessage(ReviewApproveTime);
                 break;
               }
+              case 26: {
+                requiredReviews_.AddEntriesFrom(ref input, _repeated_requiredReviews_codec);
+                break;
+              }
             }
           }
         }
         #endif
+
+        #region Nested types
+        /// <summary>Container for nested types declared in the PublishRequirementGoogleReview message type.</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static partial class Types {
+          /// <summary>
+          /// Details for a single required Google review on the private offer.
+          /// </summary>
+          [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+          public sealed partial class RequiredReview : pb::IMessage<RequiredReview>
+          #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+              , pb::IBufferMessage
+          #endif
+          {
+            private static readonly pb::MessageParser<RequiredReview> _parser = new pb::MessageParser<RequiredReview>(() => new RequiredReview());
+            private pb::UnknownFieldSet _unknownFields;
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public static pb::MessageParser<RequiredReview> Parser { get { return _parser; } }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public static pbr::MessageDescriptor Descriptor {
+              get { return global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Descriptor.NestedTypes[0]; }
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            pbr::MessageDescriptor pb::IMessage.Descriptor {
+              get { return Descriptor; }
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public RequiredReview() {
+              OnConstruction();
+            }
+
+            partial void OnConstruction();
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public RequiredReview(RequiredReview other) : this() {
+              reviewType_ = other.reviewType_;
+              reviewState_ = other.reviewState_;
+              statusMessage_ = other.statusMessage_;
+              _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public RequiredReview Clone() {
+              return new RequiredReview(this);
+            }
+
+            /// <summary>Field number for the "review_type" field.</summary>
+            public const int ReviewTypeFieldNumber = 1;
+            private global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType reviewType_ = global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified;
+            /// <summary>
+            /// Output only. The type of review required.
+            /// </summary>
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType ReviewType {
+              get { return reviewType_; }
+              set {
+                reviewType_ = value;
+              }
+            }
+
+            /// <summary>Field number for the "review_state" field.</summary>
+            public const int ReviewStateFieldNumber = 2;
+            private global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState reviewState_ = global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified;
+            /// <summary>
+            /// Output only. The current state of this review.
+            /// </summary>
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState ReviewState {
+              get { return reviewState_; }
+              set {
+                reviewState_ = value;
+              }
+            }
+
+            /// <summary>Field number for the "status_message" field.</summary>
+            public const int StatusMessageFieldNumber = 3;
+            private string statusMessage_ = "";
+            /// <summary>
+            /// Output only. Free-form, plain-text message from Google describing the
+            /// current review status or rejection reason. Intended for human display
+            /// rather than programmatic parsing, and omitted when no update is
+            /// available (for example, immediately after publishing or once the review
+            /// is approved).
+            /// </summary>
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public string StatusMessage {
+              get { return statusMessage_; }
+              set {
+                statusMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+              }
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public override bool Equals(object other) {
+              return Equals(other as RequiredReview);
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public bool Equals(RequiredReview other) {
+              if (ReferenceEquals(other, null)) {
+                return false;
+              }
+              if (ReferenceEquals(other, this)) {
+                return true;
+              }
+              if (ReviewType != other.ReviewType) return false;
+              if (ReviewState != other.ReviewState) return false;
+              if (StatusMessage != other.StatusMessage) return false;
+              return Equals(_unknownFields, other._unknownFields);
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public override int GetHashCode() {
+              int hash = 1;
+              if (ReviewType != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified) hash ^= ReviewType.GetHashCode();
+              if (ReviewState != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified) hash ^= ReviewState.GetHashCode();
+              if (StatusMessage.Length != 0) hash ^= StatusMessage.GetHashCode();
+              if (_unknownFields != null) {
+                hash ^= _unknownFields.GetHashCode();
+              }
+              return hash;
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public override string ToString() {
+              return pb::JsonFormatter.ToDiagnosticString(this);
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public void WriteTo(pb::CodedOutputStream output) {
+            #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+              output.WriteRawMessage(this);
+            #else
+              if (ReviewType != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified) {
+                output.WriteRawTag(8);
+                output.WriteEnum((int) ReviewType);
+              }
+              if (ReviewState != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified) {
+                output.WriteRawTag(16);
+                output.WriteEnum((int) ReviewState);
+              }
+              if (StatusMessage.Length != 0) {
+                output.WriteRawTag(26);
+                output.WriteString(StatusMessage);
+              }
+              if (_unknownFields != null) {
+                _unknownFields.WriteTo(output);
+              }
+            #endif
+            }
+
+            #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+              if (ReviewType != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified) {
+                output.WriteRawTag(8);
+                output.WriteEnum((int) ReviewType);
+              }
+              if (ReviewState != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified) {
+                output.WriteRawTag(16);
+                output.WriteEnum((int) ReviewState);
+              }
+              if (StatusMessage.Length != 0) {
+                output.WriteRawTag(26);
+                output.WriteString(StatusMessage);
+              }
+              if (_unknownFields != null) {
+                _unknownFields.WriteTo(ref output);
+              }
+            }
+            #endif
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public int CalculateSize() {
+              int size = 0;
+              if (ReviewType != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified) {
+                size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ReviewType);
+              }
+              if (ReviewState != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified) {
+                size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ReviewState);
+              }
+              if (StatusMessage.Length != 0) {
+                size += 1 + pb::CodedOutputStream.ComputeStringSize(StatusMessage);
+              }
+              if (_unknownFields != null) {
+                size += _unknownFields.CalculateSize();
+              }
+              return size;
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public void MergeFrom(RequiredReview other) {
+              if (other == null) {
+                return;
+              }
+              if (other.ReviewType != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType.Unspecified) {
+                ReviewType = other.ReviewType;
+              }
+              if (other.ReviewState != global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState.Unspecified) {
+                ReviewState = other.ReviewState;
+              }
+              if (other.StatusMessage.Length != 0) {
+                StatusMessage = other.StatusMessage;
+              }
+              _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+            }
+
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public void MergeFrom(pb::CodedInputStream input) {
+            #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+              input.ReadRawMessage(this);
+            #else
+              uint tag;
+              while ((tag = input.ReadTag()) != 0) {
+              if ((tag & 7) == 4) {
+                // Abort on any end group tag.
+                return;
+              }
+              switch(tag) {
+                  default:
+                    _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                    break;
+                  case 8: {
+                    ReviewType = (global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType) input.ReadEnum();
+                    break;
+                  }
+                  case 16: {
+                    ReviewState = (global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState) input.ReadEnum();
+                    break;
+                  }
+                  case 26: {
+                    StatusMessage = input.ReadString();
+                    break;
+                  }
+                }
+              }
+            #endif
+            }
+
+            #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+              uint tag;
+              while ((tag = input.ReadTag()) != 0) {
+              if ((tag & 7) == 4) {
+                // Abort on any end group tag.
+                return;
+              }
+              switch(tag) {
+                  default:
+                    _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                    break;
+                  case 8: {
+                    ReviewType = (global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewType) input.ReadEnum();
+                    break;
+                  }
+                  case 16: {
+                    ReviewState = (global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.PublishRequirementGoogleReview.Types.RequiredReview.Types.ReviewState) input.ReadEnum();
+                    break;
+                  }
+                  case 26: {
+                    StatusMessage = input.ReadString();
+                    break;
+                  }
+                }
+              }
+            }
+            #endif
+
+            #region Nested types
+            /// <summary>Container for nested types declared in the RequiredReview message type.</summary>
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public static partial class Types {
+              /// <summary>
+              /// Type of Google review required for the private offer.
+              /// Additional values may be added over time. Clients should handle
+              /// unrecognized values.
+              /// </summary>
+              public enum ReviewType {
+                /// <summary>
+                /// Default value. This value is unused.
+                /// </summary>
+                [pbr::OriginalName("REVIEW_TYPE_UNSPECIFIED")] Unspecified = 0,
+                /// <summary>
+                /// Reseller consent review for a direct offer targeting a reseller
+                /// sub-billing account.
+                /// </summary>
+                [pbr::OriginalName("RESELLER_CONSENT")] ResellerConsent = 1,
+                /// <summary>
+                /// Review of non-standard commitment drawdown terms, such as multi-year
+                /// upfront payments or professional services.
+                /// </summary>
+                [pbr::OriginalName("COMMIT_DRAWDOWN_TERMS")] CommitDrawdownTerms = 2,
+                /// <summary>
+                /// Product-specific review required by the offering's configuration.
+                /// </summary>
+                [pbr::OriginalName("PRODUCT_SPECIFIC_REVIEW")] ProductSpecificReview = 3,
+              }
+
+              /// <summary>
+              /// State of an individual required Google review.
+              /// </summary>
+              public enum ReviewState {
+                /// <summary>
+                /// Default value. This value is unused.
+                /// </summary>
+                [pbr::OriginalName("REVIEW_STATE_UNSPECIFIED")] Unspecified = 0,
+                /// <summary>
+                /// The review is pending action.
+                /// </summary>
+                [pbr::OriginalName("PENDING")] Pending = 1,
+                /// <summary>
+                /// The review has been approved.
+                /// </summary>
+                [pbr::OriginalName("APPROVED")] Approved = 2,
+                /// <summary>
+                /// The review was rejected.
+                /// </summary>
+                [pbr::OriginalName("REJECTED")] Rejected = 3,
+              }
+
+            }
+            #endregion
+
+          }
+
+        }
+        #endregion
 
       }
 
@@ -3359,8 +3827,6 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             ///   duration.
             /// * The amended private offer must not have a standard interval
             ///   of `MONTHLY_POSTPAY`.
-            ///
-            /// This is currently not supported.
             /// </summary>
             [pbr::OriginalName("MATCH_AMENDED_OFFER")] MatchAmendedOffer = 3,
           }
@@ -3609,6 +4075,9 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         /// Must be in the same project as the private offer, and must be effective
         /// at the time of publishing. Must be present to publish the offer.
         ///
+        /// Private offers aren't supported for products that are included in a
+        /// bundle. Create a private offer for the bundle instead.
+        ///
         /// Format:
         /// projects/{project}/locations/{location}/services/{service}/standardOffers/{standard_offer}
         /// </summary>
@@ -3683,8 +4152,9 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
         /// Not included for `PRIVATE_OFFER_VIEW_BASIC`.
         /// Included for `PRIVATE_OFFER_VIEW_FULL` if all necessary information is
         /// available to generate the timeline, and if the offer has
-        /// 'standard_interval_price' of 'MONTHLY_PRORATED', 'MONTHLY_NOT_PRORATED',
-        /// 'QUARTERLY_NOT_PRORATED', or 'YEARLY_NOT_PRORATED'.
+        /// `custom_interval_price`, or `standard_interval_price` of
+        /// 'MONTHLY_PRORATED', 'MONTHLY_NOT_PRORATED', 'QUARTERLY_NOT_PRORATED', or
+        /// 'YEARLY_NOT_PRORATED'.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5602,10 +6072,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 private global::Google.Type.Money flatFeeOverride_;
                 /// <summary>
                 /// Optional. Flat fee overriding the default flat fee in the base
-                /// standard offer. Value cannot be negative. The currency must be "USD"
+                /// standard offer. Value cannot be negative. The currency must be `USD`
                 /// and precision is limited to cents. Must be present to publish the
                 /// offer, if the parent message is set. The maximum allowed value is
-                /// 1,000,000,000 USD.
+                /// 1,000,000,000 units.
                 /// </summary>
                 [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
                 [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5823,7 +6293,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 /// <summary>
                 /// Optional. The commitment balance that the customer will receive.
                 /// Value cannot be negative.
-                /// The currency must be "USD" and precision is limited to cents.
+                /// The currency must be `USD` and precision is limited to cents.
                 /// Must be present to publish the offer, if the parent message is set.
                 /// The maximum allowed value is 1,000,000,000 USD.
                 ///
@@ -5853,10 +6323,20 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 /// `commitment_amount` is $100 then the discounted amount will be $90.
                 /// The customer is charged $90 and receives $100 in credits.
                 ///
-                /// All reported usage will be charged at the standard price.
-                /// If this field is set, the `price_model.usage` must be unset. A
-                /// private offer can apply a discount to all usage or to a usage
-                /// commitment, but not both.
+                /// This discount is applied only to `commitment_amount` to determine the
+                /// customer payment for the commitment, which is received in the form
+                /// of usage credits. Unlike discounts specified in `price_model.usage`
+                /// this discount does not apply to usage fees, as discounting both the
+                /// commitment payment and the usage fees multiplicatively compounds the
+                /// effective discount. If this field is set, the `price_model.usage`
+                /// must be unset. A private offer can contain a discount to usage fees
+                /// or to the commitment payment, but not both.
+                ///
+                /// NOTE: While a single private offer cannot contain both usage fee
+                /// discounts and a commitment discount, a customer can still receive an
+                /// effective compounded discount if issued multiple private offers
+                /// separately containing a commitment discount and a usage fee discount
+                /// that apply to the same SKU.
                 ///
                 /// Must be between 0 and 100 inclusive, with precision up to 2 decimal
                 /// places. If this field is set, then the allowed pattern for 'value'
@@ -5885,7 +6365,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 /// varying the `commitment_amount` and `discount_percent`.
                 ///
                 /// Value cannot be negative.
-                /// The currency must be "USD" and precision is limited to cents.
+                /// The currency must be `USD` and precision is limited to cents.
                 /// The maximum allowed value is 1,000,000 USD.
                 /// </summary>
                 [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6572,6 +7052,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
             public Installment(Installment other) : this() {
               startTime_ = other.startTime_ != null ? other.startTime_.Clone() : null;
               priceModel_ = other.priceModel_ != null ? other.priceModel_.Clone() : null;
+              subscriptionResellerMarginPercent_ = other.subscriptionResellerMarginPercent_ != null ? other.subscriptionResellerMarginPercent_.Clone() : null;
               _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
             }
 
@@ -6633,6 +7114,34 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
               }
             }
 
+            /// <summary>Field number for the "subscription_reseller_margin_percent" field.</summary>
+            public const int SubscriptionResellerMarginPercentFieldNumber = 3;
+            private global::Google.Type.Decimal subscriptionResellerMarginPercent_;
+            /// <summary>
+            /// Output only. The reseller margin on this installment's subscription
+            /// charges, which is the percentage of the subscription charges
+            /// (`price_model.flat_fee` or `price_model.commitment`) that goes to the
+            /// reseller rather than the partner. The margin does not apply to usage
+            /// charges
+            /// (`price_model.usage`), including usage within or beyond a commitment.
+            /// When set, the value is greater than 0 and at most 100. For example,
+            /// 12.3 means 12.3% of the installment's subscription charges go to the
+            /// reseller.
+            ///
+            /// Only populated in `effective_installment_timeline`. Never populated in
+            /// `custom_interval_price.installments`. Unset when no reseller margin
+            /// applies to the installment's subscription charges, which is
+            /// equivalent to a margin of 0%.
+            /// </summary>
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public global::Google.Type.Decimal SubscriptionResellerMarginPercent {
+              get { return subscriptionResellerMarginPercent_; }
+              set {
+                subscriptionResellerMarginPercent_ = value;
+              }
+            }
+
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             public override bool Equals(object other) {
@@ -6650,6 +7159,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
               }
               if (!object.Equals(StartTime, other.StartTime)) return false;
               if (!object.Equals(PriceModel, other.PriceModel)) return false;
+              if (!object.Equals(SubscriptionResellerMarginPercent, other.SubscriptionResellerMarginPercent)) return false;
               return Equals(_unknownFields, other._unknownFields);
             }
 
@@ -6659,6 +7169,7 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
               int hash = 1;
               if (startTime_ != null) hash ^= StartTime.GetHashCode();
               if (priceModel_ != null) hash ^= PriceModel.GetHashCode();
+              if (subscriptionResellerMarginPercent_ != null) hash ^= SubscriptionResellerMarginPercent.GetHashCode();
               if (_unknownFields != null) {
                 hash ^= _unknownFields.GetHashCode();
               }
@@ -6685,6 +7196,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 output.WriteRawTag(18);
                 output.WriteMessage(PriceModel);
               }
+              if (subscriptionResellerMarginPercent_ != null) {
+                output.WriteRawTag(26);
+                output.WriteMessage(SubscriptionResellerMarginPercent);
+              }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(output);
               }
@@ -6703,6 +7218,10 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                 output.WriteRawTag(18);
                 output.WriteMessage(PriceModel);
               }
+              if (subscriptionResellerMarginPercent_ != null) {
+                output.WriteRawTag(26);
+                output.WriteMessage(SubscriptionResellerMarginPercent);
+              }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(ref output);
               }
@@ -6718,6 +7237,9 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
               }
               if (priceModel_ != null) {
                 size += 1 + pb::CodedOutputStream.ComputeMessageSize(PriceModel);
+              }
+              if (subscriptionResellerMarginPercent_ != null) {
+                size += 1 + pb::CodedOutputStream.ComputeMessageSize(SubscriptionResellerMarginPercent);
               }
               if (_unknownFields != null) {
                 size += _unknownFields.CalculateSize();
@@ -6742,6 +7264,12 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                   PriceModel = new global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel();
                 }
                 PriceModel.MergeFrom(other.PriceModel);
+              }
+              if (other.subscriptionResellerMarginPercent_ != null) {
+                if (subscriptionResellerMarginPercent_ == null) {
+                  SubscriptionResellerMarginPercent = new global::Google.Type.Decimal();
+                }
+                SubscriptionResellerMarginPercent.MergeFrom(other.SubscriptionResellerMarginPercent);
               }
               _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
             }
@@ -6776,6 +7304,13 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                     input.ReadMessage(PriceModel);
                     break;
                   }
+                  case 26: {
+                    if (subscriptionResellerMarginPercent_ == null) {
+                      SubscriptionResellerMarginPercent = new global::Google.Type.Decimal();
+                    }
+                    input.ReadMessage(SubscriptionResellerMarginPercent);
+                    break;
+                  }
                 }
               }
             #endif
@@ -6807,6 +7342,13 @@ namespace Google.Cloud.CommerceProducer.V1Beta {
                       PriceModel = new global::Google.Cloud.CommerceProducer.V1Beta.PrivateOffer.Types.SingleProductOffer.Types.PriceModel();
                     }
                     input.ReadMessage(PriceModel);
+                    break;
+                  }
+                  case 26: {
+                    if (subscriptionResellerMarginPercent_ == null) {
+                      SubscriptionResellerMarginPercent = new global::Google.Type.Decimal();
+                    }
+                    input.ReadMessage(SubscriptionResellerMarginPercent);
                     break;
                   }
                 }
