@@ -4801,7 +4801,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-10-05T19:22:02.893609086Z",
-            "lastGeneratedCommit": "357732b1f571f9a8790c2b186089020f55044885",
+            "lastGeneratedCommit": "53f74ec4ed5e9398c6cf5d46bf1ce9f604a59d13",
             "lastReleasedCommit": "357732b1f571f9a8790c2b186089020f55044885",
             "apiPaths": [
                 "google/cloud/commerceproducer/v1beta"
