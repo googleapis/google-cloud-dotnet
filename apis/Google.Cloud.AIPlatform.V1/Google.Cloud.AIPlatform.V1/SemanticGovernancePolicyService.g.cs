@@ -33,7 +33,7 @@ namespace Google.Cloud.AIPlatform.V1 {
             "dW5uaW5nL29wZXJhdGlvbnMucHJvdG8aG2dvb2dsZS9wcm90b2J1Zi9lbXB0",
             "eS5wcm90bxogZ29vZ2xlL3Byb3RvYnVmL2ZpZWxkX21hc2sucHJvdG8aH2dv",
             "b2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8aF2dvb2dsZS9ycGMvc3Rh",
-            "dHVzLnByb3RvIt4GChhTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSEgoEbmFt",
+            "dHVzLnByb3RvIvUGChhTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSEgoEbmFt",
             "ZRgBIAEoCUIE4kEBCBI1CgtjcmVhdGVfdGltZRgCIAEoCzIaLmdvb2dsZS5w",
             "cm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRlX3RpbWUYAyABKAsy",
             "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEhIKBGV0YWcYBCAB",
@@ -45,130 +45,131 @@ namespace Google.Cloud.AIPlatform.V1 {
             "dmVybmFuY2VQb2xpY3kuTWNwVG9vbEIE4kEBARIcCg5hZ2VudF9pZGVudGl0",
             "eRgKIAEoCUIE4kEBAxJiChxhZ2VudF9yZXNwb25zZV9jdXN0b21pemF0aW9u",
             "GAwgASgLMjYuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuQWdlbnRSZXNw",
-            "b25zZUN1c3RvbWl6YXRpb25CBOJBAQEaYwoHTWNwVG9vbBJDCgptY3Bfc2Vy",
-            "dmVyGAEgASgJQi/iQQEC+kEoCiZhZ2VudHJlZ2lzdHJ5Lmdvb2dsZWFwaXMu",
-            "Y29tL01jcFNlcnZlchITCgV0b29scxgCIAMoCUIE4kEBAjrPAepBywEKMmFp",
-            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
-            "aWN5El9wcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0v",
-            "c2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMve3NlbWFudGljX2dvdmVybmFu",
-            "Y2VfcG9saWN5fSoac2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMyGHNlbWFu",
-            "dGljR292ZXJuYW5jZVBvbGljeSKhAgolQ3JlYXRlU2VtYW50aWNHb3Zlcm5h",
-            "bmNlUG9saWN5UmVxdWVzdBJLCgZwYXJlbnQYASABKAlCO+JBAQL6QTQSMmFp",
-            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
-            "aWN5El4KGnNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5GAIgASgLMjQuZ29v",
-            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
-            "aWN5QgTiQQECEisKHXNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5X2lkGAMg",
-            "ASgJQgTiQQECEh4KEGlnbm9yZV9jb25mbGljdHMYBSABKAhCBOJBAQEibwoi",
-            "R2V0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJJCgRuYW1lGAEg",
-            "ASgJQjviQQEC+kE0CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1NlbWFu",
-            "dGljR292ZXJuYW5jZVBvbGljeSKnAQolTGlzdFNlbWFudGljR292ZXJuYW5j",
-            "ZVBvbGljaWVzUmVxdWVzdBJLCgZwYXJlbnQYASABKAlCO+JBAQL6QTQSMmFp",
-            "cGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9s",
-            "aWN5EhcKCXBhZ2Vfc2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMg",
-            "ASgJQgTiQQEBIp0BCiZMaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXNS",
-            "ZXNwb25zZRJaChxzZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGljaWVzGAEgAygL",
+            "b25zZUN1c3RvbWl6YXRpb25CBOJBAQESFQoHZHJ5X3J1bhgNIAEoCEIE4kEB",
+            "ARpjCgdNY3BUb29sEkMKCm1jcF9zZXJ2ZXIYASABKAlCL+JBAQL6QSgKJmFn",
+            "ZW50cmVnaXN0cnkuZ29vZ2xlYXBpcy5jb20vTWNwU2VydmVyEhMKBXRvb2xz",
+            "GAIgAygJQgTiQQECOs8B6kHLAQoyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNv",
+            "bS9TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSX3Byb2plY3RzL3twcm9qZWN0",
+            "fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9zZW1hbnRpY0dvdmVybmFuY2VQb2xp",
+            "Y2llcy97c2VtYW50aWNfZ292ZXJuYW5jZV9wb2xpY3l9KhpzZW1hbnRpY0dv",
+            "dmVybmFuY2VQb2xpY2llczIYc2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5IqEC",
+            "CiVDcmVhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lSZXF1ZXN0EksKBnBh",
+            "cmVudBgBIAEoCUI74kEBAvpBNBIyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNv",
+            "bS9TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSXgoac2VtYW50aWNfZ292ZXJu",
+            "YW5jZV9wb2xpY3kYAiABKAsyNC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52",
+            "MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lCBOJBAQISKwodc2VtYW50aWNf",
+            "Z292ZXJuYW5jZV9wb2xpY3lfaWQYAyABKAlCBOJBAQISHgoQaWdub3JlX2Nv",
+            "bmZsaWN0cxgFIAEoCEIE4kEBASJvCiJHZXRTZW1hbnRpY0dvdmVybmFuY2VQ",
+            "b2xpY3lSZXF1ZXN0EkkKBG5hbWUYASABKAlCO+JBAQL6QTQKMmFpcGxhdGZv",
+            "cm0uZ29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5IqcB",
+            "CiVMaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXNSZXF1ZXN0EksKBnBh",
+            "cmVudBgBIAEoCUI74kEBAvpBNBIyYWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNv",
+            "bS9TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSFwoJcGFnZV9zaXplGAIgASgF",
+            "QgTiQQEBEhgKCnBhZ2VfdG9rZW4YAyABKAlCBOJBAQEinQEKJkxpc3RTZW1h",
+            "bnRpY0dvdmVybmFuY2VQb2xpY2llc1Jlc3BvbnNlEloKHHNlbWFudGljX2dv",
+            "dmVybmFuY2VfcG9saWNpZXMYASADKAsyNC5nb29nbGUuY2xvdWQuYWlwbGF0",
+            "Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSFwoPbmV4dF9wYWdl",
+            "X3Rva2VuGAIgASgJIt4BCiVVcGRhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xp",
+            "Y3lSZXF1ZXN0El4KGnNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5GAEgASgL",
             "MjQuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5h",
-            "bmNlUG9saWN5EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSLeAQolVXBkYXRl",
-            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJeChpzZW1hbnRpY19n",
-            "b3Zlcm5hbmNlX3BvbGljeRgBIAEoCzI0Lmdvb2dsZS5jbG91ZC5haXBsYXRm",
-            "b3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUIE4kEBAhI1Cgt1cGRh",
-            "dGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJB",
-            "AQESHgoQaWdub3JlX2NvbmZsaWN0cxgEIAEoCEIE4kEBASKGAQolRGVsZXRl",
-            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBJJCgRuYW1lGAEgASgJ",
-            "QjviQQEC+kE0CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1NlbWFudGlj",
-            "R292ZXJuYW5jZVBvbGljeRISCgRldGFnGAIgASgJQgTiQQEBIr4ECh9TZW1h",
-            "bnRpY0dvdmVybmFuY2VQb2xpY3lGaW5kaW5nElsKBHR5cGUYASABKA4yRy5n",
-            "b29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQ",
-            "b2xpY3lGaW5kaW5nLkZpbmRpbmdUeXBlQgTiQQEDEmsKEWludm9sdmVkX3Bv",
-            "bGljaWVzGAIgAygLMkouZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuU2Vt",
-            "YW50aWNHb3Zlcm5hbmNlUG9saWN5RmluZGluZy5JbnZvbHZlZFBvbGljeUIE",
-            "4kEBAxIUCgZyZWFzb24YAyABKAlCBOJBAQMSGQoLZXhwbGFuYXRpb24YBCAB",
-            "KAlCBOJBAQMSHQoPZXhhbXBsZV9yZXF1ZXN0GAUgASgJQgTiQQEDEhwKDmFm",
-            "ZmVjdGVkX3Rvb2xzGAcgAygJQgTiQQEDGogBCg5JbnZvbHZlZFBvbGljeRJf",
-            "ChpzZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGljeRgBIAEoCUI74kEBA/pBNAoy",
-            "YWlwbGF0Zm9ybS5nb29nbGVhcGlzLmNvbS9TZW1hbnRpY0dvdmVybmFuY2VQ",
-            "b2xpY3kSFQoHZXhjZXJwdBgCIAEoCUIE4kEBAyJYCgtGaW5kaW5nVHlwZRIc",
-            "ChhGSU5ESU5HX1RZUEVfVU5TUEVDSUZJRUQQABIMCghDT05GTElDVBABEg4K",
-            "Ck9WRVJSSURERU4QAhINCglSRURVTkRBTlQQAyK/AgogU2VtYW50aWNHb3Zl",
-            "cm5hbmNlUG9saWN5QW5hbHlzaXMSVwoFc3RhdGUYASABKA4yQi5nb29nbGUu",
-            "Y2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lB",
-            "bmFseXNpcy5TdGF0ZUIE4kEBAxInCgVlcnJvchgCIAEoCzISLmdvb2dsZS5y",
-            "cGMuU3RhdHVzQgTiQQEDElMKCGZpbmRpbmdzGAMgAygLMjsuZ29vZ2xlLmNs",
-            "b3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Rmlu",
-            "ZGluZ0IE4kEBAyJECgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEgsK",
-            "B0NIRUNLRUQQARIKCgZGQUlMRUQQAhILCgdTS0lQUEVEEAMiOgoaQWdlbnRS",
-            "ZXNwb25zZUN1c3RvbWl6YXRpb24SHAoOZGVuaWFsX21lc3NhZ2UYASABKAlC",
-            "BOJBAQEi3gEKL0NyZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
-            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
-            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
-            "dGESWwoPcG9saWN5X2FuYWx5c2lzGAIgASgLMjwuZ29vZ2xlLmNsb3VkLmFp",
-            "cGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5QW5hbHlzaXNC",
-            "BOJBAQMi3gEKL1VwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
-            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
-            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
-            "dGESWwoPcG9saWN5X2FuYWx5c2lzGAIgASgLMjwuZ29vZ2xlLmNsb3VkLmFp",
-            "cGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5QW5hbHlzaXNC",
-            "BOJBAQMigQEKL0RlbGV0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJh",
-            "dGlvbk1ldGFkYXRhEk4KEGdlbmVyaWNfbWV0YWRhdGEYASABKAsyNC5nb29n",
-            "bGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZW5lcmljT3BlcmF0aW9uTWV0YWRh",
-            "dGEy5gwKH1NlbWFudGljR292ZXJuYW5jZVBvbGljeVNlcnZpY2US9wIKHkNy",
-            "ZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeRJBLmdvb2dsZS5jbG91ZC5h",
-            "aXBsYXRmb3JtLnYxLkNyZWF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeVJl",
-            "cXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIvIBykFLChhT",
-            "ZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSL0NyZWF0ZVNlbWFudGljR292ZXJu",
-            "YW5jZVBvbGljeU9wZXJhdGlvbk1ldGFkYXRh2kE/cGFyZW50LHNlbWFudGlj",
-            "X2dvdmVybmFuY2VfcG9saWN5LHNlbWFudGljX2dvdmVybmFuY2VfcG9saWN5",
-            "X2lkgtPkkwJcIj4vdjEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
-            "fS9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llczoac2VtYW50aWNfZ292ZXJu",
-            "YW5jZV9wb2xpY3kS4gEKG0dldFNlbWFudGljR292ZXJuYW5jZVBvbGljeRI+",
-            "Lmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLkdldFNlbWFudGljR292ZXJu",
-            "YW5jZVBvbGljeVJlcXVlc3QaNC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52",
-            "MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kiTdpBBG5hbWWC0+STAkASPi92",
-            "MS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL3NlbWFudGljR292ZXJu",
-            "YW5jZVBvbGljaWVzLyp9EvgBCh5MaXN0U2VtYW50aWNHb3Zlcm5hbmNlUG9s",
-            "aWNpZXMSQS5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5MaXN0U2VtYW50",
-            "aWNHb3Zlcm5hbmNlUG9saWNpZXNSZXF1ZXN0GkIuZ29vZ2xlLmNsb3VkLmFp",
-            "cGxhdGZvcm0udjEuTGlzdFNlbWFudGljR292ZXJuYW5jZVBvbGljaWVzUmVz",
-            "cG9uc2UiT9pBBnBhcmVudILT5JMCQBI+L3YxL3twYXJlbnQ9cHJvamVjdHMv",
-            "Ki9sb2NhdGlvbnMvKn0vc2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMS+QIK",
-            "HlVwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeRJBLmdvb2dsZS5jbG91",
-            "ZC5haXBsYXRmb3JtLnYxLlVwZGF0ZVNlbWFudGljR292ZXJuYW5jZVBvbGlj",
-            "eVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIvQBykFL",
-            "ChhTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSL1VwZGF0ZVNlbWFudGljR292",
-            "ZXJuYW5jZVBvbGljeU9wZXJhdGlvbk1ldGFkYXRh2kEmc2VtYW50aWNfZ292",
-            "ZXJuYW5jZV9wb2xpY3ksdXBkYXRlX21hc2uC0+STAncyWS92MS97c2VtYW50",
-            "aWNfZ292ZXJuYW5jZV9wb2xpY3kubmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
-            "cy8qL3NlbWFudGljR292ZXJuYW5jZVBvbGljaWVzLyp9OhpzZW1hbnRpY19n",
-            "b3Zlcm5hbmNlX3BvbGljeRKdAgoeRGVsZXRlU2VtYW50aWNHb3Zlcm5hbmNl",
-            "UG9saWN5EkEuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuRGVsZXRlU2Vt",
-            "YW50aWNHb3Zlcm5hbmNlUG9saWN5UmVxdWVzdBodLmdvb2dsZS5sb25ncnVu",
-            "bmluZy5PcGVyYXRpb24imAHKQUgKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIv",
-            "RGVsZXRlU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5T3BlcmF0aW9uTWV0YWRh",
-            "dGHaQQRuYW1lgtPkkwJAKj4vdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
-            "bnMvKi9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llcy8qfRpNykEZYWlwbGF0",
-            "Zm9ybS5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMu",
-            "Y29tL2F1dGgvY2xvdWQtcGxhdGZvcm1CrQMKHmNvbS5nb29nbGUuY2xvdWQu",
-            "YWlwbGF0Zm9ybS52MUIkU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5U2Vydmlj",
-            "ZVByb3RvUAFaPmNsb3VkLmdvb2dsZS5jb20vZ28vYWlwbGF0Zm9ybS9hcGl2",
-            "MS9haXBsYXRmb3JtcGI7YWlwbGF0Zm9ybXBiqgIaR29vZ2xlLkNsb3VkLkFJ",
-            "UGxhdGZvcm0uVjHKAhpHb29nbGVcQ2xvdWRcQUlQbGF0Zm9ybVxWMeoCHUdv",
-            "b2dsZTo6Q2xvdWQ6OkFJUGxhdGZvcm06OlYx6kFcCiJhZ2VudHJlZ2lzdHJ5",
-            "Lmdvb2dsZWFwaXMuY29tL0FnZW50EjZwcm9qZWN0cy97cHJvamVjdH0vbG9j",
-            "YXRpb25zL3tsb2NhdGlvbn0vYWdlbnRzL3thZ2VudH3qQWkKJmFnZW50cmVn",
-            "aXN0cnkuZ29vZ2xlYXBpcy5jb20vTWNwU2VydmVyEj9wcm9qZWN0cy97cHJv",
-            "amVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vbWNwU2VydmVycy97bWNwX3Nl",
-            "cnZlcn1iBnByb3RvMw=="));
+            "bmNlUG9saWN5QgTiQQECEjUKC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLkZpZWxkTWFza0IE4kEBARIeChBpZ25vcmVfY29uZmxpY3Rz",
+            "GAQgASgIQgTiQQEBIoYBCiVEZWxldGVTZW1hbnRpY0dvdmVybmFuY2VQb2xp",
+            "Y3lSZXF1ZXN0EkkKBG5hbWUYASABKAlCO+JBAQL6QTQKMmFpcGxhdGZvcm0u",
+            "Z29vZ2xlYXBpcy5jb20vU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5EhIKBGV0",
+            "YWcYAiABKAlCBOJBAQEi1QQKH1NlbWFudGljR292ZXJuYW5jZVBvbGljeUZp",
+            "bmRpbmcSWwoEdHlwZRgBIAEoDjJHLmdvb2dsZS5jbG91ZC5haXBsYXRmb3Jt",
+            "LnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUZpbmRpbmcuRmluZGluZ1R5",
+            "cGVCBOJBAQMSawoRaW52b2x2ZWRfcG9saWNpZXMYAiADKAsySi5nb29nbGUu",
+            "Y2xvdWQuYWlwbGF0Zm9ybS52MS5TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lG",
+            "aW5kaW5nLkludm9sdmVkUG9saWN5QgTiQQEDEhQKBnJlYXNvbhgDIAEoCUIE",
+            "4kEBAxIZCgtleHBsYW5hdGlvbhgEIAEoCUIE4kEBAxIdCg9leGFtcGxlX3Jl",
+            "cXVlc3QYBSABKAlCBOJBAQMSHAoOYWZmZWN0ZWRfdG9vbHMYByADKAlCBOJB",
+            "AQManwEKDkludm9sdmVkUG9saWN5El8KGnNlbWFudGljX2dvdmVybmFuY2Vf",
+            "cG9saWN5GAEgASgJQjviQQED+kE0CjJhaXBsYXRmb3JtLmdvb2dsZWFwaXMu",
+            "Y29tL1NlbWFudGljR292ZXJuYW5jZVBvbGljeRIVCgdleGNlcnB0GAIgASgJ",
+            "QgTiQQEDEhUKB2RyeV9ydW4YAyABKAhCBOJBAQMiWAoLRmluZGluZ1R5cGUS",
+            "HAoYRklORElOR19UWVBFX1VOU1BFQ0lGSUVEEAASDAoIQ09ORkxJQ1QQARIO",
+            "CgpPVkVSUklEREVOEAISDQoJUkVEVU5EQU5UEAMivwIKIFNlbWFudGljR292",
+            "ZXJuYW5jZVBvbGljeUFuYWx5c2lzElcKBXN0YXRlGAEgASgOMkIuZ29vZ2xl",
+            "LmNsb3VkLmFpcGxhdGZvcm0udjEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5",
+            "QW5hbHlzaXMuU3RhdGVCBOJBAQMSJwoFZXJyb3IYAiABKAsyEi5nb29nbGUu",
+            "cnBjLlN0YXR1c0IE4kEBAxJTCghmaW5kaW5ncxgDIAMoCzI7Lmdvb2dsZS5j",
+            "bG91ZC5haXBsYXRmb3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUZp",
+            "bmRpbmdCBOJBAQMiRAoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIL",
+            "CgdDSEVDS0VEEAESCgoGRkFJTEVEEAISCwoHU0tJUFBFRBADIjoKGkFnZW50",
+            "UmVzcG9uc2VDdXN0b21pemF0aW9uEhwKDmRlbmlhbF9tZXNzYWdlGAEgASgJ",
+            "QgTiQQEBIt4BCi9DcmVhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lPcGVy",
+            "YXRpb25NZXRhZGF0YRJOChBnZW5lcmljX21ldGFkYXRhGAEgASgLMjQuZ29v",
+            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuR2VuZXJpY09wZXJhdGlvbk1ldGFk",
+            "YXRhElsKD3BvbGljeV9hbmFseXNpcxgCIAEoCzI8Lmdvb2dsZS5jbG91ZC5h",
+            "aXBsYXRmb3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUFuYWx5c2lz",
+            "QgTiQQEDIt4BCi9VcGRhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lPcGVy",
+            "YXRpb25NZXRhZGF0YRJOChBnZW5lcmljX21ldGFkYXRhGAEgASgLMjQuZ29v",
+            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuR2VuZXJpY09wZXJhdGlvbk1ldGFk",
+            "YXRhElsKD3BvbGljeV9hbmFseXNpcxgCIAEoCzI8Lmdvb2dsZS5jbG91ZC5h",
+            "aXBsYXRmb3JtLnYxLlNlbWFudGljR292ZXJuYW5jZVBvbGljeUFuYWx5c2lz",
+            "QgTiQQEDIoEBCi9EZWxldGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lPcGVy",
+            "YXRpb25NZXRhZGF0YRJOChBnZW5lcmljX21ldGFkYXRhGAEgASgLMjQuZ29v",
+            "Z2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuR2VuZXJpY09wZXJhdGlvbk1ldGFk",
+            "YXRhMuYMCh9TZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lTZXJ2aWNlEvcCCh5D",
+            "cmVhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSQS5nb29nbGUuY2xvdWQu",
+            "YWlwbGF0Zm9ybS52MS5DcmVhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3lS",
+            "ZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLyAcpBSwoY",
+            "U2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Ei9DcmVhdGVTZW1hbnRpY0dvdmVy",
+            "bmFuY2VQb2xpY3lPcGVyYXRpb25NZXRhZGF0YdpBP3BhcmVudCxzZW1hbnRp",
+            "Y19nb3Zlcm5hbmNlX3BvbGljeSxzZW1hbnRpY19nb3Zlcm5hbmNlX3BvbGlj",
+            "eV9pZILT5JMCXCI+L3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Kn0vc2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXM6GnNlbWFudGljX2dvdmVy",
+            "bmFuY2VfcG9saWN5EuIBChtHZXRTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kS",
+            "Pi5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MS5HZXRTZW1hbnRpY0dvdmVy",
+            "bmFuY2VQb2xpY3lSZXF1ZXN0GjQuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0u",
+            "djEuU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Ik3aQQRuYW1lgtPkkwJAEj4v",
+            "djEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9zZW1hbnRpY0dvdmVy",
+            "bmFuY2VQb2xpY2llcy8qfRL4AQoeTGlzdFNlbWFudGljR292ZXJuYW5jZVBv",
+            "bGljaWVzEkEuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjEuTGlzdFNlbWFu",
+            "dGljR292ZXJuYW5jZVBvbGljaWVzUmVxdWVzdBpCLmdvb2dsZS5jbG91ZC5h",
+            "aXBsYXRmb3JtLnYxLkxpc3RTZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llc1Jl",
+            "c3BvbnNlIk/aQQZwYXJlbnSC0+STAkASPi92MS97cGFyZW50PXByb2plY3Rz",
+            "LyovbG9jYXRpb25zLyp9L3NlbWFudGljR292ZXJuYW5jZVBvbGljaWVzEvkC",
+            "Ch5VcGRhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xpY3kSQS5nb29nbGUuY2xv",
+            "dWQuYWlwbGF0Zm9ybS52MS5VcGRhdGVTZW1hbnRpY0dvdmVybmFuY2VQb2xp",
+            "Y3lSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiL0AcpB",
+            "SwoYU2VtYW50aWNHb3Zlcm5hbmNlUG9saWN5Ei9VcGRhdGVTZW1hbnRpY0dv",
+            "dmVybmFuY2VQb2xpY3lPcGVyYXRpb25NZXRhZGF0YdpBJnNlbWFudGljX2dv",
+            "dmVybmFuY2VfcG9saWN5LHVwZGF0ZV9tYXNrgtPkkwJ3MlkvdjEve3NlbWFu",
+            "dGljX2dvdmVybmFuY2VfcG9saWN5Lm5hbWU9cHJvamVjdHMvKi9sb2NhdGlv",
+            "bnMvKi9zZW1hbnRpY0dvdmVybmFuY2VQb2xpY2llcy8qfToac2VtYW50aWNf",
+            "Z292ZXJuYW5jZV9wb2xpY3kSnQIKHkRlbGV0ZVNlbWFudGljR292ZXJuYW5j",
+            "ZVBvbGljeRJBLmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxLkRlbGV0ZVNl",
+            "bWFudGljR292ZXJuYW5jZVBvbGljeVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1",
+            "bm5pbmcuT3BlcmF0aW9uIpgBykFIChVnb29nbGUucHJvdG9idWYuRW1wdHkS",
+            "L0RlbGV0ZVNlbWFudGljR292ZXJuYW5jZVBvbGljeU9wZXJhdGlvbk1ldGFk",
+            "YXRh2kEEbmFtZYLT5JMCQCo+L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRp",
+            "b25zLyovc2VtYW50aWNHb3Zlcm5hbmNlUG9saWNpZXMvKn0aTcpBGWFpcGxh",
+            "dGZvcm0uZ29vZ2xlYXBpcy5jb23SQS5odHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL2Nsb3VkLXBsYXRmb3JtQq0DCh5jb20uZ29vZ2xlLmNsb3Vk",
+            "LmFpcGxhdGZvcm0udjFCJFNlbWFudGljR292ZXJuYW5jZVBvbGljeVNlcnZp",
+            "Y2VQcm90b1ABWj5jbG91ZC5nb29nbGUuY29tL2dvL2FpcGxhdGZvcm0vYXBp",
+            "djEvYWlwbGF0Zm9ybXBiO2FpcGxhdGZvcm1wYqoCGkdvb2dsZS5DbG91ZC5B",
+            "SVBsYXRmb3JtLlYxygIaR29vZ2xlXENsb3VkXEFJUGxhdGZvcm1cVjHqAh1H",
+            "b29nbGU6OkNsb3VkOjpBSVBsYXRmb3JtOjpWMepBXAoiYWdlbnRyZWdpc3Ry",
+            "eS5nb29nbGVhcGlzLmNvbS9BZ2VudBI2cHJvamVjdHMve3Byb2plY3R9L2xv",
+            "Y2F0aW9ucy97bG9jYXRpb259L2FnZW50cy97YWdlbnR96kFpCiZhZ2VudHJl",
+            "Z2lzdHJ5Lmdvb2dsZWFwaXMuY29tL01jcFNlcnZlchI/cHJvamVjdHMve3By",
+            "b2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L21jcFNlcnZlcnMve21jcF9z",
+            "ZXJ2ZXJ9YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AIPlatform.V1.OperationReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Etag", "DisplayName", "Description", "NaturalLanguageConstraint", "Agent", "McpTools", "AgentIdentity", "AgentResponseCustomization" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool.Parser, new[]{ "McpServer", "Tools" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Etag", "DisplayName", "Description", "NaturalLanguageConstraint", "Agent", "McpTools", "AgentIdentity", "AgentResponseCustomization", "DryRun" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicy.Types.McpTool.Parser, new[]{ "McpServer", "Tools" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyRequest.Parser, new[]{ "Parent", "SemanticGovernancePolicy", "SemanticGovernancePolicyId", "IgnoreConflicts" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.GetSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.GetSemanticGovernancePolicyRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesRequest), global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesResponse), global::Google.Cloud.AIPlatform.V1.ListSemanticGovernancePoliciesResponse.Parser, new[]{ "SemanticGovernancePolicies", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.UpdateSemanticGovernancePolicyRequest.Parser, new[]{ "SemanticGovernancePolicy", "UpdateMask", "IgnoreConflicts" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyRequest), global::Google.Cloud.AIPlatform.V1.DeleteSemanticGovernancePolicyRequest.Parser, new[]{ "Name", "Etag" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Parser, new[]{ "Type", "InvolvedPolicies", "Reason", "Explanation", "ExampleRequest", "AffectedTools" }, null, new[]{ typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy.Parser, new[]{ "SemanticGovernancePolicy", "Excerpt" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Parser, new[]{ "Type", "InvolvedPolicies", "Reason", "Explanation", "ExampleRequest", "AffectedTools" }, null, new[]{ typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.FindingType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyFinding.Types.InvolvedPolicy.Parser, new[]{ "SemanticGovernancePolicy", "Excerpt", "DryRun" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis), global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Parser, new[]{ "State", "Error", "Findings" }, null, new[]{ typeof(global::Google.Cloud.AIPlatform.V1.SemanticGovernancePolicyAnalysis.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization), global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization.Parser, new[]{ "DenialMessage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata), global::Google.Cloud.AIPlatform.V1.CreateSemanticGovernancePolicyOperationMetadata.Parser, new[]{ "GenericMetadata", "PolicyAnalysis" }, null, null, null, null),
@@ -230,6 +231,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       mcpTools_ = other.mcpTools_.Clone();
       agentIdentity_ = other.agentIdentity_;
       agentResponseCustomization_ = other.agentResponseCustomization_ != null ? other.agentResponseCustomization_.Clone() : null;
+      dryRun_ = other.dryRun_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -416,6 +418,28 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
     }
 
+    /// <summary>Field number for the "dry_run" field.</summary>
+    public const int DryRunFieldNumber = 13;
+    private bool dryRun_;
+    /// <summary>
+    /// Optional. If true, this policy is evaluated and its result is reported,
+    /// but the policy is not enforced: a violation does not block the agent's
+    /// action. Use this to validate a policy against real traffic before turning
+    /// enforcement on. Defaults to `false`, meaning the policy is enforced.
+    ///
+    /// This setting applies only to this policy. If the
+    /// SemanticGovernancePolicyEngine for the project is itself in dry run, every
+    /// policy behaves as dry run regardless of this field.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool DryRun {
+      get { return dryRun_; }
+      set {
+        dryRun_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -442,6 +466,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       if(!mcpTools_.Equals(other.mcpTools_)) return false;
       if (AgentIdentity != other.AgentIdentity) return false;
       if (!object.Equals(AgentResponseCustomization, other.AgentResponseCustomization)) return false;
+      if (DryRun != other.DryRun) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -460,6 +485,7 @@ namespace Google.Cloud.AIPlatform.V1 {
       hash ^= mcpTools_.GetHashCode();
       if (AgentIdentity.Length != 0) hash ^= AgentIdentity.GetHashCode();
       if (agentResponseCustomization_ != null) hash ^= AgentResponseCustomization.GetHashCode();
+      if (DryRun != false) hash ^= DryRun.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -519,6 +545,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(98);
         output.WriteMessage(AgentResponseCustomization);
       }
+      if (DryRun != false) {
+        output.WriteRawTag(104);
+        output.WriteBool(DryRun);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -570,6 +600,10 @@ namespace Google.Cloud.AIPlatform.V1 {
         output.WriteRawTag(98);
         output.WriteMessage(AgentResponseCustomization);
       }
+      if (DryRun != false) {
+        output.WriteRawTag(104);
+        output.WriteBool(DryRun);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -610,6 +644,9 @@ namespace Google.Cloud.AIPlatform.V1 {
       }
       if (agentResponseCustomization_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(AgentResponseCustomization);
+      }
+      if (DryRun != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -662,6 +699,9 @@ namespace Google.Cloud.AIPlatform.V1 {
           AgentResponseCustomization = new global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization();
         }
         AgentResponseCustomization.MergeFrom(other.AgentResponseCustomization);
+      }
+      if (other.DryRun != false) {
+        DryRun = other.DryRun;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -735,6 +775,10 @@ namespace Google.Cloud.AIPlatform.V1 {
             input.ReadMessage(AgentResponseCustomization);
             break;
           }
+          case 104: {
+            DryRun = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -805,6 +849,10 @@ namespace Google.Cloud.AIPlatform.V1 {
               AgentResponseCustomization = new global::Google.Cloud.AIPlatform.V1.AgentResponseCustomization();
             }
             input.ReadMessage(AgentResponseCustomization);
+            break;
+          }
+          case 104: {
+            DryRun = input.ReadBool();
             break;
           }
         }
@@ -2792,8 +2840,8 @@ namespace Google.Cloud.AIPlatform.V1 {
     private string reason_ = "";
     /// <summary>
     /// Output only. A short summary of what is blocked or can never succeed, and
-    /// by which policy. Generated by a model from policy text, so it can be wrong
-    /// or influenced by instructions written in a policy.
+    /// by which policy. Generated by a model from policy text. It may be
+    /// inaccurate or influenced by instructions written in a policy.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2809,7 +2857,7 @@ namespace Google.Cloud.AIPlatform.V1 {
     private string explanation_ = "";
     /// <summary>
     /// Output only. What each policy says and what happens as a result. Generated
-    /// by a model from policy text, so it can be wrong or influenced by
+    /// by a model from policy text. It may be inaccurate or influenced by
     /// instructions written in a policy.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2825,9 +2873,9 @@ namespace Google.Cloud.AIPlatform.V1 {
     public const int ExampleRequestFieldNumber = 5;
     private string exampleRequest_ = "";
     /// <summary>
-    /// Output only. A tool call that shows the problem. Generated by a model from
-    /// policy text, so it can be wrong or influenced by instructions written in a
-    /// policy.
+    /// Output only. A tool call that shows the problem. May be empty. Generated by
+    /// a model from policy text. It may be inaccurate or influenced by
+    /// instructions written in a policy.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3164,6 +3212,7 @@ namespace Google.Cloud.AIPlatform.V1 {
         public InvolvedPolicy(InvolvedPolicy other) : this() {
           semanticGovernancePolicy_ = other.semanticGovernancePolicy_;
           excerpt_ = other.excerpt_;
+          dryRun_ = other.dryRun_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -3206,6 +3255,24 @@ namespace Google.Cloud.AIPlatform.V1 {
           }
         }
 
+        /// <summary>Field number for the "dry_run" field.</summary>
+        public const int DryRunFieldNumber = 3;
+        private bool dryRun_;
+        /// <summary>
+        /// Output only. Whether the policy is in dry run, so it isn't enforced yet.
+        /// Dry-run policies are checked the same as enforced ones. A finding that
+        /// involves a dry-run policy describes what happens once that policy is
+        /// enforced.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool DryRun {
+          get { return dryRun_; }
+          set {
+            dryRun_ = value;
+          }
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -3223,6 +3290,7 @@ namespace Google.Cloud.AIPlatform.V1 {
           }
           if (SemanticGovernancePolicy != other.SemanticGovernancePolicy) return false;
           if (Excerpt != other.Excerpt) return false;
+          if (DryRun != other.DryRun) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -3232,6 +3300,7 @@ namespace Google.Cloud.AIPlatform.V1 {
           int hash = 1;
           if (SemanticGovernancePolicy.Length != 0) hash ^= SemanticGovernancePolicy.GetHashCode();
           if (Excerpt.Length != 0) hash ^= Excerpt.GetHashCode();
+          if (DryRun != false) hash ^= DryRun.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -3258,6 +3327,10 @@ namespace Google.Cloud.AIPlatform.V1 {
             output.WriteRawTag(18);
             output.WriteString(Excerpt);
           }
+          if (DryRun != false) {
+            output.WriteRawTag(24);
+            output.WriteBool(DryRun);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -3276,6 +3349,10 @@ namespace Google.Cloud.AIPlatform.V1 {
             output.WriteRawTag(18);
             output.WriteString(Excerpt);
           }
+          if (DryRun != false) {
+            output.WriteRawTag(24);
+            output.WriteBool(DryRun);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -3291,6 +3368,9 @@ namespace Google.Cloud.AIPlatform.V1 {
           }
           if (Excerpt.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(Excerpt);
+          }
+          if (DryRun != false) {
+            size += 1 + 1;
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -3309,6 +3389,9 @@ namespace Google.Cloud.AIPlatform.V1 {
           }
           if (other.Excerpt.Length != 0) {
             Excerpt = other.Excerpt;
+          }
+          if (other.DryRun != false) {
+            DryRun = other.DryRun;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -3337,6 +3420,10 @@ namespace Google.Cloud.AIPlatform.V1 {
                 Excerpt = input.ReadString();
                 break;
               }
+              case 24: {
+                DryRun = input.ReadBool();
+                break;
+              }
             }
           }
         #endif
@@ -3362,6 +3449,10 @@ namespace Google.Cloud.AIPlatform.V1 {
               }
               case 18: {
                 Excerpt = input.ReadString();
+                break;
+              }
+              case 24: {
+                DryRun = input.ReadBool();
                 break;
               }
             }
@@ -3465,6 +3556,9 @@ namespace Google.Cloud.AIPlatform.V1 {
     /// Output only. What the check found. If any finding has type CONFLICT, the
     /// operation failed with SEMANTIC_GOVERNANCE_POLICY_CONFLICTS_FOUND and the
     /// resource wasn't saved. Other findings don't block saving.
+    ///
+    /// Policies in dry run are checked the same as enforced ones, so a conflict
+    /// with a dry-run policy also blocks the save.
     ///
     /// Findings include text from the other policies on the agent, so permission
     /// to create or update a policy lets a caller see parts of those policies,
@@ -4245,7 +4339,8 @@ namespace Google.Cloud.AIPlatform.V1 {
     /// Not set if the check isn't enabled for the project. `state` is SKIPPED
     /// when the request set `ignore_conflicts`, the policy isn't one the check
     /// compares, or the update didn't change `natural_language_constraint`,
-    /// `mcp_tools` or `agent`.
+    /// `mcp_tools` or `agent`. For example, switching the policy between dry run
+    /// and enforced doesn't run the check.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
