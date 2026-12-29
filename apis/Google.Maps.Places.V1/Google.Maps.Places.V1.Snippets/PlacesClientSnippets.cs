@@ -22,12 +22,9 @@ namespace Google.Maps.Places.V1.Snippets;
 [SnippetOutputCollector]
 public class PlacesClientSnippets
 {
-    [SkippableFact()]
+    [Fact]
     public void GettingStarted()
     {
-        // See b/580005696
-        TestEnvironment.SkipOnLibrarianEnvironment();
-
         // Sample: GettingStarted
         PlacesClient client = PlacesClient.Create();
         CallSettings callSettings = CallSettings.FromHeader("X-Goog-FieldMask", "*");
