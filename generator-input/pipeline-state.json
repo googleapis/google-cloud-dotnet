@@ -277,7 +277,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-12-17T20:51:14.245369457Z",
-            "lastGeneratedCommit": "08bb42a1fabf6641748d5d78786ac4364878ff96",
+            "lastGeneratedCommit": "c103646a1383cfaedcf3c4c8aa6a33f6c5b27bf5",
             "lastReleasedCommit": "08bb42a1fabf6641748d5d78786ac4364878ff96",
             "apiPaths": [
                 "google/cloud/aiplatform/v1"
