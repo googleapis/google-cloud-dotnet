@@ -25,11 +25,14 @@ export STORAGE_V2_IS_NOT_FOR_PRODUCTION_USE_IN_DOTNET=true
 # --diff: Detect which APIs to build based on a diff to the main branch
 # --regex regex: Only build APIs that match the given regex
 # --nobuild: Just list which APIs would be built; don't run the build
+# --coverage: Collect Cobertura code coverage for API unit tests
 apis=()
 runtests=true
 apiregex=
 nobuild=false
 diff=false
+coverage=false
+coverage_args=()
 while (( "$#" )); do
   if [[ "$1" == "--notests" ]]
   then 
@@ -49,6 +52,10 @@ while (( "$#" )); do
   elif [[ "$1" == "--nobuild" ]]
   then
     nobuild=true
+  elif [[ "$1" == "--coverage" ]]
+  then
+    coverage=true
+    coverage_args=(--collect:"XPlat Code Coverage" --settings coverage.runsettings --results-directory coverage)
   else
     apis+=($1)
   fi
@@ -58,8 +65,8 @@ done
 # If no APIs were specified explicitly, build all of them (and tools on Windows)
 if [[ ${#apis[@]} -eq 0 && $diff == false ]]
 then
-  # Build and test the tools, but only on Windows
-  [[ "$OS" == "Windows_NT" ]] && tools="tools" || tools=""
+  # Build and test the tools, but only on Windows (and not when collecting API coverage)
+  [[ "$OS" == "Windows_NT" && "$coverage" = false ]] && tools="tools" || tools=""
 
   # Build ReleaseManager first separately, so that we get any build messages
   # here rather than when we try to run it
@@ -181,6 +188,10 @@ then
   log_build_action "(End) Client creation tests"
 
   log_build_action "(Start) Unit tests"
+  if [[ "$coverage" = true ]]
+  then
+    rm -rf coverage
+  fi
   # Could use xargs, but this is more flexible
   while read testproject
   do
@@ -188,7 +199,7 @@ then
     log_build_action "Testing $testdir"
     # Note that even though we should have built everything by now,
     # --no-build causes odd issues on GitHub CI.
-    dotnet test -nologo -c Release $testproject
+    dotnet test -nologo -c Release "${coverage_args[@]}" $testproject
   done < AllTests.txt
   log_build_action "(End) Unit tests"
 fi
