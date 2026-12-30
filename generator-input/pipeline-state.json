@@ -3939,7 +3939,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-11-09T20:09:22.309501092Z",
-            "lastGeneratedCommit": "a8481533dfd3ced94709a9ff439729ae4c606854",
+            "lastGeneratedCommit": "429cb564543fb7127b3b52de567f67c6121b18f1",
             "lastReleasedCommit": "a8481533dfd3ced94709a9ff439729ae4c606854",
             "apiPaths": [
                 "google/cloud/modelarmor/v1"
