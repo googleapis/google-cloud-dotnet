@@ -90,6 +90,11 @@ namespace Google.Cloud.Storage.V1
           0xbe2da0a5, 0x4c4623a6, 0x5f16d052, 0xad7d5351
         };
 
+        // Lookup tables for the "slicing-by-8" method, stored one after another. Entry (n * 256 + b) is
+        // the effect on the CRC of byte b followed by n zero bytes, so the first 256 entries are s_crcTable.
+        // This has to be declared after s_crcTable, as static fields are initialized in textual order.
+        private static readonly uint[] s_slicingTables = CreateSlicingTables();
+
         private uint crc = 0;
 
         /// <summary>
@@ -100,12 +105,48 @@ namespace Google.Cloud.Storage.V1
         /// <param name="length">Number of bytes to hash</param>
         internal void UpdateHash(byte[] data, int offset, int length)
         {
+            uint[] tables = s_slicingTables;
+            uint current = ~crc;
+
+            // Process 8 bytes at a time. The first four are combined with the current value, then each of the 8
+            // is looked up in the table for the number of bytes after it. The data is read byte by byte, so the
+            // result doesn't depend on the endianness of the machine.
+            while (length >= 8)
+            {
+                current =
+                    tables[7 * 256 + ((current ^ data[offset]) & 0xff)] ^
+                    tables[6 * 256 + (((current >> 8) ^ data[offset + 1]) & 0xff)] ^
+                    tables[5 * 256 + (((current >> 16) ^ data[offset + 2]) & 0xff)] ^
+                    tables[4 * 256 + ((current >> 24) ^ data[offset + 3])] ^
+                    tables[3 * 256 + data[offset + 4]] ^
+                    tables[2 * 256 + data[offset + 5]] ^
+                    tables[1 * 256 + data[offset + 6]] ^
+                    tables[data[offset + 7]];
+                offset += 8;
+                length -= 8;
+            }
+
+            // Process the remaining bytes (at most 7) one at a time.
             for (int i = 0; i < length; i++)
             {
-                crc ^= 0xffffffff;
                 // See Hacker's Delight 2nd Edition, Figure 14-7.
-                crc = ~((crc >> 8) ^ s_crcTable[(crc ^ data[i + offset]) & 0xff]);
+                current = (current >> 8) ^ tables[(current ^ data[i + offset]) & 0xff];
             }
+
+            crc = ~current;
+        }
+
+        private static uint[] CreateSlicingTables()
+        {
+            uint[] tables = new uint[8 * 256];
+            s_crcTable.CopyTo(tables, 0);
+            for (int i = 256; i < tables.Length; i++)
+            {
+                // Take the entry for one zero byte fewer, and process one more zero byte.
+                uint previous = tables[i - 256];
+                tables[i] = (previous >> 8) ^ s_crcTable[previous & 0xff];
+            }
+            return tables;
         }
 
         /// <summary>
