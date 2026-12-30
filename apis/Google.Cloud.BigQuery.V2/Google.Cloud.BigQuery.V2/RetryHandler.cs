@@ -33,12 +33,16 @@ namespace Google.Cloud.BigQuery.V2
     {
         private static readonly string[] s_retriableErrors = { "rateLimitExceeded", "backendError" };
 
-        private static readonly RetryHandler s_instance = new RetryHandler();
+        private static readonly RetryHandler s_retryNotFound = new RetryHandler(retryNotFound: true);
 
-        private RetryHandler() { }
+        private readonly bool _retryNotFound;
 
-        internal static void MarkAsRetriable<TResponse>(BigqueryBaseServiceRequest<TResponse> request) =>
-            request.AddUnsuccessfulResponseHandler(s_instance);
+        internal static RetryHandler Default { get; } = new RetryHandler(retryNotFound: false);
+
+        private RetryHandler(bool retryNotFound) => _retryNotFound = retryNotFound;
+
+        internal static void MarkAsRetriable<TResponse>(BigqueryBaseServiceRequest<TResponse> request, bool retryNotFound = false) =>
+            request.AddUnsuccessfulResponseHandler(retryNotFound ? s_retryNotFound : Default);
 
         internal static async Task<bool> IsRetriableResponse(HttpResponseMessage response)
         {
@@ -67,7 +71,8 @@ namespace Google.Cloud.BigQuery.V2
         public async Task<bool> HandleResponseAsync(HandleUnsuccessfulResponseArgs args)
         {
             var retry = args.SupportsRetry &&
-                await IsRetriableResponse(args.Response).ConfigureAwait(false);
+                ((_retryNotFound && args.Response.StatusCode == HttpStatusCode.NotFound) ||
+                 await IsRetriableResponse(args.Response).ConfigureAwait(false));
             if (!retry)
             {
                 return false;
