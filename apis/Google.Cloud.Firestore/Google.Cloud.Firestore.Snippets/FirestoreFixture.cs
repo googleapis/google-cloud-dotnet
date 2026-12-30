@@ -12,7 +12,6 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-using Google.Api.Gax.Grpc;
 using Google.Api.Gax.ResourceNames;
 using Google.Api.Gax;
 using Google.Cloud.ClientTesting;
@@ -97,7 +96,7 @@ namespace Google.Cloud.Firestore.Snippets
                 new ProjectName(ProjectId),
                 new Database { LocationId = DatabaseLocation, Type = DatabaseType.FirestoreNative },
                 databaseId);
-            await operation.PollUntilCompletedAsync(AdminOperationPollSettings, CallSettings.FromExpiration(Expiration.FromTimeout(TimeSpan.FromMinutes(5))));
+            await operation.PollUntilCompletedAsync(AdminOperationPollSettings);
         }
 
         // No clean-up here: CleanTestData deletes test collections, indexes and databases.
